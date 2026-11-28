@@ -3125,7 +3125,7 @@
       "comments": [
         "DASHX cricket tennis ball yahan se lo:\nAmazon: https://www.amazon.in/dp/B0H4QG8FKG\nFlipkart: https://dl.flipkart.com/dl/product/p/itme?pid=BALHZ5DAYUNTZD82&lid=LSTBALHZ5DAYUNTZD82W6Z0R4\nMeesho: https://meesho.com/dash-x-power-yellow/p/hetayl?_ms=1.3\nMystore: https://www.mystore.in/product/dash-x-extra-duty-cricket-tennis-balls-pack-of-3\nWebsite: https://vinitsharma6433-cpu.github.io/dashx/"
       ],
-      "status": "scheduled",
+      "status": "done",
       "results": {
         "youtube": {
           "ok": true,
@@ -3140,11 +3140,31 @@
           "scheduled": true,
           "publish_at": "2026-11-28T12:30:00+05:30",
           "at": "2026-11-27T12:32:59.867072+05:30"
+        },
+        "instagram": {
+          "ok": true,
+          "link": "https://www.instagram.com/reel/DgRqyDOg5lo/",
+          "at": "2026-11-28T12:30:07.430383+05:30"
         }
       },
       "notes": {
         "yt_video_id": "i17fTBiavmc",
-        "fb_video_id": "2091381681513770"
+        "fb_video_id": "2091381681513770",
+        "yt_comment": [
+          "ok"
+        ],
+        "yt_like": "ok",
+        "yt_engage_tries": 2,
+        "ig_media_id": "18145675846621605",
+        "ig_comment": [
+          "ok"
+        ],
+        "fb_comment_tries": 1,
+        "fb_comment": [
+          "ok"
+        ],
+        "fb_engaged": true,
+        "yt_engaged": true
       }
     },
     {
@@ -3166,7 +3186,7 @@
       "comments": [
         "DASHX cricket tennis ball yahan se lo:\nAmazon: https://www.amazon.in/dp/B0H4QG8FKG\nFlipkart: https://dl.flipkart.com/dl/product/p/itme?pid=BALHZ5DAYUNTZD82&lid=LSTBALHZ5DAYUNTZD82W6Z0R4\nMeesho: https://meesho.com/dash-x-power-yellow/p/hetayl?_ms=1.3\nMystore: https://www.mystore.in/product/dash-x-extra-duty-cricket-tennis-balls-pack-of-3\nWebsite: https://vinitsharma6433-cpu.github.io/dashx/"
       ],
-      "status": "scheduled",
+      "status": "done",
       "results": {
         "youtube": {
           "ok": true,
@@ -3181,11 +3201,31 @@
           "scheduled": true,
           "publish_at": "2026-11-28T20:30:00+05:30",
           "at": "2026-11-28T08:29:47.067160+05:30"
+        },
+        "instagram": {
+          "ok": true,
+          "link": "https://www.instagram.com/reel/DgSh3oFiwk_/",
+          "at": "2026-11-28T20:30:43.888831+05:30"
         }
       },
       "notes": {
         "yt_video_id": "UFyJQgIOKek",
-        "fb_video_id": "1180410511094444"
+        "fb_video_id": "1180410511094444",
+        "yt_comment": [
+          "ok"
+        ],
+        "yt_like": "ok",
+        "yt_engage_tries": 1,
+        "yt_engaged": true,
+        "ig_media_id": "17958320868302970",
+        "ig_comment": [
+          "ok"
+        ],
+        "fb_comment_tries": 1,
+        "fb_comment": [
+          "ok"
+        ],
+        "fb_engaged": true
       }
     },
     {
@@ -3215,10 +3255,18 @@
           "scheduled": true,
           "publish_at": "2026-11-29T12:30:00+05:30",
           "at": "2026-11-28T08:29:47.067160+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/5582788301945237",
+          "scheduled": true,
+          "publish_at": "2026-11-29T12:30:00+05:30",
+          "at": "2026-11-28T12:30:07.430383+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "kn7UrFeekAQ"
+        "yt_video_id": "kn7UrFeekAQ",
+        "fb_video_id": "5582788301945237"
       }
     }
   ]
