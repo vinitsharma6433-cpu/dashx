@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T03:43+05:30",
-  "day": "2026-11-28",
+  "generated": "2026-11-29T02:40+05:30",
+  "day": "2026-11-29",
   "topics": [
     {
       "id": "gully_rules",
@@ -10,9 +10,10 @@
       "story_situation": "a house-rule argument: one-tip-one-hand and the wall is a six",
       "strength": 5,
       "sources": [
+        "news_cricket",
         "news_gully_cricket"
       ],
-      "expires": "2026-12-01"
+      "expires": "2026-12-02"
     },
     {
       "id": "match_fever",
@@ -22,12 +23,13 @@
       "story_situation": "the kids copy a big-match mood in the gali with commentary and a replay argument",
       "strength": 5,
       "sources": [
+        "google_trends_in",
         "news_cricket",
         "news_gully_cricket",
         "news_school",
         "news_wedding"
       ],
-      "expires": "2026-12-01"
+      "expires": "2026-12-02"
     },
     {
       "id": "meerut_touch",
@@ -39,7 +41,7 @@
       "sources": [
         "news_meerut"
       ],
-      "expires": "2026-12-01"
+      "expires": "2026-12-02"
     },
     {
       "id": "school_exams",
@@ -49,10 +51,11 @@
       "story_situation": "a kid sneaks one over while he should be studying and a parent spots the ball",
       "strength": 5,
       "sources": [
+        "google_trends_in",
         "news_gully_cricket",
         "news_school"
       ],
-      "expires": "2026-12-01"
+      "expires": "2026-12-02"
     },
     {
       "id": "school_holidays",
@@ -64,7 +67,7 @@
       "sources": [
         "news_school"
       ],
-      "expires": "2026-12-01"
+      "expires": "2026-12-02"
     },
     {
       "id": "weather_twist",
@@ -78,12 +81,12 @@
         "news_weather",
         "news_wedding"
       ],
-      "expires": "2026-12-01"
+      "expires": "2026-12-02"
     }
   ],
   "stats": {
-    "headlines_seen": 513,
-    "dropped_unsafe": 143,
+    "headlines_seen": 551,
+    "dropped_unsafe": 156,
     "sources_ok": [
       "google_trends_in",
       "news_cricket",

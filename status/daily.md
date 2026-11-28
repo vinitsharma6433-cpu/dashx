@@ -1,6 +1,64 @@
 # DASHX daily report
 Written by the machine every day around 21:00 IST (autonomy/report.py). Newest first.
 
+## 2026-11-28
+<!-- day: 2026-11-28 -->
+Report time: 23:59 IST. Autonomy status: **RED** (Story Refill 4 din se Gemini errors par ruk raha hai)
+
+### Reels today (3 networks)
+| Reel | Slot | YouTube | Instagram | Facebook |
+|---|---|---|---|---|
+| bruno-learns-howzat | 12:30 | posted | posted | posted |
+| bruno-picks-the-winner | 20:30 | posted | posted | posted |
+
+### Failures
+None today.
+
+### Post-mortem
+- Needs the owner: Story Refill 4 din se Gemini errors par ruk raha hai (see the DASHX ALERT issue).
+
+### Fixes the machine made
+None needed.
+
+### Self-changes (made / reverted)
+None today.
+
+### Trends used in the story prompt
+- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
+- Big-match fever in the gali: The kids copy a big-match mood in the gali (TV-style commentary, a replay argument, a third-umpire fight) with a tennis ball. Name no real t
+
+### What the learning loop found
+- Reels with data: 28 (need 5). Steering: ON.
+- Best format: normal (average score 55.0, 24 reels).
+- Best hook_type: question (average score 53.9, 28 reels).
+- Data source youtube_statistics: ok
+- Data source instagram_counts: ok
+- Data source facebook_counts: ok
+
+### Story bank and Gemini quota
+- Stories left: 73 = about 36 days at 2 reels a day
+- Gemini calls used in this quota day: 7/12
+
+### Trust Ladder
+- Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
+- Gate to Step 4 (owner's yes in chat): 7 of 30 days
+- Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
+- Blocker: none
+- Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
+
+## Niche and genome brief (proposals only, nothing is applied)
+- Top combo: none proven yet (5 tagged reels; a pattern needs 3+ reels and 1.2x the average).
+- Weak reel chhotu-weighs-the-ball (score 0.1): likely weak part no tag data yet.
+- Weak reel bruno-brings-a-friend (score 4.2): likely weak part no tag data yet.
+- Experiment shareable_because=childhood_memory: n=0, lift n/a, WAIT (needs 3 reels).
+- Experiment first_3s=character_closeup: n=0, lift n/a, WAIT (needs 3 reels).
+- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=sound_effect_drop.
+- Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
+- Editor grade of the hand-imported stories: 40 graded so far, 31 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
+
+### Open alerts (also in the GitHub issue DASHX ALERT)
+- Story Refill 4 din se Gemini errors par ruk raha hai
+
 ## 2026-11-27
 <!-- day: 2026-11-27 -->
 Report time: 23:59 IST. Autonomy status: **RED** (Story Refill 3 din se Gemini errors par ruk raha hai)
@@ -701,43 +759,3 @@ None today.
 - Gate rule: 7 days with zero harmful reverts and zero missed slots.
 - Blocker: none
 - Last move: 1 -> 2 on 2026-11-15T01:30 (first autonomy run succeeded and 2 reels posted cleanly after it (no new failure, no duplicate): puddle-splash, aunty-keeps-the-ball)
-
-## 2026-11-14
-<!-- day: 2026-11-14 -->
-Report time: 03:02 IST. Autonomy status: **GREEN**
-
-### Reels today (3 networks)
-| Reel | Slot | YouTube | Instagram | Facebook |
-|---|---|---|---|---|
-| puddle-splash | 12:30 | scheduled | waiting | scheduled |
-
-### Failures
-None today.
-
-### Fixes the machine made
-None needed.
-
-### Self-changes (made / reverted)
-None today.
-
-### Trends used in the story prompt
-- Children's Day: The kids take over the gali for a day and the grown-ups have to follow the kids' rules, with Bruno as umpire.
-- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
-
-### What the learning loop found
-- Reels with data: 13 (need 5). Steering: ON.
-- Best format: normal (average score 50.4, 13 reels).
-- Best hook_type: question (average score 49.7, 12 reels).
-- Data source youtube_statistics: ok
-- Data source instagram_counts: ok
-- Data source facebook_counts: ok
-
-### Story bank and Gemini quota
-- Stories left: 18 = about 9 days at 2 reels a day
-- Gemini calls used in this quota day: 5/12
-
-### Trust Ladder
-- Current: **Step 1 - Watch (watchdog, self-heal, daily report, alert issue; self-improvement OFF)**
-- Gate to Step 2: 0 of 2 clean reels after the first run
-- Gate rule: first autonomy run succeeded AND 2 reels posted cleanly after it (no new failure, no duplicate).
-- Blocker: none
