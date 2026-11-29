@@ -1,0 +1,165 @@
+{
+  "id": "pintu-s-strict-day",
+  "title": "पिंटू का सख़्त दिन",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Pintu gives everything wide, including a bird flying by, while Surya argues and Bruno watches.",
+    "idea": "Pintu's Strict Day",
+    "generated": "2026-11-29",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "पिंटू के सख़्त फ़ैसलों में क्या शामिल था? 🐤",
+    "card": "पिंटू का सख़्त फ़ैसला!",
+    "closing": "चिड़िया भी वाइड हो गई!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "surya",
+        "boardText": "वाइड"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "वाइड! ये भी वाइड, वो भी!",
+      "subtitle": "वाइड! ये भी वाइड, वो भी!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "वाइड! ये भी वाइड, वो भी!",
+          "start": 0.25,
+          "end": 2.26,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "वाइड! ये भी वाइड, वो भी!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "ये गेंद तो सीधी थी!",
+      "subtitle": "ये गेंद तो सीधी थी!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "ये गेंद तो सीधी थी!",
+          "start": 0.25,
+          "end": 1.72,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "ये गेंद तो सीधी थी!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "एक चिड़िया भी बीच से निकली!",
+      "subtitle": "एक चिड़िया भी बीच से निकली!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "एक चिड़िया भी बीच से निकली!",
+          "start": 0.25,
+          "end": 2.38,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "एक चिड़िया भी बीच से निकली!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "pintu",
+        "boardText": "चिड़िया"
+      },
+      "duration": 4.3,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "पिंटू, चिड़िया वाइड कैसे हुई? उसने लाइन पार की!",
+      "subtitle": "पिंटू, चिड़िया वाइड कैसे हुई? उसने लाइन पार की!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "पिंटू, चिड़िया वाइड कैसे हुई?",
+          "start": 0.25,
+          "end": 2.28,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "pintu",
+          "line": "उसने लाइन पार की!",
+          "start": 2.38,
+          "end": 3.91,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "पिंटू, चिड़िया वाइड कैसे हुई?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

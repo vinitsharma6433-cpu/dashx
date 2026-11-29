@@ -1,0 +1,165 @@
+{
+  "id": "chhotu-s-new-bat",
+  "title": "छोटू का नया बल्ला",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Chhotu tells Pappu and Surya that he has a new bat for them, but it is the same old bat with a ribbon.",
+    "idea": "Chhotu's New Bat",
+    "generated": "2026-11-29",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "छोटू का नया बल्ला असल में क्या था? 🎀",
+    "card": "छोटू का नया बल्ला!",
+    "closing": "रिबन बाँधा, बल्ला बेचा!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "chhotu",
+        "right": "pappu",
+        "boardText": "बल्ला"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "पप्पू भैया, ये नया बल्ला आया है!",
+      "subtitle": "पप्पू भैया, ये नया बल्ला आया है!",
+      "dialogue": [
+        {
+          "speaker": "chhotu",
+          "line": "पप्पू भैया, ये नया बल्ला आया है!",
+          "start": 0.25,
+          "end": 2.22,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "chhotu",
+      "line": "पप्पू भैया, ये नया बल्ला आया है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "pappu",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "ये तो वही पुराना बल्ला लग रहा!",
+      "subtitle": "ये तो वही पुराना बल्ला लग रहा!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "ये तो वही पुराना बल्ला लग रहा!",
+          "start": 0.25,
+          "end": 2.46,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "ये तो वही पुराना बल्ला लग रहा!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "pappu",
+        "watcher": "chhotu"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "इस पर तो बस रिबन बँधा है!",
+      "subtitle": "इस पर तो बस रिबन बँधा है!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "इस पर तो बस रिबन बँधा है!",
+          "start": 0.25,
+          "end": 2.53,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "इस पर तो बस रिबन बँधा है!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "chhotu",
+        "right": "surya",
+        "boardText": "रिबन"
+      },
+      "duration": 3.8,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "रिबन भी तो नया है! छोटू, तू तो चालाक निकला!",
+      "subtitle": "रिबन भी तो नया है! छोटू, तू तो चालाक निकला!",
+      "dialogue": [
+        {
+          "speaker": "chhotu",
+          "line": "रिबन भी तो नया है!",
+          "start": 0.25,
+          "end": 1.57,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "surya",
+          "line": "छोटू, तू तो चालाक निकला!",
+          "start": 1.67,
+          "end": 3.42,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "chhotu",
+      "line": "रिबन भी तो नया है!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

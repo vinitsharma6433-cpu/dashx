@@ -1,0 +1,175 @@
+{
+  "id": "dadaji-and-coach-duel",
+  "title": "दादाजी और कोच",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Dadaji and Coach bet on who can catch better, and Dadaji wins sitting down while Golu counts.",
+    "idea": "Dadaji and Coach Duel",
+    "generated": "2026-11-29",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "कैच की शर्त कौन जीता? 🥇",
+    "card": "कैच की शर्त!",
+    "closing": "कुर्सी पर जीत पक्की!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "dadaji",
+        "right": "coach",
+        "boardText": "शर्त"
+      },
+      "duration": 5.8,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "कोच जी, कैच में मुझसे हारोगे! दादाजी, मैं दौड़कर पकड़ता हूँ!",
+      "subtitle": "कोच जी, कैच में मुझसे हारोगे! दादाजी, मैं दौड़कर पकड़ता हूँ!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "कोच जी, कैच में मुझसे हारोगे!",
+          "start": 0.25,
+          "end": 3.1,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "coach",
+          "line": "दादाजी, मैं दौड़कर पकड़ता हूँ!",
+          "start": 3.2,
+          "end": 5.56,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "कोच जी, कैच में मुझसे हारोगे!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "दोनों में बड़ी शर्त लगी है!",
+      "subtitle": "दोनों में बड़ी शर्त लगी है!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "दोनों में बड़ी शर्त लगी है!",
+          "start": 0.25,
+          "end": 2.11,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "दोनों में बड़ी शर्त लगी है!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "coach"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "कोच जी ने कैच गिरा दिया!",
+      "subtitle": "कोच जी ने कैच गिरा दिया!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "कोच जी ने कैच गिरा दिया!",
+          "start": 0.25,
+          "end": 2.01,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "कोच जी ने कैच गिरा दिया!"
+    },
+    {
+      "id": 4,
+      "template": "catch",
+      "params": {
+        "catcher": "dadaji",
+        "watchers": [
+          "coach",
+          "golu"
+        ]
+      },
+      "duration": 4.9,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "लो, कुर्सी पर बैठे पकड़ा! दादाजी, आप उस्ताद हो!",
+      "subtitle": "लो, कुर्सी पर बैठे पकड़ा! दादाजी, आप उस्ताद हो!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "लो, कुर्सी पर बैठे पकड़ा!",
+          "start": 0.25,
+          "end": 2.88,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "coach",
+          "line": "दादाजी, आप उस्ताद हो!",
+          "start": 2.98,
+          "end": 4.7,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "लो, कुर्सी पर बैठे पकड़ा!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

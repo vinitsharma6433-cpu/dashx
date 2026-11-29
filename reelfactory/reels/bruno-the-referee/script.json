@@ -1,0 +1,165 @@
+{
+  "id": "bruno-the-referee",
+  "title": "ब्रूनो रेफरी",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Mintu and Meena fight over a boundary, and Bruno drops the ball exactly on the line so everyone sees the truth.",
+    "idea": "Bruno the Referee",
+    "generated": "2026-11-29",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "बाउंड्री के झगड़े का फ़ैसला किसने किया? 🧐",
+    "card": "सीमा का झगड़ा!",
+    "closing": "लाइन पर इंसाफ़ हुआ!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "mintu",
+        "right": "meena",
+        "boardText": "सीमा"
+      },
+      "duration": 4.0,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "ये गेंद सीमा के अंदर गिरी! नहीं, बाहर गिरी थी!",
+      "subtitle": "ये गेंद सीमा के अंदर गिरी! नहीं, बाहर गिरी थी!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "ये गेंद सीमा के अंदर गिरी!",
+          "start": 0.25,
+          "end": 2.27,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "meena",
+          "line": "नहीं, बाहर गिरी थी!",
+          "start": 2.37,
+          "end": 3.64,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "ये गेंद सीमा के अंदर गिरी!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "meena",
+        "bowler": "mintu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "ठीक है, फिर से डालो!",
+      "subtitle": "ठीक है, फिर से डालो!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "ठीक है, फिर से डालो!",
+          "start": 0.25,
+          "end": 1.63,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "ठीक है, फिर से डालो!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "meena",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ब्रूनो, तू ही फ़ैसला कर!",
+      "subtitle": "ब्रूनो, तू ही फ़ैसला कर!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "ब्रूनो, तू ही फ़ैसला कर!",
+          "start": 0.25,
+          "end": 1.73,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "ब्रूनो, तू ही फ़ैसला कर!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "bruno",
+        "right": "mintu",
+        "boardText": "लाइन"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "कुत्ते ने गेंद ठीक लाइन पर रखी!",
+      "subtitle": "कुत्ते ने गेंद ठीक लाइन पर रखी!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "कुत्ते ने गेंद ठीक लाइन पर रखी!",
+          "start": 0.25,
+          "end": 2.61,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "कुत्ते ने गेंद ठीक लाइन पर रखी!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

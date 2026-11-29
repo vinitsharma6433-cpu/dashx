@@ -81,3 +81,7 @@
 - 2026-11-27 | aunty-joins-the-match | आंटी भी खेलीं (Aunty Joins the Match) | Aunty takes the bat from Sachin for a moment, the next shot flies far, and she tells everyone she was only beating dough. | आटे वाला शॉट!
 - 2026-11-28 | bruno-picks-the-winner | ब्रूनो ने जिताया (Bruno Picks the Winner) | The match is tied, both captains Pappu and Mintu give Bruno a biscuit, and he drops the ball into the team that gave the bigger one. | बिस्कुट ने तय किया फ़ैसला!
 - 2026-11-28 | winter-morning | सर्दी की सुबह (Winter Morning) | Sachin and Meena play in blankets and the bat is the hardest thing to hold, while Aunty brings hot tea. | कंबल में क्रिकेट, ठिठुरन!
+- 2026-11-29 | dadaji-and-coach-duel | दादाजी और कोच (Dadaji and Coach Duel) | Dadaji and Coach bet on who can catch better, and Dadaji wins sitting down while Golu counts. | कुर्सी पर जीत पक्की!
+- 2026-11-29 | pintu-s-strict-day | पिंटू का सख़्त दिन (Pintu's Strict Day) | Pintu gives everything wide, including a bird flying by, while Surya argues and Bruno watches. | चिड़िया भी वाइड हो गई!
+- 2026-11-29 | chhotu-s-new-bat | छोटू का नया बल्ला (Chhotu's New Bat) | Chhotu tells Pappu and Surya that he has a new bat for them, but it is the same old bat with a ribbon. | रिबन बाँधा, बल्ला बेचा!
+- 2026-11-29 | bruno-the-referee | ब्रूनो रेफरी (Bruno the Referee) | Mintu and Meena fight over a boundary, and Bruno drops the ball exactly on the line so everyone sees the truth. | लाइन पर इंसाफ़ हुआ!
