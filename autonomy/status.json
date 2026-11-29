@@ -1,7 +1,7 @@
 {
   "level": "red",
   "reasons": [
-    "Story Refill 4 din se Gemini errors par ruk raha hai"
+    "Story Refill 5 din se Gemini errors par ruk raha hai"
   ],
   "alerts": 1,
   "trend": {
@@ -35,10 +35,10 @@
     "evidence": ""
   },
   "refill_errors": {
-    "day": "2026-11-28",
+    "day": "2026-11-29",
     "error": true,
-    "before": 3,
-    "streak": 4
+    "before": 4,
+    "streak": 5
   },
-  "updated": "2026-11-29T16:16+05:30"
+  "updated": "2026-11-30T00:29+05:30"
 }

@@ -25,28 +25,54 @@
   {
    "week": "2026-W47",
    "stats": {
-    "reels": 13,
+    "reels": 14,
     "tagged": 3,
     "all": {
-     "n": 13,
-     "sum": 1704.8
+     "n": 14,
+     "sum": 2334.8
     },
     "pat": {
      "first_3s=bold_text_question": {
       "n": 1,
-      "sum": 57.2
+      "sum": 143.4
      },
      "shareable_because=cute_bruno_moment": {
       "n": 3,
-      "sum": 258.5
+      "sum": 528.6
      },
      "first_3s=bold_text_question+shareable_because=cute_bruno_moment": {
       "n": 1,
-      "sum": 57.2
+      "sum": 143.4
+     }
+    }
+   }
+  },
+  {
+   "week": "2026-W48",
+   "stats": {
+    "reels": 13,
+    "tagged": 2,
+    "all": {
+     "n": 13,
+     "sum": 1487.2
+    },
+    "pat": {
+     "first_3s=bold_text_question": {
+      "n": 1,
+      "sum": 47.7
+     },
+     "shareable_because=cute_bruno_moment": {
+      "n": 1,
+      "sum": 160.0
      }
     }
    }
   }
  ],
- "quarantine": []
+ "quarantine": [
+  {
+   "key": "first_3s=bold_text_question",
+   "until": "2026-12-21"
+  }
+ ]
 }
