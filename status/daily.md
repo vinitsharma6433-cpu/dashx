@@ -41,18 +41,19 @@ None today.
 
 ### Trust Ladder
 - Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
-- Gate to Step 4 (owner's yes in chat): 7 of 30 days
+- Gate to Step 4 (owner's yes in chat): 8 of 30 days
 - Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
 - Blocker: none
 - Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
 
 ## Niche and genome brief (proposals only, nothing is applied)
-- Top combo: none proven yet (5 tagged reels; a pattern needs 3+ reels and 1.2x the average).
+- Top combo: shareable_because=cute_bruno_moment (lift 1.49x on 5 reels, newer weeks count more).
+- Why: it beat the average reel in the same window; each reel is scored from views and reactions per day.
 - Weak reel chhotu-weighs-the-ball (score 0.1): likely weak part no tag data yet.
 - Weak reel bruno-chooses-a-team (score 3.1): likely weak part first_3s=bold_text_question.
-- Experiment shareable_because=childhood_memory: n=0, lift n/a, WAIT (needs 3 reels).
-- Experiment first_3s=character_closeup: n=0, lift n/a, WAIT (needs 3 reels).
-- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=sound_effect_drop.
+- Experiment hook_type=curiosity_gap: n=0, lift n/a, WAIT (needs 3 reels).
+- Experiment first_3s=sound_effect_drop: n=0, lift n/a, WAIT (needs 3 reels).
+- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: emotion=suspense, ending_loop=cliffhanger_part2.
 - Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
 - Editor grade of the hand-imported stories: 46 graded so far, 36 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
 
