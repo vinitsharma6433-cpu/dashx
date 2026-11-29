@@ -40,3 +40,9 @@
 - 2026-11-25 grade FAIL | Dadaji and Coach Duel | meerut 5 twist 5 funny 5 hindi 8 typos 0 | Golu does not count catches in the dialogue as promised in the plot, and the scene lacks local Meeru
 - 2026-11-27 grade FAIL | Meena's Captain Day | meerut 6 twist 4 funny 7 hindi 9 typos 0 | The story lacks a surprising twist at the end and needs more authentic Meerut slang or atmosphere.
 - 2026-11-27 grade PASS | Meena's Secret Bat | meerut 7 twist 8 funny 8 hindi 9 typos 0 | The story works well and lands the joke, though adding more local Meerut slang could enhance the reg
+- 2026-11-29 grade FAIL | Meena Fixes the Score | meerut 4 twist 2 funny 3 hindi 6 typos 1 | The dialogue lacks regional Meerut flair and the ending line from the metadata is completely missing
+- 2026-11-29 grade FAIL | Golu Spots It First | meerut 4 twist 4 funny 5 hindi 8 typos 0 | The punchline is weak and the sequence of events between Sachin shooting the ball and Aunty confront
+- 2026-11-29 grade FAIL | Golu's Lucky Cap | meerut 4 twist 6 funny 6 hindi 8 typos 0 | The story lacks authentic Meerut slang and local flavor, making the comedy feel generic.
+- 2026-11-29 grade FAIL | Golu Tiny Hero | meerut 4 twist 3 funny 5 hindi 9 typos 0 | The story lacks comedy, a strong surprising twist, and distinct Meerut street flavor.
+- 2026-11-29 grade FAIL | Golu's Spy | meerut 3 twist 6 funny 5 hindi 5 typos 0 | The Hindi uses overly formal words like 'गुप्त अभ्यास' instead of authentic Meerut street slang.
+- 2026-11-29 grade PASS | Pintu's Strict Day | meerut 6 twist 8 funny 7 hindi 8 typos 0 | The story lacks authentic Meerut slang and local gully cricket atmosphere.

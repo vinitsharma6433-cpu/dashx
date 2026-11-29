@@ -1,6 +1,6 @@
 {
- "day": "2026-11-28",
- "calls": 7,
+ "day": "2026-11-29",
+ "calls": 12,
  "cap": 12,
  "grade": {
   "Bruno the Umpire": {
@@ -442,6 +442,72 @@
    "typos": 0,
    "issue": "The story works well and lands the joke, though adding more local Meerut slang could enhance the reg",
    "day": "2026-11-27"
+  },
+  "Meena Fixes the Score": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 2,
+   "funny": 3,
+   "hindi": 6,
+   "kid_safe": true,
+   "typos": 1,
+   "issue": "The dialogue lacks regional Meerut flair and the ending line from the metadata is completely missing",
+   "day": "2026-11-29"
+  },
+  "Golu Spots It First": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 4,
+   "funny": 5,
+   "hindi": 8,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The punchline is weak and the sequence of events between Sachin shooting the ball and Aunty confront",
+   "day": "2026-11-29"
+  },
+  "Golu's Lucky Cap": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 6,
+   "funny": 6,
+   "hindi": 8,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The story lacks authentic Meerut slang and local flavor, making the comedy feel generic.",
+   "day": "2026-11-29"
+  },
+  "Golu Tiny Hero": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 3,
+   "funny": 5,
+   "hindi": 9,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The story lacks comedy, a strong surprising twist, and distinct Meerut street flavor.",
+   "day": "2026-11-29"
+  },
+  "Golu's Spy": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 6,
+   "funny": 5,
+   "hindi": 5,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The Hindi uses overly formal words like 'गुप्त अभ्यास' instead of authentic Meerut street slang.",
+   "day": "2026-11-29"
+  },
+  "Pintu's Strict Day": {
+   "ok": true,
+   "meerut": 6,
+   "twist": 8,
+   "funny": 7,
+   "hindi": 8,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The story lacks authentic Meerut slang and local gully cricket atmosphere.",
+   "day": "2026-11-29"
   }
  }
 }
