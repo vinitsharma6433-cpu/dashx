@@ -1,0 +1,165 @@
+{
+  "id": "mintu-joins",
+  "title": "मिंटू मान गया",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Mintu loses the match and finally says sorry, and the gali invites him to play with Sachin and Meena.",
+    "idea": "Mintu Joins",
+    "generated": "2026-11-30",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "मिंटू हारकर दोस्त कैसे बना? 🤝",
+    "card": "मिंटू ने माफ़ी माँगी!",
+    "closing": "माफ़ी माँगी, दोस्त बना!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "mintu",
+        "right": "sachin",
+        "boardText": "माफ़ी"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "सचिन, मैं हार गया, माफ़ करो!",
+      "subtitle": "सचिन, मैं हार गया, माफ़ करो!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "सचिन, मैं हार गया, माफ़ करो!",
+          "start": 0.25,
+          "end": 2.51,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "सचिन, मैं हार गया, माफ़ करो!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "mintu",
+        "bowler": "meena",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "चलो, अब तुम भी खेलो!",
+      "subtitle": "चलो, अब तुम भी खेलो!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "चलो, अब तुम भी खेलो!",
+          "start": 0.25,
+          "end": 1.65,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "चलो, अब तुम भी खेलो!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "mintu",
+        "watcher": "sachin"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "आज पहली बार मज़ा आया!",
+      "subtitle": "आज पहली बार मज़ा आया!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "आज पहली बार मज़ा आया!",
+          "start": 0.25,
+          "end": 2.14,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "आज पहली बार मज़ा आया!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "sachin",
+        "right": "meena",
+        "boardText": "दोस्ती"
+      },
+      "duration": 4.0,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "अब ये भी हमारी टीम में! बहुत बढ़िया फ़ैसला!",
+      "subtitle": "अब ये भी हमारी टीम में! बहुत बढ़िया फ़ैसला!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "अब ये भी हमारी टीम में!",
+          "start": 0.25,
+          "end": 1.98,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "meena",
+          "line": "बहुत बढ़िया फ़ैसला!",
+          "start": 2.08,
+          "end": 3.56,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "अब ये भी हमारी टीम में!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

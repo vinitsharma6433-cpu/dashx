@@ -85,3 +85,7 @@
 - 2026-11-29 | pintu-s-strict-day | पिंटू का सख़्त दिन (Pintu's Strict Day) | Pintu gives everything wide, including a bird flying by, while Surya argues and Bruno watches. | चिड़िया भी वाइड हो गई!
 - 2026-11-29 | chhotu-s-new-bat | छोटू का नया बल्ला (Chhotu's New Bat) | Chhotu tells Pappu and Surya that he has a new bat for them, but it is the same old bat with a ribbon. | रिबन बाँधा, बल्ला बेचा!
 - 2026-11-29 | bruno-the-referee | ब्रूनो रेफरी (Bruno the Referee) | Mintu and Meena fight over a boundary, and Bruno drops the ball exactly on the line so everyone sees the truth. | लाइन पर इंसाफ़ हुआ!
+- 2026-11-30 | dadaji-vs-aunty | दादाजी बनाम आंटी (Dadaji vs Aunty) | Dadaji and Aunty argue over whose chair the ball hit, until Bruno sits down in both of them. | दोनों कुर्सी, एक कुत्ता!
+- 2026-11-30 | coach-s-big-laugh | कोच की हँसी (Coach's Big Laugh) | Coach laughs so loudly that the ball bounces off the wall, and Pintu calls it a six while Surya argues. | हँसी की गूँज, हँगामा!
+- 2026-11-30 | pappu-s-big-plan | पप्पू का प्लान (Pappu's Big Plan) | Pappu makes a plan to win with a trick that needs a rope, a bucket and Bruno, and it falls apart in the first over while Sachin watches. | प्लान फेल, पप्पू गीला!
+- 2026-11-30 | mintu-joins | मिंटू मान गया (Mintu Joins) | Mintu loses the match and finally says sorry, and the gali invites him to play with Sachin and Meena. | माफ़ी माँगी, दोस्त बना!

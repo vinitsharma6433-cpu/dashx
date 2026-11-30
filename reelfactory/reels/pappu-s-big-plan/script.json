@@ -1,0 +1,165 @@
+{
+  "id": "pappu-s-big-plan",
+  "title": "पप्पू का प्लान",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Pappu makes a plan to win with a trick that needs a rope, a bucket and Bruno, and it falls apart in the first over while Sachin watches.",
+    "idea": "Pappu's Big Plan",
+    "generated": "2026-11-30",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "पप्पू के बड़े प्लान का क्या हुआ? 🪢",
+    "card": "पप्पू का बड़ा प्लान!",
+    "closing": "प्लान फेल, पप्पू गीला!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "pappu",
+        "right": "sachin",
+        "boardText": "प्लान"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "आज मेरा प्लान पक्का जीतेगा!",
+      "subtitle": "आज मेरा प्लान पक्का जीतेगा!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "आज मेरा प्लान पक्का जीतेगा!",
+          "start": 0.25,
+          "end": 2.35,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "आज मेरा प्लान पक्का जीतेगा!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "pappu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "रस्सी खींचो, बाल्टी तैयार रखो!",
+      "subtitle": "रस्सी खींचो, बाल्टी तैयार रखो!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "रस्सी खींचो, बाल्टी तैयार रखो!",
+          "start": 0.25,
+          "end": 2.9,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "रस्सी खींचो, बाल्टी तैयार रखो!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ब्रूनो रस्सी में उलझ गया!",
+      "subtitle": "ब्रूनो रस्सी में उलझ गया!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "ब्रूनो रस्सी में उलझ गया!",
+          "start": 0.25,
+          "end": 2.17,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "ब्रूनो रस्सी में उलझ गया!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "sachin",
+        "right": "pappu",
+        "boardText": "बाल्टी"
+      },
+      "duration": 5.0,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "बाल्टी तो तुम्हारे सिर पर गिरी! पहले ही ओवर में प्लान गया!",
+      "subtitle": "बाल्टी तो तुम्हारे सिर पर गिरी! पहले ही ओवर में प्लान गया!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "बाल्टी तो तुम्हारे सिर पर गिरी!",
+          "start": 0.25,
+          "end": 2.4,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "pappu",
+          "line": "पहले ही ओवर में प्लान गया!",
+          "start": 2.5,
+          "end": 4.58,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "बाल्टी तो तुम्हारे सिर पर गिरी!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
