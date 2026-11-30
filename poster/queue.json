@@ -3451,9 +3451,15 @@
       "status": "scheduled",
       "results": {
         "youtube": {
-          "ok": false,
-          "error": "404 Client Error: Not Found for url: https://vinitsharma6433-cpu.github.io/dashx/social/pappu-s-big-plan.mp4"
+          "ok": true,
+          "link": "https://www.youtube.com/shorts/IHZ4t2qWO4M",
+          "scheduled": true,
+          "publish_at": "2026-12-01T12:30:00+05:30",
+          "at": "2026-11-30T07:46:12.767098+05:30"
         }
+      },
+      "notes": {
+        "yt_video_id": "IHZ4t2qWO4M"
       }
     }
   ]
