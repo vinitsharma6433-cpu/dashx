@@ -8,7 +8,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "queued",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 100
  },
  {
@@ -20,7 +20,7 @@
   "target_page": "",
   "status": "queued",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 57
  },
  {
@@ -32,7 +32,7 @@
   "target_page": "",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 57
  },
  {
@@ -44,7 +44,7 @@
   "target_page": "/blog/cricket-tennis-ball-pack-of-10-munna",
   "status": "queued",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 57
  },
  {
@@ -56,43 +56,19 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "queued",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 54
  },
  {
-  "keyword": "light tennis ball weight",
+  "keyword": "red tennis ball weight",
   "language": "en",
   "source": "autosuggest",
   "intent": "informational",
-  "cluster": "light",
-  "target_page": "/blog/light-tennis-ball-cricket-90g",
+  "cluster": "color-red",
+  "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "queued",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 54
- },
- {
-  "keyword": "green tennis ball weight",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "color-green",
-  "target_page": "/blog/green-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 51
- },
- {
-  "keyword": "heavy tennis ball weight",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "heavy",
-  "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
-  "status": "queued",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 51
  },
  {
@@ -104,31 +80,43 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 51
  },
  {
-  "keyword": "heavy tennis ball for cricket",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "heavy",
-  "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 49
- },
- {
-  "keyword": "red tennis ball weight",
+  "keyword": "green tennis ball weight",
   "language": "en",
   "source": "autosuggest",
   "intent": "informational",
-  "cluster": "color-red",
-  "target_page": "/blog/red-tennis-ball-cricket-110g",
+  "cluster": "color-green",
+  "target_page": "/blog/green-tennis-ball-cricket-90g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
+  "trend_score": 49
+ },
+ {
+  "keyword": "heavy tennis ball weight",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "heavy",
+  "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
   "status": "queued",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 49
+ },
+ {
+  "keyword": "light tennis ball weight",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "light",
+  "target_page": "/blog/light-tennis-ball-cricket-90g",
+  "status": "queued",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 49
  },
  {
@@ -140,7 +128,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 46
  },
  {
@@ -152,20 +140,8 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 46
- },
- {
-  "keyword": "heavy tennis ball weight in grams",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "heavy",
-  "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 43
  },
  {
   "keyword": "how to tie a ball for cricket practice",
@@ -188,8 +164,20 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 40
+ },
+ {
+  "keyword": "cricket tennis ball weight in grams",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "weight-and-packs",
+  "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
+  "trend_score": 37
  },
  {
   "keyword": "tennis cricket ball weight in kg",
@@ -200,20 +188,8 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 37
- },
- {
-  "keyword": "green tennis ball weight in grams",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "color-green",
-  "target_page": "/blog/green-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 34
  },
  {
   "keyword": "hard tennis ball for cricket kmart",
@@ -224,7 +200,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 34
  },
  {
@@ -236,7 +212,19 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 34
+ },
+ {
+  "keyword": "red tennis ball weight in grams",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "color-red",
+  "target_page": "/blog/red-tennis-ball-cricket-110g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 34
  },
  {
@@ -248,7 +236,7 @@
   "target_page": "",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 34
  },
  {
@@ -260,19 +248,19 @@
   "target_page": "",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 34
  },
  {
-  "keyword": "cricket tennis ball weight in grams",
+  "keyword": "green tennis ball weight in grams",
   "language": "en",
   "source": "autosuggest",
   "intent": "informational",
-  "cluster": "weight-and-packs",
-  "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
+  "cluster": "color-green",
+  "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 31
  },
  {
@@ -284,31 +272,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 31
- },
- {
-  "keyword": "light tennis ball for kids",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "light",
-  "target_page": "/blog/light-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 31
- },
- {
-  "keyword": "red tennis ball weight in grams",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "color-red",
-  "target_page": "/blog/red-tennis-ball-cricket-110g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 31
  },
  {
@@ -320,7 +284,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -332,7 +296,7 @@
   "target_page": "",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -344,7 +308,7 @@
   "target_page": "",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -356,7 +320,7 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -368,7 +332,7 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -380,7 +344,19 @@
   "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 29
+ },
+ {
+  "keyword": "heavy tennis ball for cricket",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "heavy",
+  "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -392,7 +368,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -404,7 +380,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -416,7 +392,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -428,7 +404,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -440,7 +416,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -452,7 +428,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -464,7 +440,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -476,7 +452,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -488,7 +464,7 @@
   "target_page": "/blog/cricket-tennis-ball-pack-of-10-munna",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -500,7 +476,7 @@
   "target_page": "",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -512,7 +488,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -524,7 +500,7 @@
   "target_page": "/blog/yellow-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -536,7 +512,7 @@
   "target_page": "/blog/yellow-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -548,7 +524,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 29
  },
  {
@@ -560,19 +536,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 26
- },
- {
-  "keyword": "can you use a tennis ball for pickleball",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "how-to-choose",
-  "target_page": "/blog/cricket-with-tennis-ball-guide",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 26
  },
  {
@@ -584,7 +548,31 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 26
+ },
+ {
+  "keyword": "heavy tennis ball weight in grams",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "heavy",
+  "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
+  "trend_score": 26
+ },
+ {
+  "keyword": "how many grams is a tennis ball",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "weight-and-packs",
+  "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
   "trend_score": 26
  },
  {
@@ -596,7 +584,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 26
  },
  {
@@ -608,7 +596,19 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 26
+ },
+ {
+  "keyword": "light tennis ball for kids",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "light",
+  "target_page": "/blog/light-tennis-ball-cricket-90g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 26
  },
  {
@@ -620,7 +620,7 @@
   "target_page": "/blog/tennis-ball-cricket-material-weight-size",
   "status": "queued",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 26
  },
  {
@@ -632,7 +632,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 26
  },
  {
@@ -644,7 +644,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 26
  },
  {
@@ -656,7 +656,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 26
  },
  {
@@ -668,7 +668,7 @@
   "target_page": "/blog/cricket-tennis-ball-pack-of-10-munna",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 26
  },
  {
@@ -680,8 +680,20 @@
   "target_page": "/blog/yellow-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 26
+ },
+ {
+  "keyword": "can you use a tennis ball for pickleball",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "how-to-choose",
+  "target_page": "/blog/cricket-with-tennis-ball-guide",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
+  "trend_score": 23
  },
  {
   "keyword": "cricket tennis ball for kids",
@@ -692,7 +704,31 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 23
+ },
+ {
+  "keyword": "difference between tennis ball cricket and leather ball cricket",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "general",
+  "target_page": "/blog/cricket-with-tennis-ball-guide",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
+  "trend_score": 23
+ },
+ {
+  "keyword": "green tennis ball cricket",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "color-green",
+  "target_page": "/blog/green-tennis-ball-cricket-90g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 23
  },
  {
@@ -704,7 +740,31 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 23
+ },
+ {
+  "keyword": "heavy tennis ball cricket",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "heavy",
+  "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "trend_score": 23
+ },
+ {
+  "keyword": "how to ball with tennis ball in cricket",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "general",
+  "target_page": "/blog/cricket-with-tennis-ball-guide",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 23
  },
  {
@@ -716,7 +776,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 23
  },
  {
@@ -728,7 +788,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 23
  },
  {
@@ -740,7 +800,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 23
  },
  {
@@ -752,7 +812,7 @@
   "target_page": "/blog/cricket-tennis-ball-pack-of-10-munna",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 23
  },
  {
@@ -764,7 +824,7 @@
   "target_page": "",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 23
  },
  {
@@ -776,19 +836,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 23
- },
- {
-  "keyword": "what is the mass of a tennis ball",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "general",
-  "target_page": "/blog/cricket-with-tennis-ball-guide",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 23
  },
  {
@@ -804,15 +852,15 @@
   "trend_score": 23
  },
  {
-  "keyword": "yellow tennis ball png",
+  "keyword": "yellow tennis balls history",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
   "cluster": "color-yellow",
   "target_page": "/blog/yellow-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
   "trend_score": 23
  },
  {
@@ -824,43 +872,19 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 20
  },
  {
-  "keyword": "cricket tennis ball hsn code",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "general",
-  "target_page": "/blog/cricket-with-tennis-ball-guide",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 20
- },
- {
-  "keyword": "green tennis ball png",
+  "keyword": "green tennis balls for sale",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
   "cluster": "color-green",
   "target_page": "/blog/green-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 20
- },
- {
-  "keyword": "how to ball with tennis ball in cricket",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "general",
-  "target_page": "/blog/cricket-with-tennis-ball-guide",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
   "trend_score": 20
  },
  {
@@ -872,7 +896,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 20
  },
  {
@@ -884,19 +908,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 20
- },
- {
-  "keyword": "red tennis cricket ball weight",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "color-red",
-  "target_page": "/blog/red-tennis-ball-cricket-110g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 20
  },
  {
@@ -908,7 +920,7 @@
   "target_page": "",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 20
  },
  {
@@ -920,7 +932,7 @@
   "target_page": "/blog/cricket-tennis-ball-pack-of-10-munna",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 20
  },
  {
@@ -944,7 +956,31 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 20
+ },
+ {
+  "keyword": "what is the mass of a tennis ball",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "general",
+  "target_page": "/blog/cricket-with-tennis-ball-guide",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
+  "trend_score": 20
+ },
+ {
+  "keyword": "yellow tennis ball png",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "color-yellow",
+  "target_page": "/blog/yellow-tennis-ball-cricket-90g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 20
  },
  {
@@ -960,18 +996,6 @@
   "trend_score": 20
  },
  {
-  "keyword": "best green tennis ball for cricket",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "color-green",
-  "target_page": "/blog/green-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 17
- },
- {
   "keyword": "best light tennis ball for cricket",
   "language": "en",
   "source": "autosuggest",
@@ -980,23 +1004,35 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 17
  },
  {
-  "keyword": "difference between tennis ball cricket and leather ball cricket",
+  "keyword": "cricket tennis ball machine",
   "language": "en",
   "source": "autosuggest",
-  "intent": "informational",
+  "intent": "commercial-investigation",
   "cluster": "general",
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 17
  },
  {
-  "keyword": "green tennis ball cricket",
+  "keyword": "green tennis ball from tree",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "color-green",
+  "target_page": "/blog/green-tennis-ball-cricket-90g",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "trend_score": 17
+ },
+ {
+  "keyword": "green tennis ball png",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
@@ -1004,7 +1040,7 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 17
  },
  {
@@ -1016,7 +1052,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 17
  },
  {
@@ -1028,7 +1064,19 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 17
+ },
+ {
+  "keyword": "red tennis cricket ball weight",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "color-red",
+  "target_page": "/blog/red-tennis-ball-cricket-110g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 17
  },
  {
@@ -1040,7 +1088,19 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 17
+ },
+ {
+  "keyword": "tennis ball cricket tournament",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "match-practice",
+  "target_page": "",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 17
  },
  {
@@ -1052,7 +1112,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 17
  },
  {
@@ -1064,7 +1124,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 17
  },
  {
@@ -1076,7 +1136,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 17
  },
  {
@@ -1088,8 +1148,20 @@
   "target_page": "/blog/yellow-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 17
+ },
+ {
+  "keyword": "best green tennis ball for cricket",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "color-green",
+  "target_page": "/blog/green-tennis-ball-cricket-90g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
+  "trend_score": 14
  },
  {
   "keyword": "cricket tennis ball light weight",
@@ -1100,19 +1172,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 14
- },
- {
-  "keyword": "green dot tennis balls for sale",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "color-green",
-  "target_page": "/blog/green-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1124,11 +1184,11 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
-  "keyword": "green tennis balls for kids",
+  "keyword": "green tennis balls rebel",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
@@ -1136,7 +1196,7 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1148,7 +1208,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1160,7 +1220,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1172,7 +1232,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1184,7 +1244,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1196,7 +1256,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1208,7 +1268,7 @@
   "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1220,7 +1280,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1232,19 +1292,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 14
- },
- {
-  "keyword": "tennis ball cricket tournament",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "match-practice",
-  "target_page": "",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1256,7 +1304,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1268,7 +1316,7 @@
   "target_page": "/blog/yellow-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 14
  },
  {
@@ -1280,7 +1328,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1292,19 +1340,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 11
- },
- {
-  "keyword": "cricket tennis ball machine",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "general",
-  "target_page": "/blog/cricket-with-tennis-ball-guide",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1316,11 +1352,11 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
-  "keyword": "green dot tennis balls for kids",
+  "keyword": "green dot tennis balls for sale",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
@@ -1328,11 +1364,11 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
-  "keyword": "green tennis balls rebel",
+  "keyword": "green tennis ball wallpaper",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
@@ -1340,7 +1376,7 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1352,7 +1388,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1364,7 +1400,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1376,7 +1412,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1388,7 +1424,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1400,7 +1436,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1412,7 +1448,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1424,7 +1460,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1436,7 +1472,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1448,7 +1484,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 11
  },
  {
@@ -1464,6 +1500,18 @@
   "trend_score": 11
  },
  {
+  "keyword": "yellow tennis ball origin",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "color-yellow",
+  "target_page": "/blog/yellow-tennis-ball-cricket-90g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
+  "trend_score": 11
+ },
+ {
   "keyword": "best red tennis ball for cricket",
   "language": "en",
   "source": "autosuggest",
@@ -1472,7 +1520,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1484,11 +1532,23 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
-  "keyword": "green tennis ball wallpaper",
+  "keyword": "boldfit light tennis ball weight",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "light",
+  "target_page": "/blog/light-tennis-ball-cricket-90g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
+  "trend_score": 9
+ },
+ {
+  "keyword": "green dot tennis balls for kids",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
@@ -1496,7 +1556,19 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 9
+ },
+ {
+  "keyword": "green tennis balls for kids",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "color-green",
+  "target_page": "/blog/green-tennis-ball-cricket-90g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1508,7 +1580,7 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1520,7 +1592,19 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 9
+ },
+ {
+  "keyword": "heavy tennis ball under 100",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "heavy",
+  "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1532,19 +1616,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 9
- },
- {
-  "keyword": "light tennis cricket ball weight",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "light",
-  "target_page": "/blog/light-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1568,7 +1640,7 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1580,7 +1652,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1592,7 +1664,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1604,7 +1676,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1616,7 +1688,7 @@
   "target_page": "/blog/cricket-with-tennis-ball-guide",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1628,7 +1700,7 @@
   "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 9
  },
  {
@@ -1644,18 +1716,6 @@
   "trend_score": 9
  },
  {
-  "keyword": "boldfit light tennis ball weight",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "light",
-  "target_page": "/blog/light-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 6
- },
- {
   "keyword": "cricket ball vs tennis ball weight",
   "language": "en",
   "source": "autosuggest",
@@ -1664,7 +1724,19 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 6
+ },
+ {
+  "keyword": "cricket tennis ball hsn code",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "general",
+  "target_page": "/blog/cricket-with-tennis-ball-guide",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 6
  },
  {
@@ -1676,7 +1748,7 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 6
  },
  {
@@ -1688,19 +1760,19 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 6
  },
  {
-  "keyword": "heavy tennis ball under 100",
+  "keyword": "heavy tennis ball green",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
-  "cluster": "heavy",
-  "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
+  "cluster": "color-green",
+  "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 6
  },
  {
@@ -1712,7 +1784,7 @@
   "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 6
  },
  {
@@ -1724,7 +1796,31 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 6
+ },
+ {
+  "keyword": "light tennis balls for kids",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "light",
+  "target_page": "/blog/light-tennis-ball-cricket-90g",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "trend_score": 6
+ },
+ {
+  "keyword": "light tennis cricket ball weight",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "light",
+  "target_page": "/blog/light-tennis-ball-cricket-90g",
+  "status": "active",
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-30",
   "trend_score": 6
  },
  {
@@ -1736,19 +1832,31 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 6
  },
  {
-  "keyword": "yellow tennis ball origin",
+  "keyword": "red tennis ball sixit",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
-  "cluster": "color-yellow",
-  "target_page": "/blog/yellow-tennis-ball-cricket-90g",
+  "cluster": "color-red",
+  "target_page": "/blog/red-tennis-ball-cricket-110g",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "trend_score": 6
+ },
+ {
+  "keyword": "vicky red tennis ball weight in kg",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "informational",
+  "cluster": "color-red",
+  "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 6
  },
  {
@@ -1760,7 +1868,19 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 3
+ },
+ {
+  "keyword": "cricket tennis ball pitch length",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "general",
+  "target_page": "/blog/cricket-with-tennis-ball-guide",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  },
  {
@@ -1784,7 +1904,7 @@
   "target_page": "/blog/green-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  },
  {
@@ -1796,7 +1916,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  },
  {
@@ -1808,19 +1928,19 @@
   "target_page": "/blog/heavy-tennis-ball-cricket-90g-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  },
  {
-  "keyword": "heavy tennis ball green",
+  "keyword": "heavy tennis ball red",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
-  "cluster": "color-green",
-  "target_page": "/blog/green-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "cluster": "color-red",
+  "target_page": "/blog/red-tennis-ball-cricket-110g",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  },
  {
@@ -1832,7 +1952,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  },
  {
@@ -1844,7 +1964,7 @@
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  },
  {
@@ -1856,7 +1976,19 @@
   "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
+  "trend_score": 3
+ },
+ {
+  "keyword": "red tennis ball png",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "color-red",
+  "target_page": "/blog/red-tennis-ball-cricket-110g",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  },
  {
@@ -1872,6 +2004,18 @@
   "trend_score": 3
  },
  {
+  "keyword": "tennis ball cricket league",
+  "language": "en",
+  "source": "autosuggest",
+  "intent": "commercial-investigation",
+  "cluster": "general",
+  "target_page": "/blog/cricket-with-tennis-ball-guide",
+  "status": "new",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "trend_score": 3
+ },
+ {
   "keyword": "tennis cricket ball ka weight kitna hota hai",
   "language": "hinglish",
   "source": "autosuggest",
@@ -1880,7 +2024,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  },
  {
@@ -1892,19 +2036,7 @@
   "target_page": "/blog/cricket-tennis-ball-weights-packs-variants",
   "status": "active",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
-  "trend_score": 3
- },
- {
-  "keyword": "vicky red tennis ball weight in kg",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "color-red",
-  "target_page": "/blog/red-tennis-ball-cricket-110g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "trend_score": 3
  }
 ]
