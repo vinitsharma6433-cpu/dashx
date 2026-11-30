@@ -1,5 +1,5 @@
 {
- "day": "2026-11-29",
+ "day": "2026-11-30",
  "calls": 12,
  "cap": 12,
  "grade": {
@@ -508,6 +508,83 @@
    "typos": 0,
    "issue": "The story lacks authentic Meerut slang and local gully cricket atmosphere.",
    "day": "2026-11-29"
+  },
+  "Pintu's Wrong Decision": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 5,
+   "funny": 5,
+   "hindi": 8,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The reel lacks authentic Meerut slang and a sharp comedic punchline.",
+   "day": "2026-11-30"
+  },
+  "Pintu vs Replay": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 4,
+   "funny": 4,
+   "hindi": 9,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The story lacks authentic Meerut gully slang/flavor and the punchline is too weak to be funny.",
+   "day": "2026-11-30"
+  },
+  "Aunty's Window Rule": {
+   "ok": true,
+   "meerut": 6,
+   "twist": 8,
+   "funny": 8,
+   "hindi": 9,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The reel lacks strong Meerut-specific slang or local gully atmosphere.",
+   "day": "2026-11-30"
+  },
+  "Aunty Joins the Match": {
+   "ok": false,
+   "meerut": 5,
+   "twist": 8,
+   "funny": 7,
+   "hindi": 8,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The story lacks specific local Meerut slang or landmarks to give it a strong regional feel.",
+   "day": "2026-11-30"
+  },
+  "Aunty's Pakoras": {
+   "ok": true,
+   "meerut": 6,
+   "twist": 7,
+   "funny": 8,
+   "hindi": 9,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Needs stronger local Meerut slang and flavor to truly capture the gully vibe.",
+   "day": "2026-11-30"
+  },
+  "Aunty's Cooker": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 3,
+   "funny": 5,
+   "hindi": 6,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The line 'कुकर थोड़ी देर रुको' is grammatically awkward and the ending lacks a strong comedic twist.",
+   "day": "2026-11-30"
+  },
+  "Aunty's Biscuit Trade": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 2,
+   "funny": 4,
+   "hindi": 9,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The story lacks comedy, a real twist, and authentic Meerut flavor, feeling more like a basic moral l",
+   "day": "2026-11-30"
   }
  }
 }

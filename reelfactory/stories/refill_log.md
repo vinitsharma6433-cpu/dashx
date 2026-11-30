@@ -46,3 +46,10 @@
 - 2026-11-29 grade FAIL | Golu Tiny Hero | meerut 4 twist 3 funny 5 hindi 9 typos 0 | The story lacks comedy, a strong surprising twist, and distinct Meerut street flavor.
 - 2026-11-29 grade FAIL | Golu's Spy | meerut 3 twist 6 funny 5 hindi 5 typos 0 | The Hindi uses overly formal words like 'गुप्त अभ्यास' instead of authentic Meerut street slang.
 - 2026-11-29 grade PASS | Pintu's Strict Day | meerut 6 twist 8 funny 7 hindi 8 typos 0 | The story lacks authentic Meerut slang and local gully cricket atmosphere.
+- 2026-11-30 grade FAIL | Pintu's Wrong Decision | meerut 4 twist 5 funny 5 hindi 8 typos 0 | The reel lacks authentic Meerut slang and a sharp comedic punchline.
+- 2026-11-30 grade FAIL | Pintu vs Replay | meerut 3 twist 4 funny 4 hindi 9 typos 0 | The story lacks authentic Meerut gully slang/flavor and the punchline is too weak to be funny.
+- 2026-11-30 grade PASS | Aunty's Window Rule | meerut 6 twist 8 funny 8 hindi 9 typos 0 | The reel lacks strong Meerut-specific slang or local gully atmosphere.
+- 2026-11-30 grade FAIL | Aunty Joins the Match | meerut 5 twist 8 funny 7 hindi 8 typos 0 | The story lacks specific local Meerut slang or landmarks to give it a strong regional feel.
+- 2026-11-30 grade PASS | Aunty's Pakoras | meerut 6 twist 7 funny 8 hindi 9 typos 0 | Needs stronger local Meerut slang and flavor to truly capture the gully vibe.
+- 2026-11-30 grade FAIL | Aunty's Cooker | meerut 4 twist 3 funny 5 hindi 6 typos 0 | The line 'कुकर थोड़ी देर रुको' is grammatically awkward and the ending lacks a strong comedic twist.
+- 2026-11-30 grade FAIL | Aunty's Biscuit Trade | meerut 3 twist 2 funny 4 hindi 9 typos 0 | The story lacks comedy, a real twist, and authentic Meerut flavor, feeling more like a basic moral l
