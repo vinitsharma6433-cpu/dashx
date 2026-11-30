@@ -3440,9 +3440,9 @@
           "at": "2026-11-30T07:46:12.767098+05:30"
         },
         "facebook": {
-          "ok": false,
-          "sched_failed": true,
-          "error": "scheduling failed: video URL is not public (HTTP 404): https://vinitsharma6433-cpu.github.io/dashx/social/mintu-joins.mp4"
+          "ok": true,
+          "link": "https://www.facebook.com/reel/40720254160923805",
+          "at": "2026-11-30T20:34:56.217403+05:30"
         },
         "instagram": {
           "ok": true,
@@ -3460,6 +3460,11 @@
         "yt_engaged": true,
         "ig_media_id": "18150056764597678",
         "ig_comment": [
+          "ok"
+        ],
+        "fb_video_id": "40720254160923805",
+        "fb_status": "ready",
+        "fb_comment": [
           "ok"
         ]
       }
