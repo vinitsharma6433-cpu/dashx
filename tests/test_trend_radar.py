@@ -1,5 +1,5 @@
 import json, os, sys, tempfile, unittest
-from datetime import date
+from datetime import date, timedelta
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
 import trend_radar as tr
@@ -92,21 +92,55 @@ class Queue(unittest.TestCase):
         return r
 
     def test_at_most_five_per_week(self):
-        q, added = tr.build_queue(self.recs(10), [], TODAY, PAGES)
+        q, added, _ = tr.build_queue(self.recs(10), [], TODAY, PAGES)
         self.assertEqual(len(added), 5)
         self.assertEqual(len(q), 5)
 
     def test_one_intent_per_page_and_cluster(self):
         r, _ = tr.merge_keywords([], {"red tennis ball": 90, "red tennis ball cricket": 80, "tennis ball care": 70, "tennis ball maintain": 60}, {}, TODAY, PAGES)
-        q, added = tr.build_queue(r, [], TODAY, PAGES)
+        q, added, _ = tr.build_queue(r, [], TODAY, PAGES)
         self.assertEqual(sorted(t["keyword"] for t in added), ["red tennis ball", "tennis ball care"])   # 2nd red and 2nd care idea wait
 
     def test_next_week_does_not_repeat_queued_work(self):
         r = self.recs(6)
-        q1, a1 = tr.build_queue(r, [], TODAY, PAGES)
-        q2, a2 = tr.build_queue(r, q1, date(2026, 11, 23), PAGES)
+        q1, a1, _ = tr.build_queue(r, [], TODAY, PAGES)
+        q2, a2, _ = tr.build_queue(r, q1, date(2026, 11, 23), PAGES)
         self.assertTrue(set(t["id"] for t in a1).isdisjoint(t["id"] for t in a2))
         self.assertLessEqual(len(q2), 10)
+
+    def test_non_cricket_tennis_ball_phrases_are_rejected(self):
+        for kw in ["poop the size of a tennis ball", "lump the size of a tennis ball",
+                   "hard tennis ball for dogs", "big tennis ball for puppies",
+                   "cyst the size of a tennis ball"]:
+            self.assertFalse(tr.keyword_ok(kw), kw)
+
+    def test_real_cricket_keywords_still_pass(self):
+        for kw in ["heavy tennis ball weight", "green tennis ball cricket",
+                   "tennis ball pack of 10", "light tennis ball 90g"]:
+            self.assertTrue(tr.keyword_ok(kw), kw)
+
+    def test_stale_queued_task_expires_and_frees_its_page(self):
+        """A task the content run never cleared must not block its page for ever."""
+        r = self.recs(3)
+        q1, a1, _ = tr.build_queue(r, [], TODAY, PAGES)
+        later = TODAY + timedelta(days=tr.QUEUE_TASK_TTL_DAYS + 1)
+        q2, a2, expired = tr.build_queue(r, q1, later, PAGES)
+        self.assertEqual(len(expired), len(a1))                      # every old task left the queue
+        self.assertTrue(a2)                                          # and the radar could queue work again
+        self.assertEqual(sorted(t["keyword"] for t in a2), sorted(t["keyword"] for t in a1))
+
+    def test_task_inside_ttl_still_blocks_its_page(self):
+        r = self.recs(3)
+        q1, a1, _ = tr.build_queue(r, [], TODAY, PAGES)
+        soon = TODAY + timedelta(days=tr.QUEUE_TASK_TTL_DAYS - 1)
+        q2, a2, expired = tr.build_queue(r, q1, soon, PAGES)
+        self.assertEqual(expired, [])
+        self.assertEqual(a2, [])
+
+    def test_task_without_a_valid_added_date_is_kept(self):
+        q, expired = tr.drop_expired([{"keyword": "x", "added": "", "status": "queued"}], TODAY)
+        self.assertEqual(len(q), 1)
+        self.assertEqual(expired, [])
 
     def test_low_score_is_ignored(self):
         r, _ = tr.merge_keywords([], {"red tennis ball": 10}, {}, TODAY, PAGES)
