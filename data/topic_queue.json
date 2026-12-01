@@ -119,18 +119,5 @@
   "trend_score": 49,
   "added": "2026-11-16",
   "status": "queued"
- },
- {
-  "id": "2026-11-16-poop-the-size-of-a-tennis-ball",
-  "type": "update",
-  "keyword": "poop the size of a tennis ball",
-  "language": "en",
-  "intent": "informational",
-  "cluster": "material-size",
-  "target_page": "/blog/tennis-ball-cricket-material-weight-size",
-  "source": "autosuggest",
-  "trend_score": 26,
-  "added": "2026-11-16",
-  "status": "queued"
  }
 ]

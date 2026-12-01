@@ -30,6 +30,7 @@ SITE = os.environ.get("SITE", "https://dashx-store-api.onrender.com").rstrip("/"
 UA = {"User-Agent": "DASHX-TrendRadar/1.0 (+https://dashx-store-api.onrender.com)"}
 MAX_NEW_TASKS_PER_WEEK = 5
 STALE_DAYS = 60
+QUEUE_TASK_TTL_DAYS = 10   # a queued task this old has been published or passed over: it stops blocking its page
 SUGGEST_URL = "https://suggestqueries.google.com/complete/search?client=firefox&hl={hl}&gl=in&q={q}"
 
 SEEDS = [  # (seed, language of the suggest call)
@@ -48,6 +49,11 @@ OFF_TOPIC = re.compile(r"\b(bat|bats|batting|bowling|glove|gloves|kit|kits|pad|p
                        r"amazon|flipkart|meesho|snapdeal|myntra)\b", re.I)
 COMPETITORS = re.compile(r"\b(kookaburra|gray[- ]?nicolls|gunn\s*(?:&|and)\s*moore|slazenger|dunlop|decathlon|cosco|nivia|nike|adidas|puma|wilson|ss|sg|mrf|sanspareils)\b", re.I)
 HOW_TO_PLAY = re.compile(r"\bhow to (bowl|bat|hit|throw|play|spin|swing)\b|\btips?\b", re.I)   # "how to choose / care" stays allowed
+# Autosuggest returns "tennis ball" phrases that have nothing to do with cricket. One of these
+# ("poop the size of a tennis ball") reached a live page title on 2026-11-24, so block them here
+# at ingest, not only in the brain's on_topic check.
+NOT_CRICKET = re.compile(r"\b(poop|poo|stool|faeces|feces|lump|cyst|tumou?r|swelling|hernia|"
+                         r"dog|dogs|puppy|puppies|pet|pets|cat|cats)\b|\bsize of a tennis ball\b", re.I)
 
 
 def keyword_ok(kw):
@@ -56,7 +62,7 @@ def keyword_ok(kw):
         return False
     if not ("ball" in k or "बॉल" in k or "गेंद" in k):
         return False
-    return not (OFF_TOPIC.search(k) or COMPETITORS.search(k) or HOW_TO_PLAY.search(k))
+    return not (OFF_TOPIC.search(k) or COMPETITORS.search(k) or HOW_TO_PLAY.search(k) or NOT_CRICKET.search(k))
 
 
 def language_of(kw):
@@ -216,9 +222,37 @@ def merge_keywords(existing, scored, sources, today, known_pages):
     return sorted(by_kw.values(), key=lambda r: (-r["trend_score"], r["keyword"])), n_new
 
 
+def drop_expired(queue, today, ttl_days=QUEUE_TASK_TTL_DAYS):
+    """A task the content run never consumed must not hold its page for ever.
+
+    The brain's autopilot records a finished topic in its own done file, not here, so a
+    task that was published keeps status "queued" in this file and its target_page stays
+    "busy" - after which this radar can add nothing and the queue deadlocks. Age breaks
+    that: anything older than ttl_days leaves the queue and the radar may re-add it if the
+    keyword is still trending.
+    """
+    kept, expired = [], []
+    for t in queue:
+        added = str(t.get("added", ""))
+        try:
+            age = (today - date.fromisoformat(added)).days
+        except ValueError:
+            age = None
+        if age is not None and age > ttl_days:
+            expired.append(t)
+        else:
+            kept.append(t)
+    return kept, expired
+
+
 def build_queue(records, queue, today, known_pages, cap=MAX_NEW_TASKS_PER_WEEK):
     """Adds at most `cap` tasks. One intent per page: a page or cluster already waiting in the queue gets no second task."""
     queue = [t for t in queue if t.get("status") == "queued"]          # finished or dropped tasks leave the file
+    queue, expired = drop_expired(queue, today)                        # the brain records "published" elsewhere, so age is what frees a page
+    reopen = {str(t.get("keyword", "")).strip().lower() for t in expired}
+    for rec in records:                                                # ... and its keyword becomes queueable again
+        if rec.get("status") == "queued" and rec["keyword"].strip().lower() in reopen:
+            rec["status"] = "active"
     busy_pages = {t["target_page"] for t in queue if t.get("target_page")}
     busy_clusters = {t["cluster"] for t in queue if t.get("type") == "new"}
     added = []
@@ -242,7 +276,7 @@ def build_queue(records, queue, today, known_pages, cap=MAX_NEW_TASKS_PER_WEEK):
             busy_pages.add(page)
         elif ttype == "new":
             busy_clusters.add(rec["cluster"])
-    return queue, added
+    return queue, added, expired
 
 
 def fetch_known_pages(fetch=http_get):
@@ -281,12 +315,13 @@ def run(today=None, fetch=http_get, sleep=time.sleep, data_dir=None):
     scored = normalize_scores(raw)
     kw_path, q_path = os.path.join(d, "keywords.json"), os.path.join(d, "topic_queue.json")
     records, n_new = merge_keywords(load_json(kw_path, []), scored, sources, today, known)
-    queue, added = build_queue(records, load_json(q_path, []), today, known)
+    queue, added, expired = build_queue(records, load_json(q_path, []), today, known)
     save_json(kw_path, records)
     save_json(q_path, queue)
     lines = ["## DASHX Trend Radar (%s)" % today.isoformat(),
              "- autosuggest: %d calls, %d empty | seasonal ideas: %d | Search Console: %s | sitemap pages known: %s" % (calls, failed, len(season), gsc_note, "yes" if known is not None else "no (assumed)"),
-             "- keywords kept: %d (new this run: %d) | queue: %d waiting, %d added now" % (len(records), n_new, len(queue), len(added))]
+             "- keywords kept: %d (new this run: %d) | queue: %d waiting, %d added now, %d expired out" % (len(records), n_new, len(queue), len(added), len(expired))]
+    lines += ["  - expired (older than %d days, page freed): %s" % (QUEUE_TASK_TTL_DAYS, t["keyword"]) for t in expired]
     lines += ["  - %s: %s -> %s" % (t["type"], t["keyword"], t["target_page"] or "(new page)") for t in added]
     out = "\n".join(lines)
     print(out)

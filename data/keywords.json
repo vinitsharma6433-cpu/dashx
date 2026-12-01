@@ -264,18 +264,6 @@
   "trend_score": 31
  },
  {
-  "keyword": "hard tennis ball for dogs",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "general",
-  "target_page": "/blog/cricket-with-tennis-ball-guide",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-30",
-  "trend_score": 31
- },
- {
   "keyword": "90gm tennis ball",
   "language": "en",
   "source": "autosuggest",
@@ -528,18 +516,6 @@
   "trend_score": 29
  },
  {
-  "keyword": "big tennis ball for dogs",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "general",
-  "target_page": "/blog/cricket-with-tennis-ball-guide",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-30",
-  "trend_score": 26
- },
- {
   "keyword": "green tennis ball for cricket",
   "language": "en",
   "source": "autosuggest",
@@ -607,18 +583,6 @@
   "cluster": "light",
   "target_page": "/blog/light-tennis-ball-cricket-90g",
   "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-30",
-  "trend_score": 26
- },
- {
-  "keyword": "poop the size of a tennis ball",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "informational",
-  "cluster": "material-size",
-  "target_page": "/blog/tennis-ball-cricket-material-weight-size",
-  "status": "queued",
   "first_seen": "2026-11-14",
   "last_seen": "2026-11-30",
   "trend_score": 26
@@ -732,18 +696,6 @@
   "trend_score": 23
  },
  {
-  "keyword": "green tennis balls for dogs",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "color-green",
-  "target_page": "/blog/green-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-30",
-  "trend_score": 23
- },
- {
   "keyword": "heavy tennis ball cricket",
   "language": "en",
   "source": "autosuggest",
@@ -774,18 +726,6 @@
   "intent": "commercial-investigation",
   "cluster": "light",
   "target_page": "/blog/light-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-30",
-  "trend_score": 23
- },
- {
-  "keyword": "red tennis ball for dogs",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "color-red",
-  "target_page": "/blog/red-tennis-ball-cricket-110g",
   "status": "active",
   "first_seen": "2026-11-14",
   "last_seen": "2026-11-30",
@@ -1044,18 +984,6 @@
   "trend_score": 17
  },
  {
-  "keyword": "huge tennis ball for dogs",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "general",
-  "target_page": "/blog/cricket-with-tennis-ball-guide",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-30",
-  "trend_score": 17
- },
- {
   "keyword": "red tennis balls for beginners",
   "language": "en",
   "source": "autosuggest",
@@ -1213,18 +1141,6 @@
  },
  {
   "keyword": "light tennis ball cricket",
-  "language": "en",
-  "source": "autosuggest",
-  "intent": "commercial-investigation",
-  "cluster": "light",
-  "target_page": "/blog/light-tennis-ball-cricket-90g",
-  "status": "active",
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-11-30",
-  "trend_score": 14
- },
- {
-  "keyword": "light up tennis ball for dogs",
   "language": "en",
   "source": "autosuggest",
   "intent": "commercial-investigation",
