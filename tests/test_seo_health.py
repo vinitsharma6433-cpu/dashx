@@ -33,3 +33,42 @@ class T(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WarmUp(unittest.TestCase):
+    """The store sleeps on Render's free plan; cold starts broke three workflows."""
+
+    def setUp(self):
+        self.real_get, self.real_sleep = h.get, h.time.sleep
+        self.slept = []
+        h.time.sleep = lambda s: self.slept.append(s)
+
+    def tearDown(self):
+        h.get, h.time.sleep = self.real_get, self.real_sleep
+
+    def test_polls_for_about_five_minutes(self):
+        self.assertEqual(h.WAKE_TRIES * h.WAKE_SLEEP, 300)
+
+    def test_gives_up_after_wake_tries(self):
+        calls = []
+        h.get = lambda url, timeout=None, tries=None: calls.append(url) or (502, {}, "")
+        self.assertFalse(h.warm_up())
+        self.assertEqual(len(calls), h.WAKE_TRIES)
+
+    def test_a_store_that_wakes_late_still_counts_as_up(self):
+        state = {"n": 0}
+
+        def get(url, timeout=None, tries=None):
+            state["n"] += 1
+            return (200, {}, "") if state["n"] > 13 else (502, {}, "")
+
+        h.get = get
+        self.assertTrue(h.warm_up())          # would have failed with the old 12 tries
+        self.assertEqual(state["n"], 14)
+
+    def test_a_store_already_up_is_not_polled_twice(self):
+        calls = []
+        h.get = lambda url, timeout=None, tries=None: calls.append(url) or (200, {}, "")
+        self.assertTrue(h.warm_up())
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(self.slept, [])

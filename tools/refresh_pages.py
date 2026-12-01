@@ -294,7 +294,7 @@ def run(today=None, get=sh.get, data_dir=None, sitemap_xml=None, warm=True):
         print("PAUSE_AUTOPILOT found: nothing was changed.")
         return 0
     if warm and not sh.warm_up():
-        print("FAIL: the store did not wake up in 3 minutes")
+        print("FAIL: the store did not wake up in 5 minutes")
         return 1
     try:
         pages = load_pages(get, sitemap_xml)
