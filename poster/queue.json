@@ -3557,10 +3557,18 @@
           "scheduled": true,
           "publish_at": "2026-12-01T20:30:00+05:30",
           "at": "2026-12-01T15:07:11.777091+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1868101360983708",
+          "scheduled": true,
+          "publish_at": "2026-12-01T20:30:00+05:30",
+          "at": "2026-12-01T15:07:11.777091+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "Yqqtul206Nc"
+        "yt_video_id": "Yqqtul206Nc",
+        "fb_video_id": "1868101360983708"
       }
     },
     {
