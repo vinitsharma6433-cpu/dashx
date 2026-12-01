@@ -63,5 +63,20 @@
   "trend_score": 51,
   "added": "2026-12-01",
   "status": "queued"
+ },
+ {
+  "id": "2026-12-01-refresh-tennis-ball-cricket-rules-overlap",
+  "type": "update",
+  "keyword": "tennis ball cricket rules",
+  "language": "en",
+  "intent": "commercial-investigation",
+  "cluster": "general",
+  "target_page": "/blog/tennis-ball-cricket-rules",
+  "source": "refresh:overlap",
+  "trend_score": 61,
+  "added": "2026-12-01",
+  "status": "queued",
+  "note": "shares 48% of its text with blog/heavy-tennis-ball-cricket-ball-pack-of-12 (differentiate, do not copy)",
+  "differentiate_from": "/blog/heavy-tennis-ball-cricket-ball-pack-of-12"
  }
 ]
