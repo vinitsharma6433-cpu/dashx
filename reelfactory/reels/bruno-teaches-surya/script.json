@@ -1,0 +1,173 @@
+{
+  "id": "bruno-teaches-surya",
+  "title": "ब्रूनो सिखाए सूर्या को",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Surya cannot bowl straight, so Bruno runs along the pitch and Surya finally bowls where Bruno points while Coach watches.",
+    "idea": "Bruno Teaches Surya",
+    "generated": "2026-12-01",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "सूर्या को सीधी गेंद किसने सिखाई? 🎯",
+    "card": "सूर्या की टेढ़ी गेंद!",
+    "closing": "सीधी गेंद, सीख ब्रूनो की!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "coach",
+        "right": "surya",
+        "boardText": "गेंद"
+      },
+      "duration": 5.0,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "सूर्या, तेरी गेंद टेढ़ी जाती है! कोच जी, मैं तो सीधी फेंकता हूँ!",
+      "subtitle": "सूर्या, तेरी गेंद टेढ़ी जाती है! कोच जी, मैं तो सीधी फेंकता हूँ!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "सूर्या, तेरी गेंद टेढ़ी जाती है!",
+          "start": 0.25,
+          "end": 2.63,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "surya",
+          "line": "कोच जी, मैं तो सीधी फेंकता हूँ!",
+          "start": 2.73,
+          "end": 4.65,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "सूर्या, तेरी गेंद टेढ़ी जाती है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "जहाँ दौड़ेगा, वहीं फेंकूँगा!",
+      "subtitle": "जहाँ दौड़ेगा, वहीं फेंकूँगा!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "जहाँ दौड़ेगा, वहीं फेंकूँगा!",
+          "start": 0.25,
+          "end": 2.31,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "जहाँ दौड़ेगा, वहीं फेंकूँगा!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "इस बार गेंद सीधी आई!",
+      "subtitle": "इस बार गेंद सीधी आई!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "इस बार गेंद सीधी आई!",
+          "start": 0.25,
+          "end": 2.02,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "इस बार गेंद सीधी आई!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "coach",
+        "boardText": "निशाना"
+      },
+      "duration": 4.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "कोच जी, सिखाने वाला कौन निकला? अब वही मेरा कोच है!",
+      "subtitle": "कोच जी, सिखाने वाला कौन निकला? अब वही मेरा कोच है!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "कोच जी, सिखाने वाला कौन निकला?",
+          "start": 0.25,
+          "end": 2.39,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "coach",
+          "line": "अब वही मेरा कोच है!",
+          "start": 2.49,
+          "end": 4.16,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "कोच जी, सिखाने वाला कौन निकला?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

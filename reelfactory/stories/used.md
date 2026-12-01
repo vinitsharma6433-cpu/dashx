@@ -89,3 +89,5 @@
 - 2026-11-30 | coach-s-big-laugh | कोच की हँसी (Coach's Big Laugh) | Coach laughs so loudly that the ball bounces off the wall, and Pintu calls it a six while Surya argues. | हँसी की गूँज, हँगामा!
 - 2026-11-30 | pappu-s-big-plan | पप्पू का प्लान (Pappu's Big Plan) | Pappu makes a plan to win with a trick that needs a rope, a bucket and Bruno, and it falls apart in the first over while Sachin watches. | प्लान फेल, पप्पू गीला!
 - 2026-11-30 | mintu-joins | मिंटू मान गया (Mintu Joins) | Mintu loses the match and finally says sorry, and the gali invites him to play with Sachin and Meena. | माफ़ी माँगी, दोस्त बना!
+- 2026-12-01 | old-ball-retires | पुरानी गेंद (Old Ball Retires) | The old ball is worn out, so Dadaji and Golu give it a farewell while Chhotu brings a new ball from his shop. | नई गेंद, नया जोश!
+- 2026-12-01 | bruno-teaches-surya | ब्रूनो सिखाए सूर्या को (Bruno Teaches Surya) | Surya cannot bowl straight, so Bruno runs along the pitch and Surya finally bowls where Bruno points while Coach watches. | सीधी गेंद, सीख ब्रूनो की!

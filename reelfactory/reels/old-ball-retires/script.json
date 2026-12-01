@@ -1,0 +1,165 @@
+{
+  "id": "old-ball-retires",
+  "title": "पुरानी गेंद",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "The old ball is worn out, so Dadaji and Golu give it a farewell while Chhotu brings a new ball from his shop.",
+    "idea": "Old Ball Retires",
+    "generated": "2026-12-01",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "पुरानी गेंद की विदाई कैसे हुई? 🎊",
+    "card": "पुरानी गेंद की विदाई!",
+    "closing": "नई गेंद, नया जोश!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "dadaji",
+        "right": "golu",
+        "boardText": "विदाई"
+      },
+      "duration": 3.9,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "गोलू, ये पुरानी गेंद अब थक गई!",
+      "subtitle": "गोलू, ये पुरानी गेंद अब थक गई!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "गोलू, ये पुरानी गेंद अब थक गई!",
+          "start": 0.25,
+          "end": 3.47,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "गोलू, ये पुरानी गेंद अब थक गई!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "इसे विदाई देकर नई लेते हैं!",
+      "subtitle": "इसे विदाई देकर नई लेते हैं!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "इसे विदाई देकर नई लेते हैं!",
+          "start": 0.25,
+          "end": 2.16,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "इसे विदाई देकर नई लेते हैं!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "chhotu"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "छोटू, तेरी दुकान से नई गेंद लाया?",
+      "subtitle": "छोटू, तेरी दुकान से नई गेंद लाया?",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "छोटू, तेरी दुकान से नई गेंद लाया?",
+          "start": 0.25,
+          "end": 2.78,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "छोटू, तेरी दुकान से नई गेंद लाया?"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "chhotu",
+        "right": "dadaji",
+        "boardText": "सलाम"
+      },
+      "duration": 4.8,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "ये रही बिल्कुल नई गेंद! पुरानी गेंद, तुझे सलाम!",
+      "subtitle": "ये रही बिल्कुल नई गेंद! पुरानी गेंद, तुझे सलाम!",
+      "dialogue": [
+        {
+          "speaker": "chhotu",
+          "line": "ये रही बिल्कुल नई गेंद!",
+          "start": 0.25,
+          "end": 1.93,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "पुरानी गेंद, तुझे सलाम!",
+          "start": 2.03,
+          "end": 4.4,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "chhotu",
+      "line": "ये रही बिल्कुल नई गेंद!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
