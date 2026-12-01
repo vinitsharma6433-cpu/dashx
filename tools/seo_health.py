@@ -58,13 +58,23 @@ def get(url, timeout=60, tries=2):
     return last
 
 
-def warm_up():
-    """Render free plan sleeps: wake it and wait up to ~3 minutes."""
-    for i in range(12):
+WAKE_TRIES = 20          # x WAKE_SLEEP = ~5 minutes of polling
+WAKE_SLEEP = 15
+
+
+def warm_up(tries=None, sleep=None):
+    """Render free plan sleeps: wake it and wait up to ~5 minutes.
+
+    While the service boots, Render answers 502 straight away, so a try costs
+    only the sleep. 3 minutes was not enough: seo-health, indexnow and the
+    Monday refresh loop all failed on cold starts on 2026-11-28..30 while the
+    store itself was healthy.
+    """
+    for _ in range(tries or WAKE_TRIES):
         st, _, _ = get(SITE + "/health", timeout=40, tries=1)
         if st == 200:
             return True
-        time.sleep(15)
+        time.sleep(WAKE_SLEEP if sleep is None else sleep)
     return False
 
 
@@ -323,7 +333,7 @@ def write_issue_body(report, fails, warns):
 def main():
     t0 = time.time()
     if not warm_up():
-        add("FAIL", "store reachable", "%s/health did not answer 200 in 3 minutes" % SITE)
+        add("FAIL", "store reachable", "%s/health did not answer 200 in 5 minutes" % SITE)
     else:
         add("OK", "store reachable", "")
         items = check_sitemap()
