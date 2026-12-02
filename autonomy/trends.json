@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T05:00+05:30",
-  "day": "2026-12-01",
+  "generated": "2026-12-02T17:41+05:30",
+  "day": "2026-12-02",
   "topics": [
     {
       "id": "gully_rules",
@@ -12,7 +12,7 @@
       "sources": [
         "news_gully_cricket"
       ],
-      "expires": "2026-12-04"
+      "expires": "2026-12-05"
     },
     {
       "id": "match_fever",
@@ -22,13 +22,13 @@
       "story_situation": "the kids copy a big-match mood in the gali with commentary and a replay argument",
       "strength": 5,
       "sources": [
-        "google_trends_in",
         "news_cricket",
         "news_gully_cricket",
+        "news_meerut",
         "news_school",
         "news_wedding"
       ],
-      "expires": "2026-12-04"
+      "expires": "2026-12-05"
     },
     {
       "id": "meerut_touch",
@@ -40,7 +40,7 @@
       "sources": [
         "news_meerut"
       ],
-      "expires": "2026-12-04"
+      "expires": "2026-12-05"
     },
     {
       "id": "school_exams",
@@ -50,11 +50,12 @@
       "story_situation": "a kid sneaks one over while he should be studying and a parent spots the ball",
       "strength": 5,
       "sources": [
+        "google_trends_in",
         "news_cricket",
         "news_gully_cricket",
         "news_school"
       ],
-      "expires": "2026-12-04"
+      "expires": "2026-12-05"
     },
     {
       "id": "school_holidays",
@@ -64,9 +65,10 @@
       "story_situation": "holiday day: the whole gali plays and one small plan runs the story",
       "strength": 5,
       "sources": [
-        "news_school"
+        "news_school",
+        "news_wedding"
       ],
-      "expires": "2026-12-04"
+      "expires": "2026-12-05"
     },
     {
       "id": "weather_twist",
@@ -81,12 +83,12 @@
         "news_weather",
         "news_wedding"
       ],
-      "expires": "2026-12-04"
+      "expires": "2026-12-05"
     }
   ],
   "stats": {
-    "headlines_seen": 547,
-    "dropped_unsafe": 177,
+    "headlines_seen": 548,
+    "dropped_unsafe": 150,
     "sources_ok": [
       "google_trends_in",
       "news_cricket",
