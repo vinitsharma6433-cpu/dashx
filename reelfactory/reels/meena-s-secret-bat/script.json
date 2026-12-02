@@ -1,0 +1,173 @@
+{
+  "id": "meena-s-secret-bat",
+  "title": "मीना का बल्ला",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Meena hides her bat from the boys, and Sachin finds it in Aunty's kitchen where Aunty uses it as a rolling pin.",
+    "idea": "Meena's Secret Bat",
+    "generated": "2026-12-02",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "मीना का बल्ला रसोई में कैसे पहुँचा? 🥖",
+    "card": "मीना का बल्ला गुम!",
+    "closing": "बल्ला गया रसोई तक!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "meena",
+        "right": "sachin",
+        "boardText": "बल्ला"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "सचिन, मेरा बल्ला किसी को मत देना!",
+      "subtitle": "सचिन, मेरा बल्ला किसी को मत देना!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "सचिन, मेरा बल्ला किसी को मत देना!",
+          "start": 0.25,
+          "end": 2.28,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "सचिन, मेरा बल्ला किसी को मत देना!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "वो बल्ला रसोई में दिखा!",
+      "subtitle": "वो बल्ला रसोई में दिखा!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "वो बल्ला रसोई में दिखा!",
+          "start": 0.25,
+          "end": 1.95,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "वो बल्ला रसोई में दिखा!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "aunty"
+      },
+      "duration": 4.4,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "आंटी, आप इससे क्या बेल रही हैं? ये तो बढ़िया बेलन है!",
+      "subtitle": "आंटी, आप इससे क्या बेल रही हैं? ये तो बढ़िया बेलन है!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "आंटी, आप इससे क्या बेल रही हैं?",
+          "start": 0.25,
+          "end": 2.31,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "aunty",
+          "line": "ये तो बढ़िया बेलन है!",
+          "start": 2.41,
+          "end": 4.03,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "आंटी, आप इससे क्या बेल रही हैं?"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "aunty",
+        "right": "meena",
+        "boardText": "बेलन"
+      },
+      "duration": 3.8,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "ये मेरा नया बेलन है! आंटी, ये मेरा बल्ला है!",
+      "subtitle": "ये मेरा नया बेलन है! आंटी, ये मेरा बल्ला है!",
+      "dialogue": [
+        {
+          "speaker": "aunty",
+          "line": "ये मेरा नया बेलन है!",
+          "start": 0.25,
+          "end": 1.9,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "meena",
+          "line": "आंटी, ये मेरा बल्ला है!",
+          "start": 2.0,
+          "end": 3.44,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "aunty",
+      "line": "ये मेरा नया बेलन है!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

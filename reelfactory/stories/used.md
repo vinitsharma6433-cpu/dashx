@@ -91,3 +91,5 @@
 - 2026-11-30 | mintu-joins | मिंटू मान गया (Mintu Joins) | Mintu loses the match and finally says sorry, and the gali invites him to play with Sachin and Meena. | माफ़ी माँगी, दोस्त बना!
 - 2026-12-01 | old-ball-retires | पुरानी गेंद (Old Ball Retires) | The old ball is worn out, so Dadaji and Golu give it a farewell while Chhotu brings a new ball from his shop. | नई गेंद, नया जोश!
 - 2026-12-01 | bruno-teaches-surya | ब्रूनो सिखाए सूर्या को (Bruno Teaches Surya) | Surya cannot bowl straight, so Bruno runs along the pitch and Surya finally bowls where Bruno points while Coach watches. | सीधी गेंद, सीख ब्रूनो की!
+- 2026-12-02 | pappu-s-excuse | पप्पू का बहाना (Pappu's Excuse) | Pappu is out and says the sun was in his eyes, but it was already night, and Pintu and Dadaji laugh. | रात में धूप निकली!
+- 2026-12-02 | meena-s-secret-bat | मीना का बल्ला (Meena's Secret Bat) | Meena hides her bat from the boys, and Sachin finds it in Aunty's kitchen where Aunty uses it as a rolling pin. | बल्ला गया रसोई तक!

@@ -1,0 +1,165 @@
+{
+  "id": "pappu-s-excuse",
+  "title": "पप्पू का बहाना",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Pappu is out and says the sun was in his eyes, but it was already night, and Pintu and Dadaji laugh.",
+    "idea": "Pappu's Excuse",
+    "generated": "2026-12-02",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "पप्पू ने आउट होने का क्या बहाना बनाया? 🌞",
+    "card": "पप्पू का बहाना!",
+    "closing": "रात में धूप निकली!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "pappu",
+        "boardText": "बहाना"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "पप्पू, तू आउट है, जा बैठ!",
+      "subtitle": "पप्पू, तू आउट है, जा बैठ!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "पप्पू, तू आउट है, जा बैठ!",
+          "start": 0.25,
+          "end": 2.25,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "पप्पू, तू आउट है, जा बैठ!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "pappu",
+        "bowler": "sachin",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "धूप आँखों में लग रही थी!",
+      "subtitle": "धूप आँखों में लग रही थी!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "धूप आँखों में लग रही थी!",
+          "start": 0.25,
+          "end": 2.33,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "धूप आँखों में लग रही थी!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "pappu",
+        "watcher": "dadaji"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "बेटा, अभी तो रात हो चुकी है!",
+      "subtitle": "बेटा, अभी तो रात हो चुकी है!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "बेटा, अभी तो रात हो चुकी है!",
+          "start": 0.25,
+          "end": 3.05,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "बेटा, अभी तो रात हो चुकी है!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "dadaji",
+        "boardText": "अँधेरा"
+      },
+      "duration": 5.1,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, रात में धूप कैसे निकली? बहाने की रात में!",
+      "subtitle": "दादाजी, रात में धूप कैसे निकली? बहाने की रात में!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "दादाजी, रात में धूप कैसे निकली?",
+          "start": 0.25,
+          "end": 2.72,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "बहाने की रात में!",
+          "start": 2.82,
+          "end": 4.68,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "दादाजी, रात में धूप कैसे निकली?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
