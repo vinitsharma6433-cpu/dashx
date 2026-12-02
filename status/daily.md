@@ -1,6 +1,61 @@
 # DASHX daily report
 Written by the machine every day around 21:00 IST (autonomy/report.py). Newest first.
 
+## 2026-12-02
+<!-- day: 2026-12-02 -->
+Report time: 18:43 IST. Autonomy status: **GREEN**
+
+### Reels today (3 networks)
+| Reel | Slot | YouTube | Instagram | Facebook |
+|---|---|---|---|---|
+| old-ball-retires | 12:30 | posted | posted | posted |
+
+### Failures
+None today.
+
+### Post-mortem
+Nothing went wrong today.
+
+### Fixes the machine made
+None needed.
+
+### Self-changes (made / reverted)
+None today.
+
+### Trends used in the story prompt
+- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
+- Big-match fever in the gali: The kids copy a big-match mood in the gali (TV-style commentary, a replay argument, a third-umpire fight) with a tennis ball. Name no real t
+
+### What the learning loop found
+- Reels with data: 27 (need 5). Steering: ON.
+- Best format: rivalry (average score 67.7, 3 reels).
+- Best hook_type: question (average score 56.9, 27 reels).
+- Data source youtube_statistics: ok
+- Data source instagram_counts: ok
+- Data source facebook_counts: ok
+
+### Story bank and Gemini quota
+- Stories left: 62 = about 31 days at 2 reels a day
+- Gemini calls used in this quota day: 0/12
+
+### Trust Ladder
+- Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
+- Gate to Step 4 (owner's yes in chat): 10 of 30 days
+- Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
+- Blocker: none
+- Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
+
+## Niche and genome brief (proposals only, nothing is applied)
+- Top combo: shareable_because=cute_bruno_moment (lift 1.49x on 5 reels, newer weeks count more).
+- Why: it beat the average reel in the same window; each reel is scored from views and reactions per day.
+- Weak reel chhotu-weighs-the-ball (score 0.1): likely weak part no tag data yet.
+- Weak reel coach-s-late-day (score 0.0): likely weak part no tag data yet.
+- Experiment hook_type=curiosity_gap: n=0, lift n/a, WAIT (needs 3 reels).
+- Experiment first_3s=sound_effect_drop: n=0, lift n/a, WAIT (needs 3 reels).
+- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: emotion=suspense, ending_loop=cliffhanger_part2.
+- Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
+- Editor grade of the hand-imported stories: 53 graded so far, 41 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
+
 ## 2026-11-30
 <!-- day: 2026-11-30 -->
 Report time: 23:59 IST. Autonomy status: **GREEN**
@@ -734,53 +789,4 @@ None today.
 - Active experiments: none with data yet.
 - Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: shareable_because=childhood_memory, first_3s=character_closeup.
 - Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
-- Editor grade of the hand-imported stories: 8 graded so far, 4 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball). They stay in the bank until the owner decides.
-
-## 2026-11-17
-<!-- day: 2026-11-17 -->
-Report time: 23:59 IST. Autonomy status: **GREEN**
-
-### Reels today (3 networks)
-| Reel | Slot | YouTube | Instagram | Facebook |
-|---|---|---|---|---|
-| meerut-market-match | 12:30 | posted | posted | posted |
-| bruno-bats | 20:30 | posted | posted | posted |
-
-### Failures
-None today.
-
-### Post-mortem
-Nothing went wrong today.
-
-### Fixes the machine made
-None needed.
-
-### Self-changes (made / reverted)
-None today.
-
-### Trends used in the story prompt
-- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
-- Big-match fever in the gali: The kids copy a big-match mood in the gali (TV-style commentary, a replay argument, a third-umpire fight) with a tennis ball. Name no real t
-
-### What the learning loop found
-- Reels with data: 16 (need 5). Steering: ON.
-- Best format: normal (average score 59.4, 16 reels).
-- Best hook_type: question (average score 61.3, 15 reels).
-- Data source youtube_statistics: ok
-- Data source instagram_counts: ok
-- Data source facebook_counts: ok
-
-### Story bank and Gemini quota
-- Stories left: 99 = about 49 days at 2 reels a day
-- Gemini calls used in this quota day: 6/12
-
-### Trust Ladder
-- Current: **Step 2 - Careful self-improvement (max 1 change a day, 3 files, allowed files only, auto-revert watch)**
-- Gate to Step 3: 3 of 7 days
-- Gate rule: 7 days with zero harmful reverts and zero missed slots.
-- Blocker: none
-- Last move: 1 -> 2 on 2026-11-15T01:30 (first autonomy run succeeded and 2 reels posted cleanly after it (no new failure, no duplicate): puddle-splash, aunty-keeps-the-ball)
-
-### What is working in the niche
-No trend study yet: it needs a YouTube Data API key (owner) and the owner steps for this file.
 - Editor grade of the hand-imported stories: 8 graded so far, 4 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball). They stay in the bank until the owner decides.
