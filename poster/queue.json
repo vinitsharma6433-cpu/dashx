@@ -3720,10 +3720,18 @@
           "scheduled": true,
           "publish_at": "2026-12-03T20:30:00+05:30",
           "at": "2026-12-02T21:15:12.949173+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1126183160418409",
+          "scheduled": true,
+          "publish_at": "2026-12-03T20:30:00+05:30",
+          "at": "2026-12-02T21:15:12.949173+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "Ls7owkPaNzI"
+        "yt_video_id": "Ls7owkPaNzI",
+        "fb_video_id": "1126183160418409"
       }
     }
   ]
