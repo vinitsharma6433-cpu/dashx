@@ -1,0 +1,167 @@
+{
+  "id": "bruno-files-paw-prints",
+  "title": "ब्रूनो फ़ाइल्स: अनजान पंजे",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Golu's ball vanishes from the gali every night, and Bruno sniffs out paw prints that are not his own while Sachin watches.",
+    "idea": "Bruno Files Paw Prints",
+    "generated": "2026-12-02",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "रात में गली से गेंद कौन ले जाता है? 🐾",
+    "card": "गेंद फिर गायब!",
+    "series": "Bruno Files",
+    "ep": "1",
+    "closing": "शक पक्का, सबूत कच्चा!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "sachin",
+        "boardText": "गायब"
+      },
+      "duration": 4.0,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "मेरी गेंद रात में फिर गायब! तीसरी बार हुआ है!",
+      "subtitle": "मेरी गेंद रात में फिर गायब! तीसरी बार हुआ है!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "मेरी गेंद रात में फिर गायब!",
+          "start": 0.25,
+          "end": 2.24,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "sachin",
+          "line": "तीसरी बार हुआ है!",
+          "start": 2.34,
+          "end": 3.64,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "मेरी गेंद रात में फिर गायब!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "golu",
+        "bowler": "sachin",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "आज जासूसी शुरू करते हैं!",
+      "subtitle": "आज जासूसी शुरू करते हैं!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "आज जासूसी शुरू करते हैं!",
+          "start": 0.25,
+          "end": 2.13,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "आज जासूसी शुरू करते हैं!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "golu",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ब्रूनो, ये पंजे तेरे नहीं हैं!",
+      "subtitle": "ब्रूनो, ये पंजे तेरे नहीं हैं!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "ब्रूनो, ये पंजे तेरे नहीं हैं!",
+          "start": 0.25,
+          "end": 2.02,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "ब्रूनो, ये पंजे तेरे नहीं हैं!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "sachin",
+        "right": "bruno",
+        "boardText": "सुराग"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "तो ये पंजे किसके हैं?",
+      "subtitle": "तो ये पंजे किसके हैं?",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "तो ये पंजे किसके हैं?",
+          "start": 0.25,
+          "end": 1.62,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "तो ये पंजे किसके हैं?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

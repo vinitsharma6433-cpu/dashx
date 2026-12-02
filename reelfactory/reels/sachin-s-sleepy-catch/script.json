@@ -1,0 +1,165 @@
+{
+  "id": "sachin-s-sleepy-catch",
+  "title": "सचिन की नींद",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Sachin dozes in the outfield and the ball falls into his hands, so he wakes up a hero while Coach and Surya cheer.",
+    "idea": "Sachin's Sleepy Catch",
+    "generated": "2026-12-02",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "ऊँघते सचिन के हाथ में क्या आ गिरा? 💤",
+    "card": "सचिन की नींद!",
+    "closing": "ऊँघता सचिन बना शेर!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "coach",
+        "right": "sachin",
+        "boardText": "नींद"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "सचिन, सो मत, गेंद आ रही है!",
+      "subtitle": "सचिन, सो मत, गेंद आ रही है!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "सचिन, सो मत, गेंद आ रही है!",
+          "start": 0.25,
+          "end": 2.57,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "सचिन, सो मत, गेंद आ रही है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "ये ऊँचा शॉट ख़तरनाक है!",
+      "subtitle": "ये ऊँचा शॉट ख़तरनाक है!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "ये ऊँचा शॉट ख़तरनाक है!",
+          "start": 0.25,
+          "end": 2.06,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "ये ऊँचा शॉट ख़तरनाक है!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "surya"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "अरे, गेंद मेरे हाथ में आई!",
+      "subtitle": "अरे, गेंद मेरे हाथ में आई!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "अरे, गेंद मेरे हाथ में आई!",
+          "start": 0.25,
+          "end": 2.19,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "अरे, गेंद मेरे हाथ में आई!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "coach",
+        "right": "sachin",
+        "boardText": "हीरो"
+      },
+      "duration": 4.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "नींद में भी कैच पकड़ लिया! कोच जी, ये तो इत्तेफ़ाक है!",
+      "subtitle": "नींद में भी कैच पकड़ लिया! कोच जी, ये तो इत्तेफ़ाक है!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "नींद में भी कैच पकड़ लिया!",
+          "start": 0.25,
+          "end": 2.17,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "sachin",
+          "line": "कोच जी, ये तो इत्तेफ़ाक है!",
+          "start": 2.27,
+          "end": 4.01,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "नींद में भी कैच पकड़ लिया!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
