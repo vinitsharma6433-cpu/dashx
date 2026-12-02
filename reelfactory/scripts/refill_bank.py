@@ -53,6 +53,13 @@ MIN_TWIST = 6
 BUDGET_S = 540   # the whole run stops after this many seconds, so the daily job never hangs
 CALLS = {"n": 0, "cap": 12}
 STATE: dict = {"models": [], "idx": 0, "quota_hit": False, "last_raw": "", "net_retried": False, "native_tried": False}
+GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_KEY = os.environ.get("GROQ_API_KEY", "").strip()           # Groq is the PRIMARY writer when this key is set; Gemini is the fallback
+GROQ_LIVE = False                                               # owner's yes needed: until it is True, Groq writes ONLY in dry runs (real runs stay Gemini-only)
+GROQ_MODELS = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"]  # large models only, never a small (8B) model
+GROQ = {"n": 0, "cap": 40, "idx": 0, "quota_hit": False}       # Groq calls per quota day, counted like Gemini's
+FAIL5 = {"streak": 0, "stopped": False}                         # 2 questions in a row where EVERY provider answered 5xx / no answer = stop for the run
+SERVER_ERR = (0, 500, 502, 503, 504)
 NATIVE_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"   # the same free key, the Gemini native endpoint (no new secret)
 SLEEP = time.sleep           # a test replaces this
 BACKOFF_S = 12               # one retry after a network-level failure (HTTP 0) waits this long first
@@ -84,7 +91,10 @@ def cast_help(who: str) -> str:
 
 def scrub(s) -> str:
     s = str(s)
-    return s.replace(KEY, "<token>") if KEY else s
+    for k in (KEY, GROQ_KEY):
+        if k:
+            s = s.replace(k, "<token>")
+    return s
 
 
 def clean(x, n: int = 200) -> str:
@@ -100,15 +110,20 @@ def quota_day() -> str:
 
 
 def load_usage() -> int:
+    """Gemini calls used in this quota day (the return value, as before); the Groq calls of the same day go into GROQ["n"]."""
     try:
         j = json.loads(USAGE.read_text(encoding="utf-8"))
-        return int(j["calls"]) if j.get("day") == quota_day() else 0
+        if j.get("day") != quota_day():
+            return 0
+        GROQ["n"] = int(((j.get("providers") or {}).get("groq") or {}).get("calls", 0))
+        return int(j["calls"])
     except Exception:
         return 0
 
 
 def save_usage() -> None:
-    data = {"day": quota_day(), "calls": CALLS["n"], "cap": CALLS["cap"]}
+    data = {"day": quota_day(), "calls": CALLS["n"], "cap": CALLS["cap"],            # calls/cap = Gemini, unchanged for every reader
+            "providers": {"groq": {"calls": GROQ["n"], "cap": GROQ["cap"]}, "gemini": {"calls": CALLS["n"], "cap": CALLS["cap"]}}}
     g = grade_state()
     if g:
         data["grade"] = g          # the editor grades of hand-imported stories live in this committed file (no workflow change needed)
@@ -148,7 +163,7 @@ def grade_pending() -> list:
     return [t for t in want if t not in have and t in blocks]
 
 
-def grade_step(persist: bool = True) -> tuple:
+def grade_step(persist: bool = True, reserve: int = 0) -> tuple:
     """Grade pending stories while calls are left. (graded now, failed now, still pending, why it stopped). Stops at the first call that does not answer.
     persist=False (a dry run): the grades are only printed; nothing is written to refill_usage.json or refill_log.md."""
     done = failed = 0
@@ -156,7 +171,7 @@ def grade_step(persist: bool = True) -> tuple:
     store = GRADES if persist else DRY_GRADES
     blocks = bank_blocks()
     for t in grade_pending():
-        if calls_left() < 1:
+        if calls_left() <= reserve:          # calls kept back for writing today's new stories
             break
         ok, j = judge(blocks[t])
         issue = str(j.get("issue", ""))
@@ -177,14 +192,33 @@ def grade_step(persist: bool = True) -> tuple:
     return done, failed, len(grade_pending()) - (0 if persist else done), reason
 
 
-def calls_left() -> int:
+def gemini_left() -> int:
     return 0 if STATE["quota_hit"] else max(0, CALLS["cap"] - CALLS["n"])
 
 
+def gemini_usable() -> bool:
+    """Gemini is used unless ONLY a Groq key is set (no key at all keeps the old Gemini-only behaviour)."""
+    return bool(KEY) or not GROQ_KEY
+
+
+def groq_left() -> int:
+    if not GROQ_KEY or GROQ["quota_hit"] or GROQ["idx"] >= len(GROQ_MODELS):
+        return 0
+    return max(0, GROQ["cap"] - GROQ["n"])
+
+
+def calls_left() -> int:
+    """Calls left today over all providers. 0 after two questions in a row that every provider answered with a server error."""
+    return 0 if FAIL5["stopped"] else (gemini_left() if gemini_usable() else 0) + groq_left()
+
+
 # ---------------------------------------------------------------------------------------------------
-def http(url: str, body: dict | None, timeout: int, headers: dict | None = None) -> tuple[int, str]:
-    """One Gemini HTTP call, counted. (status, text). Never raises. Status 0 = a network-level failure (timeout, reset, DNS): the text is the reason."""
-    CALLS["n"] += 1
+def http(url: str, body: dict | None, timeout: int, headers: dict | None = None, provider: str = "gemini") -> tuple[int, str]:
+    """One HTTP call, counted for its provider. (status, text). Never raises. Status 0 = a network-level failure (timeout, reset, DNS): the text is the reason."""
+    if provider == "groq":
+        GROQ["n"] += 1
+    else:
+        CALLS["n"] += 1
     data = json.dumps(body).encode("utf-8") if body is not None else None
     req = urllib.request.Request(url, data=data, headers=headers or {"Authorization": "Bearer " + KEY, "Content-Type": "application/json"})
     try:
@@ -193,7 +227,10 @@ def http(url: str, body: dict | None, timeout: int, headers: dict | None = None)
     except urllib.error.HTTPError as e:
         raw = e.read().decode("utf-8", "replace")
         if e.code == 429:
-            STATE["quota_hit"] = True   # quota answer: the day is over, no retry
+            if provider == "groq":
+                GROQ["quota_hit"] = True     # Groq limit: Gemini takes over for the rest of the run
+            else:
+                STATE["quota_hit"] = True   # quota answer: the day is over, no retry
         try:
             msg = json.loads(raw)
             msg = msg[0] if isinstance(msg, list) else msg
@@ -227,17 +264,73 @@ def gemini_models() -> list[str]:
     return models
 
 
+def groq_ask(messages: list[dict], temperature: float, max_tokens: int) -> tuple[int, str]:
+    """One Groq chat call (OpenAI format). A model Groq does not offer (400/404) moves to the next LARGE model. -1 = no Groq call left."""
+    while groq_left() > 0:
+        m = GROQ_MODELS[GROQ["idx"]]
+        payload = {"model": m, "messages": messages, "temperature": temperature, "max_tokens": max_tokens}
+        if "gpt-oss" in m:
+            payload["reasoning_effort"] = "low"
+        code, raw = http(GROQ_URL, payload, 100, {"Authorization": "Bearer " + GROQ_KEY, "Content-Type": "application/json"}, provider="groq")
+        if code == 200:
+            STATE["provider"] = f"groq/{m}"
+            try:
+                return 200, json.loads(raw)["choices"][0]["message"]["content"] or ""
+            except Exception:
+                STATE["last_raw"] = scrub(raw)[:300]
+                return 200, ""
+        if code in (400, 404):
+            GROQ["idx"] += 1
+            print(f"  groq {m}: HTTP {code} ({clean(raw, 120)})" + (f", switching to {GROQ_MODELS[GROQ['idx']]}" if GROQ["idx"] < len(GROQ_MODELS) else ""))
+            continue
+        return code, raw
+    return -1, "no Groq call left"
+
+
 def ask(messages: list[dict], temperature: float = 0.9, max_tokens: int = 4000) -> tuple[int, str]:
+    """One question: Groq first (when its key is set), Gemini as the fallback. -1 = no call left today on any provider.
+    Two questions in a row that EVERY provider answered with a server error (5xx or no answer) stop all calls for this run."""
+    if FAIL5["stopped"]:
+        return -1, "stopped: every provider answered a server error twice in a row"
+    codes, code, txt = [], -1, "no call left today"
+    if groq_left() > 0:
+        code, txt = groq_ask(messages, temperature, max_tokens)
+        if code == 200:
+            FAIL5["streak"] = 0
+            return code, txt
+        if code != -1:
+            codes.append(code)
+            print(f"  groq: HTTP {code} ({clean(txt, 120)})" + (", Gemini takes this question" if gemini_usable() and gemini_left() > 0 else ""))
+    if gemini_usable() and gemini_left() > 0:
+        STATE["models"] = STATE["models"] or gemini_models()
+        code, txt = gemini_ask(messages, temperature, max_tokens)
+        if code == 200:
+            FAIL5["streak"] = 0
+            return code, txt
+        if code != -1:
+            codes.append(code)
+    if codes and all(c in SERVER_ERR for c in codes):
+        FAIL5["streak"] += 1
+        if FAIL5["streak"] >= 2:
+            FAIL5["stopped"] = True
+            print(f"  every provider answered a server error twice in a row (last: {codes}): no more calls in this run")
+    elif codes:
+        FAIL5["streak"] = 0
+    return code, txt
+
+
+def gemini_ask(messages: list[dict], temperature: float = 0.9, max_tokens: int = 4000) -> tuple[int, str]:
     """One Gemini chat call. -1 = no call left today. On 404 / 5xx / timeout it moves to the next model (each try is a counted call).
     A 429 / quota answer stops everything for the day: no retry."""
     while True:
-        if calls_left() <= 0:
+        if gemini_left() <= 0:
             return -1, "no Gemini call left today"
         m = STATE["models"][STATE["idx"]]
         payload = {"model": m, "messages": messages, "temperature": temperature, "max_tokens": max_tokens,
                    "reasoning_effort": "low"}   # new Gemini models "think" first; without this the thinking can eat the whole token budget
         code, raw = http(URL, payload, 100)
         if code == 200:
+            STATE["provider"] = f"gemini/{m}"
             try:
                 return 200, json.loads(raw)["choices"][0]["message"]["content"] or ""
             except Exception:
@@ -252,11 +345,12 @@ def ask(messages: list[dict], temperature: float = 0.9, max_tokens: int = 4000) 
             STATE["idx"] += 1
             print(f"  model {m}: HTTP {code} ({clean(raw, 120)}), switching to {STATE['models'][STATE['idx']]}")
             continue
-        if code in (0, 500, 502, 503, 504) and not STATE["native_tried"] and calls_left() > 0:
+        if code in (0, 500, 502, 503, 504) and not STATE["native_tried"] and gemini_left() > 0:
             STATE["native_tried"] = True              # last resort, same free key: the native generateContent endpoint, once per run
             print(f"  model {m}: HTTP {code} ({clean(raw, 120)}), trying the native Gemini endpoint once")
             ncode, ntxt = native_ask(messages, temperature, max_tokens, STATE["models"][0])
             if ncode == 200 and ntxt:
+                STATE["provider"] = f"gemini/native/{STATE['models'][0]}"
                 return 200, ntxt
             print(f"  native endpoint: HTTP {ncode} {clean(ntxt, 120)}")
             return (ncode if ncode else code), ntxt
@@ -528,7 +622,8 @@ FIXABLE_NOT = ("too close", "repeats", "same word", "nearly the same", "similari
 
 def write_report(left: int, added: int, a, extra: str = "") -> None:
     extra = extra + GRADE_NOTE[0]
-    line = f"Story refill {quota_day()}: {left} stories left in the bank, {added} added today, Gemini calls used {CALLS['n']}/{CALLS['cap']}{extra}"
+    line = (f"Story refill {quota_day()}: {left} stories left in the bank, {added} added today, Gemini calls used {CALLS['n']}/{CALLS['cap']}"
+            + (f", Groq calls {GROQ['n']}/{GROQ['cap']}" if GROQ_KEY else "") + extra)
     print(line)
     if not a.dry_run:
         DAILY.write_text(line + "\n", encoding="utf-8", newline="\n")
@@ -562,28 +657,34 @@ def steer_formula(cfg: list):
 
 
 def run(a) -> int:
+    global GROQ_KEY
     t0 = time.time()
+    if GROQ_KEY and not a.dry_run and not GROQ_LIVE:
+        print("Groq key found, but a real run stays Gemini-only until the owner approves Groq stories for the bank")
+        GROQ_KEY = ""
     CALLS["cap"] = a.max_calls
     CALLS["n"] = load_usage()
     left, total = usable_count()
-    print(f"bank: {total} stories, {left} usable now; Gemini calls used today so far: {CALLS['n']} of {CALLS['cap']}")
-    if grade_pending() and KEY and calls_left() >= 1:      # grade the hand-imported stories first, inside the same cap (a dry run grades too, but saves nothing)
-        STATE["models"] = gemini_models()
-        g_done, g_fail, g_left, g_why = grade_step(persist=not a.dry_run)
+    print(f"bank: {total} stories, {left} usable now; Gemini calls used today so far: {CALLS['n']} of {CALLS['cap']}"
+          + (f"; Groq calls {GROQ['n']} of {GROQ['cap']} (Groq writes first)" if GROQ_KEY else "; no Groq key: Gemini only"))
+    if grade_pending() and (KEY or GROQ_KEY) and calls_left() >= 1:      # grade the hand-imported stories first, inside the same cap (a dry run grades too, but saves nothing)
+        STATE["models"] = gemini_models() if KEY and not GROQ_KEY else STATE["models"]
+        g_done, g_fail, g_left, g_why = grade_step(persist=not a.dry_run, reserve=(4 * a.target if left <= a.max_bank else 0))
         GRADE_NOTE[0] = (f" [graded {g_done} imported stories today, {g_fail} below the bar, {g_left} still to grade"
                          + (f"; grading stopped: {g_why}" if g_why else "") + (" (dry run: grades not saved)" if a.dry_run else "") + "]")
     if left > a.max_bank:
         write_report(left, 0, a, f" (bank has more than {a.max_bank} usable stories: nothing to write)")
         return 0
-    if not KEY:
-        print("::warning::GEMINI_API_KEY is not set: no story written (the existing bank is still used)")
+    if not KEY and not GROQ_KEY:
+        print("::warning::neither GROQ_API_KEY nor GEMINI_API_KEY is set: no story written (the existing bank is still used)")
         write_report(left, 0, a, " (no key)")
         return 0
     if calls_left() < 2:
         print("::warning::the Gemini call limit for today is already used: no story written")
         write_report(left, 0, a, " (daily limit reached)")
         return 0
-    STATE["models"] = STATE["models"] or gemini_models()
+    if KEY and not GROQ_KEY:
+        STATE["models"] = STATE["models"] or gemini_models()     # with Groq first, the Gemini model list is only fetched when Gemini is needed
     if a.probe:
         save_usage()
         return 0
@@ -600,7 +701,10 @@ def run(a) -> int:
     tried = 0
     stop_msg = ""
     while len(accepted) < a.target:
-        if STATE["quota_hit"]:
+        if FAIL5["stopped"]:
+            stop_msg = " (every provider answered a server error twice in a row: stopped)"
+            break
+        if STATE["quota_hit"] and groq_left() <= 0:
             stop_msg = " (Gemini quota answer: stopped for the day)"
             break
         if calls_left() < 2:
@@ -651,7 +755,7 @@ def run(a) -> int:
             continue
         print(f"  + {clean(title_of(blk), 60)}: accepted {clean(json.dumps(j, ensure_ascii=False), 120)}")
         accepted.append((blk, j))
-    model = STATE["models"][STATE["idx"]]
+    model = STATE.get("provider") or "none"
     print(f"accepted {len(accepted)} new stories (target {a.target}){stop_msg}")
     if accepted:
         if a.dry_run:
@@ -663,12 +767,12 @@ def run(a) -> int:
                 print("  | editor:", clean(json.dumps(j, ensure_ascii=False), 200))
             DRY.write_text("\n\n".join(b for b, _ in accepted) + "\n", encoding="utf-8", newline="\n")
         else:
-            stamp = f"\n<!-- auto-written {date.today().isoformat()} by gemini/{model}; passed the same checks as hand-written stories + editor grade >= {MIN_JUDGE} -->\n\n"
+            stamp = f"\n<!-- auto-written {date.today().isoformat()} by {model}; passed the same checks as hand-written stories + editor grade >= {MIN_JUDGE} -->\n\n"
             with BANK.open("a", encoding="utf-8", newline="\n") as f:
                 f.write(stamp + "\n\n".join(b for b, _ in accepted) + "\n")
             with LOG.open("a", encoding="utf-8", newline="\n") as f:
                 for b, j in accepted:
-                    f.write(f"- {date.today().isoformat()} | gemini/{model} | {b.splitlines()[0][3:]} | {json.dumps(j, ensure_ascii=False)} | {hook_log(b)}\n")
+                    f.write(f"- {date.today().isoformat()} | {model} | {b.splitlines()[0][3:]} | {json.dumps(j, ensure_ascii=False)} | {hook_log(b)}\n")
     save_usage()
     left2 = usable_count()[0] if accepted and not a.dry_run else left
     write_report(left2, 0 if a.dry_run else len(accepted), a, stop_msg + (" [dry run: nothing saved]" if a.dry_run else ""))
