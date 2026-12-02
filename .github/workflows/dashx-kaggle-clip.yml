@@ -1,0 +1,34 @@
+name: DASHX Kaggle Clip (test)
+# Step 1: one test clip on a free Kaggle GPU. Manual only. Posts nothing, queues nothing, commits nothing: the clip is only a download.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dashx-kaggle
+  cancel-in-progress: false
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -U kaggle
+      - name: Make one test clip on Kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: python tools/kaggle_clip.py output/kaggle
+      - name: Keep the clip and the notebook log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kaggle-test-clip
+          path: output/kaggle/result
+          retention-days: 7
+          if-no-files-found: ignore
