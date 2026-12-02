@@ -192,19 +192,36 @@ def report_time(now: datetime) -> datetime:
     return now
 
 
+def _final(text: str, day: str) -> bool:
+    """True when `day` has a section written at 21:00 IST or later. A section written earlier in the day is only a partial one."""
+    m = re.search(rf"<!-- day: {day} -->(?:\s*Report time: (\d\d):\d\d)?", text)
+    return bool(m) and (m.group(1) is None or int(m.group(1)) >= 21)
+
+
+def missed_yesterday(root: Path, now: datetime) -> bool:
+    """A cron that is almost a day late (12:00 to 21:00 IST): last night's report was never written. A brand new report file has nothing to catch up."""
+    now = now.astimezone(IST)
+    p = root / OUT
+    if not (LATE_UNTIL_HOUR <= now.hour < 21) or not p.exists():
+        return False
+    text = p.read_text(encoding="utf-8")
+    return "<!-- day: " in text and not _final(text, (now - timedelta(days=1)).strftime("%Y-%m-%d"))
+
+
 def due(root: Path, now: datetime) -> bool:
-    """True when a report should be written now: 21:00 IST or later and today's section is missing, or a morning run and yesterday's is missing."""
+    """True when a report should be written now: 21:00 IST or later and today's final section is missing, or any earlier run and yesterday's is missing."""
     now = now.astimezone(IST)
     if LATE_UNTIL_HOUR <= now.hour < 21:
-        return False
+        return missed_yesterday(root, now)
     day = report_time(now).strftime("%Y-%m-%d")
     p = root / OUT
-    return not (p.exists() and f"<!-- day: {day} -->" in p.read_text(encoding="utf-8"))
+    return not (p.exists() and _final(p.read_text(encoding="utf-8"), day))
 
 
 def run(root: Path = ROOT, now: datetime | None = None) -> str:
     now = (now or datetime.now(IST)).astimezone(IST)
-    s = alerts.load_signals(root, report_time(now))
+    when = (now - timedelta(days=1)).replace(hour=23, minute=59, second=0, microsecond=0) if missed_yesterday(root, now) else report_time(now)
+    s = alerts.load_signals(root, when)
     if guard.halted("all", root):
         print(f"{guard.halted('all', root)} is on: report does nothing")
         return "halted"

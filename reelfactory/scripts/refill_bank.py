@@ -339,7 +339,11 @@ PROMPT_DEFAULT = {
     "voice": ("VOICE: every character sounds like themselves. Use what each character WANTS as their goal in the story, let them reach for their own 'often says' words and phrases, "
               "and NEVER put a 'never says' word or phrase in their mouth. Pappu, Chhotu and Mintu must not sound alike: Pappu is a loud captain with big promises, "
               "Chhotu is a quick polite shop boy, Mintu is sweet and innocent while he cheats."),
-    "extras": [],
+    "extras": [
+        "MEERUT GULLY WORDS: use at least two in the spoken lines, from different characters, only where they sound natural: अबे, ओ भाई साहब, बवाल, तगड़ा, जुगाड़, मौज आ गई, पटक के, अपनी गली का रूल.",
+        "MEERUT TOUCH IS SPOKEN: one line (not only the plot) names it and the joke needs it: घंटाघर, सदर बाज़ार, आबू लेन, बेगम पुल, हापुड़ अड्डा, नौचंदी का मेला, गजक, रेवड़ी, बल्ले का कारख़ाना.",
+        "FLAVOUR SAMPLES, never copy them: 'अबे, छक्का सीधा घंटाघर पहुँच गया!' / 'ओ भाई साहब, पहले गजक, फिर बैटिंग!' / 'सदर वाला जुगाड़ है, बल्ला नहीं टूटेगा!'",
+    ],
 }
 _PROMPT_BANNED = re.compile(r"price|discount|dashx|\bbest\b|brand|politic|religio|accident|hospital|police|\bfree\b|\bbuy\b|\bsale\b|offer", re.I)
 
@@ -359,7 +363,7 @@ def load_prompt_style() -> dict:
             raise ValueError("banned word")
         return out
     except Exception:
-        return {**PROMPT_DEFAULT, "extras": []}
+        return {**PROMPT_DEFAULT, "extras": list(PROMPT_DEFAULT["extras"])}
 
 
 def _genome():

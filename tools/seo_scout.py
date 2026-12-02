@@ -105,7 +105,7 @@ def run(today=None, fetch=scout.api_get, data_dir=None, now=None):
                 repos.setdefault(r.get("full_name", "?"), r)
         except Exception:
             failed += 1
-    if failed == len(queries) or not repos:
+    if failed and not repos:                       # every search that answered was empty AND some broke: a real problem. All answered, all empty = a quiet week
         print("FAIL: GitHub search returned nothing (%d of %d queries failed); nothing was changed" % (failed, len(queries)))
         return 1
     chosen = list(repos.values())[: cfg.get("max_repos_per_week", 12)]

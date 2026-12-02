@@ -73,6 +73,34 @@ class LateReport(unittest.TestCase):
         self.assertNotIn("report", alerts.run(root, datetime(2026, 11, 16, 2, 29, tzinfo=IST), api=None))   # once only
 
 
+class VeryLateReport(unittest.TestCase):
+    """1 Dec 2026: the 21:00 IST cron ran at 18:41 IST the next day, wrote that day's section and 1 Dec was never written."""
+    def root(self, *days):
+        root = tmp_root()
+        (root / "poster/queue.json").write_text(json.dumps({"posts": [post("first-dec", datetime(2026, 12, 1, 20, 30, tzinfo=IST))]}), encoding="utf-8")
+        (root / "status").mkdir()
+        (root / "status/daily.md").write_text("".join(f"## {d}\n<!-- day: {d} -->\nReport time: {t} IST.\n\n" for d, t in days), encoding="utf-8")
+        return root
+
+    def test_a_cron_a_day_late_writes_the_missed_day(self):
+        root = self.root(("2026-11-30", "23:59"))
+        now = datetime(2026, 12, 2, 18, 43, tzinfo=IST)
+        self.assertTrue(report.due(root, now))
+        self.assertEqual(report.run(root, now), "2026-12-01")
+        txt = (root / "status/daily.md").read_text(encoding="utf-8")
+        self.assertIn("first-dec", txt)
+        self.assertNotIn("## 2026-12-02", txt)
+        self.assertFalse(report.due(root, now))
+
+    def test_afternoon_run_with_yesterday_present_writes_a_partial_that_is_replaced_later(self):
+        root = self.root(("2026-12-01", "21:05"))
+        self.assertEqual(report.run(root, datetime(2026, 12, 2, 18, 43, tzinfo=IST)), "2026-12-02")
+        self.assertTrue(report.due(root, datetime(2026, 12, 2, 21, 30, tzinfo=IST)))
+        self.assertTrue(report.due(root, datetime(2026, 12, 3, 2, 0, tzinfo=IST)))
+        report.run(root, datetime(2026, 12, 2, 21, 30, tzinfo=IST))
+        self.assertFalse(report.due(root, datetime(2026, 12, 2, 22, 0, tzinfo=IST)))
+
+
 class PostMortem(unittest.TestCase):
     def test_every_failure_gets_a_cause_and_a_next_step(self):
         now = datetime(2026, 11, 15, 22, 0, tzinfo=IST)

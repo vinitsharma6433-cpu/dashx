@@ -6,6 +6,8 @@ What it fixes by itself (every number comes from the sealed RULES.json, section 
   3. missing comment       -> run the comment backfill for that one post (max 2 tries)
   4. failed Reel Factory   -> re-dispatch it ONCE per failed run
   5. low bank              -> trigger Story Refill, only inside the Gemini quota (cap - calls >= 4), once per quota day
+  6. short queue           -> fewer than 2 future slots and no factory run for 6 h (GitHub skipped or delayed the cron): dispatch the factory.
+                              Never in or just before a blocked window. `--queue-backup` runs only this check (for the poster workflow).
 Everything else is only REPORTED in autonomy/log.md. Every fix and every report is logged there.
 
 It never edits RULES.json, guard.py, a workflow, poster logic or a kill switch. It only dispatches the three workflows listed in the
@@ -38,6 +40,9 @@ LOOKAHEAD_H = 36              # poster uploads up to 36 h ahead
 LATE_H = 48                   # poster never posts older than this
 TOKEN_WORDS = re.compile(r"token|oauth|expired|permission|cannot call api|\b190\b|\b200\b|invalid|session", re.I)
 NOTE_ID = {"facebook": "fb_video_id", "instagram": "ig_media_id"}
+MIN_FUTURE_SLOTS = 2          # fewer queued reels than this ahead of now = the factory is overdue
+BACKUP_QUIET_H = 6            # never within this long of any factory run (running, done or failed), so at most 4 a day
+BACKUP_CLOSED = ((10 * 60 + 40, 12 * 60 + 30), (18 * 60 + 40, 20 * 60 + 30))     # IST minutes: the blocked windows plus 20 min for a factory run
 
 
 # ---------------------------------------------------------------- data
@@ -151,6 +156,24 @@ def duplicates(posts: list[dict], now: datetime) -> list[str]:
     return out
 
 
+def queue_backup(s: Snap) -> list[Action]:
+    """The factory cron can be hours late or skipped. When the queue runs short, ask for the factory run ourselves."""
+    now = s.now.astimezone(IST)
+    fr = s.runs.get("factory", [])
+    if s.stops.get("self_change") or not fr:      # no run list = GitHub could not be read: do nothing
+        return []
+    future = [p for p in s.posts if datetime.fromisoformat(p["when"]) > now]
+    if len(future) >= MIN_FUTURE_SLOTS:
+        return []
+    if any(r["status"] in ACTIVE for r in fr) or any(now - r["created"] < timedelta(hours=BACKUP_QUIET_H) for r in fr):
+        return []
+    minute = now.hour * 60 + now.minute
+    if any(a <= minute < b for a, b in BACKUP_CLOSED):
+        return []
+    return [Action("dispatch", "queue_backup", f"only {len(future)} reel(s) queued ahead and no Reel Factory run for {BACKUP_QUIET_H} h",
+                   WF["factory"], {"count": "2", "test_only": "false"}, tag=now.strftime("%Y-%m-%d %H"))]
+
+
 # ---------------------------------------------------------------- the plan (pure: no network, no files)
 def plan(s: Snap, rules: dict) -> list[Action]:
     H = rules["healing"]
@@ -232,6 +255,10 @@ def plan(s: Snap, rules: dict) -> list[Action]:
         elif not busy and not _tagged(s.log_text, "refill_dispatch", s.quota_day):
             acts.append(Action("dispatch", "refill_dispatch", f"bank is low ({s.bank_left} stories), Gemini calls {calls}/{cap}",
                                WF["refill"], {"target": "2", "max_calls": str(cap), "dry_run": "false"}, tag=s.quota_day))
+
+    # 6. short queue -> factory (not when fix 4 already asked for it)
+    if not any(a.workflow == WF["factory"] for a in acts):
+        acts += queue_backup(s)
 
     # duplicate guard + other things: report only
     for d in duplicates(posts, now):
@@ -413,7 +440,8 @@ def main(argv: list[str]) -> int:
         return 1
     api = GitHub()
     s = collect(api)
-    for line in execute(plan(s, rules), s, rules, api, dry=dry):
+    acts = queue_backup(s) if "--queue-backup" in argv else plan(s, rules)
+    for line in execute(acts, s, rules, api, dry=dry):
         print(line)
     print("heal check done", s.now.isoformat())
     return 0

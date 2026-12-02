@@ -150,6 +150,14 @@ class Run(unittest.TestCase):
         self.assertEqual(open(os.path.join(self.d, "seo_checks.json")).read(), before)
         self.assertFalse(os.path.exists(os.path.join(self.d, "seo_scout_report.json")))
 
+    def test_a_week_with_no_matching_repo_is_green_and_adds_nothing(self):
+        before = open(os.path.join(self.d, "seo_checks.json")).read()
+        code, _ = self.go({})
+        self.assertEqual(code, 0)
+        self.assertEqual(json.loads(open(os.path.join(self.d, "seo_checks.json")).read()), json.loads(before))
+        rep = json.load(open(os.path.join(self.d, "seo_scout_report.json")))
+        self.assertEqual((rep["repos_seen"], rep["new_checks"]), (0, []))
+
     def test_pause_file_changes_nothing(self):
         open(os.path.join(self.d, "PAUSE_AUTOPILOT"), "w").close()
         code, fake = self.go({"a/one": (repo("a/one"), "alt text")})

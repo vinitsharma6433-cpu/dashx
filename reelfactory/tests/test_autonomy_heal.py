@@ -50,6 +50,43 @@ def names(acts):
     return [a.name for a in acts]
 
 
+class QueueBackup(unittest.TestCase):
+    OLD = [run(7, ago_min=14 * 60)]
+
+    def ahead(self, n):
+        return [post(f"p{i}", NOW + timedelta(hours=5 + 8 * i)) for i in range(n)]
+
+    def test_short_queue_and_a_quiet_factory_dispatches_a_real_run(self):
+        for n in (0, 1):
+            a = h.queue_backup(snap(self.ahead(n), {"factory": self.OLD}))
+            self.assertEqual(names(a), ["queue_backup"])
+            self.assertEqual((a[0].workflow, a[0].inputs), ("dashx-reel-factory.yml", {"count": "2", "test_only": "false"}))
+        self.assertIn("queue_backup", names(h.plan(snap([], {"factory": self.OLD}), RULES)))
+
+    def test_two_future_slots_are_enough(self):
+        self.assertEqual(h.queue_backup(snap(self.ahead(2), {"factory": self.OLD})), [])
+
+    def test_recent_or_running_factory_is_left_alone(self):
+        self.assertEqual(h.queue_backup(snap([], {"factory": [run(8, ago_min=300)]})), [])
+        self.assertEqual(h.queue_backup(snap([], {"factory": [run(8, concl="failure", ago_min=30)]})), [])
+        self.assertEqual(h.queue_backup(snap([], {"factory": [run(8, "in_progress", None, ago_min=500)]})), [])
+
+    def test_unreadable_run_list_or_kill_switch_means_no_dispatch(self):
+        self.assertEqual(h.queue_backup(snap([], {"factory": []})), [])
+        self.assertEqual(h.queue_backup(snap([], {"factory": self.OLD}, stops={"self_change": "STOP_QUEUE"})), [])
+
+    def test_never_in_or_just_before_a_blocked_window(self):
+        for hh, mm, allowed in ((10, 39, True), (10, 40, False), (12, 29, False), (12, 30, True), (18, 40, False), (20, 29, False), (20, 30, True)):
+            t = NOW.replace(hour=hh, minute=mm)
+            old = {"id": 7, "status": "completed", "conclusion": "success", "event": "schedule", "created": t - timedelta(hours=14), "updated": t}
+            self.assertEqual(bool(h.queue_backup(snap([], {"factory": [old]}, now=t))), allowed, (hh, mm))
+
+    def test_a_failed_factory_run_is_not_dispatched_twice_in_one_plan(self):
+        failed = [run(9, concl="failure", event="schedule", ago_min=7 * 60)]
+        a = h.plan(snap([], {"factory": failed}), RULES)
+        self.assertEqual([x.workflow for x in a if x.kind == "dispatch"], ["dashx-reel-factory.yml"])
+
+
 class DeadPoster(unittest.TestCase):
     P = [post()]
 
