@@ -23,6 +23,12 @@ class Bible(unittest.TestCase):
             self.assertIn(word, rules)
         self.assertNotIn("sheru", json.dumps(B["episodes"]).lower())
 
+    def test_one_story_one_short(self):
+        plan = json.dumps([B["formula"], B["title_format"], B["episodes"]]).lower()
+        for word in ("cliffhanger", "part", "season", "jald"):
+            self.assertNotIn(word, plan)
+        self.assertIn("one story, one short", " ".join(B["rules"]).lower())
+
     def test_tiger_bhai_stays_off_screen_without_a_reference(self):
         tiger = next(c for c in B["cast"] if c["name"] == "Tiger Bhai")
         self.assertIsNone(tiger["reference_image"])

@@ -18,24 +18,25 @@
  ],
  "rules": [
   "Never use the name Sheru.",
+  "One story, one short: the problem is solved inside the same short. No cliffhanger, no next part, no next season.",
   "No real cricketer names.",
   "No religion.",
   "Kid-safe: no violence, no fear, no unfairness to anyone.",
   "DASHX is also written in the captions, because AI video can garble the text on the cap, bat and ball.",
   "Captions in Roman Hinglish, short and punchy; voice lines in short Meerut-style Hindi."
  ],
- "formula": ["hook 0-2 s", "gully problem", "DASHX ball payoff", "cliffhanger: Part N+1 kal"],
- "title_format": "Bruno Bhai {title} 😎🏏 | Part {n} | Gully Cricket",
+ "formula": ["hook 0-2 s", "gully problem", "DASHX ball payoff", "complete funny ending in the same short"],
+ "title_format": "Bruno Bhai {title} 😎🏏 | Gully Cricket",
  "episodes": [
   {"n": 1, "title": "ki Entry", "status": "done", "beat": "Bruno Bhai arrives in the gully.", "ending": "Ball phati nahi... kyunki DASHX thi"},
-  {"n": 2, "title": "ka Pehla Chhakka", "beat": "Bruno hits his first six; the ball flies over the roof and lands at Tiger Bhai's feet in the next gully."},
-  {"n": 3, "title": "aur Tiger Bhai ka Challenge", "beat": "Tiger Bhai challenges Bruno.", "key_line": "Kal shaam 5 baje, ek over ka match"},
-  {"n": 4, "title": "aur Nakli Ball", "beat": "Tiger's cheap ball bursts on the first ball; Tiger steals Bruno's DASHX ball."},
-  {"n": 5, "title": "- Ball Chor Pakda Gaya", "beat": "The ball thief turns out to be Aunty's little son."},
-  {"n": 6, "title": "aur Aunty ka Faisla", "beat": "Aunty rules on the ball; the match stops.", "key_line": "Ball meri chhat pe aayi to meri"},
-  {"n": 7, "title": "aur Dadaji ka Purana Bat", "beat": "Dadaji brings his 1990 bat.", "key_line": "Isse ek ball khelega Bruno?"},
-  {"n": 8, "title": "- Barish me Match", "beat": "Fog and rain; the ball falls into the drain."},
-  {"n": 9, "title": "- Naali se Wapas", "beat": "Bruno dives in; the DASHX ball comes out perfect."},
-  {"n": 10, "title": "- Final: Bruno vs Tiger", "beat": "Last ball; the screen goes black.", "ending": "Season 2 jald"}
+  {"n": 2, "title": "ka Pehla Chhakka", "beat": "Bruno hits his first six; the ball flies over the roof to Tiger Bhai's paws in the next gully, comes flying back, and Bruno catches it while the kids cheer."},
+  {"n": 3, "title": "aur Tiger Bhai ka Challenge", "beat": "Tiger Bhai challenges Bruno to one ball right now; Bruno hits it and wins.", "key_line": "Abhi ke abhi, ek ball ka match"},
+  {"n": 4, "title": "aur Nakli Ball", "beat": "Tiger's cheap ball bursts on the first ball; Bruno shares his DASHX ball and the game goes on."},
+  {"n": 5, "title": "- Ball Chor Pakda Gaya", "beat": "The ball goes missing; the thief turns out to be Aunty's little son, who only wanted to play, so Bruno bowls to him."},
+  {"n": 6, "title": "aur Aunty ka Faisla", "beat": "Aunty keeps the ball from her roof, then gives it back after Bruno lets her bat one ball.", "key_line": "Ball meri chhat pe aayi to meri"},
+  {"n": 7, "title": "aur Dadaji ka Purana Bat", "beat": "Dadaji brings his 1990 bat, Bruno bowls one ball and Dadaji hits it like old times.", "key_line": "Isse ek ball khelega Bruno?"},
+  {"n": 8, "title": "- Barish me Match", "beat": "Rain; the ball falls into the drain, Bruno fishes it out with his bat and the match goes on."},
+  {"n": 9, "title": "- Kohre me Ball", "beat": "A foggy evening and nobody can see the ball; Bruno spots the bright yellow DASHX ball and takes the catch."},
+  {"n": 10, "title": "- Final: Bruno vs Tiger", "beat": "Last ball of Bruno vs Tiger: Bruno wins it and the two rivals shake paws."}
  ]
 }

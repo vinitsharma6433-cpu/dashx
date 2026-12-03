@@ -3,7 +3,7 @@
 Each episode is graded by a second call and rewritten ONCE if weak. Output: reelfactory/series/episodes/part_N.json + .md.
 It never writes the story bank, never queues and never posts. Model calls go through scripts/refill_bank.ask (Groq first, Gemini fallback).
 
-    python scripts/bruno_episode.py 2 3 4          # needs GROQ_API_KEY and/or GEMINI_API_KEY in the environment
+    python scripts/bruno_episode.py 2 3 4          # three separate stories; needs GROQ_API_KEY and/or GEMINI_API_KEY in the environment
 """
 from __future__ import annotations
 
@@ -20,22 +20,19 @@ LINK = "https://www.amazon.in/dp/B0H4QG8FKG"
 MIN_GRADE = 7
 BANNED = re.compile(r"\bsheru\b|sachin|tendulkar|kohli|virat|dhoni|rohit|bumrah|gill|pandya|jadeja|temple|mandir|masjid|church|gurudwara|\bgod\b|bhagwan|allah|puja|namaz", re.I)
 REF_START = "From the reference image"
+# one story, one short: nothing the viewer reads or hears may push the ending to another video
+NOT_FINISHED = re.compile(r"\bpart\b|\bepisode\b|\bseason\b|to be continued|\bagl[aei] (video|reel|kist|bhaag)|\bbaaki (kal|baad)|\bjald\b|पार्ट|एपिसोड|सीज़न|अगले? भाग|अगली (वीडियो|रील)|बाकी कल", re.I)
 
 
 def bible() -> dict:
     return json.loads(SERIES.read_text(encoding="utf-8"))
 
 
-def ending_for(ep: dict) -> str:
-    """The words the last caption must contain: the next part's cliffhanger, or the season's own ending."""
-    return ep.get("ending") if ep["n"] == 10 else f"Part {ep['n'] + 1} kal"
-
-
 def title_for(b: dict, ep: dict) -> str:
-    return b["title_format"].format(title=ep["title"], n=ep["n"])
+    return b["title_format"].format(title=ep["title"])
 
 
-def prompt(b: dict, ep: dict, prev: dict | None, feedback: str = "") -> list[dict]:
+def prompt(b: dict, ep: dict, feedback: str = "") -> list[dict]:
     cast = "; ".join(f"{c['name']}: {c.get('look', '')} {c.get('role', '')} {c.get('no_reference_rule', '')}".strip() for c in b["cast"])
     sys_msg = (
         "You write ONE short episode of a kids' cartoon reel series for YouTube Shorts and Instagram Reels (15 to 22 seconds, portrait 9:16). "
@@ -43,7 +40,8 @@ def prompt(b: dict, ep: dict, prev: dict | None, feedback: str = "") -> list[dic
         '{"logline": "...", "beats": ["...", "...", "..."], "captions": [["white line", "yellow line"], ...3 or 4 pairs], '
         '"voice_lines": ["...", "..."], "video_prompts": ["...", "...", "..."], "description": ["line 1", "line 2"]}\n'
         f"Hero: {b['hero']['name']} - {b['hero']['look']}. Cast: {cast}.\n"
-        f"Formula: {' -> '.join(b['formula'])}. The last caption must end the episode with '{ending_for(ep)}'.\n"
+        f"Formula: {' -> '.join(b['formula'])}. This short is one whole story on its own: the last caption finishes it. "
+        "Never mention a part, episode, season or a coming video.\n"
         "Rules: " + " ".join(b["rules"]) + "\n"
         "captions: Roman Hinglish (Hindi words in English letters), each line at most 28 characters, punchy; at least one line contains DASHX.\n"
         "voice_lines: 1 or 2 lines in Devanagari Hindi, Meerut gully style (अबे, ओ भाई, बवाल, तगड़ा), at most 8 words each.\n"
@@ -51,10 +49,8 @@ def prompt(b: dict, ep: dict, prev: dict | None, feedback: str = "") -> list[dic
         "of 3 to 5 seconds (motion, camera move, light). Bruno's look never changes. Tiger Bhai has no reference image: show only black paws.\n"
         "description: 2 short lines, Roman Hinglish, no hashtags, no price, no 'best'."
     )
-    user = f"Episode {ep['n']}: {title_for(b, ep)}. Beat: {ep['beat']}" + (f" Key line: {ep['key_line']}." if ep.get("key_line") else "") \
+    user = f"Story: {title_for(b, ep)}. Beat: {ep['beat']}" + (f" Key line: {ep['key_line']}." if ep.get("key_line") else "") \
         + (f" Ending: {ep['ending']}." if ep.get("ending") else "")
-    if prev:
-        user += f"\nPrevious episode ended with: {prev.get('captions', [[''] * 2])[-1]}"
     if feedback:
         user += f"\nAn editor said this draft was weak, fix it: {feedback}"
     return [{"role": "system", "content": sys_msg}, {"role": "user", "content": user}]
@@ -68,7 +64,7 @@ def parse(txt: str) -> dict | None:
         return None
 
 
-def problems(e: dict, n: int, ending: str | None = None) -> list[str]:
+def problems(e: dict) -> list[str]:
     """Our own checks, no model call."""
     out = []
     caps = e.get("captions") or []
@@ -79,9 +75,9 @@ def problems(e: dict, n: int, ending: str | None = None) -> list[str]:
         out.append("a caption line is longer than 28 characters")
     if not any("DASHX" in x for x in flat):
         out.append("no caption contains DASHX")
-    end = (ending or f"Part {n + 1} kal").lower()
-    if flat and end not in " ".join(flat[-2:]).lower():
-        out.append(f"the last caption does not say '{ending or f'Part {n + 1} kal'}'")
+    shown = flat + [str(x) for k in ("voice_lines", "description") for x in (e.get(k) or [])]
+    if any(NOT_FINISHED.search(x) for x in shown):
+        out.append("the story is not complete in this short: it points to a next part, episode, season or video")
     if len(e.get("beats") or []) != 3:
         out.append("needs exactly 3 beats")
     vp = e.get("video_prompts") or []
@@ -99,31 +95,32 @@ def problems(e: dict, n: int, ending: str | None = None) -> list[str]:
 
 def grade(e: dict, ask) -> dict:
     msg = ("You are a strict editor of kids' comedy reels. Grade this episode plan. Reply with ONLY JSON: "
-           '{"hook":1-10,"clear":1-10,"funny":1-10,"cliffhanger":1-10,"kid_safe":true|false,"issue":"one short sentence"}. '
-           "hook = do the first 2 seconds grab attention; clear = a kid understands what happens from the captions alone.\n\n"
+           '{"hook":1-10,"clear":1-10,"funny":1-10,"ending":1-10,"kid_safe":true|false,"issue":"one short sentence"}. '
+           "hook = do the first 2 seconds grab attention; clear = a kid understands what happens from the captions alone; "
+           "ending = the problem is solved and the story is finished inside this short, with nothing left for another video.\n\n"
            + json.dumps(e, ensure_ascii=False))
     code, txt = ask([{"role": "user", "content": msg}], 0.0, 800)
     g = parse(txt) if code == 200 else None
     if not g:
         return {"ok": False, "issue": f"grader unavailable (HTTP {code})"}
     try:
-        g["ok"] = g.get("kid_safe") is True and all(int(g.get(k, 0)) >= MIN_GRADE for k in ("hook", "clear", "funny", "cliffhanger"))
+        g["ok"] = g.get("kid_safe") is True and all(int(g.get(k, 0)) >= MIN_GRADE for k in ("hook", "clear", "funny", "ending"))
     except Exception:
         g["ok"] = False
     return g
 
 
-def write_one(b: dict, ep: dict, prev: dict | None, ask) -> dict:
+def write_one(b: dict, ep: dict, ask) -> dict:
     """One episode: draft, check, grade, at most ONE rewrite. Returns the record that is saved."""
     tries, feedback, rec = [], "", {}
     for attempt in (1, 2):
-        code, txt = ask(prompt(b, ep, prev, feedback), 0.8, 2500)
+        code, txt = ask(prompt(b, ep, feedback), 0.8, 2500)
         e = parse(txt) if code == 200 else None
         if not e:
             tries.append({"attempt": attempt, "http": code, "error": "no usable JSON"})
             feedback = "Reply with ONLY the JSON object."
             continue
-        probs = problems(e, ep["n"], ending_for(ep))
+        probs = problems(e)
         g = grade(e, ask) if not probs else {"ok": False, "issue": "; ".join(probs)}
         tries.append({"attempt": attempt, "http": code, "problems": probs, "grade": g})
         rec = {**e, "title": title_for(b, ep), "link": LINK, "grade": g, "problems": probs}
@@ -155,16 +152,14 @@ def main(parts: list[int], ask=None) -> int:
     b = bible()
     eps = {e["n"]: e for e in b["episodes"]}
     OUT.mkdir(parents=True, exist_ok=True)
-    prev = None
     for n in parts:
         if n not in eps:
             print(f"part {n}: not in the season plan")
             continue
-        r = write_one(b, eps[n], prev, ask)
+        r = write_one(b, eps[n], ask)
         (OUT / f"part_{n}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         (OUT / f"part_{n}.md").write_text(to_md(r), encoding="utf-8", newline="\n")
         print(f"part {n}: {r['status']} via {r['provider']} | tries: {[(t['attempt'], t['http']) for t in r['tries']]}")
-        prev = r["episode"] or prev
     return 0
 
 
