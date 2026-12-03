@@ -3,7 +3,7 @@ Written by the machine every day around 21:00 IST (autonomy/report.py). Newest f
 
 ## 2026-12-02
 <!-- day: 2026-12-02 -->
-Report time: 18:43 IST. Autonomy status: **GREEN**
+Report time: 23:59 IST. Autonomy status: **GREEN**
 
 ### Reels today (3 networks)
 | Reel | Slot | YouTube | Instagram | Facebook |
@@ -27,20 +27,20 @@ None today.
 - Big-match fever in the gali: The kids copy a big-match mood in the gali (TV-style commentary, a replay argument, a third-umpire fight) with a tennis ball. Name no real t
 
 ### What the learning loop found
-- Reels with data: 27 (need 5). Steering: ON.
-- Best format: rivalry (average score 67.7, 3 reels).
-- Best hook_type: question (average score 56.9, 27 reels).
+- Reels with data: 26 (need 5). Steering: ON.
+- Best format: normal (average score 59.6, 21 reels).
+- Best hook_type: question (average score 58.6, 26 reels).
 - Data source youtube_statistics: ok
 - Data source instagram_counts: ok
 - Data source facebook_counts: ok
 
 ### Story bank and Gemini quota
-- Stories left: 62 = about 31 days at 2 reels a day
+- Stories left: 58 = about 29 days at 2 reels a day
 - Gemini calls used in this quota day: 0/12
 
 ### Trust Ladder
 - Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
-- Gate to Step 4 (owner's yes in chat): 10 of 30 days
+- Gate to Step 4 (owner's yes in chat): 11 of 30 days
 - Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
 - Blocker: none
 - Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
@@ -48,8 +48,8 @@ None today.
 ## Niche and genome brief (proposals only, nothing is applied)
 - Top combo: shareable_because=cute_bruno_moment (lift 1.49x on 5 reels, newer weeks count more).
 - Why: it beat the average reel in the same window; each reel is scored from views and reactions per day.
-- Weak reel chhotu-weighs-the-ball (score 0.1): likely weak part no tag data yet.
-- Weak reel coach-s-late-day (score 0.0): likely weak part no tag data yet.
+- Weak reel meena-fixes-the-score (score 0.0): likely weak part no tag data yet.
+- Weak reel mintu-caught (score 0.2): likely weak part first_3s=bold_text_question.
 - Experiment hook_type=curiosity_gap: n=0, lift n/a, WAIT (needs 3 reels).
 - Experiment first_3s=sound_effect_drop: n=0, lift n/a, WAIT (needs 3 reels).
 - Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: emotion=suspense, ending_loop=cliffhanger_part2.
