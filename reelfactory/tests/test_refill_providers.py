@@ -126,6 +126,17 @@ class Providers(Base):
             self.assertEqual(rb.load_usage(), 1)
             self.assertEqual(rb.GROQ["n"], 2)
 
+    def test_groq_calls_send_a_user_agent(self):
+        sent = {}
+
+        def fake(url, body, timeout, headers=None, provider="gemini"):
+            sent.update(headers or {})
+            return 200, OK
+        with mock.patch.object(rb, "http", fake):
+            rb.ask([{"role": "user", "content": "x"}])
+        self.assertTrue(sent.get("User-Agent", "").startswith("dashx-"))
+        self.assertNotIn("Python", sent["User-Agent"])
+
     def test_the_groq_key_never_reaches_the_log(self):
         self.assertEqual(rb.scrub("bad key gsk_fake here"), "bad key <token> here")
 
