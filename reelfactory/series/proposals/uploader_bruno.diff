@@ -1,0 +1,74 @@
+diff -ru --strip-trailing-cr a/poster/poster.py b/poster/poster.py
+--- a/poster/poster.py	2026-12-03 09:36:11.918408600 +0530
++++ b/poster/poster.py	2026-12-03 09:36:26.150717500 +0530
+@@ -79,8 +79,12 @@
+     if publish_at is not None:
+         status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+                   "publishAt": publish_at.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")}
+-    meta = {"snippet": {"title": title, "description": p.get("captions", {}).get("youtube") or p["caption"],
+-                        "tags": ["DASHX", "gully cricket", "Meerut"], "categoryId": "24"},
++    desc = p.get("captions", {}).get("youtube") or p["caption"]
++    tags = ["DASHX", "gully cricket", "Meerut"]
++    if p.get("series") == "Bruno Bhai":                       # Bruno Bhai reels only; every other reel is unchanged
++        desc = "\n".join(p.get("yt_description", [])[:2] + [p.get("link", "")]).strip()
++        tags = tags + ["Bruno Bhai"]
++    meta = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "24"},
+             "status": status}
+     data = get_media(p["media"])
+     h = {"Authorization": "Bearer " + tok, "Content-Type": "application/json; charset=UTF-8",
+@@ -92,10 +96,22 @@
+     u.raise_for_status()
+     vid = u.json()["id"]
+     p.setdefault("notes", {})["yt_video_id"] = vid
++    if p.get("series") == "Bruno Bhai" and p.get("yt_playlist_id") and not p["notes"].get("yt_playlist"):
++        yt_playlist_add(p, vid, tok)
+     if publish_at is None:
+         yt_engage(p, vid, tok)
+     return "https://www.youtube.com/shorts/" + vid
+ 
++def yt_playlist_add(p, vid, tok):
++    """Adds a Bruno Bhai reel to the season playlist ("Bruno Bhai | Season 1"), made once by hand in YouTube Studio; its id is in the entry.
++    Uses the token the poster already has (the same one that posts comments). A failure is only noted: the upload itself stays fine."""
++    try:
++        r = requests.post("https://www.googleapis.com/youtube/v3/playlistItems?part=snippet", headers={"Authorization": "Bearer " + tok},
++                          json={"snippet": {"playlistId": p["yt_playlist_id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}}, timeout=60)
++        p["notes"]["yt_playlist"] = "ok" if r.ok else "failed %s %s" % (r.status_code, _yt_reason(r))
++    except Exception as e:
++        p["notes"]["yt_playlist"] = "error " + str(e)[:80]
++
+ # ---------- Meta (Facebook + Instagram) ----------
+ MAX_META_TRIES = 3   # a failing Facebook/Instagram post is retried this many times, then left alone (no duplicate-post risk)
+ TOKEN_BAD = {"flag": False}
+diff -ru --strip-trailing-cr a/reelfactory/factory/queue.py b/reelfactory/factory/queue.py
+--- a/reelfactory/factory/queue.py	2026-12-03 09:36:11.978401200 +0530
++++ b/reelfactory/factory/queue.py	2026-12-03 09:36:26.151699300 +0530
+@@ -110,6 +110,29 @@
+     }
+ 
+ 
++def make_bruno_entry(name: str, episode: dict, when: str, cfg: dict, playlist_id: str) -> dict:
++    """A Bruno Bhai episode (reelfactory/series/episodes/part_N.json): its own Roman Hinglish title, 2-line description and 1 link,
++    and the season playlist. Same keys as make_entry plus series / yt_description / link / yt_playlist_id."""
++    from . import seo as seo_mod  # noqa: PLC0415
++    e = episode["episode"]
++    text = "\n".join(e["description"][:2] + [e["link"]])
++    return {
++        "title": f"{name} DASHX",
++        "yt_title": e["title"][:95],
++        "media": f"{cfg['pages_base']}{name}.mp4",
++        "when": when,
++        "networks": list(cfg["networks"]),
++        "caption": text,
++        "captions": {"youtube": text, "instagram": text, "facebook": text},
++        "comments": [seo_mod.first_comment()],
++        "status": "scheduled",
++        "series": "Bruno Bhai",
++        "yt_description": e["description"][:2],
++        "link": e["link"],
++        "yt_playlist_id": playlist_id,
++    }
++
++
+ # ---- slots -----------------------------------------------------------------------------------------------------
+ def free_slots(existing_whens: list[str], now: dt.datetime, cfg: dict, count: int) -> list[str]:
+     """The next `count` free slots (ISO strings, IST). A slot is taken by any existing entry within the tolerance."""
