@@ -1,9 +1,12 @@
 """Runs INSIDE a private Kaggle GPU notebook: one image-to-video test clip with LTX-Video. Writes clip.mp4 and clip.json.
 Pushed by tools/kaggle_clip.py, which sets REF_URL (the public reference picture of the same commit). No secret is ever sent here."""
 import json
+import os
 import subprocess
 import sys
 import time
+
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")   # less fragmentation; must be set before torch loads
 
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers", "transformers", "accelerate", "sentencepiece", "imageio", "imageio-ffmpeg"], check=True)
 
@@ -31,8 +34,11 @@ info = {"model": MODEL, "revision": REVISION, "gpu": torch.cuda.get_device_name(
         "fps": FPS, "steps": STEPS, "reference": REF_URL, "ok": False}
 try:
     pipe = LTXImageToVideoPipeline.from_pretrained(MODEL, revision=REVISION, torch_dtype=torch.bfloat16)
-    pipe.enable_model_cpu_offload()
+    # T4 (16 GB, no bf16 flash attention) ran out of memory with enable_model_cpu_offload(): the whole 2B transformer sat on
+    # the GPU next to the attention buffers. Sequential offload keeps only the layer being run on the GPU. Same output, slower.
+    pipe.enable_sequential_cpu_offload()
     pipe.vae.enable_tiling()
+    info["offload"] = "sequential"
     info["seconds_load"] = round(time.time() - t0)
     torch.cuda.reset_peak_memory_stats()
     t1 = time.time()
