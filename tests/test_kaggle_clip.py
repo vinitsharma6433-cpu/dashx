@@ -99,7 +99,7 @@ class Kernel(unittest.TestCase):
         cuda = types.SimpleNamespace(is_available=lambda: True, get_device_name=lambda i: "fake", reset_peak_memory_stats=lambda: None,
                                      max_memory_allocated=lambda: 0, max_memory_reserved=lambda: 0,
                                      get_device_properties=lambda i: types.SimpleNamespace(total_memory=0))
-        torch = types.SimpleNamespace(cuda=cuda, bfloat16="bf16", Generator=lambda d: types.SimpleNamespace(manual_seed=lambda n: n))
+        torch = types.SimpleNamespace(cuda=cuda, bfloat16="bf16", Generator=lambda d: types.SimpleNamespace(manual_seed=lambda n: (d, n)))
         img = types.SimpleNamespace(convert=lambda m: img, save=lambda p: None)
         mods = {"torch": torch, "diffusers": types.SimpleNamespace(LTXImageToVideoPipeline=Pipe),
                 "diffusers.utils": types.SimpleNamespace(export_to_video=lambda *a, **k: None, load_image=lambda u: img),
@@ -127,6 +127,9 @@ class Kernel(unittest.TestCase):
         kw = self.go()
         self.assertEqual((kw["width"], kw["height"], kw["num_frames"], kw["num_inference_steps"]), (480, 832, 73, 30))
         self.assertEqual((kw["decode_timestep"], kw["decode_noise_scale"]), (0.05, 0.025))
+
+    def test_the_random_generator_is_on_the_gpu(self):
+        self.assertEqual(self.go()["generator"], ("cuda", 7))                   # the decode noise step refuses a CPU generator
 
 
 if __name__ == "__main__":

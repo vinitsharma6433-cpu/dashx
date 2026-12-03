@@ -44,7 +44,7 @@ try:
     t1 = time.time()
     frames = pipe(image=image, prompt=PROMPT, negative_prompt=NEGATIVE, width=WIDTH, height=HEIGHT, num_frames=FRAMES,
                   num_inference_steps=STEPS, decode_timestep=0.05, decode_noise_scale=0.025,
-                  generator=torch.Generator("cpu").manual_seed(7)).frames[0]
+                  generator=torch.Generator("cuda").manual_seed(7)).frames[0]
     info["seconds_generate"] = round(time.time() - t1)
     export_to_video(frames, "clip.mp4", fps=FPS)
     info["ok"] = True
