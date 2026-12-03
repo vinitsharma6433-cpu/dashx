@@ -1,7 +1,17 @@
 {
- "day": "2026-12-01",
- "calls": 7,
+ "day": "2026-12-02",
+ "calls": 8,
  "cap": 12,
+ "providers": {
+  "groq": {
+   "calls": 3,
+   "cap": 40
+  },
+  "gemini": {
+   "calls": 8,
+   "cap": 12
+  }
+ },
  "grade": {
   "Bruno the Umpire": {
    "ok": false,
