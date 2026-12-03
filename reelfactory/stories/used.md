@@ -95,3 +95,5 @@
 - 2026-12-02 | meena-s-secret-bat | मीना का बल्ला (Meena's Secret Bat) | Meena hides her bat from the boys, and Sachin finds it in Aunty's kitchen where Aunty uses it as a rolling pin. | बल्ला गया रसोई तक!
 - 2026-12-02 | bruno-files-paw-prints | ब्रूनो फ़ाइल्स: अनजान पंजे (Bruno Files Paw Prints) | Golu's ball vanishes from the gali every night, and Bruno sniffs out paw prints that are not his own while Sachin watches. | शक पक्का, सबूत कच्चा!
 - 2026-12-02 | sachin-s-sleepy-catch | सचिन की नींद (Sachin's Sleepy Catch) | Sachin dozes in the outfield and the ball falls into his hands, so he wakes up a hero while Coach and Surya cheer. | ऊँघता सचिन बना शेर!
+- 2026-12-03 | summer-afternoon | गर्मी की दोपहर (Summer Afternoon) | It is too hot so everyone plays under the neem tree, and the ball keeps hitting Dadaji's nap while Golu and Pintu giggle. | नीम की छाँव मज़ेदार!
+- 2026-12-03 | meena-s-captain-day | मीना कप्तान (Meena's Captain Day) | Meena becomes captain for a day and makes Pappu field with a bucket on his head while Golu giggles. | बाल्टी वाला फ़ील्डर!

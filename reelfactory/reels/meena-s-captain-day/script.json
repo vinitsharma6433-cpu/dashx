@@ -1,0 +1,165 @@
+{
+  "id": "meena-s-captain-day",
+  "title": "मीना कप्तान",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Meena becomes captain for a day and makes Pappu field with a bucket on his head while Golu giggles.",
+    "idea": "Meena's Captain Day",
+    "generated": "2026-12-03",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "कप्तान मीना ने पप्पू को क्या सज़ा दी? 🪣",
+    "card": "मीना कप्तान बनी!",
+    "closing": "बाल्टी वाला फ़ील्डर!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "meena",
+        "right": "pappu",
+        "boardText": "कप्तान"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "पप्पू भैया, सिर पर बाल्टी रखो!",
+      "subtitle": "पप्पू भैया, सिर पर बाल्टी रखो!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "पप्पू भैया, सिर पर बाल्टी रखो!",
+          "start": 0.25,
+          "end": 2.2,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "पप्पू भैया, सिर पर बाल्टी रखो!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "अब तो बाल्टी वाला फ़ील्डर आया!",
+      "subtitle": "अब तो बाल्टी वाला फ़ील्डर आया!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "अब तो बाल्टी वाला फ़ील्डर आया!",
+          "start": 0.25,
+          "end": 2.33,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "अब तो बाल्टी वाला फ़ील्डर आया!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "pappu"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "पप्पू भैया, गेंद आ रही है!",
+      "subtitle": "पप्पू भैया, गेंद आ रही है!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "पप्पू भैया, गेंद आ रही है!",
+          "start": 0.25,
+          "end": 2.08,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "पप्पू भैया, गेंद आ रही है!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "pappu",
+        "right": "meena",
+        "boardText": "बाल्टी"
+      },
+      "duration": 4.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "मीना, मेरी बाल्टी भारी है! कप्तान का हुक्म चलेगा!",
+      "subtitle": "मीना, मेरी बाल्टी भारी है! कप्तान का हुक्म चलेगा!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "मीना, मेरी बाल्टी भारी है!",
+          "start": 0.25,
+          "end": 2.39,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "meena",
+          "line": "कप्तान का हुक्म चलेगा!",
+          "start": 2.49,
+          "end": 3.98,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "मीना, मेरी बाल्टी भारी है!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

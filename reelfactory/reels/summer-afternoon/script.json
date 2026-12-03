@@ -1,0 +1,165 @@
+{
+  "id": "summer-afternoon",
+  "title": "गर्मी की दोपहर",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "It is too hot so everyone plays under the neem tree, and the ball keeps hitting Dadaji's nap while Golu and Pintu giggle.",
+    "idea": "Summer Afternoon",
+    "generated": "2026-12-03",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "नीम की छाँव में दादाजी की नींद किसने तोड़ी? 🌳",
+    "card": "गर्मी की दोपहर!",
+    "closing": "नीम की छाँव मज़ेदार!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "pintu",
+        "boardText": "गर्मी"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "पिंटू भैया, आज बहुत गर्मी है!",
+      "subtitle": "पिंटू भैया, आज बहुत गर्मी है!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "पिंटू भैया, आज बहुत गर्मी है!",
+          "start": 0.25,
+          "end": 2.15,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "पिंटू भैया, आज बहुत गर्मी है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "चलो, नीम के नीचे खेलते हैं!",
+      "subtitle": "चलो, नीम के नीचे खेलते हैं!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "चलो, नीम के नीचे खेलते हैं!",
+          "start": 0.25,
+          "end": 2.26,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "चलो, नीम के नीचे खेलते हैं!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "dadaji"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "गेंद दादाजी की गोद में गिरी!",
+      "subtitle": "गेंद दादाजी की गोद में गिरी!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "गेंद दादाजी की गोद में गिरी!",
+          "start": 0.25,
+          "end": 2.33,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "गेंद दादाजी की गोद में गिरी!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "dadaji",
+        "right": "pintu",
+        "boardText": "नींद"
+      },
+      "duration": 5.9,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "कौन है जो मेरी नींद तोड़ रहा है? दादाजी, ये तो गेंद का काम है!",
+      "subtitle": "कौन है जो मेरी नींद तोड़ रहा है? दादाजी, ये तो गेंद का काम है!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "कौन है जो मेरी नींद तोड़ रहा है?",
+          "start": 0.25,
+          "end": 3.25,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "pintu",
+          "line": "दादाजी, ये तो गेंद का काम है!",
+          "start": 3.35,
+          "end": 5.51,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "कौन है जो मेरी नींद तोड़ रहा है?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
