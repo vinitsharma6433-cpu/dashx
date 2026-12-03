@@ -264,6 +264,11 @@ def gemini_models() -> list[str]:
     return models
 
 
+def GROQ_HEADERS() -> dict:   # noqa: N802
+    """Groq sits behind Cloudflare, which answers 403 'error code: 1010' to Python's default User-Agent: send a plain client name."""
+    return {"Authorization": "Bearer " + GROQ_KEY, "Content-Type": "application/json", "User-Agent": "dashx-refill/1.0"}
+
+
 def groq_ask(messages: list[dict], temperature: float, max_tokens: int) -> tuple[int, str]:
     """One Groq chat call (OpenAI format). A model Groq does not offer (400/404) moves to the next LARGE model. -1 = no Groq call left."""
     while groq_left() > 0:
@@ -271,7 +276,7 @@ def groq_ask(messages: list[dict], temperature: float, max_tokens: int) -> tuple
         payload = {"model": m, "messages": messages, "temperature": temperature, "max_tokens": max_tokens}
         if "gpt-oss" in m:
             payload["reasoning_effort"] = "low"
-        code, raw = http(GROQ_URL, payload, 100, {"Authorization": "Bearer " + GROQ_KEY, "Content-Type": "application/json"}, provider="groq")
+        code, raw = http(GROQ_URL, payload, 100, GROQ_HEADERS(), provider="groq")
         if code == 200:
             STATE["provider"] = f"groq/{m}"
             try:
