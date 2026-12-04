@@ -53,3 +53,4 @@
 - 2026-11-30 grade PASS | Aunty's Pakoras | meerut 6 twist 7 funny 8 hindi 9 typos 0 | Needs stronger local Meerut slang and flavor to truly capture the gully vibe.
 - 2026-11-30 grade FAIL | Aunty's Cooker | meerut 4 twist 3 funny 5 hindi 6 typos 0 | The line 'कुकर थोड़ी देर रुको' is grammatically awkward and the ending lacks a strong comedic twist.
 - 2026-11-30 grade FAIL | Aunty's Biscuit Trade | meerut 3 twist 2 funny 4 hindi 9 typos 0 | The story lacks comedy, a real twist, and authentic Meerut flavor, feeling more like a basic moral l
+- 2026-12-04 grade FAIL | Pappu's Big Plan | meerut 5 twist 6 funny 7 hindi 8 typos 0 | The story lacks authentic Meerut dialect and local neighborhood flavor to feel genuinely set in Meer

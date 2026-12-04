@@ -1,1 +1,1 @@
-Story refill 2026-12-03: 58 stories left in the bank, 0 added today, Gemini calls used 8/12 (Gemini answered HTTP 503: stopped) [graded 0 imported stories today, 0 below the bar, 37 still to grade; grading stopped: judge unavailable (HTTP 503)]
+Story refill 2026-12-04: 56 stories left in the bank, 0 added today, Gemini calls used 12/12 (call limit reached) [graded 1 imported stories today, 1 below the bar, 36 still to grade]
