@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T20:42+05:30",
-  "day": "2026-12-03",
+  "generated": "2026-12-04T23:10+05:30",
+  "day": "2026-12-04",
   "topics": [
     {
       "id": "gully_rules",
@@ -12,7 +12,7 @@
       "sources": [
         "news_gully_cricket"
       ],
-      "expires": "2026-12-06"
+      "expires": "2026-12-07"
     },
     {
       "id": "match_fever",
@@ -22,13 +22,12 @@
       "story_situation": "the kids copy a big-match mood in the gali with commentary and a replay argument",
       "strength": 5,
       "sources": [
-        "google_trends_in",
         "news_cricket",
         "news_gully_cricket",
-        "news_meerut",
-        "news_school"
+        "news_school",
+        "news_wedding"
       ],
-      "expires": "2026-12-06"
+      "expires": "2026-12-07"
     },
     {
       "id": "meerut_touch",
@@ -40,7 +39,7 @@
       "sources": [
         "news_meerut"
       ],
-      "expires": "2026-12-06"
+      "expires": "2026-12-07"
     },
     {
       "id": "school_exams",
@@ -54,7 +53,7 @@
         "news_gully_cricket",
         "news_school"
       ],
-      "expires": "2026-12-06"
+      "expires": "2026-12-07"
     },
     {
       "id": "school_holidays",
@@ -67,7 +66,7 @@
         "news_school",
         "news_wedding"
       ],
-      "expires": "2026-12-06"
+      "expires": "2026-12-07"
     },
     {
       "id": "weather_twist",
@@ -82,12 +81,12 @@
         "news_weather",
         "news_wedding"
       ],
-      "expires": "2026-12-06"
+      "expires": "2026-12-07"
     }
   ],
   "stats": {
-    "headlines_seen": 486,
-    "dropped_unsafe": 117,
+    "headlines_seen": 513,
+    "dropped_unsafe": 141,
     "sources_ok": [
       "google_trends_in",
       "news_cricket",
