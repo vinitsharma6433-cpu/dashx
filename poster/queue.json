@@ -3873,7 +3873,12 @@
       },
       "notes": {
         "yt_video_id": "Ab8YC7rQW_k",
-        "fb_video_id": "1174020671781236"
+        "fb_video_id": "1174020671781236",
+        "yt_comment": [
+          "failed 403 (forbidden)"
+        ],
+        "yt_like": "ok",
+        "yt_engage_tries": 1
       }
     },
     {
