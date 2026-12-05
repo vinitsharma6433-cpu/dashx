@@ -4086,10 +4086,18 @@
           "scheduled": true,
           "publish_at": "2026-12-06T20:30:00+05:30",
           "at": "2026-12-05T08:31:27.942635+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1862129031606358",
+          "scheduled": true,
+          "publish_at": "2026-12-06T20:30:00+05:30",
+          "at": "2026-12-05T20:32:45.745854+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "Lrn_MzbD-LA"
+        "yt_video_id": "Lrn_MzbD-LA",
+        "fb_video_id": "1862129031606358"
       }
     }
   ]
