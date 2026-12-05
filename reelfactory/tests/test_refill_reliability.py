@@ -305,5 +305,16 @@ class LowStock(unittest.TestCase):
         self.assertIn("dashx-story-refill.yml", r["may_dispatch"])
 
 
+class DryRunNeverPushes(unittest.TestCase):
+    def test_the_only_step_that_pushes_is_skipped_on_a_dry_run(self):
+        wf = (REPO / ".github" / "workflows" / "dashx-story-refill.yml").read_text(encoding="utf-8")
+        steps = wf.split("\n      - ")
+        pushing = [s for s in steps if "git push" in s]
+        self.assertEqual(len(pushing), 1)
+        cond = next(line for line in pushing[0].splitlines() if line.strip().startswith("if:"))
+        self.assertIn("github.event.inputs.dry_run != 'true'", cond)      # a scheduled run has no inputs, so it still saves
+        self.assertNotIn("||", cond)                                      # nothing can switch the step back on in a dry run
+
+
 if __name__ == "__main__":
     unittest.main()
