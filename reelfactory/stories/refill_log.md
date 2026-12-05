@@ -54,3 +54,6 @@
 - 2026-11-30 grade FAIL | Aunty's Cooker | meerut 4 twist 3 funny 5 hindi 6 typos 0 | The line 'कुकर थोड़ी देर रुको' is grammatically awkward and the ending lacks a strong comedic twist.
 - 2026-11-30 grade FAIL | Aunty's Biscuit Trade | meerut 3 twist 2 funny 4 hindi 9 typos 0 | The story lacks comedy, a real twist, and authentic Meerut flavor, feeling more like a basic moral l
 - 2026-12-04 grade FAIL | Pappu's Big Plan | meerut 5 twist 6 funny 7 hindi 8 typos 0 | The story lacks authentic Meerut dialect and local neighborhood flavor to feel genuinely set in Meer
+- 2026-12-05 grade FAIL | Pappu Becomes Captain | meerut 4 twist 3 funny 5 hindi 8 typos 0 | The punchline lacks a real comedic twist and has minimal Meerut gully cricket flavour.
+- 2026-12-05 grade FAIL | Pappu's Excuse | meerut 4 twist 5 funny 4 hindi 8 typos 0 | The punchline lacks Meerut flavor and the final dialogue falls flat rather than landing a strong lau
+- 2026-12-05 grade FAIL | Chhotu Weighs the Ball | meerut 4 twist 4 funny 5 hindi 7 typos 0 | The dialogue is overly blunt and generic, lacking both a funny comedic twist and authentic Meerut sl

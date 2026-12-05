@@ -1,6 +1,6 @@
 {
- "day": "2026-12-04",
- "calls": 12,
+ "day": "2026-12-05",
+ "calls": 10,
  "cap": 12,
  "providers": {
   "groq": {
@@ -8,7 +8,7 @@
    "cap": 40
   },
   "gemini": {
-   "calls": 12,
+   "calls": 10,
    "cap": 12
   }
  },
@@ -606,6 +606,39 @@
    "typos": 0,
    "issue": "The story lacks authentic Meerut dialect and local neighborhood flavor to feel genuinely set in Meer",
    "day": "2026-12-04"
+  },
+  "Pappu Becomes Captain": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 3,
+   "funny": 5,
+   "hindi": 8,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The punchline lacks a real comedic twist and has minimal Meerut gully cricket flavour.",
+   "day": "2026-12-05"
+  },
+  "Pappu's Excuse": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 5,
+   "funny": 4,
+   "hindi": 8,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The punchline lacks Meerut flavor and the final dialogue falls flat rather than landing a strong lau",
+   "day": "2026-12-05"
+  },
+  "Chhotu Weighs the Ball": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 4,
+   "funny": 5,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The dialogue is overly blunt and generic, lacking both a funny comedic twist and authentic Meerut sl",
+   "day": "2026-12-05"
   }
  }
 }
