@@ -3,7 +3,7 @@ Written by the machine every day around 21:00 IST (autonomy/report.py). Newest f
 
 ## 2026-12-05
 <!-- day: 2026-12-05 -->
-Report time: 22:53 IST. Autonomy status: **YELLOW** (Gemini calls used up for today)
+Report time: 23:59 IST. Autonomy status: **GREEN**
 
 ### Reels today (3 networks)
 | Reel | Slot | YouTube | Instagram | Facebook |
@@ -36,12 +36,12 @@ None today.
 - Data source facebook_counts: ok
 
 ### Story bank and Gemini quota
-- Stories left: 56 = about 28 days at 2 reels a day
-- Gemini calls used in this quota day: 0/12
+- Stories left: 54 = about 27 days at 2 reels a day
+- Gemini calls used in this quota day: 10/12
 
 ### Trust Ladder
 - Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
-- Gate to Step 4 (owner's yes in chat): 13 of 30 days
+- Gate to Step 4 (owner's yes in chat): 14 of 30 days
 - Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
 - Blocker: none
 - Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
@@ -55,7 +55,7 @@ None today.
 - Experiment first_3s=sound_effect_drop: n=0, lift n/a, WAIT (needs 3 reels).
 - Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: emotion=suspense, ending_loop=cliffhanger_part2.
 - Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
-- Editor grade of the hand-imported stories: 54 graded so far, 42 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
+- Editor grade of the hand-imported stories: 57 graded so far, 45 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
 
 ## 2026-12-04
 <!-- day: 2026-12-04 -->
