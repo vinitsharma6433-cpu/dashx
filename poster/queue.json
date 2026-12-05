@@ -4025,10 +4025,18 @@
           "scheduled": true,
           "publish_at": "2026-12-06T12:30:00+05:30",
           "at": "2026-12-05T08:11:21.530863+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1484666150302440",
+          "scheduled": true,
+          "publish_at": "2026-12-06T12:30:00+05:30",
+          "at": "2026-12-05T12:31:59.577257+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "Am2fznRnwnY"
+        "yt_video_id": "Am2fznRnwnY",
+        "fb_video_id": "1484666150302440"
       }
     },
     {
