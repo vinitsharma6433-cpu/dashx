@@ -1,0 +1,47 @@
+name: Bruno Entry Test (HF ZeroGPU)
+# Test only: makes social/bruno-test/{ai,cutout,compare}.mp4 on THIS branch. Posts nothing, never touches main or poster/queue.json.
+on:
+  workflow_dispatch:
+  push:
+    branches: [bruno-hf-entry]
+    paths: [tools/bruno_hf_entry.py, reelfactory/scripts/bruno_cutout_entry.py, .github/workflows/bruno-hf-entry.yml]
+permissions:
+  contents: write
+concurrency:
+  group: bruno-hf-entry
+  cancel-in-progress: false
+jobs:
+  entry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q gradio_client pillow
+      - name: AI clip (Wan 2.2 on ZeroGPU)
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python tools/bruno_hf_entry.py social/bruno-test 2>&1 | tee social-ai-log.txt
+      - name: CPU cutout clip
+        run: python reelfactory/scripts/bruno_cutout_entry.py social/bruno-test/cutout.mp4
+      - name: Side by side (AI left, CPU right)
+        if: always()
+        run: |
+          cp social-ai-log.txt social/bruno-test/ai-log.txt || true
+          if [ -f social/bruno-test/ai.mp4 ]; then
+            ffmpeg -v error -y -i social/bruno-test/ai.mp4 -i social/bruno-test/cutout.mp4 -filter_complex \
+              "[0:v]scale=540:960:force_original_aspect_ratio=increase,crop=540:960,fps=30,setpts=PTS-STARTPTS[a];[1:v]scale=540:960,setpts=PTS-STARTPTS[b];[a][b]hstack=shortest=0[v]" \
+              -map "[v]" -c:v libx264 -crf 22 -pix_fmt yuv420p -t 6 social/bruno-test/compare.mp4
+          fi
+      - name: Save results on this branch
+        if: always()
+        run: |
+          git config user.name "dashx-poster"
+          git config user.email "dashx-poster@users.noreply.github.com"
+          git add social/bruno-test
+          git diff --cached --quiet || (git commit -m "Bruno entry test clips" && git pull --rebase -q origin bruno-hf-entry && git push origin HEAD:bruno-hf-entry)
