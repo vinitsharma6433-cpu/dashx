@@ -57,3 +57,6 @@
 - 2026-12-05 grade FAIL | Pappu Becomes Captain | meerut 4 twist 3 funny 5 hindi 8 typos 0 | The punchline lacks a real comedic twist and has minimal Meerut gully cricket flavour.
 - 2026-12-05 grade FAIL | Pappu's Excuse | meerut 4 twist 5 funny 4 hindi 8 typos 0 | The punchline lacks Meerut flavor and the final dialogue falls flat rather than landing a strong lau
 - 2026-12-05 grade FAIL | Chhotu Weighs the Ball | meerut 4 twist 4 funny 5 hindi 7 typos 0 | The dialogue is overly blunt and generic, lacking both a funny comedic twist and authentic Meerut sl
+- 2026-12-06 grade FAIL | Chhotu's Shop Match | meerut 3 twist 1 funny 2 hindi 7 typos 0 | There is no comedy, joke, or twist—just kids politely cleaning up fallen cans.
+- 2026-12-06 grade FAIL | Chhotu's New Bat | meerut 4 twist 5 funny 6 hindi 8 typos 0 | The dialogue is generic textbook Hindi with very little local Meerut street cricket flavor or slang.
+- 2026-12-06 grade FAIL | Mintu's Trick | meerut 4 twist 3 funny 4 hindi 6 typos 0 | The dialogue is disjointed, lacks a funny resolution or twist, and mentions Sachin who wasn't in the

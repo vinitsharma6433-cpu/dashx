@@ -1,6 +1,6 @@
 {
- "day": "2026-12-05",
- "calls": 10,
+ "day": "2026-12-06",
+ "calls": 4,
  "cap": 12,
  "providers": {
   "groq": {
@@ -8,7 +8,7 @@
    "cap": 40
   },
   "gemini": {
-   "calls": 10,
+   "calls": 4,
    "cap": 12
   }
  },
@@ -639,6 +639,39 @@
    "typos": 0,
    "issue": "The dialogue is overly blunt and generic, lacking both a funny comedic twist and authentic Meerut sl",
    "day": "2026-12-05"
+  },
+  "Chhotu's Shop Match": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 1,
+   "funny": 2,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "There is no comedy, joke, or twist—just kids politely cleaning up fallen cans.",
+   "day": "2026-12-06"
+  },
+  "Chhotu's New Bat": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 5,
+   "funny": 6,
+   "hindi": 8,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The dialogue is generic textbook Hindi with very little local Meerut street cricket flavor or slang.",
+   "day": "2026-12-06"
+  },
+  "Mintu's Trick": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 3,
+   "funny": 4,
+   "hindi": 6,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The dialogue is disjointed, lacks a funny resolution or twist, and mentions Sachin who wasn't in the",
+   "day": "2026-12-06"
   }
  }
 }
