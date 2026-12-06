@@ -48,3 +48,5 @@
 - 2026-12-04 23:10 IST | info | learning | 26 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
 - 2026-12-05 22:52 IST | info | trend_radar | top: gully_rules, match_fever, meerut_touch; seen 584, dropped 191, failed sources 0 | written
 - 2026-12-05 22:52 IST | info | learning | 26 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
+- 2026-12-06 19:18 IST | info | trend_radar | top: gully_rules, match_fever, meerut_touch; seen 583, dropped 167, failed sources 0 | written
+- 2026-12-06 19:18 IST | info | learning | 27 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
