@@ -4122,9 +4122,15 @@
       "status": "scheduled",
       "results": {
         "youtube": {
-          "ok": false,
-          "error": "404 Client Error: Not Found for url: https://vinitsharma6433-cpu.github.io/dashx/social/bruno-at-the-power-cut.mp4"
+          "ok": true,
+          "link": "https://www.youtube.com/shorts/8AqKeykAfGo",
+          "scheduled": true,
+          "publish_at": "2026-12-07T12:30:00+05:30",
+          "at": "2026-12-06T07:28:53.953289+05:30"
         }
+      },
+      "notes": {
+        "yt_video_id": "8AqKeykAfGo"
       }
     },
     {
