@@ -1,24 +1,24 @@
-# DASHX NotebookLM pack, week 2026-W49
-<!-- week: 2026-W49 -->
+# DASHX NotebookLM pack, week 2026-W50
+<!-- week: 2026-W50 -->
 
 How to use: open NotebookLM, make a notebook, paste this whole page as a source, add the reel links as sources, then ask the study questions.
 Written by the machine once a week. Our own numbers only; public reels are links and numbers only (no titles, no channel names, no text).
 
 ## (a) Our top 5 reels (score = views and reactions per day)
-- winter-morning (score 300.0, views/day 8.0, reactions/day 14.01; tags: no tags yet) youtube: https://www.youtube.com/shorts/kn7UrFeekAQ; instagram: https://www.instagram.com/reel/DgUP2J-Jcn8/; facebook: https://www.facebook.com/reel/5582788301945237
-- coach-s-diet (score 249.8, views/day 13.3, reactions/day 1.14; tags: no tags yet) youtube: https://www.youtube.com/shorts/xAVStYl99SE; instagram: https://www.instagram.com/reel/DgFp4sHgNzz/; facebook: https://www.facebook.com/reel/2270717820141145
-- dadaji-sleeps (score 239.3, views/day 9.5, reactions/day 0.84; tags: no tags yet) youtube: https://www.youtube.com/shorts/FISbg-TME9I; instagram: https://www.instagram.com/reel/Df9Ei6yErHJ/; facebook: https://www.facebook.com/reel/1125075090495763
-- bruno-steals-mintu-s-ball (score 238.6, views/day 16.7, reactions/day 0.82; tags: no tags yet) youtube: https://www.youtube.com/shorts/-qNziS12nMU; instagram: https://www.instagram.com/reel/Df_poLYAcuV/; facebook: https://www.facebook.com/reel/1779862756415685
-- sankranti-kite-and-ball (score 230.6, views/day 8.0, reactions/day 0.59; tags: no tags yet) youtube: https://www.youtube.com/shorts/mEhJc5_Asmo; instagram: https://www.instagram.com/reel/DfyxYKuk9Lv/; facebook: https://www.facebook.com/reel/3268671896661099
+- summer-afternoon (score 300.0, views/day 1.1, reactions/day 4.21; tags: no tags yet) youtube: https://www.youtube.com/shorts/XB87X6XreN4; instagram: https://www.instagram.com/reel/DgkjlS4AYE4/; facebook: https://www.facebook.com/reel/2392707911529601
+- meena-s-captain-day (score 278.3, views/day 0.8, reactions/day 3.12; tags: no tags yet) youtube: https://www.youtube.com/shorts/nFAHqkVND6I; instagram: https://www.instagram.com/reel/Dgjsj7FPBAI/; facebook: https://www.facebook.com/reel/2090181561499502
+- old-ball-retires (score 263.8, views/day 0.9, reactions/day 1.4; tags: no tags yet) youtube: https://www.youtube.com/shorts/f1dwhlaEvPc; instagram: https://www.instagram.com/reel/Dgb-cuPIELW/; facebook: https://www.facebook.com/reel/40414964954785421
+- coach-s-diet (score 230.8, views/day 6.4, reactions/day 0.54; tags: no tags yet) youtube: https://www.youtube.com/shorts/xAVStYl99SE; instagram: https://www.instagram.com/reel/DgFp4sHgNzz/; facebook: https://www.facebook.com/reel/2270717820141145
+- golu-s-spy (score 226.5, views/day 1.8, reactions/day 0.43; tags: no tags yet) youtube: https://www.youtube.com/shorts/PJPvD8U8L3k; instagram: https://www.instagram.com/reel/DgDFh52iWDp/; facebook: https://www.facebook.com/reel/1892534048403241
 
 ## (a) Our bottom 5 reels
-- chhotu-weighs-the-ball (score 24.0, views/day 0.1, reactions/day 0.57; tags: no tags yet) youtube: https://www.youtube.com/shorts/EJKNKvSV6Bo; instagram: https://www.instagram.com/reel/Df6gGp0IbCy/; facebook: https://www.facebook.com/reel/29554057517563039
-- coach-s-late-day (score 24.1, views/day 0.0, reactions/day 0.69; tags: no tags yet) youtube: https://www.youtube.com/shorts/gILXES26Q1Y; instagram: https://www.instagram.com/reel/Df7XG1UjT_p/; facebook: https://www.facebook.com/reel/978747268227534
-- meena-fixes-the-score (score 26.9, views/day 0.0, reactions/day 0.77; tags: no tags yet) youtube: https://www.youtube.com/shorts/77fs9VsTZtk; instagram: https://www.instagram.com/reel/DgEy5KVoDrs/; facebook: https://www.facebook.com/reel/1780039663634158
-- new-neighbour (score 32.4, views/day 0.0, reactions/day 0.93; tags: no tags yet) youtube: https://www.youtube.com/shorts/DSmO3ZiMs8Y; instagram: https://www.instagram.com/reel/DgCOirtCmtk/; facebook: https://www.facebook.com/reel/2199678250622217
-- coach-vs-meena (score 40.5, views/day 0.0, reactions/day 1.16; tags: no tags yet) youtube: https://www.youtube.com/shorts/N8P9bluHE9E; instagram: https://www.instagram.com/reel/DgIO3_XiCRz/; facebook: https://www.facebook.com/reel/1681388993689948
+- meena-fixes-the-score (score 14.6, views/day 0.0, reactions/day 0.38; tags: no tags yet) youtube: https://www.youtube.com/shorts/77fs9VsTZtk; instagram: https://www.instagram.com/reel/DgEy5KVoDrs/; facebook: https://www.facebook.com/reel/1780039663634158
+- coach-vs-meena (score 22.7, views/day 0.0, reactions/day 0.59; tags: no tags yet) youtube: https://www.youtube.com/shorts/N8P9bluHE9E; instagram: https://www.instagram.com/reel/DgIO3_XiCRz/; facebook: https://www.facebook.com/reel/1681388993689948
+- aunty-s-pakoras (score 42.9, views/day 0.1, reactions/day 0.55; tags: no tags yet) youtube: https://www.youtube.com/shorts/5uMrbq8wCuY; instagram: https://www.instagram.com/reel/DgKz4DoqEiS/; facebook: https://www.facebook.com/reel/1162396992933143
+- mintu-caught (score 60.4, views/day 0.2, reactions/day 0.44; tags: first_3s=bold_text_question) youtube: https://www.youtube.com/shorts/59erfzOZhnY; instagram: https://www.instagram.com/reel/DgJ85w6qwBv/; facebook: https://www.facebook.com/reel/1181033724445877
+- sachin-one-more-six (score 60.5, views/day 0.2, reactions/day 0.57; tags: no tags yet) youtube: https://www.youtube.com/shorts/CQ8X8XfAdKU; instagram: https://www.instagram.com/reel/DgHX5VakYni/; facebook: https://www.facebook.com/reel/1707516510727333
 
-Score mode this week: views and reactions per day. Tagged reels: 5 of 27.
+Score mode this week: views and reactions per day. Tagged reels: 4 of 27.
 
 ## (b) Public Shorts in our niche that look like hits
 - Left empty: skipped: no YouTube Data API key (secret YT_API_KEY) exists
@@ -34,5 +34,5 @@ Score mode this week: views and reactions per day. Tagged reels: 5 of 27.
 8. Compared with our bottom 5: which single change would you try first, and which tag would you test next week?
 
 ## This week's experiments to discuss
-- emotion=suspense: never or rarely tried
-- ending_loop=cliffhanger_part2: never or rarely tried
+- hook_type=curiosity_gap: never or rarely tried
+- first_3s=character_closeup: never or rarely tried

@@ -1,8 +1,8 @@
 {
-  "week": "2026-W49",
-  "updated": "2026-11-30T00:29+05:30",
+  "week": "2026-W50",
+  "updated": "2026-12-07T03:06+05:30",
   "reels_with_data": 27,
-  "tagged_reels": 5,
+  "tagged_reels": 4,
   "score_mode": "views and reactions per day",
   "phase2": "off",
   "max_combination": 2,
@@ -14,36 +14,29 @@
   "niche_proposals": [],
   "patterns": {
     "shareable_because=cute_bruno_moment": {
-      "n": 5,
-      "mean": 182.7,
-      "baseline": 122.9,
-      "lift": 1.49,
+      "n": 4,
+      "mean": 164.7,
+      "baseline": 117.8,
+      "lift": 1.4,
       "verdict": "keep"
     },
     "first_3s=bold_text_question": {
-      "n": 3,
-      "mean": 81.4,
-      "baseline": 134.6,
-      "lift": 0.61,
-      "verdict": "drop"
-    },
-    "first_3s=bold_text_question+shareable_because=cute_bruno_moment": {
-      "n": 1,
-      "mean": 143.4,
-      "baseline": 130.1,
-      "lift": 1.1,
-      "verdict": "wait"
+      "n": 2,
+      "mean": 58.4,
+      "baseline": 125.7,
+      "lift": 0.46,
+      "verdict": "quarantined"
     }
   },
   "experiments": [
     {
-      "key": "hook_type=curiosity_gap",
+      "key": "emotion=suspense",
       "n": 0,
       "lift": null,
       "status": "WAIT (needs 3 reels)"
     },
     {
-      "key": "first_3s=sound_effect_drop",
+      "key": "ending_loop=cliffhanger_part2",
       "n": 0,
       "lift": null,
       "status": "WAIT (needs 3 reels)"
@@ -53,18 +46,18 @@
     "proven": [
       {
         "key": "shareable_because=cute_bruno_moment",
-        "lift": 1.49,
-        "n": 5
+        "lift": 1.4,
+        "n": 4
       }
     ],
     "proven_stories": 12,
     "experiments": [
       {
-        "key": "emotion=suspense",
+        "key": "hook_type=curiosity_gap",
         "why": "never or rarely tried"
       },
       {
-        "key": "ending_loop=cliffhanger_part2",
+        "key": "first_3s=character_closeup",
         "why": "never or rarely tried"
       }
     ],
