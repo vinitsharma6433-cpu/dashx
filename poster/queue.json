@@ -4207,10 +4207,18 @@
           "scheduled": true,
           "publish_at": "2026-12-07T20:30:00+05:30",
           "at": "2026-12-06T08:34:01.498576+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1452671343685771",
+          "scheduled": true,
+          "publish_at": "2026-12-07T20:30:00+05:30",
+          "at": "2026-12-06T20:30:10.949764+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "Ypp06L-XEqM"
+        "yt_video_id": "Ypp06L-XEqM",
+        "fb_video_id": "1452671343685771"
       }
     }
   ]
