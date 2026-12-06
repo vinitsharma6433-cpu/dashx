@@ -4124,10 +4124,10 @@
         "yt_video_id": "Lrn_MzbD-LA",
         "fb_video_id": "1862129031606358",
         "yt_comment": [
-          "failed 403 (forbidden)"
+          "ok"
         ],
         "yt_like": "ok",
-        "yt_engage_tries": 1,
+        "yt_engage_tries": 2,
         "ig_media_id": "18102554219667202",
         "ig_comment": [
           "ok"
@@ -4136,7 +4136,8 @@
         "fb_comment": [
           "ok"
         ],
-        "fb_engaged": true
+        "fb_engaged": true,
+        "yt_engaged": true
       }
     },
     {
