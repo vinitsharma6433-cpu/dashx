@@ -2,9 +2,6 @@ name: Bruno Entry Test (HF ZeroGPU)
 # Test only: makes social/bruno-test/{ai,cutout,compare}.mp4 on THIS branch. Posts nothing, never touches main or poster/queue.json.
 on:
   workflow_dispatch:
-  push:
-    branches: [bruno-hf-entry]
-    paths: [tools/bruno_hf_entry.py, reelfactory/scripts/bruno_cutout_entry.py, .github/workflows/bruno-hf-entry.yml]
 permissions:
   contents: write
 concurrency:

@@ -22,7 +22,7 @@ PROMPT = ("The cool brown street dog in a white suit, black DASHX cap and dark a
           "He slowly lifts the cricket bat onto his shoulder, tosses the yellow tennis ball up and catches it, then gives a confident "
           "small nod to the camera. Slow camera push in, warm evening light, realistic, smooth natural motion, same face and clothes.")
 NEGATIVE = ("blurry, distorted face, extra legs, extra paws, melting, morphing, text changes, watermark, subtitles, static image, "
-            "low quality, jpeg artifacts, crowd, walking backwards")
+            "low quality, jpeg artifacts, crowd, walking backwards, tiger, cat")
 TRIES = [5.0, 3.5]                                  # the Space refuses more than 5 s
 
 

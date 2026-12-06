@@ -7,9 +7,6 @@ on:
       part:
         description: "Episode number (2-10)"
         default: "2"
-  push:
-    branches: [bruno-hf-entry]
-    paths: [reelfactory/scripts/bruno_dry_run.py, .github/workflows/bruno-dry-run.yml]
 permissions:
   contents: write
 concurrency:

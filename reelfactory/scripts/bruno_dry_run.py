@@ -12,6 +12,7 @@ Output in dry_run/part_N/: reel.mp4, reel.qc.json, report.json, report.md. poste
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -32,6 +33,12 @@ def episode(n: int) -> dict:
     return json.loads((ROOT / "series" / "episodes" / f"part_{n}.json").read_text(encoding="utf-8"))
 
 
+def safe_prompt(p: str) -> str:
+    """Video models read "Tiger Bhai" as a real tiger (6 Dec test). He is a black street dog with no reference picture: only paws."""
+    p = re.sub(r"Tiger Bhai('s)?", lambda m: "a black street dog" + (m.group(1) or ""), p, flags=re.I)
+    return p.rstrip(" .") + ". Only dogs, no tiger, no cat. Bruno keeps the exact same look as in the reference picture."
+
+
 def clips(prompts: list[str], out: Path) -> tuple[list[Path], list[dict]]:
     import bruno_hf_entry as hf  # noqa: PLC0415
     cutout = out / "cutout.mp4"
@@ -42,7 +49,7 @@ def clips(prompts: list[str], out: Path) -> tuple[list[Path], list[dict]]:
         c, log = None, [{"client": f"failed: {str(e)[-200:]}"}]
     for i, p in enumerate(prompts):
         dest = out / f"shot{i + 1}.mp4"
-        r = hf.make_clip(c, p, str(dest), seed=7 + i) if c else {"ok": False, "tries": []}
+        r = hf.make_clip(c, safe_prompt(p), str(dest), seed=7 + i) if c else {"ok": False, "tries": []}
         if not r["ok"]:
             if not cutout.exists():
                 subprocess.run([sys.executable, str(ROOT / "scripts" / "bruno_cutout_entry.py"), str(cutout)], check=True)
@@ -90,7 +97,10 @@ def main(n: int) -> int:
         return 1
     shots, report["shots"] = clips(e["video_prompts"], out)
     caps = ["|".join(c) for c in e["captions"]]
-    if len(caps) > len(shots):                       # 4 captions: the CPU hero shot closes the reel with the last one
+    short = sum(min(6.0, bruno_edit.probe(s)["dur"]) for s in shots) < bruno_edit.MIN_S + 0.3
+    if len(caps) > len(shots) or short:              # 4 captions, or a shot came back short (quota): the CPU hero shot closes the reel
+        if len(caps) <= len(shots):
+            caps.append(caps[-1])
         cut = out / "cutout.mp4"
         if not cut.exists():
             subprocess.run([sys.executable, str(ROOT / "scripts" / "bruno_cutout_entry.py"), str(cut)], check=True)
