@@ -1,0 +1,70 @@
+{
+ "part": 2,
+ "episode_status": "weak",
+ "title": "Bruno Bhai ka Pehla Chhakka 😎🏏 | Part 2 | Gully Cricket",
+ "grade": {
+  "hook": 6,
+  "clear": 5,
+  "funny": 5,
+  "cliffhanger": 7,
+  "kid_safe": true,
+  "issue": "Captions mix Hindi and English, which may be confusing for some kids",
+  "ok": false
+ },
+ "queued": false,
+ "shots": [
+  {
+   "shot": 1,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 57
+    }
+   ]
+  },
+  {
+   "shot": 2,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 58
+    }
+   ]
+  },
+  {
+   "shot": 3,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": false,
+     "wall_s": 0,
+     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 78s left). Try again in 23:07:49. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+    },
+    {
+     "seconds": 3.5,
+     "ok": true,
+     "wall_s": 35
+    }
+   ]
+  }
+ ],
+ "voice": "voice.wav",
+ "qc_pass": false,
+ "qc": {
+  "size_1080x1920": true,
+  "length_15_22s": false,
+  "no_black_bars": true,
+  "captions_inside_frame": true,
+  "audio_present": true,
+  "loudness_-14_LUFS": true
+ },
+ "duration": 13.73
+}

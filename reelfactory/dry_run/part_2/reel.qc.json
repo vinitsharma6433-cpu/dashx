@@ -1,0 +1,69 @@
+{
+ "file": "/home/runner/work/dashx/dashx/reelfactory/dry_run/part_2/reel.mp4",
+ "pass": false,
+ "checks": {
+  "size_1080x1920": true,
+  "length_15_22s": false,
+  "no_black_bars": true,
+  "captions_inside_frame": true,
+  "audio_present": true,
+  "loudness_-14_LUFS": true
+ },
+ "duration": 13.73,
+ "mean_volume_db": -21.3,
+ "lufs": -13.7,
+ "true_peak_db": -1.7,
+ "captions": [
+  {
+   "text": "Bruno Bhai ready!",
+   "size": 84,
+   "w": 789,
+   "x": 145,
+   "y": 1410,
+   "bottom": 1515
+  },
+  {
+   "text": "DASHX swag on!",
+   "size": 84,
+   "w": 722,
+   "x": 179,
+   "y": 1515,
+   "bottom": 1620
+  },
+  {
+   "text": "Ball upar roof tak!",
+   "size": 84,
+   "w": 785,
+   "x": 147,
+   "y": 1410,
+   "bottom": 1515
+  },
+  {
+   "text": "Aunty ki roof pe!",
+   "size": 84,
+   "w": 721,
+   "x": 179,
+   "y": 1515,
+   "bottom": 1620
+  },
+  {
+   "text": "Tiger ke paon pe!",
+   "size": 84,
+   "w": 756,
+   "x": 162,
+   "y": 1410,
+   "bottom": 1515
+  },
+  {
+   "text": "Part 3 kal",
+   "size": 84,
+   "w": 413,
+   "x": 333,
+   "y": 1515,
+   "bottom": 1620
+  }
+ ],
+ "frames_checked": 367,
+ "frames_with_bars": 0,
+ "first_barred_times": []
+}
