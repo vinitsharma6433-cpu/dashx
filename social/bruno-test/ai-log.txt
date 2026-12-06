@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "/home/runner/work/dashx/dashx/tools/bruno_hf_entry.py", line 46, in main
+    res = c.predict(input_image=handle_file(os.path.abspath(REF)), prompt=PROMPT, negative_prompt=NEGATIVE,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/gradio_client/client.py", line 606, in predict
+    ).result()
+      ^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/gradio_client/client.py", line 1707, in result
+    return super().result(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/gradio_client/client.py", line 1233, in _inner
+    predictions = _predict(*data, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/gradio_client/client.py", line 1356, in _predict
+    raise AppError(message=message, **result)
+gradio_client.exceptions.AppError: Value 6.0 is greater than maximum value 5.0.
+Loaded as API: https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space
+{
+ "space": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+ "prompt": "The cool brown street dog in a white suit, black DASHX cap and dark aviator sunglasses stands in the narrow Indian gully lane. He slowly lifts the cricket bat onto his shoulder, tosses the yellow tennis ball up and catches it, then gives a confident small nod to the camera. Slow camera push in, warm evening light, realistic, smooth natural motion, same face and clothes.",
+ "token_used": true,
+ "tries": [
+  {
+   "seconds": 6.0,
+   "ok": false,
+   "wall_s": 1,
+   "error": "Value 6.0 is greater than maximum value 5.0."
+  },
+  {
+   "seconds": 5.0,
+   "ok": true,
+   "wall_s": 57
+  }
+ ],
+ "ok": true
+}
