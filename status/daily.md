@@ -47,13 +47,13 @@ None today.
 - Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
 
 ## Niche and genome brief (proposals only, nothing is applied)
-- Top combo: shareable_because=cute_bruno_moment (lift 1.49x on 5 reels, newer weeks count more).
+- Top combo: shareable_because=cute_bruno_moment (lift 1.4x on 4 reels, newer weeks count more).
 - Why: it beat the average reel in the same window; each reel is scored from views and reactions per day.
 - Weak reel meena-fixes-the-score (score 0.0): likely weak part no tag data yet.
 - Weak reel mintu-caught (score 0.2): likely weak part first_3s=bold_text_question.
-- Experiment hook_type=curiosity_gap: n=0, lift n/a, WAIT (needs 3 reels).
-- Experiment first_3s=sound_effect_drop: n=0, lift n/a, WAIT (needs 3 reels).
-- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: emotion=suspense, ending_loop=cliffhanger_part2.
+- Experiment emotion=suspense: n=0, lift n/a, WAIT (needs 3 reels).
+- Experiment ending_loop=cliffhanger_part2: n=0, lift n/a, WAIT (needs 3 reels).
+- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=character_closeup.
 - Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
 - Editor grade of the hand-imported stories: 60 graded so far, 48 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
 
