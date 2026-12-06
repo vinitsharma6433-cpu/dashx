@@ -23,7 +23,7 @@ PROMPT = ("The cool brown street dog in a white suit, black DASHX cap and dark a
           "small nod to the camera. Slow camera push in, warm evening light, realistic, smooth natural motion, same face and clothes.")
 NEGATIVE = ("blurry, distorted face, extra legs, extra paws, melting, morphing, text changes, watermark, subtitles, static image, "
             "low quality, jpeg artifacts, crowd, walking backwards")
-TRIES = [6.0, 5.0, 3.5]
+TRIES = [5.0, 3.5]                                  # the Space refuses more than 5 s
 
 
 def client():
@@ -36,25 +36,27 @@ def client():
         return Client(SPACE, hf_token=tok)
 
 
+def make_clip(c, prompt: str, dest: str, tries=TRIES, seed: int = 7) -> dict:
+    """One clip from the reference picture. Returns {"ok", "tries"}; the clip is copied to dest when ok."""
+    log = []
+    for secs in tries:
+        t0 = time.time()
+        try:
+            res = c.predict(input_image=handle_file(os.path.abspath(REF)), prompt=prompt, negative_prompt=NEGATIVE,
+                            duration_seconds=secs, steps=6, seed=seed, randomize_seed=False, api_name="/generate_video")
+            shutil.copy(res[0]["video"] if isinstance(res[0], dict) else res[0], dest)
+            log.append({"seconds": secs, "ok": True, "wall_s": round(time.time() - t0)})
+            return {"ok": True, "tries": log}
+        except Exception as e:
+            traceback.print_exc()
+            log.append({"seconds": secs, "ok": False, "wall_s": round(time.time() - t0), "error": str(e)[-300:]})
+    return {"ok": False, "tries": log}
+
+
 def main(out: str) -> int:
     os.makedirs(out, exist_ok=True)
     info = {"space": SPACE, "prompt": PROMPT, "token_used": bool(os.environ.get("HF_TOKEN")), "tries": []}
-    c = client()
-    for secs in TRIES:
-        t0 = time.time()
-        try:
-            res = c.predict(input_image=handle_file(os.path.abspath(REF)), prompt=PROMPT, negative_prompt=NEGATIVE,
-                            duration_seconds=secs, steps=6, seed=7, randomize_seed=False, api_name="/generate_video")
-            vid = res[0]["video"] if isinstance(res[0], dict) else res[0]
-            shutil.copy(vid, os.path.join(out, "ai.mp4"))
-            info["tries"].append({"seconds": secs, "ok": True, "wall_s": round(time.time() - t0)})
-            info["ok"] = True
-            break
-        except Exception as e:
-            traceback.print_exc()
-            info["tries"].append({"seconds": secs, "ok": False, "wall_s": round(time.time() - t0), "error": str(e)[-300:]})
-    else:
-        info["ok"] = False
+    info.update(make_clip(client(), PROMPT, os.path.join(out, "ai.mp4")))
     with open(os.path.join(out, "ai.json"), "w", encoding="utf-8") as f:
         json.dump(info, f, indent=1)
     print(json.dumps(info, indent=1))
