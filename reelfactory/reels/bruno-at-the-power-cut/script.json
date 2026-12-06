@@ -1,0 +1,165 @@
+{
+  "id": "bruno-at-the-power-cut",
+  "title": "ब्रूनो और बिजली गई",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "When the lights go off, only the glow of Bruno's collar shows the ball in the dark, and Dadaji and Meena follow it down the gali.",
+    "idea": "Bruno at the Power Cut",
+    "generated": "2026-12-06",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "अँधेरे में गेंद कैसे मिली? 💡",
+    "card": "बिजली गई, गेंद गुम!",
+    "closing": "चमकती पट्टी ने राह दिखाई!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "dadaji",
+        "right": "meena",
+        "boardText": "अँधेरा"
+      },
+      "duration": 5.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "मीना, बिजली गई और गेंद गुम! दादाजी, वो चमकती पट्टी देखो!",
+      "subtitle": "मीना, बिजली गई और गेंद गुम! दादाजी, वो चमकती पट्टी देखो!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "मीना, बिजली गई और गेंद गुम!",
+          "start": 0.25,
+          "end": 3.18,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "meena",
+          "line": "दादाजी, वो चमकती पट्टी देखो!",
+          "start": 3.28,
+          "end": 5.2,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "मीना, बिजली गई और गेंद गुम!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "meena",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "सचिन, चमक के पीछे चलो!",
+      "subtitle": "सचिन, चमक के पीछे चलो!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "सचिन, चमक के पीछे चलो!",
+          "start": 0.25,
+          "end": 1.98,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "सचिन, चमक के पीछे चलो!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ब्रूनो, तेरी पट्टी तो टॉर्च है!",
+      "subtitle": "ब्रूनो, तेरी पट्टी तो टॉर्च है!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "ब्रूनो, तेरी पट्टी तो टॉर्च है!",
+          "start": 0.25,
+          "end": 2.17,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "ब्रूनो, तेरी पट्टी तो टॉर्च है!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "meena",
+        "right": "dadaji",
+        "boardText": "रोशनी"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "देखो, गेंद पट्टी के पास है!",
+      "subtitle": "देखो, गेंद पट्टी के पास है!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "देखो, गेंद पट्टी के पास है!",
+          "start": 0.25,
+          "end": 2.1,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "देखो, गेंद पट्टी के पास है!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

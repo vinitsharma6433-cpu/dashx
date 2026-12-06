@@ -1,0 +1,165 @@
+{
+  "id": "mintu-s-trick",
+  "title": "मिंटू की चाल",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Mintu hides a second ball to win, two balls come in the same over, and Pintu is confused while Bruno watches.",
+    "idea": "Mintu's Trick",
+    "generated": "2026-12-06",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "एक ओवर में दो गेंदें कैसे आ गईं? 🎱",
+    "card": "मिंटू की गुप्त चाल!",
+    "closing": "दो गेंदें, एक उलझन!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "mintu",
+        "right": "pintu",
+        "boardText": "चाल"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "पिंटू भैया, गेंद एक ही है!",
+      "subtitle": "पिंटू भैया, गेंद एक ही है!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "पिंटू भैया, गेंद एक ही है!",
+          "start": 0.25,
+          "end": 2.23,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "पिंटू भैया, गेंद एक ही है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "mintu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "दूसरी गेंद भी आ रही है!",
+      "subtitle": "दूसरी गेंद भी आ रही है!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "दूसरी गेंद भी आ रही है!",
+          "start": 0.25,
+          "end": 2.19,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "दूसरी गेंद भी आ रही है!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "दो-दो गेंदें, मैं किसे खेलूँ?",
+      "subtitle": "दो-दो गेंदें, मैं किसे खेलूँ?",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "दो-दो गेंदें, मैं किसे खेलूँ?",
+          "start": 0.25,
+          "end": 2.26,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "दो-दो गेंदें, मैं किसे खेलूँ?"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "mintu",
+        "boardText": "उलझन"
+      },
+      "duration": 4.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "ये दो गेंदें कहाँ से आईं? मुझे तो पता ही नहीं!",
+      "subtitle": "ये दो गेंदें कहाँ से आईं? मुझे तो पता ही नहीं!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "ये दो गेंदें कहाँ से आईं?",
+          "start": 0.25,
+          "end": 2.42,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "mintu",
+          "line": "मुझे तो पता ही नहीं!",
+          "start": 2.52,
+          "end": 4.22,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "ये दो गेंदें कहाँ से आईं?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

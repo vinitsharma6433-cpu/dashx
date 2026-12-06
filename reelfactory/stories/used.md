@@ -99,3 +99,5 @@
 - 2026-12-03 | meena-s-captain-day | मीना कप्तान (Meena's Captain Day) | Meena becomes captain for a day and makes Pappu field with a bucket on his head while Golu giggles. | बाल्टी वाला फ़ील्डर!
 - 2026-12-05 | surya-says-sorry | सूर्या ने माफ़ी माँगी (Surya Says Sorry) | Surya breaks Aunty's pot, says sorry with a pakora, and the gali plays on while Bruno wags his tail. | पकोड़े की माफ़ी मंज़ूर!
 - 2026-12-05 | coach-s-motivation | कोच का भाषण (Coach's Motivation) | Coach gives a long speech before the match, Surya and Sachin listen patiently, and by the end it starts raining so the game is over. | भाषण लंबा, मैच बारिश में!
+- 2026-12-06 | mintu-s-trick | मिंटू की चाल (Mintu's Trick) | Mintu hides a second ball to win, two balls come in the same over, and Pintu is confused while Bruno watches. | दो गेंदें, एक उलझन!
+- 2026-12-06 | bruno-at-the-power-cut | ब्रूनो और बिजली गई (Bruno at the Power Cut) | When the lights go off, only the glow of Bruno's collar shows the ball in the dark, and Dadaji and Meena follow it down the gali. | चमकती पट्टी ने राह दिखाई!
