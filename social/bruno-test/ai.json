@@ -4,12 +4,6 @@
  "token_used": true,
  "tries": [
   {
-   "seconds": 6.0,
-   "ok": false,
-   "wall_s": 1,
-   "error": "Value 6.0 is greater than maximum value 5.0."
-  },
-  {
    "seconds": 5.0,
    "ok": true,
    "wall_s": 57
