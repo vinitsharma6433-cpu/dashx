@@ -1,0 +1,165 @@
+{
+  "id": "bruno-misses-the-match",
+  "title": "ब्रूनो नहीं आया",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Everyone plays badly without Bruno, and Coach and Pappu find him asleep on his favourite spot of the pitch and decide to play around him.",
+    "idea": "Bruno Misses the Match",
+    "generated": "2026-12-07",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "ब्रूनो के बिना मैच का क्या हुआ? 😪",
+    "card": "ब्रूनो कहाँ है?",
+    "closing": "सोता ब्रूनो, घूमता मैच!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "coach",
+        "right": "pappu",
+        "boardText": "ग़ायब"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "आज हमारा खिलाड़ी ग़ायब है!",
+      "subtitle": "आज हमारा खिलाड़ी ग़ायब है!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "आज हमारा खिलाड़ी ग़ायब है!",
+          "start": 0.25,
+          "end": 2.28,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "आज हमारा खिलाड़ी ग़ायब है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "pappu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "आज सबका खेल बिगड़ा है!",
+      "subtitle": "आज सबका खेल बिगड़ा है!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "आज सबका खेल बिगड़ा है!",
+          "start": 0.25,
+          "end": 2.16,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "आज सबका खेल बिगड़ा है!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ब्रूनो तो पिच पर सो रहा है!",
+      "subtitle": "ब्रूनो तो पिच पर सो रहा है!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "ब्रूनो तो पिच पर सो रहा है!",
+          "start": 0.25,
+          "end": 2.03,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "ब्रूनो तो पिच पर सो रहा है!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "coach",
+        "right": "pappu",
+        "boardText": "नींद"
+      },
+      "duration": 4.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "इसी के चारों तरफ़ खेलो! कोच जी, आज यही पिच है!",
+      "subtitle": "इसी के चारों तरफ़ खेलो! कोच जी, आज यही पिच है!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "इसी के चारों तरफ़ खेलो!",
+          "start": 0.25,
+          "end": 2.15,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "pappu",
+          "line": "कोच जी, आज यही पिच है!",
+          "start": 2.25,
+          "end": 4.03,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "इसी के चारों तरफ़ खेलो!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

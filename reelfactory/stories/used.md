@@ -101,3 +101,5 @@
 - 2026-12-05 | coach-s-motivation | कोच का भाषण (Coach's Motivation) | Coach gives a long speech before the match, Surya and Sachin listen patiently, and by the end it starts raining so the game is over. | भाषण लंबा, मैच बारिश में!
 - 2026-12-06 | mintu-s-trick | मिंटू की चाल (Mintu's Trick) | Mintu hides a second ball to win, two balls come in the same over, and Pintu is confused while Bruno watches. | दो गेंदें, एक उलझन!
 - 2026-12-06 | bruno-at-the-power-cut | ब्रूनो और बिजली गई (Bruno at the Power Cut) | When the lights go off, only the glow of Bruno's collar shows the ball in the dark, and Dadaji and Meena follow it down the gali. | चमकती पट्टी ने राह दिखाई!
+- 2026-12-07 | golu-spots-it-first | गोलू ने देखा (Golu Spots It First) | Golu sees the ball going into Aunty's window before anyone else and shouts that he saw it, but it is already too late for Sachin. | नज़र तेज़, किस्मत देर!
+- 2026-12-07 | bruno-misses-the-match | ब्रूनो नहीं आया (Bruno Misses the Match) | Everyone plays badly without Bruno, and Coach and Pappu find him asleep on his favourite spot of the pitch and decide to play around him. | सोता ब्रूनो, घूमता मैच!

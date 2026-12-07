@@ -1,0 +1,173 @@
+{
+  "id": "golu-spots-it-first",
+  "title": "गोलू ने देखा",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Golu sees the ball going into Aunty's window before anyone else and shouts that he saw it, but it is already too late for Sachin.",
+    "idea": "Golu Spots It First",
+    "generated": "2026-12-07",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "गोलू ने गेंद को खिड़की में कैसे देखा? 👀",
+    "card": "गोलू ने देखा!",
+    "closing": "नज़र तेज़, किस्मत देर!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "sachin",
+        "boardText": "खिड़की"
+      },
+      "duration": 4.8,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "मैंने देखा, गेंद खिड़की में गई! अब बता, गेंद कौन माँगेगा?",
+      "subtitle": "मैंने देखा, गेंद खिड़की में गई! अब बता, गेंद कौन माँगेगा?",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "मैंने देखा, गेंद खिड़की में गई!",
+          "start": 0.25,
+          "end": 2.35,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "sachin",
+          "line": "अब बता, गेंद कौन माँगेगा?",
+          "start": 2.45,
+          "end": 4.37,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "मैंने देखा, गेंद खिड़की में गई!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "golu",
+        "bowler": "sachin",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "गोलू, तू जाकर माँग ला!",
+      "subtitle": "गोलू, तू जाकर माँग ला!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "गोलू, तू जाकर माँग ला!",
+          "start": 0.25,
+          "end": 1.84,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "गोलू, तू जाकर माँग ला!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "golu",
+        "watcher": "aunty"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ये गेंद मेरी खिड़की से आई!",
+      "subtitle": "ये गेंद मेरी खिड़की से आई!",
+      "dialogue": [
+        {
+          "speaker": "aunty",
+          "line": "ये गेंद मेरी खिड़की से आई!",
+          "start": 0.25,
+          "end": 2.26,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "aunty",
+      "line": "ये गेंद मेरी खिड़की से आई!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "aunty",
+        "right": "golu",
+        "boardText": "माफ़ी"
+      },
+      "duration": 4.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "गोलू, पहले माफ़ी माँगो! आंटी, देर से देखा, माफ़ कर दो!",
+      "subtitle": "गोलू, पहले माफ़ी माँगो! आंटी, देर से देखा, माफ़ कर दो!",
+      "dialogue": [
+        {
+          "speaker": "aunty",
+          "line": "गोलू, पहले माफ़ी माँगो!",
+          "start": 0.25,
+          "end": 2.05,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "golu",
+          "line": "आंटी, देर से देखा, माफ़ कर दो!",
+          "start": 2.15,
+          "end": 4.24,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "aunty",
+      "line": "गोलू, पहले माफ़ी माँगो!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
