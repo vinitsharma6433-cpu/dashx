@@ -1323,3 +1323,18 @@ ep: 3
 - run-up | sachin | golu | | golu: ऊपर एक कौआ बैठा है!
 - shot | golu | dadaji | | dadaji: अरे, यहाँ तो सारी गेंदें रखी हैं!
 - catch | dadaji | sachin | bruno | dadaji: लो, सारी गेंदें वापस! // sachin: ब्रूनो, अगला केस क्या है?
+
+<!-- auto-written 2026-12-07 by gemini/gemini-3.5-flash; passed the same checks as hand-written stories + editor grade >= 7 -->
+
+## Bruno Files Bench Secret | ब्रूनो और बैग की गुत्थी
+plot: Bruno's paw prints lead to the missing school bag wicket on the tea bench, where Sachin hits a shot while Coach laughs at Bruno's trick.
+ending: चाय पर विकेट, तगड़ा मैच!
+hook: बैग खिसकने का नतीजा देखकर सब हैरान! 🎒
+card: ब्रूनो का नया सुराग!
+series: Bruno Files
+ep: 4
+tags: hook_type=visual_shock
+- face-off | coach | sachin | पंजे | coach: ये अनोखे पंजे किसके निकले! // sachin: मेरा बैग विकेट कहाँ गया?
+- run-up | coach | sachin | | coach: बैग चाय वाली बेंच पर है!
+- shot | sachin | bruno | | sachin: आराम से एक छक्का! // bruno: भौं भौं!
+- face-off | coach | sachin | जुगाड़ | coach: तगड़ा जुगाड़ है! // sachin: क्या इसमें बिस्किट छुपाया?
