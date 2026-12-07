@@ -78,5 +78,57 @@
   "status": "queued",
   "note": "shares 48% of its text with blog/heavy-tennis-ball-cricket-ball-pack-of-12 (differentiate, do not copy)",
   "differentiate_from": "/blog/heavy-tennis-ball-cricket-ball-pack-of-12"
+ },
+ {
+  "id": "2026-12-07-green-tennis-ball-weight",
+  "type": "update",
+  "keyword": "green tennis ball weight",
+  "language": "en",
+  "intent": "informational",
+  "cluster": "color-green",
+  "target_page": "/blog/green-tennis-ball-cricket-90g",
+  "source": "autosuggest",
+  "trend_score": 51,
+  "added": "2026-12-07",
+  "status": "queued"
+ },
+ {
+  "id": "2026-12-07-light-tennis-ball-weight",
+  "type": "update",
+  "keyword": "light tennis ball weight",
+  "language": "en",
+  "intent": "informational",
+  "cluster": "light",
+  "target_page": "/blog/light-tennis-ball-cricket-90g",
+  "source": "autosuggest",
+  "trend_score": 49,
+  "added": "2026-12-07",
+  "status": "queued"
+ },
+ {
+  "id": "2026-12-07-red-tennis-ball-weight",
+  "type": "update",
+  "keyword": "red tennis ball weight",
+  "language": "en",
+  "intent": "informational",
+  "cluster": "color-red",
+  "target_page": "/blog/red-tennis-ball-cricket-110g",
+  "source": "autosuggest",
+  "trend_score": 49,
+  "added": "2026-12-07",
+  "status": "queued"
+ },
+ {
+  "id": "2026-12-07-yellow-ball-for-tennis",
+  "type": "update",
+  "keyword": "yellow ball for tennis",
+  "language": "en",
+  "intent": "commercial-investigation",
+  "cluster": "color-yellow",
+  "target_page": "/blog/yellow-tennis-ball-cricket-90g",
+  "source": "autosuggest",
+  "trend_score": 29,
+  "added": "2026-12-07",
+  "status": "queued"
  }
 ]
