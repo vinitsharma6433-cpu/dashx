@@ -4269,10 +4269,18 @@
           "scheduled": true,
           "publish_at": "2026-12-08T12:30:00+05:30",
           "at": "2026-12-07T07:36:52.916858+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1473999677609358",
+          "scheduled": true,
+          "publish_at": "2026-12-08T12:30:00+05:30",
+          "at": "2026-12-07T12:32:42.434455+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "hCGJ_5sVlPo"
+        "yt_video_id": "hCGJ_5sVlPo",
+        "fb_video_id": "1473999677609358"
       }
     },
     {
