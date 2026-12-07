@@ -4244,9 +4244,15 @@
       "status": "scheduled",
       "results": {
         "youtube": {
-          "ok": false,
-          "error": "404 Client Error: Not Found for url: https://vinitsharma6433-cpu.github.io/dashx/social/bruno-misses-the-match.mp4"
+          "ok": true,
+          "link": "https://www.youtube.com/shorts/hCGJ_5sVlPo",
+          "scheduled": true,
+          "publish_at": "2026-12-08T12:30:00+05:30",
+          "at": "2026-12-07T07:36:52.916858+05:30"
         }
+      },
+      "notes": {
+        "yt_video_id": "hCGJ_5sVlPo"
       }
     },
     {
