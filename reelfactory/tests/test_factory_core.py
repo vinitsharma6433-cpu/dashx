@@ -81,6 +81,17 @@ class TestStory(unittest.TestCase):
         self.assertGreater(story_mod.similarity("सूर्या ने गेंद डाली", "सूर्या ने गेंद डाली!"), 0.9)
         self.assertLess(story_mod.similarity("सूर्या ने गेंद डाली", "आंटी की खिड़की"), 0.5)
 
+    def test_similar_above_gives_exactly_the_same_answer_as_similarity(self):
+        """The fast check used by the bank checker must never disagree with the slow `similarity(a, b) > t`."""
+        import random
+        rng = random.Random(7)
+        words = "सूर्या सचिन गेंद बल्ला छक्का आंटी खिड़की ब्रूनो भौं दादाजी कैच आउट मीना गोलू पिंटू सीटी".split()
+        texts = ["", "!", "सूर्या ने गेंद डाली", "सूर्या ने गेंद डाली!"] + [" ".join(rng.choice(words) for _ in range(rng.randint(1, 9))) for _ in range(150)]
+        for _ in range(4000):
+            a, b = rng.choice(texts), rng.choice(texts)
+            for t in (0.0, 0.5, 0.6, 0.7, 0.8, 0.85):
+                self.assertEqual(story_mod.similar_above(a, b, t), story_mod.similarity(a, b) > t, (a, b, t))
+
     def test_orthography_catches_malformed_hindi(self):
         self.assertTrue(story_mod.orthography_problems("ाबाल"))
         self.assertTrue(story_mod.orthography_problems("बॉलx"))
