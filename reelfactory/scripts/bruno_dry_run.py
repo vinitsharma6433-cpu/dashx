@@ -97,10 +97,10 @@ def main(n: int) -> int:
         return 1
     shots, report["shots"] = clips(e["video_prompts"], out)
     caps = ["|".join(c) for c in e["captions"]]
-    short = sum(min(6.0, bruno_edit.probe(s)["dur"]) for s in shots) < bruno_edit.MIN_S + 0.3
+    short = sum(min(6.0, bruno_edit.probe(s)["dur"]) for s in shots) < bruno_edit.MIN_S + 0.05
     if len(caps) > len(shots) or short:              # 4 captions, or a shot came back short (quota): the CPU hero shot closes the reel
-        if len(caps) <= len(shots):
-            caps.append(caps[-1])
+        if len(caps) <= len(shots):                  # its own end card, so the last caption is not shown twice
+            caps.append("Bruno Bhai x DASHX|" + caps[-1].split("|")[-1])
         cut = out / "cutout.mp4"
         if not cut.exists():
             subprocess.run([sys.executable, str(ROOT / "scripts" / "bruno_cutout_entry.py"), str(cut)], check=True)
