@@ -1,0 +1,161 @@
+{
+  "id": "wedding-gali",
+  "title": "शादी की गली",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "A baraat is coming and the wedding lights cover the gali, and the ball flies while Pappu and Dadaji dare not look at the groom.",
+    "idea": "Wedding Gali",
+    "generated": "2026-12-08",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "बारात की रोशनी में छक्का कहाँ गया? 💒",
+    "card": "शादी की गली में मैच!",
+    "closing": "बारात आई, छक्का छुपा!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "pappu",
+        "right": "dadaji",
+        "boardText": "बारात",
+        "sunset": true
+      },
+      "duration": 3.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, बारात इसी गली से आ रही है!",
+      "subtitle": "दादाजी, बारात इसी गली से आ रही है!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "दादाजी, बारात इसी गली से आ रही है!",
+          "start": 0.25,
+          "end": 3.17,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "दादाजी, बारात इसी गली से आ रही है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "pappu",
+        "bowler": "sachin",
+        "sunset": true,
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "जल्दी करो, आख़िरी गेंद!",
+      "subtitle": "जल्दी करो, आख़िरी गेंद!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "जल्दी करो, आख़िरी गेंद!",
+          "start": 0.25,
+          "end": 2.06,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "जल्दी करो, आख़िरी गेंद!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "pappu",
+        "watcher": "bruno",
+        "sunset": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ये छक्का सीधा दूल्हे की तरफ़ गया!",
+      "subtitle": "ये छक्का सीधा दूल्हे की तरफ़ गया!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "ये छक्का सीधा दूल्हे की तरफ़ गया!",
+          "start": 0.25,
+          "end": 2.91,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "ये छक्का सीधा दूल्हे की तरफ़ गया!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "dadaji",
+        "right": "pappu",
+        "boardText": "दूल्हा",
+        "sunset": true
+      },
+      "duration": 3.9,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "अब कोई दूल्हे की तरफ़ मत देखना!",
+      "subtitle": "अब कोई दूल्हे की तरफ़ मत देखना!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "अब कोई दूल्हे की तरफ़ मत देखना!",
+          "start": 0.25,
+          "end": 3.49,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "अब कोई दूल्हे की तरफ़ मत देखना!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

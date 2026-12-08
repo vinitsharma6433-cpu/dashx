@@ -1,0 +1,165 @@
+{
+  "id": "exam-week-match",
+  "title": "परीक्षा के दिन",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Golu and Sachin play only in the one gap between two exam papers, and every ball is counted as revision while Aunty watches.",
+    "idea": "Exam Week Match",
+    "generated": "2026-12-08",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "परीक्षा के बीच खेल का वक़्त कैसे निकला? 📖",
+    "card": "परीक्षा के बीच मैच!",
+    "closing": "हर गेंद पर पढ़ाई!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "sachin",
+        "boardText": "परीक्षा"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "सचिन, आज दो घंटे का गैप है!",
+      "subtitle": "सचिन, आज दो घंटे का गैप है!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "सचिन, आज दो घंटे का गैप है!",
+          "start": 0.25,
+          "end": 2.4,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "सचिन, आज दो घंटे का गैप है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "golu",
+        "bowler": "sachin",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "हर गेंद पर एक सवाल!",
+      "subtitle": "हर गेंद पर एक सवाल!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "हर गेंद पर एक सवाल!",
+          "start": 0.25,
+          "end": 1.9,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "हर गेंद पर एक सवाल!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "golu",
+        "watcher": "aunty"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "आंटी, ये रिवीज़न का शॉट था!",
+      "subtitle": "आंटी, ये रिवीज़न का शॉट था!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "आंटी, ये रिवीज़न का शॉट था!",
+          "start": 0.25,
+          "end": 2.07,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "आंटी, ये रिवीज़न का शॉट था!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "aunty",
+        "right": "sachin",
+        "boardText": "किताब"
+      },
+      "duration": 4.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "अब सब किताब पढ़ो, खेल खत्म! आंटी, एक और गेंद!",
+      "subtitle": "अब सब किताब पढ़ो, खेल खत्म! आंटी, एक और गेंद!",
+      "dialogue": [
+        {
+          "speaker": "aunty",
+          "line": "अब सब किताब पढ़ो, खेल खत्म!",
+          "start": 0.25,
+          "end": 2.5,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "sachin",
+          "line": "आंटी, एक और गेंद!",
+          "start": 2.6,
+          "end": 4.05,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "aunty",
+      "line": "अब सब किताब पढ़ो, खेल खत्म!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
