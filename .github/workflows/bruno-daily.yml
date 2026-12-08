@@ -1,0 +1,112 @@
+name: Bruno Bhai Daily Episode
+# One Bruno Bhai episode a night: script -> 3 AI clips (free HF ZeroGPU, quota resets ~23:30 IST) -> Hindi voice -> edit -> QC
+# -> queue step. Two switches (repository variables, Settings > Secrets and variables > Actions > Variables):
+#   BRUNO_DAILY = on   lets the nightly schedule run (otherwise only "Run workflow" by hand)
+#   BRUNO_QUEUE = on   lets a reel that passed every check be added to poster/queue.json (otherwise it is only uploaded
+#                      as an artifact to watch, and the entry it would add is saved in dry_run/part_N/queue_entry.json)
+# It never edits or removes an existing queue entry and never touches the poster workflows.
+on:
+  schedule:
+    - cron: "20 18 * * *"          # 23:50 IST
+  workflow_dispatch:
+    inputs:
+      part:
+        description: "Episode number (empty = reelfactory/series/bruno_next_part.txt)"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: bruno-daily
+  cancel-in-progress: false
+jobs:
+  episode:
+    if: github.event_name == 'workflow_dispatch' || vars.BRUNO_DAILY == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: reelfactory
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cache Kokoro model
+        uses: actions/cache@v4
+        with:
+          path: reelfactory/models
+          key: kokoro-v1.0
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements-ci.txt requests gradio_client pillow
+      - name: Download Kokoro model (only when not cached)
+        run: |
+          mkdir -p models
+          gh_base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          hf_base=https://huggingface.co/fastrtc/kokoro-onnx/resolve/main
+          get() {  # file sha256
+            [ -s "models/$1" ] && echo "$2  models/$1" | sha256sum -c - && return 0
+            rm -f "models/$1"
+            for url in "$gh_base/$1" "$hf_base/$1"; do
+              curl -fL --retry 3 --retry-all-errors --retry-delay 5 -o "models/$1" "$url" || continue
+              echo "$2  models/$1" | sha256sum -c - && return 0
+              rm -f "models/$1"
+            done
+            echo "::error::could not download $1 with the expected checksum"; return 1
+          }
+          get kokoro-v1.0.onnx 7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5
+          get voices-v1.0.bin  bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d
+      - name: Which part
+        id: part
+        run: |
+          p="${{ github.event.inputs.part }}"
+          [ -n "$p" ] || p=$(tr -dc '0-9' < series/bruno_next_part.txt)
+          if [ "$p" -gt 10 ]; then echo "Season 1 is done"; echo "n=" >> "$GITHUB_OUTPUT"; else echo "n=$p" >> "$GITHUB_OUTPUT"; fi
+      - name: Make the episode (script, clips, voice, edit, QC)
+        if: steps.part.outputs.n != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python scripts/bruno_dry_run.py "${{ steps.part.outputs.n }}" 2>&1 | tee bruno.log
+      - name: Queue step (OFF unless BRUNO_QUEUE = on)
+        if: steps.part.outputs.n != ''
+        env:
+          BRUNO_QUEUE: ${{ vars.BRUNO_QUEUE || 'off' }}
+        run: |
+          python scripts/bruno_queue.py "${{ steps.part.outputs.n }}"
+          if python -c "import json,sys;sys.exit(0 if json.load(open('dry_run/part_${{ steps.part.outputs.n }}/queue_entry.json'))['queued'] else 1)"; then
+            echo $(( ${{ steps.part.outputs.n }} + 1 )) > series/bruno_next_part.txt
+          fi
+      - name: Upload the reel to watch
+        if: always() && steps.part.outputs.n != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: bruno-part-${{ steps.part.outputs.n }}
+          path: |
+            reelfactory/dry_run/part_${{ steps.part.outputs.n }}/*.mp4
+            reelfactory/dry_run/part_${{ steps.part.outputs.n }}/*.json
+            reelfactory/dry_run/part_${{ steps.part.outputs.n }}/*.md
+            reelfactory/bruno.log
+          retention-days: 14
+      - name: Save (episode text, report, and the queue entry only if queued)
+        if: always() && steps.part.outputs.n != ''
+        working-directory: .
+        run: |
+          n="${{ steps.part.outputs.n }}"
+          git config user.name "dashx-bruno"
+          git config user.email "dashx-bruno@users.noreply.github.com"
+          git config merge.queuejson.name "DASHX queue.json merge"
+          git config merge.queuejson.driver "python $GITHUB_WORKSPACE/poster/merge_queue.py %O %A %B"
+          for f in reelfactory/series/episodes reelfactory/series/bruno_next_part.txt reelfactory/dry_run/part_$n/report.json \
+                   reelfactory/dry_run/part_$n/report.md reelfactory/dry_run/part_$n/queue_entry.json poster/queue.json social/bruno-bhai-part-$n.mp4; do
+            [ -e "$f" ] && git add "$f"
+          done
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Bruno Bhai part $n: daily episode run"
+          for i in 1 2 3; do
+            git pull -q --no-rebase --no-edit origin main && git push -q origin HEAD:main && exit 0
+            sleep 15
+          done
+          echo "::error::could not push"; exit 1

@@ -1,6 +1,6 @@
 """Bruno Bhai episode writer (Dramatron-style, DRY RUN ONLY): logline -> 3 scene beats -> 3-4 Roman Hinglish captions ->
 1-2 short Meerut-style Hindi voice lines -> 3 portrait image-to-video prompts -> title + 2-line description + 1 link.
-Each episode is graded by a second call and rewritten ONCE if weak. Output: reelfactory/series/episodes/part_N.json + .md.
+Each episode is graded by a second call and rewritten (at most twice) if weak; the best draft is kept. Output: reelfactory/series/episodes/part_N.json + .md.
 It never writes the story bank, never queues and never posts. Model calls go through scripts/refill_bank.ask (Groq first, Gemini fallback).
 
     python scripts/bruno_episode.py 2 3 4          # needs GROQ_API_KEY and/or GEMINI_API_KEY in the environment
@@ -18,6 +18,8 @@ SERIES = ROOT / "series" / "bruno_bhai.json"
 OUT = ROOT / "series" / "episodes"
 LINK = "https://www.amazon.in/dp/B0H4QG8FKG"
 MIN_GRADE = 7
+MAX_TRIES = 3                      # first draft + up to 2 rewrites; the best graded draft is kept
+GRADE_KEYS = ("hook", "clear", "funny", "cliffhanger", "voice")
 BANNED = re.compile(r"\bsheru\b|sachin|tendulkar|kohli|virat|dhoni|rohit|bumrah|gill|pandya|jadeja|temple|mandir|masjid|church|gurudwara|\bgod\b|bhagwan|allah|puja|namaz", re.I)
 REF_START = "From the reference image"
 
@@ -49,6 +51,9 @@ def prompt(b: dict, ep: dict, prev: dict | None, feedback: str = "") -> list[dic
         "voice_lines: 1 or 2 lines in Devanagari Hindi, Meerut gully style (अबे, ओ भाई, बवाल, तगड़ा), at most 8 words each.\n"
         f"video_prompts: exactly 3, one per beat, English, each starts with '{REF_START} of Bruno Bhai,' and describes ONE simple camera shot "
         "of 3 to 5 seconds (motion, camera move, light). Bruno's look never changes. Tiger Bhai has no reference image: show only black paws.\n"
+        "The video model starts every shot FROM the reference picture (Bruno standing in the same gully lane), so each shot must stay "
+        "in that lane with Bruno in frame doing ONE simple action (swing, toss, look up, point, cheer). No cuts, no 'cut to', no other "
+        "location, no other full bodies; another dog may only appear as black paws at the edge of the frame.\n"
         "description: 2 short lines, Roman Hinglish, no hashtags, no price, no 'best'."
     )
     user = f"Episode {ep['n']}: {title_for(b, ep)}. Beat: {ep['beat']}" + (f" Key line: {ep['key_line']}." if ep.get("key_line") else "") \
@@ -87,6 +92,8 @@ def problems(e: dict, n: int, ending: str | None = None) -> list[str]:
     vp = e.get("video_prompts") or []
     if len(vp) != 3 or not all(str(p).startswith(REF_START) for p in vp):
         out.append(f"needs exactly 3 video prompts that start with '{REF_START}'")
+    if any(re.search(r"\bcut to\b|next gully|another street|rooftop view", str(p), re.I) for p in vp):
+        out.append("a video prompt leaves the reference lane (cut to / next gully): keep every shot in the same lane")
     vl = e.get("voice_lines") or []
     if not (1 <= len(vl) <= 2) or not all(re.search(r"[ऀ-ॿ]", str(v)) for v in vl):
         out.append("needs 1 or 2 Hindi (Devanagari) voice lines")
@@ -99,24 +106,33 @@ def problems(e: dict, n: int, ending: str | None = None) -> list[str]:
 
 def grade(e: dict, ask) -> dict:
     msg = ("You are a strict editor of kids' comedy reels. Grade this episode plan. Reply with ONLY JSON: "
-           '{"hook":1-10,"clear":1-10,"funny":1-10,"cliffhanger":1-10,"kid_safe":true|false,"issue":"one short sentence"}. '
-           "hook = do the first 2 seconds grab attention; clear = a kid understands what happens from the captions alone.\n\n"
+           '{"hook":1-10,"clear":1-10,"funny":1-10,"cliffhanger":1-10,"voice":1-10,"kid_safe":true|false,"issue":"one short sentence"}. '
+           "hook = do the first 2 seconds grab attention; clear = a kid understands what happens from the captions alone; "
+           "voice = the Hindi voice lines are natural words a Meerut gully kid really says (an odd or made-up word scores low). "
+           "Captions are Roman Hinglish ON PURPOSE (the channel's style): do not mark down for mixing Hindi and English.\n\n"
            + json.dumps(e, ensure_ascii=False))
     code, txt = ask([{"role": "user", "content": msg}], 0.0, 800)
     g = parse(txt) if code == 200 else None
     if not g:
         return {"ok": False, "issue": f"grader unavailable (HTTP {code})"}
     try:
-        g["ok"] = g.get("kid_safe") is True and all(int(g.get(k, 0)) >= MIN_GRADE for k in ("hook", "clear", "funny", "cliffhanger"))
+        g["ok"] = g.get("kid_safe") is True and all(int(g.get(k, 0)) >= MIN_GRADE for k in GRADE_KEYS)
     except Exception:
         g["ok"] = False
     return g
 
 
+def score(rec: dict) -> float:
+    """Which draft to keep: no rule problems first, then the editor's total."""
+    g = rec.get("grade") or {}
+    total = sum(int(g.get(k, 0) or 0) for k in GRADE_KEYS) if isinstance(g, dict) else 0
+    return (0 if rec.get("problems") else 1000) + total
+
+
 def write_one(b: dict, ep: dict, prev: dict | None, ask) -> dict:
-    """One episode: draft, check, grade, at most ONE rewrite. Returns the record that is saved."""
-    tries, feedback, rec = [], "", {}
-    for attempt in (1, 2):
+    """One episode: draft, check, grade, at most MAX_TRIES - 1 rewrites; the best draft is saved."""
+    tries, feedback, rec, best = [], "", {}, None
+    for attempt in range(1, MAX_TRIES + 1):
         code, txt = ask(prompt(b, ep, prev, feedback), 0.8, 2500)
         e = parse(txt) if code == 200 else None
         if not e:
@@ -127,9 +143,12 @@ def write_one(b: dict, ep: dict, prev: dict | None, ask) -> dict:
         g = grade(e, ask) if not probs else {"ok": False, "issue": "; ".join(probs)}
         tries.append({"attempt": attempt, "http": code, "problems": probs, "grade": g})
         rec = {**e, "title": title_for(b, ep), "link": LINK, "grade": g, "problems": probs}
+        if best is None or score(rec) > score(best):
+            best = rec
         if not probs and g.get("ok"):
             break
         feedback = "; ".join(probs) or g.get("issue", "")
+    rec = best or rec
     import refill_bank as rb  # noqa: PLC0415
     return {"part": ep["n"], "provider": rb.STATE.get("provider"), "tries": tries, "episode": rec,
             "status": "ok" if rec and not rec.get("problems") and rec.get("grade", {}).get("ok") else "weak"}

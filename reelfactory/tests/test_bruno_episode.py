@@ -15,7 +15,7 @@ GOOD = {"logline": "Bruno hits his first six.", "beats": ["stance", "six", "ball
         "voice_lines": ["अबे, देख तगड़ा छक्का!"],
         "video_prompts": [be.REF_START + " of Bruno Bhai, he lifts the bat.", be.REF_START + " of Bruno Bhai, slow motion swing.", be.REF_START + " of Bruno Bhai, ball lands near black paws."],
         "description": ["Bruno Bhai ka pehla chhakka!", "Ball gayi Tiger Bhai ki gali mein."]}
-GRADE_OK = {"hook": 8, "clear": 8, "funny": 7, "cliffhanger": 8, "kid_safe": True, "issue": ""}
+GRADE_OK = {"hook": 8, "clear": 8, "funny": 7, "cliffhanger": 8, "voice": 8, "kid_safe": True, "issue": ""}
 GRADE_LOW = dict(GRADE_OK, funny=4, issue="joke is flat")
 
 
@@ -43,12 +43,31 @@ class Writer(unittest.TestCase):
         self.assertEqual(r["episode"]["title"], "Bruno Bhai ka Pehla Chhakka 😎🏏 | Part 2 | Gully Cricket")
         self.assertTrue(r["episode"]["link"].startswith("https://"))
 
-    def test_weak_grade_gets_exactly_one_rewrite(self):
-        ask = fake_ask([GOOD, GRADE_LOW, GOOD, GRADE_LOW])
+    def test_weak_grade_gets_at_most_two_rewrites(self):
+        ask = fake_ask([GOOD, GRADE_LOW, GOOD, GRADE_LOW, GOOD, GRADE_LOW])
         r = be.write_one(self.B, self.EP2, None, ask)
         self.assertEqual(r["status"], "weak")
-        self.assertEqual(len(r["tries"]), 2)
+        self.assertEqual(len(r["tries"]), be.MAX_TRIES)
         self.assertIn("joke is flat", ask.calls[2][1]["content"])                         # the editor's note goes into the rewrite
+
+    def test_the_best_draft_is_kept_not_the_last(self):
+        better = dict(GRADE_LOW, funny=6, hook=9)
+        worse = dict(GRADE_LOW, funny=3)
+        good2 = dict(GOOD, logline="the better one")
+        ask = fake_ask([GOOD, GRADE_LOW, good2, better, GOOD, worse])
+        r = be.write_one(self.B, self.EP2, None, ask)
+        self.assertEqual(r["episode"]["logline"], "the better one")
+
+    def test_odd_voice_line_fails_the_grade(self):
+        ask = fake_ask([GOOD, dict(GRADE_OK, voice=4), GOOD, GRADE_OK])
+        r = be.write_one(self.B, self.EP2, None, ask)
+        self.assertEqual(r["status"], "ok")
+        self.assertEqual(len(r["tries"]), 2)
+
+    def test_a_shot_that_leaves_the_lane_is_rejected(self):
+        bad = json.loads(json.dumps(GOOD))
+        bad["video_prompts"][2] = be.REF_START + " of Bruno Bhai, cut to black paws in the next gully."
+        self.assertTrue(any("same lane" in p for p in be.problems(bad, 2)))
 
     def test_series_rules_are_checked_without_a_model(self):
         self.assertEqual(be.problems(GOOD, 2), [])
@@ -69,9 +88,9 @@ class Writer(unittest.TestCase):
         self.assertEqual(be.problems(fin, 10, "Season 2 jald"), [])
 
     def test_unavailable_model_is_recorded_not_invented(self):
-        r = be.write_one(self.B, self.EP2, None, fake_ask([(403, "blocked"), (503, "busy")]))
+        r = be.write_one(self.B, self.EP2, None, fake_ask([(403, "blocked"), (503, "busy"), (503, "busy")]))
         self.assertEqual(r["status"], "weak")
-        self.assertEqual([t["http"] for t in r["tries"]], [403, 503])
+        self.assertEqual([t["http"] for t in r["tries"]], [403, 503, 503])
         self.assertEqual(r["episode"], {})
 
     def test_main_writes_only_episode_files(self):
