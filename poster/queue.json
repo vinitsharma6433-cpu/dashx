@@ -4300,7 +4300,13 @@
       },
       "notes": {
         "yt_video_id": "hCGJ_5sVlPo",
-        "fb_video_id": "1473999677609358"
+        "fb_video_id": "1473999677609358",
+        "yt_comment": [
+          "ok"
+        ],
+        "yt_like": "ok",
+        "yt_engage_tries": 1,
+        "yt_engaged": true
       }
     },
     {
