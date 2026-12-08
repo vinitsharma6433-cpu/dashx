@@ -1,0 +1,13 @@
+{
+ "space": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+ "prompt": "The cool brown street dog in a white suit, black DASHX cap and dark aviator sunglasses stands in the narrow Indian gully lane. He slowly lifts the cricket bat onto his shoulder, tosses the yellow tennis ball up and catches it, then gives a confident small nod to the camera. Slow camera push in, warm evening light, realistic, smooth natural motion, same face and clothes.",
+ "token_used": true,
+ "tries": [
+  {
+   "seconds": 5.0,
+   "ok": true,
+   "wall_s": 57
+  }
+ ],
+ "ok": true
+}

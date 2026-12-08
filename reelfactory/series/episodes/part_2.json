@@ -1,0 +1,82 @@
+{
+ "part": 2,
+ "provider": "groq/openai/gpt-oss-120b",
+ "tries": [
+  {
+   "attempt": 1,
+   "http": 200,
+   "problems": [],
+   "grade": {
+    "hook": 7,
+    "clear": 6,
+    "funny": 5,
+    "cliffhanger": 6,
+    "kid_safe": true,
+    "issue": "Mixed language captions may confuse younger viewers.",
+    "ok": false
+   }
+  },
+  {
+   "attempt": 2,
+   "http": 200,
+   "problems": [],
+   "grade": {
+    "hook": 7,
+    "clear": 6,
+    "funny": 5,
+    "cliffhanger": 7,
+    "kid_safe": true,
+    "issue": "Captions mix Hindi and English, which may confuse some kids",
+    "ok": false
+   }
+  }
+ ],
+ "episode": {
+  "logline": "Bruno Bhai ka pehla chhakka, ball roof se nikal ke Tiger Bhai ke paas girti hai!",
+  "beats": [
+   "Hook: Bruno Bhai swagger karta hai, bat pakad ke ready.",
+   "Gully problem: Ball aati hai, crowd shout karta hai, Aunty ka roof dikhai deta.",
+   "DASHX payoff: Ball roof ko cross kar ke Tiger Bhai ke black paws ke paas girti, cliffhanger."
+  ],
+  "captions": [
+   [
+    "Bruno bhai ready, bat pakda!",
+    "DASHX swag on!"
+   ],
+   [
+    "Ball roof ko chhuke",
+    "Aunty ki roof pe chadh gayi!"
+   ],
+   [
+    "Tiger ke paon ke paas!",
+    "Part 3 kal"
+   ]
+  ],
+  "voice_lines": [
+   "अबे, देखो ये चहक!",
+   "ओ भाई, बवाल मच गया!"
+  ],
+  "video_prompts": [
+   "From the reference image of Bruno Bhai, a close‑up low angle as he steps into the crease, sunlight glinting on his sunglasses, camera pans slowly to his bat.",
+   "From the reference image of Bruno Bhai, medium shot of him swinging the bat, ball soaring high with motion blur, rooftop of Aunty’s house in background, bright daylight.",
+   "From the reference image of Bruno Bhai, wide shot following the ball over the roof, ending on black paws appearing on the ground in the next gully, camera tracks the ball’s arc."
+  ],
+  "description": [
+   "Bruno ka pehla chhakka, roof se nikal ke!",
+   "Tiger Bhai ke paas ball, dekhte raho!"
+  ],
+  "title": "Bruno Bhai ka Pehla Chhakka 😎🏏 | Part 2 | Gully Cricket",
+  "link": "https://www.amazon.in/dp/B0H4QG8FKG",
+  "grade": {
+   "hook": 7,
+   "clear": 6,
+   "funny": 5,
+   "cliffhanger": 7,
+   "kid_safe": true,
+   "issue": "Captions mix Hindi and English, which may confuse some kids",
+   "ok": false
+  },
+  "problems": []
+ },
+ "status": "weak"
+}

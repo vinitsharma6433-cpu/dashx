@@ -1,0 +1,65 @@
+{
+ "part": 3,
+ "episode_status": "weak",
+ "title": "Bruno Bhai aur Tiger Bhai ka Challenge 😎🏏 | Part 3 | Gully Cricket",
+ "grade": {
+  "hook": 6,
+  "clear": 8,
+  "funny": 6,
+  "cliffhanger": 7,
+  "voice": 7,
+  "kid_safe": true,
+  "issue": "The opening could be more attention‑grabbing for the first two seconds.",
+  "ok": false
+ },
+ "queued": false,
+ "shots": [
+  {
+   "shot": 1,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 58
+    }
+   ]
+  },
+  {
+   "shot": 2,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 58
+    }
+   ]
+  },
+  {
+   "shot": 3,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 58
+    }
+   ]
+  }
+ ],
+ "voice": "voice.wav",
+ "qc_pass": true,
+ "qc": {
+  "size_1080x1920": true,
+  "length_15_22s": true,
+  "no_black_bars": true,
+  "captions_inside_frame": true,
+  "audio_present": true,
+  "loudness_-14_LUFS": true
+ },
+ "duration": 15.23
+}

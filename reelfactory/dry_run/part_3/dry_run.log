@@ -1,0 +1,68 @@
+part 3: weak via groq/openai/gpt-oss-120b | tries: [(1, 200), (2, 200), (3, 200)]
+[0;93m2026-12-08 18:24:44.388392689 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Loaded as API: https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space
+{
+ "part": 3,
+ "episode_status": "weak",
+ "title": "Bruno Bhai aur Tiger Bhai ka Challenge 😎🏏 | Part 3 | Gully Cricket",
+ "grade": {
+  "hook": 6,
+  "clear": 8,
+  "funny": 6,
+  "cliffhanger": 7,
+  "voice": 7,
+  "kid_safe": true,
+  "issue": "The opening could be more attention‑grabbing for the first two seconds.",
+  "ok": false
+ },
+ "queued": false,
+ "shots": [
+  {
+   "shot": 1,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 58
+    }
+   ]
+  },
+  {
+   "shot": 2,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 58
+    }
+   ]
+  },
+  {
+   "shot": 3,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 58
+    }
+   ]
+  }
+ ],
+ "voice": "voice.wav",
+ "qc_pass": true,
+ "qc": {
+  "size_1080x1920": true,
+  "length_15_22s": true,
+  "no_black_bars": true,
+  "captions_inside_frame": true,
+  "audio_present": true,
+  "loudness_-14_LUFS": true
+ },
+ "duration": 15.23
+}

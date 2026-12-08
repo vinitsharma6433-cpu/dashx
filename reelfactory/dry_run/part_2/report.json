@@ -1,0 +1,64 @@
+{
+ "part": 2,
+ "episode_status": "weak",
+ "title": "Bruno Bhai ka Pehla Chhakka 😎🏏 | Part 2 | Gully Cricket",
+ "grade": {
+  "hook": 7,
+  "clear": 6,
+  "funny": 5,
+  "cliffhanger": 7,
+  "kid_safe": true,
+  "issue": "Captions mix Hindi and English, which may confuse some kids",
+  "ok": false
+ },
+ "queued": false,
+ "shots": [
+  {
+   "shot": 1,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 58
+    }
+   ]
+  },
+  {
+   "shot": 2,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 64
+    }
+   ]
+  },
+  {
+   "shot": 3,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 59
+    }
+   ]
+  }
+ ],
+ "voice": "voice.wav",
+ "qc_pass": true,
+ "qc": {
+  "size_1080x1920": true,
+  "length_15_22s": true,
+  "no_black_bars": true,
+  "captions_inside_frame": true,
+  "audio_present": true,
+  "loudness_-14_LUFS": true
+ },
+ "duration": 21.3
+}

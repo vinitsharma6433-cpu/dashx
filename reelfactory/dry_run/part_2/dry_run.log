@@ -1,0 +1,67 @@
+part 2: weak via groq/openai/gpt-oss-120b | tries: [(1, 200), (2, 200)]
+[0;93m2026-12-07 18:21:23.964170922 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Loaded as API: https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space
+{
+ "part": 2,
+ "episode_status": "weak",
+ "title": "Bruno Bhai ka Pehla Chhakka 😎🏏 | Part 2 | Gully Cricket",
+ "grade": {
+  "hook": 7,
+  "clear": 6,
+  "funny": 5,
+  "cliffhanger": 7,
+  "kid_safe": true,
+  "issue": "Captions mix Hindi and English, which may confuse some kids",
+  "ok": false
+ },
+ "queued": false,
+ "shots": [
+  {
+   "shot": 1,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 58
+    }
+   ]
+  },
+  {
+   "shot": 2,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 64
+    }
+   ]
+  },
+  {
+   "shot": 3,
+   "source": "ai",
+   "ok": true,
+   "tries": [
+    {
+     "seconds": 5.0,
+     "ok": true,
+     "wall_s": 59
+    }
+   ]
+  }
+ ],
+ "voice": "voice.wav",
+ "qc_pass": true,
+ "qc": {
+  "size_1080x1920": true,
+  "length_15_22s": true,
+  "no_black_bars": true,
+  "captions_inside_frame": true,
+  "audio_present": true,
+  "loudness_-14_LUFS": true
+ },
+ "duration": 21.3
+}
