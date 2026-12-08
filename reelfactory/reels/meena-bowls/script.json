@@ -1,0 +1,184 @@
+{
+  "id": "meena-bowls",
+  "title": "मीना की गेंद",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Surya challenges Meena to get him out, Meena runs in fast, his bat swings through air and the ball hits the stumps, and Dadaji catches the rebound.",
+    "idea": "Meena Bowls",
+    "generated": "2026-12-08",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "मीना की गेंद पर सूर्या का क्या हाल हुआ? 🎯",
+    "closing": "मीना ने कर दिखाया!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "meena",
+        "boardText": "चैलेंज"
+      },
+      "duration": 3.8,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "मेरा विकेट लेकर दिखाओ! देखते रहो, सूर्या!",
+      "subtitle": "मेरा विकेट लेकर दिखाओ! देखते रहो, सूर्या!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "मेरा विकेट लेकर दिखाओ!",
+          "start": 0.25,
+          "end": 2.04,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "meena",
+          "line": "देखते रहो, सूर्या!",
+          "start": 2.14,
+          "end": 3.42,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "मेरा विकेट लेकर दिखाओ!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "surya",
+        "bowler": "meena",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "ये ले मेरी तेज़ गेंद! आराम से खेलूँगा, डरो मत!",
+      "subtitle": "ये ले मेरी तेज़ गेंद! आराम से खेलूँगा, डरो मत!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "ये ले मेरी तेज़ गेंद!",
+          "start": 0.25,
+          "end": 1.65,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "surya",
+          "line": "आराम से खेलूँगा, डरो मत!",
+          "start": 1.75,
+          "end": 3.71,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "ये ले मेरी तेज़ गेंद!"
+    },
+    {
+      "id": 3,
+      "template": "catch",
+      "params": {
+        "catcher": "dadaji",
+        "watchers": [
+          "surya",
+          "meena"
+        ]
+      },
+      "duration": 4.3,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "विकेट से लौटी गेंद मैंने पकड़ ली!",
+      "subtitle": "विकेट से लौटी गेंद मैंने पकड़ ली!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "विकेट से लौटी गेंद मैंने पकड़ ली!",
+          "start": 0.25,
+          "end": 3.88,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "विकेट से लौटी गेंद मैंने पकड़ ली!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "meena",
+        "boardText": "आउट"
+      },
+      "duration": 4.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "बल्ला हवा में, गेंद विकेट में! विकेट भी गया, घमंड भी!",
+      "subtitle": "बल्ला हवा में, गेंद विकेट में! विकेट भी गया, घमंड भी!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "बल्ला हवा में, गेंद विकेट में!",
+          "start": 0.25,
+          "end": 2.27,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "meena",
+          "line": "विकेट भी गया, घमंड भी!",
+          "start": 2.37,
+          "end": 4.11,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "बल्ला हवा में, गेंद विकेट में!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

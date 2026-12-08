@@ -103,3 +103,5 @@
 - 2026-12-06 | bruno-at-the-power-cut | ब्रूनो और बिजली गई (Bruno at the Power Cut) | When the lights go off, only the glow of Bruno's collar shows the ball in the dark, and Dadaji and Meena follow it down the gali. | चमकती पट्टी ने राह दिखाई!
 - 2026-12-07 | golu-spots-it-first | गोलू ने देखा (Golu Spots It First) | Golu sees the ball going into Aunty's window before anyone else and shouts that he saw it, but it is already too late for Sachin. | नज़र तेज़, किस्मत देर!
 - 2026-12-07 | bruno-misses-the-match | ब्रूनो नहीं आया (Bruno Misses the Match) | Everyone plays badly without Bruno, and Coach and Pappu find him asleep on his favourite spot of the pitch and decide to play around him. | सोता ब्रूनो, घूमता मैच!
+- 2026-12-08 | pintu-s-wrong-decision | पिंटू का फ़ैसला (Pintu's Wrong Decision) | Pintu gives Sachin out, but Bruno's bark shows the ball hit Pintu's shoe, so Sachin is called back. | जूते ने खोला राज़!
+- 2026-12-08 | meena-bowls | मीना की गेंद (Meena Bowls) | Surya challenges Meena to get him out, Meena runs in fast, his bat swings through air and the ball hits the stumps, and Dadaji catches the rebound. | मीना ने कर दिखाया!

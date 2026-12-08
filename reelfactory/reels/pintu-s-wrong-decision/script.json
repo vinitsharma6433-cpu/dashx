@@ -1,0 +1,173 @@
+{
+  "id": "pintu-s-wrong-decision",
+  "title": "पिंटू का फ़ैसला",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Pintu gives Sachin out, but Bruno's bark shows the ball hit Pintu's shoe, so Sachin is called back.",
+    "idea": "Pintu's Wrong Decision",
+    "generated": "2026-12-08",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "पिंटू का फ़ैसला किसने पलटा? 👞",
+    "card": "पिंटू का गलत फ़ैसला!",
+    "closing": "जूते ने खोला राज़!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "sachin",
+        "boardText": "आउट"
+      },
+      "duration": 4.0,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "सचिन, तू आउट है! पिंटू, गेंद तो जूते पर लगी!",
+      "subtitle": "सचिन, तू आउट है! पिंटू, गेंद तो जूते पर लगी!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "सचिन, तू आउट है!",
+          "start": 0.25,
+          "end": 1.63,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "sachin",
+          "line": "पिंटू, गेंद तो जूते पर लगी!",
+          "start": 1.73,
+          "end": 3.64,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "सचिन, तू आउट है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "उसने तो मेरी गेंद खेली!",
+      "subtitle": "उसने तो मेरी गेंद खेली!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "उसने तो मेरी गेंद खेली!",
+          "start": 0.25,
+          "end": 2.0,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "उसने तो मेरी गेंद खेली!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ब्रूनो ने जूते की तरफ़ इशारा किया!",
+      "subtitle": "ब्रूनो ने जूते की तरफ़ इशारा किया!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "ब्रूनो ने जूते की तरफ़ इशारा किया!",
+          "start": 0.25,
+          "end": 2.69,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "ब्रूनो ने जूते की तरफ़ इशारा किया!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "sachin",
+        "boardText": "जूता"
+      },
+      "duration": 4.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "ओह, जूते पर लगी थी! अब तो मुझे वापस बुलाओ!",
+      "subtitle": "ओह, जूते पर लगी थी! अब तो मुझे वापस बुलाओ!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "ओह, जूते पर लगी थी!",
+          "start": 0.25,
+          "end": 1.85,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "sachin",
+          "line": "अब तो मुझे वापस बुलाओ!",
+          "start": 1.95,
+          "end": 3.83,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "ओह, जूते पर लगी थी!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
