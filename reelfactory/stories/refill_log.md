@@ -62,3 +62,4 @@
 - 2026-12-06 grade FAIL | Mintu's Trick | meerut 4 twist 3 funny 4 hindi 6 typos 0 | The dialogue is disjointed, lacks a funny resolution or twist, and mentions Sachin who wasn't in the
 - 2026-12-07 grade FAIL | Mintu Caught | meerut 3 twist 4 funny 5 hindi 8 typos 0 | Lacks authentic Meerut dialect and the punchline lacks a strong comedy twist.
 - 2026-12-07 | gemini/gemini-3.5-flash | Bruno Files Bench Secret | ब्रूनो और बैग की गुत्थी | {"funny": 7, "clear": 8, "natural_hindi": 9, "meerut_feel": 7, "twist": 6, "plot_matches": 8, "complete_alone": 9, "kid_safe": true, "typos": [], "issue": "The comedic twist is a bit weak and predictable for a reel punchline."} | hook score 25 WEAK (weakest: SPECIFICITY)
+- 2026-12-08 grade FAIL | Mintu Joins | meerut 3 twist 2 funny 4 hindi 9 typos 0 | The story lacks comedy, a surprising twist, and specific Meerutian dialect or local elements.
