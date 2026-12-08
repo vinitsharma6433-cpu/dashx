@@ -50,7 +50,7 @@ KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 MIN_JUDGE = 7
 MIN_MEERUT = 6   # the 'Meerut feel' and 'twist' scores of the second-model grade (same call as before, no extra Gemini call)
 MIN_TWIST = 6
-BUDGET_S = 540   # the whole run stops after this many seconds, so the daily job never hangs
+BUDGET_S = 480   # the whole run stops after this many seconds, so the daily job never hangs (the step is killed at 660 s; one round can take ~2 min)
 CALLS = {"n": 0, "cap": 12}
 STATE: dict = {"models": [], "idx": 0, "quota_hit": False, "last_raw": "", "net_retried": False, "native_tried": False}
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
@@ -737,6 +737,9 @@ def run(a) -> int:
         prior = [b for b, _ in accepted]
         probs, last = check_block(blk, prior)
         print(f"  . {clean(title_of(blk), 60)}: {hook_log(blk)}")
+        if time.time() - t0 > BUDGET_S:     # also checked inside the loop: one slow round must not run into the workflow step's hard timeout
+            stop_msg = " (time budget used up)"
+            break
         if probs and not any(k in " ".join(probs) for k in FIXABLE_NOT) and calls_left() >= 3:
             print(f"  ~ {clean(title_of(blk), 60)}: fixable problems, one repair try: {clean('; '.join(probs), 160)}")
             sys_msg = ("You fix ONE kids' Hindi cartoon story so it passes a checker. Keep the idea and the jokes, change only what the problems say. "
@@ -754,6 +757,9 @@ def run(a) -> int:
         if last == "catch" and sum(1 for b, _ in accepted if b.splitlines()[-1].startswith("- catch")) + 1 > max(1, (len(accepted) + 1) // 5):
             print(f"  x {clean(title_of(blk), 60)}: too many stories ending in a catch scene")
             continue
+        if time.time() - t0 > BUDGET_S:
+            stop_msg = " (time budget used up)"
+            break
         ok, j = judge(blk)
         if not ok:
             print(f"  x {clean(title_of(blk), 60)}: editor says {clean(json.dumps(j, ensure_ascii=False))}")

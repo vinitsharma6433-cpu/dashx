@@ -107,12 +107,12 @@ def main():
             if score < 80:
                 probs.append(f"story score {score} < 80: {'; '.join(sc_['notes'])[:140]}")
             for ln in all_lines:
-                if not ln.replace("भौं", "").strip(" !?") == "" and any(sm.similarity(ln, o) > 0.8 for o in accepted_lines):
+                if not ln.replace("भौं", "").strip(" !?") == "" and any(sm.similar_above(ln, o, 0.8) for o in accepted_lines):
                     probs.append(f"line repeats another story: {ln}")
             last_word = lambda t: t.split()[-1].strip("!?।,")
             if last_word(story["closing"]) not in STOP and any(last_word(story["closing"]) == last_word(e) for e in accepted_end):
                 probs.append("ending ends on the same word as another ending: " + last_word(story["closing"]))
-            if any(sm.similarity(story["closing"], e) > 0.6 for e in accepted_end):
+            if any(sm.similar_above(story["closing"], e, 0.6) for e in accepted_end):
                 probs.append("ending too close to another ending")
             from factory import seo as seo_mod  # noqa: PLC0415
             hook = b.get("hook", "")

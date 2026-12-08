@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import re
 from difflib import SequenceMatcher
+from functools import lru_cache
 
 from . import ROOT
 from . import spell
@@ -83,20 +84,38 @@ def cast_of(story: dict) -> set[str]:
 
 
 # ---- similarity and the corpus of everything already made ------------------------------------------
+@lru_cache(maxsize=65536)   # pure function of the text: the bank check normalises the same reference lines millions of times
 def _norm(t: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", "", t.lower())).strip()
 
 
-def _tri(t: str) -> set[str]:
+@lru_cache(maxsize=65536)
+def _tri(t: str) -> frozenset[str]:
     t = _norm(t)
-    return {t[i:i + 3] for i in range(max(1, len(t) - 2))}
+    return frozenset(t[i:i + 3] for i in range(max(1, len(t) - 2)))
+
+
+def _jaccard(a: str, b: str) -> float:
+    ta, tb = _tri(a), _tri(b)
+    return len(ta & tb) / len(ta | tb) if ta and tb else 0.0
 
 
 def similarity(a: str, b: str) -> float:
     """0..1: the larger of sequence similarity and character-trigram overlap (Jaccard)."""
-    ta, tb = _tri(a), _tri(b)
-    jac = len(ta & tb) / len(ta | tb) if ta and tb else 0.0
-    return max(SequenceMatcher(None, _norm(a), _norm(b)).ratio(), jac)
+    return max(SequenceMatcher(None, _norm(a), _norm(b)).ratio(), _jaccard(a, b))
+
+
+def similar_above(a: str, b: str, t: float) -> bool:
+    """Exactly `similarity(a, b) > t`, but fast: SequenceMatcher's cheap upper bounds (length ratio, then quick_ratio)
+    skip the slow full ratio() for the many pairs that cannot pass. Same answer as the slow way, never a different one."""
+    if _jaccard(a, b) > t:
+        return True
+    na, nb = _norm(a), _norm(b)
+    total = len(na) + len(nb)
+    if total and 2.0 * min(len(na), len(nb)) / total <= t:   # real_quick_ratio(), an upper bound of ratio()
+        return False
+    m = SequenceMatcher(None, na, nb)
+    return m.quick_ratio() > t and m.ratio() > t
 
 
 def corpus() -> dict:
@@ -176,7 +195,7 @@ def score_story(story: dict, repaired_roles: int = 0, ref: dict | None = None) -
 
     # originality: compare with every earlier plot, title and spoken line
     worst = max([similarity(story["plot_en"], p) for p in ref["plots"]] + [similarity(story["title_hi"], t) for t in ref["titles"]] + [0.0])
-    dup_lines = sum(1 for ln in lines if any(similarity(ln, o) > 0.85 for o in ref["lines"]))
+    dup_lines = sum(1 for ln in lines if any(similar_above(ln, o, 0.85) for o in ref["lines"]))
     parts["originality"] = max(0.0, 15 * (1 - max(0.0, worst - 0.35) / 0.65) - 4 * dup_lines)
     if worst > 0.8 or dup_lines:
         notes.append(f"too close to an earlier story (similarity {worst:.2f}, {dup_lines} repeated lines)")
