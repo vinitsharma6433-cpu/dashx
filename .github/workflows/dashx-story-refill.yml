@@ -64,7 +64,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}       # Groq writes first, Gemini is the fallback
         run: python scripts/refill_bank.py --target "${{ github.event.inputs.target || '2' }}" --max-calls "${{ github.event.inputs.max_calls || '12' }}" ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
       - name: Save new stories, call counter and daily line
-        if: always() && steps.stop.outputs.skip != 'true'
+        if: always() && steps.stop.outputs.skip != 'true' && github.event.inputs.dry_run != 'true'   # a dry run never commits or pushes
         continue-on-error: true
         working-directory: .
         run: |
