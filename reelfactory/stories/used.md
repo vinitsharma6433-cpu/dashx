@@ -107,3 +107,5 @@
 - 2026-12-08 | meena-bowls | मीना की गेंद (Meena Bowls) | Surya challenges Meena to get him out, Meena runs in fast, his bat swings through air and the ball hits the stumps, and Dadaji catches the rebound. | मीना ने कर दिखाया!
 - 2026-12-08 | exam-week-match | परीक्षा के दिन (Exam Week Match) | Golu and Sachin play only in the one gap between two exam papers, and every ball is counted as revision while Aunty watches. | हर गेंद पर पढ़ाई!
 - 2026-12-08 | wedding-gali | शादी की गली (Wedding Gali) | A baraat is coming and the wedding lights cover the gali, and the ball flies while Pappu and Dadaji dare not look at the groom. | बारात आई, छक्का छुपा!
+- 2026-12-08 | bruno-counts-overs | ब्रूनो गिने ओवर (Bruno Counts Overs) | Golu counts the balls wrongly, and Pintu and Sachin trust Bruno who barks exactly six times in every over. | छह भौंक, एक ओवर!
+- 2026-12-08 | bucket-stumps | बाल्टी का विकेट (Bucket Stumps) | There are no stumps so Aunty's bucket becomes the wicket, the ball splashes into the bucket, and Aunty fishes it out of the water. | बाल्टी हुई विकेट, आंटी नाराज़!

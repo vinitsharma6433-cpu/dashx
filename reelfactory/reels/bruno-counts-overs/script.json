@@ -1,0 +1,165 @@
+{
+  "id": "bruno-counts-overs",
+  "title": "ब्रूनो गिने ओवर",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Golu counts the balls wrongly, and Pintu and Sachin trust Bruno who barks exactly six times in every over.",
+    "idea": "Bruno Counts Overs",
+    "generated": "2026-12-08",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "ओवर की गिनती किसने सही की? 🔔",
+    "card": "ब्रूनो गिनता है!",
+    "closing": "छह भौंक, एक ओवर!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "pintu",
+        "boardText": "ओवर"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "ये तो सातवीं गेंद है!",
+      "subtitle": "ये तो सातवीं गेंद है!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "ये तो सातवीं गेंद है!",
+          "start": 0.25,
+          "end": 1.62,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "ये तो सातवीं गेंद है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "नहीं गोलू, अभी छठी है!",
+      "subtitle": "नहीं गोलू, अभी छठी है!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "नहीं गोलू, अभी छठी है!",
+          "start": 0.25,
+          "end": 2.02,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "नहीं गोलू, अभी छठी है!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ब्रूनो ने छह बार आवाज़ दी!",
+      "subtitle": "ब्रूनो ने छह बार आवाज़ दी!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "ब्रूनो ने छह बार आवाज़ दी!",
+          "start": 0.25,
+          "end": 2.19,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "ब्रूनो ने छह बार आवाज़ दी!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "golu",
+        "boardText": "गिनती"
+      },
+      "duration": 4.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "अब उसकी गिनती सही! मुझसे बेहतर गिनता है!",
+      "subtitle": "अब उसकी गिनती सही! मुझसे बेहतर गिनता है!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "अब उसकी गिनती सही!",
+          "start": 0.25,
+          "end": 1.97,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "golu",
+          "line": "मुझसे बेहतर गिनता है!",
+          "start": 2.07,
+          "end": 3.83,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "अब उसकी गिनती सही!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
