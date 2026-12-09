@@ -1,5 +1,5 @@
 {
- "day": "2026-12-08",
+ "day": "2026-12-09",
  "calls": 11,
  "cap": 12,
  "providers": {
@@ -694,6 +694,39 @@
    "typos": 0,
    "issue": "The story lacks comedy, a surprising twist, and specific Meerutian dialect or local elements.",
    "day": "2026-12-08"
+  },
+  "Sachin One More Six": {
+   "ok": true,
+   "meerut": 6,
+   "twist": 7,
+   "funny": 7,
+   "hindi": 9,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The plot mentions Bruno watching with Dadaji at the end, but Surya bowls while Bruno only appears br",
+   "day": "2026-12-09"
+  },
+  "Sachin's Sleepy Catch": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 5,
+   "funny": 5,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Lacks authentic Meerut slang and the sleepy catch punchline feels too plain and predictable.",
+   "day": "2026-12-09"
+  },
+  "Sachin vs Surya": {
+   "ok": false,
+   "meerut": 2,
+   "twist": 4,
+   "funny": 4,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Lacks Meerut street flavor and local slang, feeling like a very generic gully cricket trope.",
+   "day": "2026-12-09"
   }
  }
 }
