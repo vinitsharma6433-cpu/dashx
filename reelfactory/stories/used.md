@@ -109,3 +109,5 @@
 - 2026-12-08 | wedding-gali | शादी की गली (Wedding Gali) | A baraat is coming and the wedding lights cover the gali, and the ball flies while Pappu and Dadaji dare not look at the groom. | बारात आई, छक्का छुपा!
 - 2026-12-08 | bruno-counts-overs | ब्रूनो गिने ओवर (Bruno Counts Overs) | Golu counts the balls wrongly, and Pintu and Sachin trust Bruno who barks exactly six times in every over. | छह भौंक, एक ओवर!
 - 2026-12-08 | bucket-stumps | बाल्टी का विकेट (Bucket Stumps) | There are no stumps so Aunty's bucket becomes the wicket, the ball splashes into the bucket, and Aunty fishes it out of the water. | बाल्टी हुई विकेट, आंटी नाराज़!
+- 2026-12-09 | bruno-the-ball-boy | ब्रूनो बॉल बॉय (Bruno the Ball Boy) | Bruno fetches every ball so fast that the match ends in five minutes, and Coach is confused while Sachin just laughs. | मैच पाँच मिनट में खत्म!
+- 2026-12-09 | bruno-s-rooftop-rescue | ब्रूनो की छत (Bruno's Rooftop Rescue) | The ball lands on the roof, Bruno climbs the stairs and rolls it back down, and it drops right into Dadaji's lap while Golu cheers. | गेंद दादाजी की गोद में!
