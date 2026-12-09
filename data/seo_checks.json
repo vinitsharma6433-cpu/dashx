@@ -82,6 +82,30 @@
    "id": "img-alt",
    "source": "scout:IliasSami/scrawly-seo-crawler,puneetindersingh/open-seo-crawler",
    "added": "2026-11-25"
+  },
+  {
+   "type": "links_min",
+   "params": {
+    "prefix": "/p/",
+    "min": 1
+   },
+   "scope": "blog",
+   "level": "WARN",
+   "id": "links-product-blog",
+   "source": "scout:puneetindersingh/open-seo-crawler",
+   "added": "2026-12-09"
+  },
+  {
+   "type": "links_min",
+   "params": {
+    "prefix": "/blog/",
+    "min": 2
+   },
+   "scope": "blog",
+   "level": "WARN",
+   "id": "links-related-blog",
+   "source": "scout:puneetindersingh/open-seo-crawler",
+   "added": "2026-12-09"
   }
  ]
 }

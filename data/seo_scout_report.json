@@ -1,16 +1,61 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-09",
  "queries": [
-  "robots.txt validator",
-  "schema.org testing tool",
-  "core web vitals checker"
+  "website seo checker",
+  "seo linter html",
+  "robots.txt validator"
  ],
- "repos_seen": 0,
- "repos_vetted": 0,
- "verdicts": {},
- "injection_repos": [],
- "good_repos": [],
- "idea_counts": {},
- "new_checks": [],
+ "repos_seen": 4,
+ "repos_vetted": 4,
+ "verdicts": {
+  "skip": 1,
+  "candidate": 2,
+  "injection": 1
+ },
+ "injection_repos": [
+  "rvalitov/backlink-checker-php"
+ ],
+ "good_repos": [
+  {
+   "repo": "puneetindersingh/open-seo-crawler",
+   "stars": 92,
+   "license": "MIT",
+   "score": 4.0,
+   "ideas": [
+    "og-image",
+    "img-alt",
+    "single-h1",
+    "jsonld-breadcrumb",
+    "canonical-present",
+    "links-related-blog",
+    "links-product-blog"
+   ]
+  },
+  {
+   "repo": "tooladda-online/website-seo-checker",
+   "stars": 26,
+   "license": "none",
+   "score": 4.5,
+   "ideas": [
+    "viewport",
+    "jsonld-faq-blog"
+   ]
+  }
+ ],
+ "idea_counts": {
+  "og-image": 1,
+  "img-alt": 1,
+  "single-h1": 1,
+  "jsonld-breadcrumb": 1,
+  "canonical-present": 1,
+  "links-related-blog": 1,
+  "links-product-blog": 1,
+  "viewport": 1,
+  "jsonld-faq-blog": 1
+ },
+ "new_checks": [
+  "links-product-blog",
+  "links-related-blog"
+ ],
  "rejected_now": []
 }
