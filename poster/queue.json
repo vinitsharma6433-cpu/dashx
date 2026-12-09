@@ -4513,10 +4513,18 @@
           "scheduled": true,
           "publish_at": "2026-12-10T12:30:00+05:30",
           "at": "2026-12-09T00:31:57.337227+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1860124098365047",
+          "scheduled": true,
+          "publish_at": "2026-12-10T12:30:00+05:30",
+          "at": "2026-12-09T12:31:27.703040+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "f1shvtmJ5RU"
+        "yt_video_id": "f1shvtmJ5RU",
+        "fb_video_id": "1860124098365047"
       }
     },
     {
