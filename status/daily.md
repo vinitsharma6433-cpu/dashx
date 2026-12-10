@@ -1,6 +1,62 @@
 # DASHX daily report
 Written by the machine every day around 21:00 IST (autonomy/report.py). Newest first.
 
+## 2026-12-09
+<!-- day: 2026-12-09 -->
+Report time: 23:59 IST. Autonomy status: **GREEN**
+
+### Reels today (3 networks)
+| Reel | Slot | YouTube | Instagram | Facebook |
+|---|---|---|---|---|
+| meena-bowls | 12:30 | posted | posted | posted |
+| pintu-s-wrong-decision | 20:30 | posted | posted | posted |
+
+### Failures
+None today.
+
+### Post-mortem
+Nothing went wrong today.
+
+### Fixes the machine made
+None needed.
+
+### Self-changes (made / reverted)
+None today.
+
+### Trends used in the story prompt
+- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
+- Big-match fever in the gali: The kids copy a big-match mood in the gali (TV-style commentary, a replay argument, a third-umpire fight) with a tennis ball. Name no real t
+
+### What the learning loop found
+- Reels with data: 26 (need 5). Steering: ON.
+- Best format: normal (average score 55.5, 22 reels).
+- Best hook_type: question (average score 53.6, 26 reels).
+- Data source youtube_statistics: ok
+- Data source instagram_counts: ok
+- Data source facebook_counts: ok
+
+### Story bank and Gemini quota
+- Stories left: 43 = about 21 days at 2 reels a day
+- Gemini calls used in this quota day: 11/12
+
+### Trust Ladder
+- Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
+- Gate to Step 4 (owner's yes in chat): 18 of 30 days
+- Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
+- Blocker: none
+- Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
+
+## Niche and genome brief (proposals only, nothing is applied)
+- Top combo: shareable_because=cute_bruno_moment (lift 1.4x on 4 reels, newer weeks count more).
+- Why: it beat the average reel in the same window; each reel is scored from views and reactions per day.
+- Weak reel last-ball-of-the-day (score 0.1): likely weak part no tag data yet.
+- Weak reel mela-day (score 0.2): likely weak part no tag data yet.
+- Experiment emotion=suspense: n=0, lift n/a, WAIT (needs 3 reels).
+- Experiment ending_loop=cliffhanger_part2: n=0, lift n/a, WAIT (needs 3 reels).
+- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=character_closeup.
+- Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
+- Editor grade of the hand-imported stories: 65 graded so far, 52 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
+
 ## 2026-12-08
 <!-- day: 2026-12-08 -->
 Report time: 23:59 IST. Autonomy status: **GREEN**
@@ -735,58 +791,3 @@ None today.
 - Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=sound_effect_drop.
 - Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
 - Editor grade of the hand-imported stories: 38 graded so far, 30 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
-
-## 2026-11-24
-<!-- day: 2026-11-24 -->
-Report time: 23:59 IST. Autonomy status: **GREEN**
-
-### Reels today (3 networks)
-| Reel | Slot | YouTube | Instagram | Facebook |
-|---|---|---|---|---|
-| sachin-one-more-six | 12:30 | posted | posted | posted |
-| coach-vs-meena | 20:30 | posted | posted | posted |
-
-### Failures
-None today.
-
-### Post-mortem
-Nothing went wrong today.
-
-### Fixes the machine made
-None needed.
-
-### Self-changes (made / reverted)
-None today.
-
-### Trends used in the story prompt
-- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
-- Big-match fever in the gali: The kids copy a big-match mood in the gali (TV-style commentary, a replay argument, a third-umpire fight) with a tennis ball. Name no real t
-
-### What the learning loop found
-- Reels with data: 28 (need 5). Steering: ON.
-- Best format: normal (average score 55.2, 27 reels).
-- Best hook_type: question (average score 56.8, 27 reels).
-- Data source youtube_statistics: ok
-- Data source instagram_counts: ok
-- Data source facebook_counts: ok
-
-### Story bank and Gemini quota
-- Stories left: 81 = about 40 days at 2 reels a day
-- Gemini calls used in this quota day: 12/12
-
-### Trust Ladder
-- Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
-- Gate to Step 4 (owner's yes in chat): 3 of 30 days
-- Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
-- Blocker: none
-- Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
-
-## Niche and genome brief (proposals only, nothing is applied)
-- Top combo: none proven yet (5 tagged reels; a pattern needs 3+ reels and 1.2x the average).
-- Weak reel meena-s-rule (score 1.2): likely weak part the first line (hook score is low).
-- Weak reel bruno-brings-a-friend (score 5.9): likely weak part no tag data yet.
-- Experiment shareable_because=childhood_memory: n=0, lift n/a, WAIT (needs 3 reels).
-- Experiment first_3s=character_closeup: n=0, lift n/a, WAIT (needs 3 reels).
-- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=sound_effect_drop.
-- Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
-- Editor grade of the hand-imported stories: 32 graded so far, 25 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
