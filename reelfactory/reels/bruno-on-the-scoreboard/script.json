@@ -1,0 +1,165 @@
+{
+  "id": "bruno-on-the-scoreboard",
+  "title": "ब्रूनो का स्कोरबोर्ड",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Bruno steps on the chalk score and leaves paw prints, so Pintu and Golu look at the board and the score becomes six paws.",
+    "idea": "Bruno on the Scoreboard",
+    "generated": "2026-12-10",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "स्कोरबोर्ड पर ये पंजे किसके निकले? 🐾",
+    "card": "स्कोर पर पंजे!",
+    "closing": "स्कोर में पंजे ही पंजे!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "golu",
+        "boardText": "स्कोर"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "गोलू, स्कोर पर पंजे छप गए!",
+      "subtitle": "गोलू, स्कोर पर पंजे छप गए!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "गोलू, स्कोर पर पंजे छप गए!",
+          "start": 0.25,
+          "end": 2.33,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "गोलू, स्कोर पर पंजे छप गए!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "अब स्कोर कैसे गिनूँगा?",
+      "subtitle": "अब स्कोर कैसे गिनूँगा?",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "अब स्कोर कैसे गिनूँगा?",
+          "start": 0.25,
+          "end": 1.85,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "अब स्कोर कैसे गिनूँगा?"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ब्रूनो, तूने सब मिटा दिया!",
+      "subtitle": "ब्रूनो, तूने सब मिटा दिया!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "ब्रूनो, तूने सब मिटा दिया!",
+          "start": 0.25,
+          "end": 1.97,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "ब्रूनो, तूने सब मिटा दिया!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "pintu",
+        "boardText": "पंजे"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "अब स्कोर छह पंजे हुआ! चलो, यही लिख देते हैं!",
+      "subtitle": "अब स्कोर छह पंजे हुआ! चलो, यही लिख देते हैं!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "अब स्कोर छह पंजे हुआ!",
+          "start": 0.25,
+          "end": 1.81,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "pintu",
+          "line": "चलो, यही लिख देते हैं!",
+          "start": 1.91,
+          "end": 3.66,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "अब स्कोर छह पंजे हुआ!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

@@ -1,0 +1,167 @@
+{
+  "id": "coach-s-net-practice",
+  "title": "कोच की नेट",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Coach ties a net between two poles and Sachin hits a ball right through it and onto Dadaji.",
+    "idea": "Coach's Net Practice",
+    "generated": "2026-12-10",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "कोच की नेट में छेद किसने किया? 🥅",
+    "card": "कोच की नई नेट!",
+    "closing": "नेट फटी, दादाजी हँसे!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "coach",
+        "right": "sachin",
+        "boardText": "नेट"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "देखो, मेरी नेट कितनी मज़बूत है!",
+      "subtitle": "देखो, मेरी नेट कितनी मज़बूत है!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "देखो, मेरी नेट कितनी मज़बूत है!",
+          "start": 0.25,
+          "end": 2.69,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "देखो, मेरी नेट कितनी मज़बूत है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "coach",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "अब ये गेंद मारकर दिखा!",
+      "subtitle": "अब ये गेंद मारकर दिखा!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "अब ये गेंद मारकर दिखा!",
+          "start": 0.25,
+          "end": 2.25,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "अब ये गेंद मारकर दिखा!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "dadaji"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "नेट फाड़ दी, दादाजी पकड़ो!",
+      "subtitle": "नेट फाड़ दी, दादाजी पकड़ो!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "नेट फाड़ दी, दादाजी पकड़ो!",
+          "start": 0.25,
+          "end": 2.27,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "नेट फाड़ दी, दादाजी पकड़ो!"
+    },
+    {
+      "id": 4,
+      "template": "catch",
+      "params": {
+        "catcher": "dadaji",
+        "watchers": [
+          "sachin",
+          "coach"
+        ]
+      },
+      "duration": 5.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "कोच जी, आपकी नेट फट गई! मेरी मेहनत बेकार गई!",
+      "subtitle": "कोच जी, आपकी नेट फट गई! मेरी मेहनत बेकार गई!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "कोच जी, आपकी नेट फट गई!",
+          "start": 0.25,
+          "end": 2.84,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "coach",
+          "line": "मेरी मेहनत बेकार गई!",
+          "start": 2.94,
+          "end": 4.81,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "कोच जी, आपकी नेट फट गई!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
