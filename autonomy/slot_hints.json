@@ -1,13 +1,13 @@
 {
   "best_slot": "20:30",
   "slots": {
-    "20:30": {
-      "avg": 54.6,
-      "n": 13
-    },
     "12:30": {
-      "avg": 52.6,
-      "n": 13
+      "avg": 52.0,
+      "n": 14
+    },
+    "20:30": {
+      "avg": 53.9,
+      "n": 12
     }
   },
   "note": "A suggestion only. The two slots (12:30 and 20:30) are fixed in queue_config.json and the machine never changes them."
