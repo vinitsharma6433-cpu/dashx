@@ -4635,10 +4635,18 @@
           "scheduled": true,
           "publish_at": "2026-12-11T12:30:00+05:30",
           "at": "2026-12-10T00:32:20.714058+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1195512186494849",
+          "scheduled": true,
+          "publish_at": "2026-12-11T12:30:00+05:30",
+          "at": "2026-12-10T12:33:19.479993+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "UveKkriHYtw"
+        "yt_video_id": "UveKkriHYtw",
+        "fb_video_id": "1195512186494849"
       }
     },
     {
