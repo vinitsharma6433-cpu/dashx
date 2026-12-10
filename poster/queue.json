@@ -4605,7 +4605,13 @@
       },
       "notes": {
         "yt_video_id": "fyOgrypVSpE",
-        "fb_video_id": "4653901114825763"
+        "fb_video_id": "4653901114825763",
+        "yt_comment": [
+          "ok"
+        ],
+        "yt_like": "ok",
+        "yt_engage_tries": 1,
+        "yt_engaged": true
       }
     },
     {
