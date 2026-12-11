@@ -28,15 +28,15 @@
     "drop_alert_until": null,
     "last_drop": "",
     "owner_ready": false,
-    "progress": "18 of 30 days",
+    "progress": "19 of 30 days",
     "blocker": "",
     "evidence": ""
   },
   "refill_errors": {
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "error": false,
     "before": 0,
     "streak": 0
   },
-  "updated": "2026-12-10T22:35+05:30"
+  "updated": "2026-12-11T13:15+05:30"
 }
