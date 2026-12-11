@@ -115,3 +115,5 @@
 - 2026-12-10 | pickle-jars | अचार के मर्तबान (Pickle Jars) | Aunty dries pickle jars on the wall, Surya promises to bowl straight, Sachin's shot flies toward the jars, and Aunty catches the ball and a jar together. | अचार भी सुरक्षित, गेंद भी!
 - 2026-12-10 | bruno-s-birthday | ब्रूनो का जन्मदिन (Bruno's Birthday) | The gali plans a surprise party for Bruno, Bruno finds the cake early, and Pappu ends up wearing the cake while Meena laughs. | केक पप्पू की शर्ट पर!
 - 2026-12-10 | coach-s-net-practice | कोच की नेट (Coach's Net Practice) | Coach ties a net between two poles and Sachin hits a ball right through it and onto Dadaji. | नेट फटी, दादाजी हँसे!
+- 2026-12-11 | bruno-hears-the-ice-cream-be | ब्रूनो और कुल्फ़ी (Bruno Hears the Ice-cream Bell) | The kulfi bell rings and Golu and the whole team run, but Bruno stays and guards the pitch, and Chhotu rewards him with an ice cream. | वफ़ादार ब्रूनो, ठंडा तोहफ़ा!
+- 2026-12-11 | aunty-s-window-rule | आंटी की खिड़की (Aunty's Window Rule) | Aunty puts up a sign that sixes are not allowed, but Surya hits a six anyway and the ball lands in her pot of laddoos while Bruno watches. | मनाही तोड़ी, लड्डू मिले!
