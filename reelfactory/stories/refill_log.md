@@ -66,3 +66,6 @@
 - 2026-12-09 grade PASS | Sachin One More Six | meerut 6 twist 7 funny 7 hindi 9 typos 0 | The plot mentions Bruno watching with Dadaji at the end, but Surya bowls while Bruno only appears br
 - 2026-12-09 grade FAIL | Sachin's Sleepy Catch | meerut 4 twist 5 funny 5 hindi 7 typos 0 | Lacks authentic Meerut slang and the sleepy catch punchline feels too plain and predictable.
 - 2026-12-09 grade FAIL | Sachin vs Surya | meerut 2 twist 4 funny 4 hindi 7 typos 0 | Lacks Meerut street flavor and local slang, feeling like a very generic gully cricket trope.
+- 2026-12-10 grade FAIL | Surya Says Sorry | meerut 4 twist 2 funny 4 hindi 8 typos 0 | The resolution is too predictable and lacks a sharp comic punchline or Meerut slang flavor.
+- 2026-12-10 grade FAIL | Sankranti Kite and Ball | meerut 4 twist 3 funny 4 hindi 7 typos 0 | The climax lacks a comedic punchline or surprising twist, and the dialogue misses authentic Meerut g
+- 2026-12-10 grade FAIL | Diwali Lamps | meerut 3 twist 1 funny 2 hindi 7 typos 0 | Lacks any comedy, conflict, punchline, or local Meerut flavor.

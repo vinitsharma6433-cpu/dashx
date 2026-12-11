@@ -1,5 +1,5 @@
 {
- "day": "2026-12-09",
+ "day": "2026-12-10",
  "calls": 11,
  "cap": 12,
  "providers": {
@@ -727,6 +727,39 @@
    "typos": 0,
    "issue": "Lacks Meerut street flavor and local slang, feeling like a very generic gully cricket trope.",
    "day": "2026-12-09"
+  },
+  "Surya Says Sorry": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 2,
+   "funny": 4,
+   "hindi": 8,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The resolution is too predictable and lacks a sharp comic punchline or Meerut slang flavor.",
+   "day": "2026-12-10"
+  },
+  "Sankranti Kite and Ball": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 3,
+   "funny": 4,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The climax lacks a comedic punchline or surprising twist, and the dialogue misses authentic Meerut g",
+   "day": "2026-12-10"
+  },
+  "Diwali Lamps": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 1,
+   "funny": 2,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Lacks any comedy, conflict, punchline, or local Meerut flavor.",
+   "day": "2026-12-10"
   }
  }
 }
