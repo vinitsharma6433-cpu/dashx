@@ -3,6 +3,7 @@
   "https://dashx-store-api.onrender.com/": "",
   "https://dashx-store-api.onrender.com/blog": "2026-12-11",
   "https://dashx-store-api.onrender.com/blog/cosco-cricket-tennis-ball-pack-of-6": "2026-12-07",
+  "https://dashx-store-api.onrender.com/blog/cosco-rubber-light-cricket-tennis-ball-pack-of-6": "2026-12-12",
   "https://dashx-store-api.onrender.com/blog/cricket-tennis-ball-machine": "2026-12-03",
   "https://dashx-store-api.onrender.com/blog/cricket-tennis-ball-pack-of-10-munna": "2026-12-04",
   "https://dashx-store-api.onrender.com/blog/cricket-tennis-ball-pack-of-6": "2026-12-04",
@@ -28,7 +29,7 @@
   "https://dashx-store-api.onrender.com/blog/tennis-ball-for-diwali-cricket-match": "2026-11-19",
   "https://dashx-store-api.onrender.com/blog/vicky-cricket-tennis-ball-pack-of-6-green": "2026-12-08",
   "https://dashx-store-api.onrender.com/blog/vicky-hard-cricket-tennis-balls-pack-of-6": "2026-12-11",
-  "https://dashx-store-api.onrender.com/blog/yellow-tennis-ball-cricket-90g": "2026-11-18",
+  "https://dashx-store-api.onrender.com/blog/yellow-tennis-ball-cricket-90g": "2026-12-12",
   "https://dashx-store-api.onrender.com/contact": "",
   "https://dashx-store-api.onrender.com/p/dashx-02-munna-red-pack-of-10": "",
   "https://dashx-store-api.onrender.com/p/dashx-501-munna-pack-of-10": "",
@@ -50,6 +51,7 @@
  "last_ping": {
   "https://dashx-store-api.onrender.com/blog": "2026-12-11",
   "https://dashx-store-api.onrender.com/blog/cosco-cricket-tennis-ball-pack-of-6": "2026-12-06",
+  "https://dashx-store-api.onrender.com/blog/cosco-rubber-light-cricket-tennis-ball-pack-of-6": "2026-12-11",
   "https://dashx-store-api.onrender.com/blog/cricket-tennis-ball-machine": "2026-12-03",
   "https://dashx-store-api.onrender.com/blog/cricket-tennis-ball-pack-of-10-munna": "2026-12-04",
   "https://dashx-store-api.onrender.com/blog/cricket-tennis-ball-pack-of-6": "2026-12-04",
@@ -75,6 +77,6 @@
   "https://dashx-store-api.onrender.com/blog/tennis-ball-for-diwali-cricket-match": "2026-11-18",
   "https://dashx-store-api.onrender.com/blog/vicky-cricket-tennis-ball-pack-of-6-green": "2026-12-08",
   "https://dashx-store-api.onrender.com/blog/vicky-hard-cricket-tennis-balls-pack-of-6": "2026-12-11",
-  "https://dashx-store-api.onrender.com/blog/yellow-tennis-ball-cricket-90g": "2026-11-17"
+  "https://dashx-store-api.onrender.com/blog/yellow-tennis-ball-cricket-90g": "2026-12-11"
  }
 }
