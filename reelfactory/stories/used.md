@@ -117,3 +117,5 @@
 - 2026-12-10 | coach-s-net-practice | कोच की नेट (Coach's Net Practice) | Coach ties a net between two poles and Sachin hits a ball right through it and onto Dadaji. | नेट फटी, दादाजी हँसे!
 - 2026-12-11 | bruno-hears-the-ice-cream-be | ब्रूनो और कुल्फ़ी (Bruno Hears the Ice-cream Bell) | The kulfi bell rings and Golu and the whole team run, but Bruno stays and guards the pitch, and Chhotu rewards him with an ice cream. | वफ़ादार ब्रूनो, ठंडा तोहफ़ा!
 - 2026-12-11 | aunty-s-window-rule | आंटी की खिड़की (Aunty's Window Rule) | Aunty puts up a sign that sixes are not allowed, but Surya hits a six anyway and the ball lands in her pot of laddoos while Bruno watches. | मनाही तोड़ी, लड्डू मिले!
+- 2026-12-12 | dadaji-s-old-bat | दादाजी का पुराना बल्ला (Dadaji's Old Bat) | Dadaji brings his heavy old bat, Surya hits a six that nobody can explain, and Pintu says Dadaji just smiles and says it was like in his time. | पुराना बल्ला, नया धमाका!
+- 2026-12-12 | pappu-becomes-captain | पप्पू कप्तान (Pappu Becomes Captain) | Pappu becomes captain and gives himself the easiest job of a fielder who never moves, while Coach and Meena watch. | कप्तान खड़ा, टीम परेशान!

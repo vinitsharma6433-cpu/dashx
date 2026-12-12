@@ -1,0 +1,165 @@
+{
+  "id": "pappu-becomes-captain",
+  "title": "पप्पू कप्तान",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Pappu becomes captain and gives himself the easiest job of a fielder who never moves, while Coach and Meena watch.",
+    "idea": "Pappu Becomes Captain",
+    "generated": "2026-12-12",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "कप्तान पप्पू ने खुद को कौन सी जगह दी? 🪑",
+    "card": "पप्पू बना कप्तान!",
+    "closing": "कप्तान खड़ा, टीम परेशान!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "pappu",
+        "right": "coach",
+        "boardText": "कप्तान"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "आज मैं कप्तान हूँ, सब सुनो!",
+      "subtitle": "आज मैं कप्तान हूँ, सब सुनो!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "आज मैं कप्तान हूँ, सब सुनो!",
+          "start": 0.25,
+          "end": 2.49,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "आज मैं कप्तान हूँ, सब सुनो!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "pappu",
+        "bowler": "meena",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "पप्पू भैया, आप कहाँ खड़े होंगे?",
+      "subtitle": "पप्पू भैया, आप कहाँ खड़े होंगे?",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "पप्पू भैया, आप कहाँ खड़े होंगे?",
+          "start": 0.25,
+          "end": 2.26,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "पप्पू भैया, आप कहाँ खड़े होंगे?"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "pappu",
+        "watcher": "meena"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "मैं यहीं खड़ा रहूँगा, हिलूँगा नहीं!",
+      "subtitle": "मैं यहीं खड़ा रहूँगा, हिलूँगा नहीं!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "मैं यहीं खड़ा रहूँगा, हिलूँगा नहीं!",
+          "start": 0.25,
+          "end": 2.85,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "मैं यहीं खड़ा रहूँगा, हिलूँगा नहीं!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "coach",
+        "right": "pappu",
+        "boardText": "जगह"
+      },
+      "duration": 3.8,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "ये कैसी फ़ील्डिंग है? कप्तान की मर्ज़ी है!",
+      "subtitle": "ये कैसी फ़ील्डिंग है? कप्तान की मर्ज़ी है!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "ये कैसी फ़ील्डिंग है?",
+          "start": 0.25,
+          "end": 1.79,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "pappu",
+          "line": "कप्तान की मर्ज़ी है!",
+          "start": 1.89,
+          "end": 3.38,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "ये कैसी फ़ील्डिंग है?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

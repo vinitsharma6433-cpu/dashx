@@ -1,0 +1,181 @@
+{
+  "id": "dadaji-s-old-bat",
+  "title": "दादाजी का पुराना बल्ला",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Dadaji brings his heavy old bat, Surya hits a six that nobody can explain, and Pintu says Dadaji just smiles and says it was like in his time.",
+    "idea": "Dadaji's Old Bat",
+    "generated": "2026-12-12",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "दादाजी का भारी बल्ला क्या चमत्कार कर गया? 🏏",
+    "card": "दादाजी का पुराना बल्ला!",
+    "closing": "पुराना बल्ला, नया धमाका!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "dadaji",
+        "boardText": "बल्ला"
+      },
+      "duration": 5.7,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, ये बल्ला बहुत भारी है! हमारे ज़माने में यही चलता था!",
+      "subtitle": "दादाजी, ये बल्ला बहुत भारी है! हमारे ज़माने में यही चलता था!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "दादाजी, ये बल्ला बहुत भारी है!",
+          "start": 0.25,
+          "end": 2.34,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "हमारे ज़माने में यही चलता था!",
+          "start": 2.44,
+          "end": 5.51,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "दादाजी, ये बल्ला बहुत भारी है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "surya",
+        "bowler": "sachin",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "संभल, तेज़ गेंद आ रही!",
+      "subtitle": "संभल, तेज़ गेंद आ रही!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "संभल, तेज़ गेंद आ रही!",
+          "start": 0.25,
+          "end": 2.06,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "संभल, तेज़ गेंद आ रही!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "surya",
+        "watcher": "pintu"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "पूरा ज़ोर लगाकर छक्का! गेंद छत के पार!",
+      "subtitle": "पूरा ज़ोर लगाकर छक्का! गेंद छत के पार!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "पूरा ज़ोर लगाकर छक्का!",
+          "start": 0.25,
+          "end": 1.96,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "pintu",
+          "line": "गेंद छत के पार!",
+          "start": 2.06,
+          "end": 3.38,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "पूरा ज़ोर लगाकर छक्का!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "dadaji",
+        "right": "pintu",
+        "boardText": "मुस्कान"
+      },
+      "duration": 4.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, ये कैसे हुआ? बेटा, ये हमारा ज़माना!",
+      "subtitle": "दादाजी, ये कैसे हुआ? बेटा, ये हमारा ज़माना!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "दादाजी, ये कैसे हुआ?",
+          "start": 0.25,
+          "end": 1.97,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "बेटा, ये हमारा ज़माना!",
+          "start": 2.07,
+          "end": 4.44,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "दादाजी, ये कैसे हुआ?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
