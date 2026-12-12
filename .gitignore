@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+# Bruno daily run: only the reports are kept in git; videos go to the workflow artifact (or social/ when queued)
+reelfactory/dry_run/**/*.mp4
+reelfactory/dry_run/**/*.wav
+reelfactory/dry_run/**/*.log
