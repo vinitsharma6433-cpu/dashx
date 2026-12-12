@@ -1338,3 +1338,16 @@ tags: hook_type=visual_shock
 - run-up | coach | sachin | | coach: बैग चाय वाली बेंच पर है!
 - shot | sachin | bruno | | sachin: आराम से एक छक्का! // bruno: भौं भौं!
 - face-off | coach | sachin | जुगाड़ | coach: तगड़ा जुगाड़ है! // sachin: क्या इसमें बिस्किट छुपाया?
+
+<!-- auto-written 2026-12-12 by gemini/gemini-3.7-flash; passed the same checks as hand-written stories + editor grade >= 7 -->
+
+## Begum Bridge Mystery | नया खिलाड़ी बेगम पुल वाला
+plot: Pappu plans to rattle the new boy Chhotu, but Chhotu uses his balanced bat to hit a huge six that Dadaji catches calmly, making Coach laugh out loud.
+ending: कुर्सी पर कैच पक्का!
+hook: पप्पू भैया का घमंड उल्टा पड़ गया! 🏏
+card: नया खिलाड़ी आया!
+tags: hook_type=absurdity; first_3s=fast_action; emotion=laughter; structure=twist_ending; pacing_bucket=cuts_fast; ending_loop=punchline_freeze; shareable_because=unexpected_twist
+- face-off | pappu | chhotu | घमंड | pappu: नए लड़के को अभी उड़ाता हूँ! // chhotu: बेगम पुल का बल्ला चलेगा!
+- run-up | pappu | chhotu | | pappu: देख मेरी सबसे तेज़ गेंद!
+- shot | chhotu | coach | | chhotu: ये गया सीधा छक्का!
+- catch | dadaji | pappu | coach | dadaji: वाह, गेंद सीधी झोली में! // coach: हा हा, कप्तान का पोपट!

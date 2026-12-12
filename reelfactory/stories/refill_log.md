@@ -69,3 +69,6 @@
 - 2026-12-10 grade FAIL | Surya Says Sorry | meerut 4 twist 2 funny 4 hindi 8 typos 0 | The resolution is too predictable and lacks a sharp comic punchline or Meerut slang flavor.
 - 2026-12-10 grade FAIL | Sankranti Kite and Ball | meerut 4 twist 3 funny 4 hindi 7 typos 0 | The climax lacks a comedic punchline or surprising twist, and the dialogue misses authentic Meerut g
 - 2026-12-10 grade FAIL | Diwali Lamps | meerut 3 twist 1 funny 2 hindi 7 typos 0 | Lacks any comedy, conflict, punchline, or local Meerut flavor.
+- 2026-12-11 grade FAIL | Raksha Bandhan Match | meerut 4 twist 3 funny 4 hindi 7 typos 0 | Lacks a genuine comedic punchline and twist, feeling like a generic sweet moment rather than a funny
+- 2026-12-11 grade FAIL | Mela Day | meerut 4 twist 3 funny 4 hindi 7 typos 0 | The dialogue is overly expository and lacks genuine Meerut dialect, organic humor, and a punchy twis
+- 2026-12-12 | gemini/gemini-3.7-flash | Begum Bridge Mystery | नया खिलाड़ी बेगम पुल वाला | {"funny": 7, "clear": 9, "natural_hindi": 9, "meerut_feel": 7, "twist": 6, "plot_matches": 9, "complete_alone": 9, "kid_safe": true, "typos": [], "issue": "The twist is slightly generic and lacks a truly surprising comedic punchline."} | hook score 45 OK (weakest: SPECIFICITY)

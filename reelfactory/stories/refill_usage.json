@@ -1,5 +1,5 @@
 {
- "day": "2026-12-10",
+ "day": "2026-12-11",
  "calls": 11,
  "cap": 12,
  "providers": {
@@ -760,6 +760,28 @@
    "typos": 0,
    "issue": "Lacks any comedy, conflict, punchline, or local Meerut flavor.",
    "day": "2026-12-10"
+  },
+  "Raksha Bandhan Match": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 3,
+   "funny": 4,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Lacks a genuine comedic punchline and twist, feeling like a generic sweet moment rather than a funny",
+   "day": "2026-12-11"
+  },
+  "Mela Day": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 3,
+   "funny": 4,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The dialogue is overly expository and lacks genuine Meerut dialect, organic humor, and a punchy twis",
+   "day": "2026-12-11"
   }
  }
 }
