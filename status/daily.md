@@ -3,13 +3,13 @@ Written by the machine every day around 21:00 IST (autonomy/report.py). Newest f
 
 ## 2026-12-12
 <!-- day: 2026-12-12 -->
-Report time: 13:18 IST. Autonomy status: **GREEN**
+Report time: 22:38 IST. Autonomy status: **GREEN**
 
 ### Reels today (3 networks)
 | Reel | Slot | YouTube | Instagram | Facebook |
 |---|---|---|---|---|
 | bruno-s-rooftop-rescue | 12:30 | posted | posted | posted |
-| bruno-the-ball-boy | 20:30 | scheduled | waiting | scheduled |
+| bruno-the-ball-boy | 20:30 | posted | posted | posted |
 
 ### Failures
 None today.
@@ -37,7 +37,7 @@ None today.
 
 ### Story bank and Gemini quota
 - Stories left: 38 = about 19 days at 2 reels a day
-- Gemini calls used in this quota day: 11/12
+- Gemini calls used in this quota day: 0/12
 
 ### Trust Ladder
 - Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
