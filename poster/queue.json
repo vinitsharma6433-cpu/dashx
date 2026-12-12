@@ -4940,10 +4940,18 @@
           "scheduled": true,
           "publish_at": "2026-12-13T20:30:00+05:30",
           "at": "2026-12-12T08:32:13.222367+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1022051004289345",
+          "scheduled": true,
+          "publish_at": "2026-12-13T20:30:00+05:30",
+          "at": "2026-12-12T20:33:17.605084+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "it9cSPuYFN8"
+        "yt_video_id": "it9cSPuYFN8",
+        "fb_video_id": "1022051004289345"
       }
     },
     {
