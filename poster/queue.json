@@ -4879,10 +4879,18 @@
           "scheduled": true,
           "publish_at": "2026-12-13T12:30:00+05:30",
           "at": "2026-12-12T00:31:25.925437+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1889318792262252",
+          "scheduled": true,
+          "publish_at": "2026-12-13T12:30:00+05:30",
+          "at": "2026-12-12T12:32:29.529323+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "4GoQKktnyXg"
+        "yt_video_id": "4GoQKktnyXg",
+        "fb_video_id": "1889318792262252"
       }
     },
     {
