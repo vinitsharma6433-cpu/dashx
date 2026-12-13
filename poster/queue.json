@@ -4910,7 +4910,13 @@
       },
       "notes": {
         "yt_video_id": "4GoQKktnyXg",
-        "fb_video_id": "1889318792262252"
+        "fb_video_id": "1889318792262252",
+        "yt_comment": [
+          "ok"
+        ],
+        "yt_like": "ok",
+        "yt_engage_tries": 1,
+        "yt_engaged": true
       }
     },
     {
