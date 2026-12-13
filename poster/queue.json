@@ -5062,10 +5062,18 @@
           "scheduled": true,
           "publish_at": "2026-12-14T20:30:00+05:30",
           "at": "2026-12-13T08:34:27.292794+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/2394420234638585",
+          "scheduled": true,
+          "publish_at": "2026-12-14T20:30:00+05:30",
+          "at": "2026-12-13T20:30:42.256890+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "EBBexlLKVB8"
+        "yt_video_id": "EBBexlLKVB8",
+        "fb_video_id": "2394420234638585"
       }
     },
     {
