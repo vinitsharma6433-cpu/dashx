@@ -119,3 +119,5 @@
 - 2026-12-11 | aunty-s-window-rule | आंटी की खिड़की (Aunty's Window Rule) | Aunty puts up a sign that sixes are not allowed, but Surya hits a six anyway and the ball lands in her pot of laddoos while Bruno watches. | मनाही तोड़ी, लड्डू मिले!
 - 2026-12-12 | dadaji-s-old-bat | दादाजी का पुराना बल्ला (Dadaji's Old Bat) | Dadaji brings his heavy old bat, Surya hits a six that nobody can explain, and Pintu says Dadaji just smiles and says it was like in his time. | पुराना बल्ला, नया धमाका!
 - 2026-12-12 | pappu-becomes-captain | पप्पू कप्तान (Pappu Becomes Captain) | Pappu becomes captain and gives himself the easiest job of a fielder who never moves, while Coach and Meena watch. | कप्तान खड़ा, टीम परेशान!
+- 2026-12-13 | chhotu-s-shop-match | छोटू की दुकान (Chhotu's Shop Match) | The match moves to the shop lane, and Sachin's ball knocks down a pyramid of cans, so Chhotu and Golu rebuild it together. | डिब्बों का ढेर फिर खड़ा!
+- 2026-12-13 | bruno-and-the-tiffin | ब्रूनो और टिफ़िन (Bruno and the Tiffin) | Bruno steals Golu's tiffin, and when Aunty opens it she finds the cricket ball that Golu had hidden from his mother. | टिफ़िन खुला, पोल खुली!

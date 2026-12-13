@@ -1,0 +1,173 @@
+{
+  "id": "bruno-and-the-tiffin",
+  "title": "ब्रूनो और टिफ़िन",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Bruno steals Golu's tiffin, and when Aunty opens it she finds the cricket ball that Golu had hidden from his mother.",
+    "idea": "Bruno and the Tiffin",
+    "generated": "2026-12-13",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "गोलू के टिफ़िन में क्या छुपा था? 🍱",
+    "card": "टिफ़िन में क्या है?",
+    "closing": "टिफ़िन खुला, पोल खुली!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "bruno",
+        "boardText": "टिफ़िन"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "ब्रूनो, ये मेरा खाना है!",
+      "subtitle": "ब्रूनो, ये मेरा खाना है!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "ब्रूनो, ये मेरा खाना है!",
+          "start": 0.25,
+          "end": 1.85,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "ब्रूनो, ये मेरा खाना है!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "golu",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "जल्दी कर!",
+      "subtitle": "जल्दी कर!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "जल्दी कर!",
+          "start": 0.25,
+          "end": 1.19,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "जल्दी कर!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "golu",
+        "watcher": "aunty"
+      },
+      "duration": 4.9,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "आंटी, मेरा टिफ़िन किसी ने उठा लिया! ला, मैं देखूँ इसमें क्या है!",
+      "subtitle": "आंटी, मेरा टिफ़िन किसी ने उठा लिया! ला, मैं देखूँ इसमें क्या है!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "आंटी, मेरा टिफ़िन किसी ने उठा लिया!",
+          "start": 0.25,
+          "end": 2.51,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "aunty",
+          "line": "ला, मैं देखूँ इसमें क्या है!",
+          "start": 2.61,
+          "end": 4.48,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "आंटी, मेरा टिफ़िन किसी ने उठा लिया!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "aunty",
+        "right": "golu",
+        "boardText": "गेंद"
+      },
+      "duration": 4.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "अरे, इसमें तो क्रिकेट की गेंद है! आंटी, मम्मी को मत बताना!",
+      "subtitle": "अरे, इसमें तो क्रिकेट की गेंद है! आंटी, मम्मी को मत बताना!",
+      "dialogue": [
+        {
+          "speaker": "aunty",
+          "line": "अरे, इसमें तो क्रिकेट की गेंद है!",
+          "start": 0.25,
+          "end": 2.32,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "golu",
+          "line": "आंटी, मम्मी को मत बताना!",
+          "start": 2.42,
+          "end": 4.19,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "aunty",
+      "line": "अरे, इसमें तो क्रिकेट की गेंद है!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
