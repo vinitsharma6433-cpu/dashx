@@ -72,3 +72,6 @@
 - 2026-12-11 grade FAIL | Raksha Bandhan Match | meerut 4 twist 3 funny 4 hindi 7 typos 0 | Lacks a genuine comedic punchline and twist, feeling like a generic sweet moment rather than a funny
 - 2026-12-11 grade FAIL | Mela Day | meerut 4 twist 3 funny 4 hindi 7 typos 0 | The dialogue is overly expository and lacks genuine Meerut dialect, organic humor, and a punchy twis
 - 2026-12-12 | gemini/gemini-3.7-flash | Begum Bridge Mystery | नया खिलाड़ी बेगम पुल वाला | {"funny": 7, "clear": 9, "natural_hindi": 9, "meerut_feel": 7, "twist": 6, "plot_matches": 9, "complete_alone": 9, "kid_safe": true, "typos": [], "issue": "The twist is slightly generic and lacks a truly surprising comedic punchline."} | hook score 45 OK (weakest: SPECIFICITY)
+- 2026-12-12 grade FAIL | Monsoon Pitch | meerut 3 twist 3 funny 4 hindi 7 typos 0 | Lacks a sharp comedic punchline and local Meerut flavor, feeling more like a generic rhyme.
+- 2026-12-12 grade FAIL | Summer Afternoon | meerut 4 twist 3 funny 4 hindi 7 typos 0 | Characters suddenly appear without plot mention and the ending lacks a punchline or twist.
+- 2026-12-12 grade FAIL | Winter Morning | meerut 3 twist 2 funny 3 hindi 7 typos 0 | Lacks a funny punchline, twist, and Meerut-specific flavor.
