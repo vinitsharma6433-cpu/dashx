@@ -1,22 +1,22 @@
-# DASHX NotebookLM pack, week 2026-W50
-<!-- week: 2026-W50 -->
+# DASHX NotebookLM pack, week 2026-W51
+<!-- week: 2026-W51 -->
 
 How to use: open NotebookLM, make a notebook, paste this whole page as a source, add the reel links as sources, then ask the study questions.
 Written by the machine once a week. Our own numbers only; public reels are links and numbers only (no titles, no channel names, no text).
 
 ## (a) Our top 5 reels (score = views and reactions per day)
-- summer-afternoon (score 300.0, views/day 1.1, reactions/day 4.21; tags: no tags yet) youtube: https://www.youtube.com/shorts/XB87X6XreN4; instagram: https://www.instagram.com/reel/DgkjlS4AYE4/; facebook: https://www.facebook.com/reel/2392707911529601
-- meena-s-captain-day (score 278.3, views/day 0.8, reactions/day 3.12; tags: no tags yet) youtube: https://www.youtube.com/shorts/nFAHqkVND6I; instagram: https://www.instagram.com/reel/Dgjsj7FPBAI/; facebook: https://www.facebook.com/reel/2090181561499502
-- old-ball-retires (score 263.8, views/day 0.9, reactions/day 1.4; tags: no tags yet) youtube: https://www.youtube.com/shorts/f1dwhlaEvPc; instagram: https://www.instagram.com/reel/Dgb-cuPIELW/; facebook: https://www.facebook.com/reel/40414964954785421
-- coach-s-diet (score 230.8, views/day 6.4, reactions/day 0.54; tags: no tags yet) youtube: https://www.youtube.com/shorts/xAVStYl99SE; instagram: https://www.instagram.com/reel/DgFp4sHgNzz/; facebook: https://www.facebook.com/reel/2270717820141145
-- golu-s-spy (score 226.5, views/day 1.8, reactions/day 0.43; tags: no tags yet) youtube: https://www.youtube.com/shorts/PJPvD8U8L3k; instagram: https://www.instagram.com/reel/DgDFh52iWDp/; facebook: https://www.facebook.com/reel/1892534048403241
+- exam-week-match (score 235.5, views/day 0.3, reactions/day 1.69; tags: no tags yet) youtube: https://www.youtube.com/shorts/f1shvtmJ5RU; instagram: https://www.instagram.com/reel/Dgwkr8WR3cn/; facebook: https://www.facebook.com/reel/1860124098365047
+- old-ball-retires (score 235.0, views/day 0.5, reactions/day 0.55; tags: no tags yet) youtube: https://www.youtube.com/shorts/f1dwhlaEvPc; instagram: https://www.instagram.com/reel/Dgb-cuPIELW/; facebook: https://www.facebook.com/reel/40414964954785421
+- pintu-s-wrong-decision (score 205.7, views/day 0.3, reactions/day 1.65; tags: no tags yet) youtube: https://www.youtube.com/shorts/DLTh1LOagLU; instagram: https://www.instagram.com/reel/Dgu2rt8tWDn/; facebook: https://www.facebook.com/reel/1203370012022518
+- winter-morning (score 190.7, views/day 0.4, reactions/day 0.5; tags: no tags yet) youtube: https://www.youtube.com/shorts/kn7UrFeekAQ; instagram: https://www.instagram.com/reel/DgUP2J-Jcn8/; facebook: https://www.facebook.com/reel/5582788301945237
+- coach-s-motivation (score 174.4, views/day 0.3, reactions/day 0.86; tags: no tags yet) youtube: https://www.youtube.com/shorts/Am2fznRnwnY; instagram: https://www.instagram.com/reel/DgmRpH1hi3-/; facebook: https://www.facebook.com/reel/1484666150302440
 
 ## (a) Our bottom 5 reels
-- meena-fixes-the-score (score 14.6, views/day 0.0, reactions/day 0.38; tags: no tags yet) youtube: https://www.youtube.com/shorts/77fs9VsTZtk; instagram: https://www.instagram.com/reel/DgEy5KVoDrs/; facebook: https://www.facebook.com/reel/1780039663634158
-- coach-vs-meena (score 22.7, views/day 0.0, reactions/day 0.59; tags: no tags yet) youtube: https://www.youtube.com/shorts/N8P9bluHE9E; instagram: https://www.instagram.com/reel/DgIO3_XiCRz/; facebook: https://www.facebook.com/reel/1681388993689948
-- aunty-s-pakoras (score 42.9, views/day 0.1, reactions/day 0.55; tags: no tags yet) youtube: https://www.youtube.com/shorts/5uMrbq8wCuY; instagram: https://www.instagram.com/reel/DgKz4DoqEiS/; facebook: https://www.facebook.com/reel/1162396992933143
-- mintu-caught (score 60.4, views/day 0.2, reactions/day 0.44; tags: first_3s=bold_text_question) youtube: https://www.youtube.com/shorts/59erfzOZhnY; instagram: https://www.instagram.com/reel/DgJ85w6qwBv/; facebook: https://www.facebook.com/reel/1181033724445877
-- sachin-one-more-six (score 60.5, views/day 0.2, reactions/day 0.57; tags: no tags yet) youtube: https://www.youtube.com/shorts/CQ8X8XfAdKU; instagram: https://www.instagram.com/reel/DgHX5VakYni/; facebook: https://www.facebook.com/reel/1707516510727333
+- surya-says-sorry (score 27.3, views/day 0.0, reactions/day 0.6; tags: no tags yet) youtube: https://www.youtube.com/shorts/Lrn_MzbD-LA; instagram: https://www.instagram.com/reel/DgnIFI0BwAa/; facebook: https://www.facebook.com/reel/1862129031606358
+- bruno-at-the-power-cut (score 38.2, views/day 0.0, reactions/day 0.84; tags: no tags yet) youtube: https://www.youtube.com/shorts/8AqKeykAfGo; instagram: https://www.instagram.com/reel/Dgo2PE-OAV2/; facebook: https://www.facebook.com/reel/1939907554041512
+- bruno-misses-the-match (score 55.0, views/day 0.0, reactions/day 1.21; tags: first_3s=bold_text_question) youtube: https://www.youtube.com/shorts/hCGJ_5sVlPo; instagram: https://www.instagram.com/reel/DgrbPI7N-HA/; facebook: https://www.facebook.com/reel/1473999677609358
+- chhotu-s-new-bat (score 55.1, views/day 0.1, reactions/day 0.39; tags: no tags yet) youtube: https://www.youtube.com/shorts/_6vg90aGbIg; instagram: https://www.instagram.com/reel/DgW09hHNYuT/; facebook: https://www.facebook.com/reel/1176045985368252
+- pappu-s-big-plan (score 56.4, views/day 0.1, reactions/day 0.42; tags: no tags yet) youtube: https://www.youtube.com/shorts/IHZ4t2qWO4M; instagram: https://www.instagram.com/reel/DgZZVC5BjDh/; facebook: https://www.facebook.com/reel/1914354976391851
 
 Score mode this week: views and reactions per day. Tagged reels: 4 of 27.
 
