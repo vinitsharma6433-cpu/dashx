@@ -29,15 +29,15 @@ None today.
 
 ### What the learning loop found
 - Reels with data: 27 (need 5). Steering: ON.
-- Best format: normal (average score 53.5, 25 reels).
-- Best hook_type: question (average score 52.8, 27 reels).
+- Best format: normal (average score 50.2, 25 reels).
+- Best hook_type: question (average score 49.4, 27 reels).
 - Data source youtube_statistics: ok
 - Data source instagram_counts: ok
 - Data source facebook_counts: ok
 
 ### Story bank and Gemini quota
-- Stories left: 36 = about 18 days at 2 reels a day
-- Gemini calls used in this quota day: 0/12
+- Stories left: 34 = about 17 days at 2 reels a day
+- Gemini calls used in this quota day: 11/12
 
 ### Trust Ladder
 - Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
@@ -47,15 +47,14 @@ None today.
 - Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
 
 ## Niche and genome brief (proposals only, nothing is applied)
-- Top combo: shareable_because=cute_bruno_moment (lift 1.4x on 4 reels, newer weeks count more).
-- Why: it beat the average reel in the same window; each reel is scored from views and reactions per day.
-- Weak reel bruno-the-referee (score 0.1): likely weak part shareable_because=cute_bruno_moment.
+- Top combo: none proven yet (4 tagged reels; a pattern needs 3+ reels and 1.2x the average).
 - Weak reel chhotu-s-new-bat (score 0.1): likely weak part no tag data yet.
-- Experiment emotion=suspense: n=0, lift n/a, WAIT (needs 3 reels).
-- Experiment ending_loop=cliffhanger_part2: n=0, lift n/a, WAIT (needs 3 reels).
+- Weak reel meena-s-secret-bat (score 0.2): likely weak part no tag data yet.
+- Experiment hook_type=curiosity_gap: n=0, lift n/a, WAIT (needs 3 reels).
+- Experiment first_3s=character_closeup: n=0, lift n/a, WAIT (needs 3 reels).
 - Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=character_closeup.
 - Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
-- Editor grade of the hand-imported stories: 73 graded so far, 60 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
+- Editor grade of the hand-imported stories: 76 graded so far, 63 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
 
 ## 2026-12-12
 <!-- day: 2026-12-12 -->
