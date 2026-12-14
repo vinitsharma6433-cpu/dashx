@@ -75,3 +75,6 @@
 - 2026-12-12 grade FAIL | Monsoon Pitch | meerut 3 twist 3 funny 4 hindi 7 typos 0 | Lacks a sharp comedic punchline and local Meerut flavor, feeling more like a generic rhyme.
 - 2026-12-12 grade FAIL | Summer Afternoon | meerut 4 twist 3 funny 4 hindi 7 typos 0 | Characters suddenly appear without plot mention and the ending lacks a punchline or twist.
 - 2026-12-12 grade FAIL | Winter Morning | meerut 3 twist 2 funny 3 hindi 7 typos 0 | Lacks a funny punchline, twist, and Meerut-specific flavor.
+- 2026-12-13 grade FAIL | Exam Week Match | meerut 4 twist 3 funny 4 hindi 7 typos 0 | The dialogue is generic without actual exam questions, Meerut slang, or a surprising punchline twist
+- 2026-12-13 grade FAIL | Power Cut Match | meerut 7 twist 4 funny 6 hindi 8 typos 0 | The dialogue lacks a surprising comic punchline or twist at the end.
+- 2026-12-13 grade FAIL | Wedding Gali | meerut 6 twist 5 funny 6 hindi 8 typos 0 | The ending lacks a strong comedic twist or payoff after the ball hits/goes toward the groom.
