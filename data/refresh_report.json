@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07",
- "pages_read": 36,
- "blog_pages": 23,
+ "date": "2026-12-14",
+ "pages_read": 43,
+ "blog_pages": 30,
  "search_console": "no data (data/gsc_queries.json missing)",
  "findings": [
   {
@@ -15,12 +15,20 @@
    "page": "https://dashx-store-api.onrender.com/blog/cosco-cricket-tennis-ball-pack-of-6",
    "detail": "shares 52% of its text with blog/heavy-tennis-ball-cricket-ball-pack-of-12 (differentiate, do not copy)",
    "priority": 63
+  },
+  {
+   "rule": "overlap",
+   "page": "https://dashx-store-api.onrender.com/blog/sixit-heavy-cricket-tennis-ball-pack-of-6",
+   "detail": "shares 45% of its text with blog/heavy-tennis-ball-cricket-ball-pack-of-12 (differentiate, do not copy)",
+   "priority": 60
   }
  ],
- "tasks_added": [],
+ "tasks_added": [
+  "2026-12-14-refresh-tennis-ball-cricket-rules-overlap",
+  "2026-12-14-refresh-sixit-heavy-cricket-tennis-ball-pack-of-6-overlap"
+ ],
  "skipped": [
-  "cosco-cricket-tennis-ball-pack-of-6 (no on-topic keyword)",
-  "tennis-ball-cricket-rules (already has a queued task)"
+  "cosco-cricket-tennis-ball-pack-of-6 (no on-topic keyword)"
  ],
  "overlap_top": [
   {
@@ -32,6 +40,16 @@
    "a": "heavy-tennis-ball-cricket-ball-pack-of-12",
    "b": "tennis-ball-cricket-rules",
    "overlap": 0.48
+  },
+  {
+   "a": "heavy-tennis-ball-cricket-ball-pack-of-12",
+   "b": "sixit-heavy-cricket-tennis-ball-pack-of-6",
+   "overlap": 0.45
+  },
+  {
+   "a": "cosco-cricket-tennis-ball-pack-of-6",
+   "b": "sixit-heavy-cricket-tennis-ball-pack-of-6",
+   "overlap": 0.44
   },
   {
    "a": "cricket-tennis-ball-weights-packs-variants",
@@ -62,16 +80,6 @@
    "a": "cricket-tennis-ball-weights-packs-variants",
    "b": "tennis-ball-cricket-tournament-form-format",
    "overlap": 0.42
-  },
-  {
-   "a": "heavy-tennis-ball-cricket-ball-pack-of-12",
-   "b": "tennis-ball-for-diwali-cricket-match",
-   "overlap": 0.42
-  },
-  {
-   "a": "cosco-cricket-tennis-ball-pack-of-6",
-   "b": "tennis-ball-for-diwali-cricket-match",
-   "overlap": 0.4
   }
  ]
 }
