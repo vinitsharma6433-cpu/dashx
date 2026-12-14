@@ -5184,10 +5184,18 @@
           "scheduled": true,
           "publish_at": "2026-12-15T20:30:00+05:30",
           "at": "2026-12-14T08:32:00.448859+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1174005712154446",
+          "scheduled": true,
+          "publish_at": "2026-12-15T20:30:00+05:30",
+          "at": "2026-12-14T20:33:07.234865+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "UjxD-jst9xc"
+        "yt_video_id": "UjxD-jst9xc",
+        "fb_video_id": "1174005712154446"
       }
     },
     {
