@@ -121,3 +121,7 @@
 - 2026-12-12 | pappu-becomes-captain | पप्पू कप्तान (Pappu Becomes Captain) | Pappu becomes captain and gives himself the easiest job of a fielder who never moves, while Coach and Meena watch. | कप्तान खड़ा, टीम परेशान!
 - 2026-12-13 | chhotu-s-shop-match | छोटू की दुकान (Chhotu's Shop Match) | The match moves to the shop lane, and Sachin's ball knocks down a pyramid of cans, so Chhotu and Golu rebuild it together. | डिब्बों का ढेर फिर खड़ा!
 - 2026-12-13 | bruno-and-the-tiffin | ब्रूनो और टिफ़िन (Bruno and the Tiffin) | Bruno steals Golu's tiffin, and when Aunty opens it she finds the cricket ball that Golu had hidden from his mother. | टिफ़िन खुला, पोल खुली!
+- 2026-12-14 | dadaji-s-specs | दादाजी का चश्मा (Dadaji's Specs) | Dadaji cannot find his glasses, Surya's shot heads his way, Golu shouts that the glasses are on his head, and Dadaji puts them on and catches. | चश्मा मिलते ही नज़र तेज़!
+- 2026-12-14 | mango-catch | आम का कैच (Mango Catch) | Meena's ball gets stuck in a mango tree, Coach shakes the branch, and Dadaji catches a falling mango instead of the ball. | आम मीठा, गेंद गुम!
+- 2026-12-14 | sachin-vs-surya | सचिन बनाम सूर्या (Sachin vs Surya) | Surya says it was his ball and Sachin says it was his shot, and they both lose it to Bruno. | दोनों झगड़ते रहे, ब्रूनो भागा!
+- 2026-12-14 | diwali-lamps | दिवाली के दिए (Diwali Lamps) | The team plays near rows of lamps and Surya bowls softly so Sachin can bat without breaking a single one, while Aunty watches over them. | दीये बचे, छक्के रुके!

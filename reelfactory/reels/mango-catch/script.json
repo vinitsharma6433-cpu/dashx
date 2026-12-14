@@ -1,0 +1,175 @@
+{
+  "id": "mango-catch",
+  "title": "आम का कैच",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Meena's ball gets stuck in a mango tree, Coach shakes the branch, and Dadaji catches a falling mango instead of the ball.",
+    "idea": "Mango Catch",
+    "generated": "2026-12-14",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "गेंद अटकी आम के पेड़ में, फिर गिरा क्या? 🥭",
+    "closing": "आम मीठा, गेंद गुम!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "shot",
+      "params": {
+        "batter": "meena",
+        "watcher": "coach"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ओह! गेंद आम के पेड़ में अटक गई!",
+      "subtitle": "ओह! गेंद आम के पेड़ में अटक गई!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "ओह! गेंद आम के पेड़ में अटक गई!",
+          "start": 0.25,
+          "end": 2.18,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "ओह! गेंद आम के पेड़ में अटक गई!"
+    },
+    {
+      "id": 2,
+      "template": "face-off",
+      "params": {
+        "left": "coach",
+        "right": "meena",
+        "boardText": "हिलाओ"
+      },
+      "duration": 3.8,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "हटो, मैं पेड़ हिलाता हूँ! कोच जी, ज़ोर से हिलाइए!",
+      "subtitle": "हटो, मैं पेड़ हिलाता हूँ! कोच जी, ज़ोर से हिलाइए!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "हटो, मैं पेड़ हिलाता हूँ!",
+          "start": 0.25,
+          "end": 1.88,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "meena",
+          "line": "कोच जी, ज़ोर से हिलाइए!",
+          "start": 1.98,
+          "end": 3.45,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "हटो, मैं पेड़ हिलाता हूँ!"
+    },
+    {
+      "id": 3,
+      "template": "catch",
+      "params": {
+        "catcher": "dadaji",
+        "watchers": [
+          "coach",
+          "meena"
+        ]
+      },
+      "duration": 3.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "ये लो कैच! अरे, यह तो आम है!",
+      "subtitle": "ये लो कैच! अरे, यह तो आम है!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "ये लो कैच! अरे, यह तो आम है!",
+          "start": 0.25,
+          "end": 3.19,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "ये लो कैच! अरे, यह तो आम है!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "meena",
+        "right": "dadaji",
+        "boardText": "गेंद"
+      },
+      "duration": 5.7,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, मेरी गेंद कहाँ गई? बेटी, आम खाओ, गेंद भूल जाओ!",
+      "subtitle": "दादाजी, मेरी गेंद कहाँ गई? बेटी, आम खाओ, गेंद भूल जाओ!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "दादाजी, मेरी गेंद कहाँ गई?",
+          "start": 0.25,
+          "end": 2.04,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "बेटी, आम खाओ, गेंद भूल जाओ!",
+          "start": 2.14,
+          "end": 5.34,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "दादाजी, मेरी गेंद कहाँ गई?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

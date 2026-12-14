@@ -1,0 +1,157 @@
+{
+  "id": "sachin-vs-surya",
+  "title": "सचिन बनाम सूर्या",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Surya says it was his ball and Sachin says it was his shot, and they both lose it to Bruno.",
+    "idea": "Sachin vs Surya",
+    "generated": "2026-12-14",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "गेंद के झगड़े में असली जीत किसकी हुई? 🐕",
+    "card": "गेंद किसकी थी?",
+    "closing": "दोनों झगड़ते रहे, ब्रूनो भागा!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "sachin",
+        "boardText": "झगड़ा"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "ये मेरी गेंद थी, मैंने डाली!",
+      "subtitle": "ये मेरी गेंद थी, मैंने डाली!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "ये मेरी गेंद थी, मैंने डाली!",
+          "start": 0.25,
+          "end": 2.15,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "ये मेरी गेंद थी, मैंने डाली!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "नहीं, मैंने शॉट मारा था!",
+      "subtitle": "नहीं, मैंने शॉट मारा था!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "नहीं, मैंने शॉट मारा था!",
+          "start": 0.25,
+          "end": 2.01,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "नहीं, मैंने शॉट मारा था!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "देखो, कुत्ता गेंद दबाए भाग रहा!",
+      "subtitle": "देखो, कुत्ता गेंद दबाए भाग रहा!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "देखो, कुत्ता गेंद दबाए भाग रहा!",
+          "start": 0.25,
+          "end": 2.65,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "देखो, कुत्ता गेंद दबाए भाग रहा!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "bruno",
+        "boardText": "भागा"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "वापस आ, हमारी गेंद लौटा!",
+      "subtitle": "वापस आ, हमारी गेंद लौटा!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "वापस आ, हमारी गेंद लौटा!",
+          "start": 0.25,
+          "end": 2.23,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "वापस आ, हमारी गेंद लौटा!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

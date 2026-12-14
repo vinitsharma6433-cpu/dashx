@@ -1,0 +1,183 @@
+{
+  "id": "dadaji-s-specs",
+  "title": "दादाजी का चश्मा",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Dadaji cannot find his glasses, Surya's shot heads his way, Golu shouts that the glasses are on his head, and Dadaji puts them on and catches.",
+    "idea": "Dadaji's Specs",
+    "generated": "2026-12-14",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "दादाजी का चश्मा आख़िर है कहाँ? 👓",
+    "closing": "चश्मा मिलते ही नज़र तेज़!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "dadaji",
+        "right": "golu",
+        "boardText": "चश्मा"
+      },
+      "duration": 5.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "गोलू, मेरा चश्मा कहाँ है? दादाजी, वह तो आपके सिर पर है!",
+      "subtitle": "गोलू, मेरा चश्मा कहाँ है? दादाजी, वह तो आपके सिर पर है!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "गोलू, मेरा चश्मा कहाँ है?",
+          "start": 0.25,
+          "end": 2.78,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "golu",
+          "line": "दादाजी, वह तो आपके सिर पर है!",
+          "start": 2.88,
+          "end": 5.01,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "गोलू, मेरा चश्मा कहाँ है?"
+    },
+    {
+      "id": 2,
+      "template": "shot",
+      "params": {
+        "batter": "surya",
+        "watcher": "dadaji"
+      },
+      "duration": 5.3,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "दादाजी, सँभलिए, गेंद आ रही है! क्या आ रही है? दिखता नहीं!",
+      "subtitle": "दादाजी, सँभलिए, गेंद आ रही है! क्या आ रही है? दिखता नहीं!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "दादाजी, सँभलिए, गेंद आ रही है!",
+          "start": 0.25,
+          "end": 2.51,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "क्या आ रही है? दिखता नहीं!",
+          "start": 2.61,
+          "end": 5.12,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "दादाजी, सँभलिए, गेंद आ रही है!"
+    },
+    {
+      "id": 3,
+      "template": "catch",
+      "params": {
+        "catcher": "dadaji",
+        "watchers": [
+          "surya",
+          "golu"
+        ]
+      },
+      "duration": 3.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "चश्मा लगाते ही गेंद दिख गई!",
+      "subtitle": "चश्मा लगाते ही गेंद दिख गई!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "चश्मा लगाते ही गेंद दिख गई!",
+          "start": 0.25,
+          "end": 3.17,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "चश्मा लगाते ही गेंद दिख गई!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "dadaji",
+        "boardText": "सिर"
+      },
+      "duration": 5.7,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, चश्मा ढूँढने में पूरा दिन! अब चश्मा सिर पर ही रखूँगा!",
+      "subtitle": "दादाजी, चश्मा ढूँढने में पूरा दिन! अब चश्मा सिर पर ही रखूँगा!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "दादाजी, चश्मा ढूँढने में पूरा दिन!",
+          "start": 0.25,
+          "end": 2.63,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "अब चश्मा सिर पर ही रखूँगा!",
+          "start": 2.73,
+          "end": 5.49,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "दादाजी, चश्मा ढूँढने में पूरा दिन!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
