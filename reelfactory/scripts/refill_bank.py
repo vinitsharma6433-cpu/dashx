@@ -163,14 +163,14 @@ def grade_pending() -> list:
     return [t for t in want if t not in have and t in blocks]
 
 
-def grade_step(persist: bool = True, reserve: int = 0) -> tuple:
+def grade_step(persist: bool = True, reserve: int = 0, limit: int | None = None) -> tuple:
     """Grade pending stories while calls are left. (graded now, failed now, still pending, why it stopped). Stops at the first call that does not answer.
     persist=False (a dry run): the grades are only printed; nothing is written to refill_usage.json or refill_log.md."""
     done = failed = 0
     reason = ""
     store = GRADES if persist else DRY_GRADES
     blocks = bank_blocks()
-    for t in grade_pending():
+    for t in grade_pending()[:limit]:
         if calls_left() <= reserve:          # calls kept back for writing today's new stories
             break
         ok, j = judge(blocks[t])
@@ -744,7 +744,8 @@ def run(a) -> int:
           + (f"; Groq calls {GROQ['n']} of {GROQ['cap']} (Groq writes first)" if GROQ_KEY else "; no Groq key: Gemini only"))
     if grade_pending() and (KEY or GROQ_KEY) and calls_left() >= 1:      # grade the hand-imported stories first, inside the same cap (a dry run grades too, but saves nothing)
         STATE["models"] = gemini_models() if KEY and not GROQ_KEY else STATE["models"]
-        g_done, g_fail, g_left, g_why = grade_step(persist=not a.dry_run, reserve=(4 * a.target if left <= a.max_bank else 0))
+        g_done, g_fail, g_left, g_why = grade_step(persist=not a.dry_run, reserve=(4 * a.target if left <= a.max_bank else 0),
+                                                   limit=2 if a.dry_run else None)   # a dry run saves no grade: 2 show it works, the time goes to writing
         GRADE_NOTE[0] = (f" [graded {g_done} imported stories today, {g_fail} below the bar, {g_left} still to grade"
                          + (f"; grading stopped: {g_why}" if g_why else "") + (" (dry run: grades not saved)" if a.dry_run else "") + "]")
     if left > a.max_bank:
