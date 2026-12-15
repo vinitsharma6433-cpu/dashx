@@ -5245,10 +5245,18 @@
           "scheduled": true,
           "publish_at": "2026-12-16T12:30:00+05:30",
           "at": "2026-12-15T00:34:34.669537+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1856765708701215",
+          "scheduled": true,
+          "publish_at": "2026-12-16T12:30:00+05:30",
+          "at": "2026-12-15T12:34:47.520438+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "H3VNno2j3wo"
+        "yt_video_id": "H3VNno2j3wo",
+        "fb_video_id": "1856765708701215"
       }
     },
     {
