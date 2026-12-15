@@ -1,9 +1,10 @@
 name: Bruno Bhai Daily Episode
 # One Bruno Bhai episode a night: script -> 3 AI clips (free HF ZeroGPU, quota resets ~23:30 IST) -> Hindi voice -> edit -> QC
-# -> queue step. Two switches (repository variables, Settings > Secrets and variables > Actions > Variables):
-#   BRUNO_DAILY = on   lets the nightly schedule run (otherwise only "Run workflow" by hand)
-#   BRUNO_QUEUE = on   lets a reel that passed every check be added to poster/queue.json (otherwise it is only uploaded
-#                      as an artifact to watch, and the entry it would add is saved in dry_run/part_N/queue_entry.json)
+# -> queue step. Both switches are ON (owner said yes on 15 Dec 2026). To turn one off, add a repository variable
+# (Settings > Secrets and variables > Actions > Variables) with the value off:
+#   BRUNO_DAILY = off  stops the nightly schedule (a "Run workflow" by hand still works)
+#   BRUNO_QUEUE = off  a reel that passed every check is NOT added to poster/queue.json, only uploaded as an artifact
+#                      (the entry it would add is saved in dry_run/part_N/queue_entry.json)
 # It never edits or removes an existing queue entry and never touches the poster workflows.
 on:
   schedule:
@@ -20,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   episode:
-    if: github.event_name == 'workflow_dispatch' || vars.BRUNO_DAILY == 'on'
+    if: github.event_name == 'workflow_dispatch' || vars.BRUNO_DAILY != 'off'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     defaults:
@@ -70,10 +71,10 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: python scripts/bruno_dry_run.py "${{ steps.part.outputs.n }}" 2>&1 | tee bruno.log
-      - name: Queue step (OFF unless BRUNO_QUEUE = on)
+      - name: Queue step (ON unless BRUNO_QUEUE = off)
         if: steps.part.outputs.n != ''
         env:
-          BRUNO_QUEUE: ${{ vars.BRUNO_QUEUE || 'off' }}
+          BRUNO_QUEUE: ${{ vars.BRUNO_QUEUE || 'on' }}
         run: |
           python scripts/bruno_queue.py "${{ steps.part.outputs.n }}"
           if python -c "import json,sys;sys.exit(0 if json.load(open('dry_run/part_${{ steps.part.outputs.n }}/queue_entry.json'))['queued'] else 1)"; then

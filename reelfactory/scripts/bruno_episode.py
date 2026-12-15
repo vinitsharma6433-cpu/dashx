@@ -17,7 +17,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 SERIES = ROOT / "series" / "bruno_bhai.json"
 OUT = ROOT / "series" / "episodes"
 LINK = "https://www.amazon.in/dp/B0H4QG8FKG"
-MIN_GRADE = 7
+MIN_GRADE = 7                      # the average of the editor scores must reach this
+FLOOR_GRADE = 6                    # and no single score may be below this
 MAX_TRIES = 3                      # first draft + up to 2 rewrites; the best graded draft is kept
 GRADE_KEYS = ("hook", "clear", "funny", "cliffhanger", "voice")
 BANNED = re.compile(r"\bsheru\b|sachin|tendulkar|kohli|virat|dhoni|rohit|bumrah|gill|pandya|jadeja|temple|mandir|masjid|church|gurudwara|\bgod\b|bhagwan|allah|puja|namaz", re.I)
@@ -46,6 +47,9 @@ def prompt(b: dict, ep: dict, prev: dict | None, feedback: str = "") -> list[dic
         '"voice_lines": ["...", "..."], "video_prompts": ["...", "...", "..."], "description": ["line 1", "line 2"]}\n'
         f"Hero: {b['hero']['name']} - {b['hero']['look']}. Cast: {cast}.\n"
         f"Formula: {' -> '.join(b['formula'])}. The last caption must end the episode with '{ending_for(ep)}'.\n"
+        "HOOK (most important): caption 1 must stop the thumb in 2 seconds: a surprise, a dare or a question a kid wants answered "
+        "(e.g. 'Ye ball phategi ya nahi?', 'Tiger Bhai ka challenge!'), never a plain 'Bruno ready'. "
+        "FUNNY: one clear joke per episode (a mix-up, Bruno's over-the-top swag backfiring, a kid's cheeky line), set up in shot 2 and paid off in shot 3.\n"
         "Rules: " + " ".join(b["rules"]) + "\n"
         "captions: Roman Hinglish (Hindi words in English letters), each line at most 28 characters, punchy; at least one line contains DASHX.\n"
         "voice_lines: 1 or 2 lines in Devanagari Hindi, Meerut gully style (अबे, ओ भाई, बवाल, तगड़ा), at most 8 words each.\n"
@@ -116,7 +120,8 @@ def grade(e: dict, ask) -> dict:
     if not g:
         return {"ok": False, "issue": f"grader unavailable (HTTP {code})"}
     try:
-        g["ok"] = g.get("kid_safe") is True and all(int(g.get(k, 0)) >= MIN_GRADE for k in GRADE_KEYS)
+        scores = [int(g.get(k, 0)) for k in GRADE_KEYS]
+        g["ok"] = g.get("kid_safe") is True and sum(scores) / len(scores) >= MIN_GRADE and min(scores) >= FLOOR_GRADE
     except Exception:
         g["ok"] = False
     return g

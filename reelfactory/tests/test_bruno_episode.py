@@ -58,6 +58,10 @@ class Writer(unittest.TestCase):
         r = be.write_one(self.B, self.EP2, None, ask)
         self.assertEqual(r["episode"]["logline"], "the better one")
 
+    def test_one_six_passes_when_the_average_is_seven(self):
+        ask = fake_ask([GOOD, dict(GRADE_OK, hook=6, funny=7, clear=8, cliffhanger=7, voice=7)])
+        self.assertEqual(be.write_one(self.B, self.EP2, None, ask)["status"], "ok")
+
     def test_odd_voice_line_fails_the_grade(self):
         ask = fake_ask([GOOD, dict(GRADE_OK, voice=4), GOOD, GRADE_OK])
         r = be.write_one(self.B, self.EP2, None, ask)
