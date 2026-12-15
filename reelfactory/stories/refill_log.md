@@ -78,3 +78,6 @@
 - 2026-12-13 grade FAIL | Exam Week Match | meerut 4 twist 3 funny 4 hindi 7 typos 0 | The dialogue is generic without actual exam questions, Meerut slang, or a surprising punchline twist
 - 2026-12-13 grade FAIL | Power Cut Match | meerut 7 twist 4 funny 6 hindi 8 typos 0 | The dialogue lacks a surprising comic punchline or twist at the end.
 - 2026-12-13 grade FAIL | Wedding Gali | meerut 6 twist 5 funny 6 hindi 8 typos 0 | The ending lacks a strong comedic twist or payoff after the ball hits/goes toward the groom.
+- 2026-12-14 grade FAIL | New Neighbour | meerut 2 twist 1 funny 2 hindi 7 typos 0 | Lacks any comedy, surprise twist, or local Meerut flavor, reading more like a plain moral statement 
+- 2026-12-14 grade FAIL | Old Ball Retires | meerut 3 twist 1 funny 2 hindi 7 typos 0 | Lacks any comedy, conflict, punchline, or local Meerut flavor.
+- 2026-12-14 grade FAIL | Meerut Market Match | meerut 7 twist 3 funny 5 hindi 7 typos 0 | Lacks an actual narrative punchline or visual comedic twist at the end.

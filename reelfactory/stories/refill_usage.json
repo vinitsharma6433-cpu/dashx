@@ -1,5 +1,5 @@
 {
- "day": "2026-12-13",
+ "day": "2026-12-14",
  "calls": 11,
  "cap": 12,
  "providers": {
@@ -848,6 +848,39 @@
    "typos": 0,
    "issue": "The ending lacks a strong comedic twist or payoff after the ball hits/goes toward the groom.",
    "day": "2026-12-13"
+  },
+  "New Neighbour": {
+   "ok": false,
+   "meerut": 2,
+   "twist": 1,
+   "funny": 2,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Lacks any comedy, surprise twist, or local Meerut flavor, reading more like a plain moral statement ",
+   "day": "2026-12-14"
+  },
+  "Old Ball Retires": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 1,
+   "funny": 2,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Lacks any comedy, conflict, punchline, or local Meerut flavor.",
+   "day": "2026-12-14"
+  },
+  "Meerut Market Match": {
+   "ok": false,
+   "meerut": 7,
+   "twist": 3,
+   "funny": 5,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Lacks an actual narrative punchline or visual comedic twist at the end.",
+   "day": "2026-12-14"
   }
  }
 }
