@@ -125,3 +125,5 @@
 - 2026-12-14 | mango-catch | आम का कैच (Mango Catch) | Meena's ball gets stuck in a mango tree, Coach shakes the branch, and Dadaji catches a falling mango instead of the ball. | आम मीठा, गेंद गुम!
 - 2026-12-14 | sachin-vs-surya | सचिन बनाम सूर्या (Sachin vs Surya) | Surya says it was his ball and Sachin says it was his shot, and they both lose it to Bruno. | दोनों झगड़ते रहे, ब्रूनो भागा!
 - 2026-12-14 | diwali-lamps | दिवाली के दिए (Diwali Lamps) | The team plays near rows of lamps and Surya bowls softly so Sachin can bat without breaking a single one, while Aunty watches over them. | दीये बचे, छक्के रुके!
+- 2026-12-15 | pintu-vs-replay | पिंटू का रिप्ले (Pintu vs Replay) | Golu does a replay with a toy telescope and Pintu changes his decision while Sachin waits. | खिलौना दूरबीन जीती!
+- 2026-12-15 | bruno-finds-the-bat | ब्रूनो को बल्ला मिला (Bruno Finds the Bat) | The only bat is missing, so Bruno brings Dadaji's walking stick and Sachin goes on playing with Dadaji's stick as a bat. | लाठी ने सँभाली पारी!

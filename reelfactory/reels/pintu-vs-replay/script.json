@@ -1,0 +1,173 @@
+{
+  "id": "pintu-vs-replay",
+  "title": "पिंटू का रिप्ले",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Golu does a replay with a toy telescope and Pintu changes his decision while Sachin waits.",
+    "idea": "Pintu vs Replay",
+    "generated": "2026-12-15",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "खिलौना दूरबीन देखकर पिंटू ने क्या किया? 🔭",
+    "card": "खिलौने से रिप्ले!",
+    "closing": "खिलौना दूरबीन जीती!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "golu",
+        "boardText": "रिप्ले"
+      },
+      "duration": 4.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "गोलू, ये दूरबीन क्यों लाया है? पिंटू भैया, रिप्ले दिखाऊँगा!",
+      "subtitle": "गोलू, ये दूरबीन क्यों लाया है? पिंटू भैया, रिप्ले दिखाऊँगा!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "गोलू, ये दूरबीन क्यों लाया है?",
+          "start": 0.25,
+          "end": 2.24,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "golu",
+          "line": "पिंटू भैया, रिप्ले दिखाऊँगा!",
+          "start": 2.34,
+          "end": 4.22,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "गोलू, ये दूरबीन क्यों लाया है?"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "सचिन, फिर से गेंद मारना!",
+      "subtitle": "सचिन, फिर से गेंद मारना!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "सचिन, फिर से गेंद मारना!",
+          "start": 0.25,
+          "end": 2.12,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "सचिन, फिर से गेंद मारना!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "pintu"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "पिंटू, अब बता, मैं आउट हूँ?",
+      "subtitle": "पिंटू, अब बता, मैं आउट हूँ?",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "पिंटू, अब बता, मैं आउट हूँ?",
+          "start": 0.25,
+          "end": 2.14,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "पिंटू, अब बता, मैं आउट हूँ?"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "golu",
+        "boardText": "फ़ैसला"
+      },
+      "duration": 4.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "रिप्ले में तो नॉट आउट है! दूरबीन ने सच दिखा दिया!",
+      "subtitle": "रिप्ले में तो नॉट आउट है! दूरबीन ने सच दिखा दिया!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "रिप्ले में तो नॉट आउट है!",
+          "start": 0.25,
+          "end": 2.16,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "golu",
+          "line": "दूरबीन ने सच दिखा दिया!",
+          "start": 2.26,
+          "end": 4.05,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "रिप्ले में तो नॉट आउट है!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

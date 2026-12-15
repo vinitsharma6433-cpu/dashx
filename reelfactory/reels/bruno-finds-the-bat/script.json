@@ -1,0 +1,173 @@
+{
+  "id": "bruno-finds-the-bat",
+  "title": "ब्रूनो को बल्ला मिला",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "The only bat is missing, so Bruno brings Dadaji's walking stick and Sachin goes on playing with Dadaji's stick as a bat.",
+    "idea": "Bruno Finds the Bat",
+    "generated": "2026-12-15",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "बल्ला गुम हुआ तो ब्रूनो क्या लाया? 🦯",
+    "card": "बल्ला कहाँ गया?",
+    "closing": "लाठी ने सँभाली पारी!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "sachin",
+        "right": "dadaji",
+        "boardText": "लाठी"
+      },
+      "duration": 4.8,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, हमारा बल्ला खो गया! ये लो, मेरी लाठी!",
+      "subtitle": "दादाजी, हमारा बल्ला खो गया! ये लो, मेरी लाठी!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "दादाजी, हमारा बल्ला खो गया!",
+          "start": 0.25,
+          "end": 2.3,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "ये लो, मेरी लाठी!",
+          "start": 2.4,
+          "end": 4.37,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "दादाजी, हमारा बल्ला खो गया!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "अब इस लाठी से खेलो!",
+      "subtitle": "अब इस लाठी से खेलो!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "अब इस लाठी से खेलो!",
+          "start": 0.25,
+          "end": 1.92,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "अब इस लाठी से खेलो!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "लाठी से भी छक्का!",
+      "subtitle": "लाठी से भी छक्का!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "लाठी से भी छक्का!",
+          "start": 0.25,
+          "end": 1.67,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "लाठी से भी छक्का!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "dadaji",
+        "right": "sachin",
+        "boardText": "छक्का"
+      },
+      "duration": 5.3,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "मेरी लाठी में दम है! दादाजी, आपकी लाठी कमाल निकली!",
+      "subtitle": "मेरी लाठी में दम है! दादाजी, आपकी लाठी कमाल निकली!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "मेरी लाठी में दम है!",
+          "start": 0.25,
+          "end": 2.46,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "sachin",
+          "line": "दादाजी, आपकी लाठी कमाल निकली!",
+          "start": 2.56,
+          "end": 4.89,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "मेरी लाठी में दम है!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
