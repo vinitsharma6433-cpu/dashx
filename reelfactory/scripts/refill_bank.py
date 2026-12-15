@@ -284,6 +284,18 @@ def groq_ask(messages: list[dict], temperature: float, max_tokens: int) -> tuple
             except Exception:
                 STATE["last_raw"] = scrub(raw)[:300]
                 return 200, ""
+        if code == 429 and GROQ.get("waits", 0) < 6:   # the free tier's per-minute token limit: wait the few seconds Groq asks for (at most 6 waits a run)
+            w = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", raw or "")
+            wait = int(w.group(1) or 0) * 60 + float(w.group(2)) if w else None
+            if wait is not None and wait <= 20:
+                GROQ["waits"] = GROQ.get("waits", 0) + 1
+                print(f"  groq {m}: HTTP 429, waiting {wait:.0f} s as Groq asks")
+                SLEEP(wait + 1)
+                continue
+        if code == 429 and GROQ["idx"] + 1 < len(GROQ_MODELS):   # a longer wait: the next large model has its own limits
+            GROQ["idx"] += 1
+            print(f"  groq {m}: HTTP 429 ({clean(raw, 120)}), switching to {GROQ_MODELS[GROQ['idx']]}")
+            continue
         if code in (400, 404):
             GROQ["idx"] += 1
             print(f"  groq {m}: HTTP {code} ({clean(raw, 120)})" + (f", switching to {GROQ_MODELS[GROQ['idx']]}" if GROQ["idx"] < len(GROQ_MODELS) else ""))
@@ -490,7 +502,7 @@ def tag_block(blk: str, formula_name: str) -> str:
         return blk
 
 
-def prompt_for(seed: dict, titles: list[str], endings: list[str], fmt: str = "normal", ep: int = 1) -> list[dict]:
+def prompt_for(seed: dict, titles: list[str], endings: list[str], fmt: str = "normal", ep: int = 1, n: int = 1) -> list[dict]:
     pool = ["sachin", "surya", "dadaji", "aunty", "pintu", "golu", "meena", "coach", "bruno", "pappu", "chhotu", "mintu"]
     must = {"rivalry": ["mintu", "pappu"], "shop": ["chhotu"], "series": ["bruno", "golu"]}.get(fmt, [])
     cast = must + random.sample([c for c in pool if c not in must], 4 - len(must))
@@ -499,8 +511,11 @@ def prompt_for(seed: dict, titles: list[str], endings: list[str], fmt: str = "no
     hook = seed["formula"]
     style = load_prompt_style()
     sysmsg = (
-        "You write ONE short funny cartoon story for kids, as a 25-second Hindi reel about gully cricket in Meerut, India. "
-        "You follow the file format below EXACTLY. Output only the story block, nothing else, no code fence, no explanation.\n\n"
+        ("You write ONE short funny cartoon story for kids, as a 25-second Hindi reel about gully cricket in Meerut, India. "
+         "You follow the file format below EXACTLY. Output only the story block, nothing else, no code fence, no explanation.\n\n" if n <= 1 else
+         f"You write {n} DIFFERENT short funny cartoon stories for kids, each a 25-second Hindi reel about gully cricket in Meerut, India. "
+         "Each story is its own complete block. You follow the file format below EXACTLY. Output only the story blocks, one after another, "
+         "nothing else, no code fence, no explanation. Every rule below applies to EACH story.\n\n")
         + bank_header()
         + "\n\nExtra hard rules:\n"
         f"- {style['tone']}\n"
@@ -514,7 +529,7 @@ def prompt_for(seed: dict, titles: list[str], endings: list[str], fmt: str = "no
         "and a character named inside a line must be on stage in that scene too.\n"
         "- COLD OPEN: the FIRST spoken line is the conflict or the payoff already happening (a loss, a claim, a boast, a trick), 4 to 8 words, ends with ! (or a blaming question like 'मेरी गेंद कौन ले गया?'). "
         "NEVER open with a greeting, a polite question or a request ('...डालूँ क्या?', '...है क्या?').\n"
-        "- The LAST line is the punchline and ends with ! or ?. The whole story has at most 34 spoken words (the reel is 25 seconds including a 7 second end card). Every line is at most 9 words.\n"
+        "- The LAST line is the punchline and ends with ! or ?. The whole story has at most 34 spoken words (the reel is 25 seconds including a 7 second end card): aim for 25 to 30 words and COUNT them before you answer. Every line is at most 9 words.\n"
         "- The `card:` line is the 3 to 5 word on-screen hook shown in the first 1.5 seconds: Hindi only, at most 30 characters, no emoji, no digits, it teases the conflict.\n"
         "- The `hook:` line is the caption text: Hindi, at most 60 characters, exactly ONE emoji, no digits, not a line from the dialogue.\n"
         "- The `ending:` is 2 to 5 Hindi words, a different idea from the punchline.\n"
@@ -548,7 +563,8 @@ def prompt_for(seed: dict, titles: list[str], endings: list[str], fmt: str = "no
         + trend_part + memory_part +
         "Titles already used (do not repeat these ideas): " + "; ".join(titles) + "\n"
         "Endings already used (do not repeat): " + "; ".join(endings) + "\n\n"
-        "Now write the new story block, starting with '## '."
+        + ("Now write the new story block, starting with '## '." if n <= 1 else
+           f"Now write {n} new story blocks with {n} different ideas (different titles, situations, endings and punchlines; the situation above is for the first one, invent the others), each starting with '## '.")
     )
     return [{"role": "system", "content": sysmsg}, {"role": "user", "content": user}]
 
@@ -565,6 +581,17 @@ def extract_block(text: str) -> str | None:
     if not keep or not keep[0].startswith("## ") or "|" not in keep[0]:
         return None
     return "\n".join(keep)
+
+
+def extract_blocks(text: str, n: int) -> list[str]:
+    """Up to n story blocks from one answer (a batch answer holds several '## ' blocks). Unusable pieces are dropped."""
+    text = re.sub(r"```[a-z]*", "", text or "")
+    out = []
+    for piece in re.split(r"(?m)^(?=## )", text):
+        b = extract_block(piece)
+        if b and b not in out:
+            out.append(b)
+    return out[:n]
 
 
 def title_of(blk: str) -> str:
@@ -661,6 +688,31 @@ def steer_formula(cfg: list):
         return random.choice(cfg)
 
 
+BATCH = 3   # stories asked for in ONE writer call: most candidates fail a mechanical check, so 3 per call triples the tries inside the same call cap
+
+
+def write_batch(a, cfg, situations, sits, fmt_offset, tried, existing, accepted, endings, ep_next):
+    """One writer call. A list of (tagged block, seed) candidates, [] for an unusable answer, or a stop message (str) on an HTTP error.
+    A Bruno Files episode is asked for alone (n=1), so two candidates never share the same episode number."""
+    fmt = FORMATS[(tried + fmt_offset) % len(FORMATS)]
+    fmt = steer_format(fmt)
+    pool_ = {"rivalry": situations.get("rivalry"), "shop": situations.get("shop")}.get(fmt) or sits
+    anchor = random.choice(situations.get("meerut_anchors") or [""])
+    seed = {"situation": random.choice(pool_) + (f" (Meerut touch to use: {anchor})" if anchor else ""), "formula": steer_formula(cfg)}
+    n = 1 if fmt == "series" else BATCH
+    code, txt = ask(prompt_for(seed, existing[-40:] + [title_of(b) for b, _ in accepted], endings[-40:], fmt, ep_next, n), max_tokens=4000 if n == 1 else 6000)
+    if code != 200:
+        print(f"  writer HTTP {code}: {clean(txt)}")
+        return f" (Gemini answered HTTP {code}: stopped" + (f"; {clean(txt, 90)}" if code == 0 else "") + ")"      # the reason of a network failure goes into the daily line
+    blocks = extract_blocks(txt, n)
+    if not blocks:
+        print("  unusable answer:", clean(txt, 200), "| raw:", clean(STATE["last_raw"], 200))
+        return []
+    print(f"  writer gave {len(blocks)} candidate(s) in one call ({fmt})")
+    name = str(seed["formula"].get("name", ""))
+    return [(tag_block(b, name), seed) for b in blocks]
+
+
 def run(a) -> int:
     global GROQ_KEY
     t0 = time.time()
@@ -705,6 +757,7 @@ def run(a) -> int:
     accepted: list[tuple[str, dict]] = []
     tried = 0
     stop_msg = ""
+    pending: list[tuple[str, dict]] = []     # candidates from the last batch answer that are not checked yet (no new call needed)
     while len(accepted) < a.target:
         if FAIL5["stopped"]:
             stop_msg = " (every provider answered a server error twice in a row: stopped)"
@@ -712,28 +765,24 @@ def run(a) -> int:
         if STATE["quota_hit"] and groq_left() <= 0:
             stop_msg = " (Gemini quota answer: stopped for the day)"
             break
-        if calls_left() < 2:
+        if not pending and calls_left() < 2:
             stop_msg = " (call limit reached)"
             break
         if time.time() - t0 > BUDGET_S:
             stop_msg = " (time budget used up)"
             break
-        fmt = FORMATS[(tried + fmt_offset) % len(FORMATS)]
-        fmt = steer_format(fmt)
-        pool_ = {"rivalry": situations.get("rivalry"), "shop": situations.get("shop")}.get(fmt) or sits
-        anchor = random.choice(situations.get("meerut_anchors") or [""])
-        seed = {"situation": random.choice(pool_) + (f" (Meerut touch to use: {anchor})" if anchor else ""), "formula": steer_formula(cfg)}
-        tried += 1
-        code, txt = ask(prompt_for(seed, existing[-40:] + [title_of(b) for b, _ in accepted], endings[-40:], fmt, ep_next))
-        if code != 200:
-            print(f"  writer HTTP {code}: {clean(txt)}")
-            stop_msg = f" (Gemini answered HTTP {code}: stopped" + (f"; {clean(txt, 90)}" if code == 0 else "") + ")"      # the reason of a network failure goes into the daily line
-            break
-        blk = extract_block(txt)
-        if not blk:
-            print("  unusable answer:", clean(txt, 200), "| raw:", clean(STATE["last_raw"], 200))
-            continue
-        blk = tag_block(blk, str(seed["formula"].get("name", "")))
+        if pending:
+            blk, seed = pending.pop(0)
+        else:
+            got = write_batch(a, cfg, situations, sits, fmt_offset, tried, existing, accepted, endings, ep_next)
+            tried += 1
+            if isinstance(got, str):
+                stop_msg = got
+                break
+            if not got:
+                continue
+            pending = got
+            blk, seed = pending.pop(0)
         prior = [b for b, _ in accepted]
         probs, last = check_block(blk, prior)
         print(f"  . {clean(title_of(blk), 60)}: {hook_log(blk)}")
