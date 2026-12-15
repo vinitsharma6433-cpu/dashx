@@ -5222,10 +5222,10 @@
         "yt_video_id": "UjxD-jst9xc",
         "fb_video_id": "1174005712154446",
         "yt_comment": [
-          "failed 403 (forbidden)"
+          "ok"
         ],
         "yt_like": "ok",
-        "yt_engage_tries": 1,
+        "yt_engage_tries": 2,
         "ig_media_id": "18119976200132183",
         "ig_comment": [
           "ok"
@@ -5234,7 +5234,8 @@
         "fb_comment": [
           "ok"
         ],
-        "fb_engaged": true
+        "fb_engaged": true,
+        "yt_engaged": true
       }
     },
     {
