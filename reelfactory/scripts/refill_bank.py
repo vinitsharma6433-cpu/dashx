@@ -525,6 +525,7 @@ def prompt_for(seed: dict, titles: list[str], endings: list[str], fmt: str = "no
         "- The `plot:` line must describe exactly what the spoken lines show: every character the plot names must appear in the story, and every character who speaks more than once must be named in the plot.\n"
         "- Use at least 3 different templates among the 4 scenes. A story must NOT end in a catch scene unless the joke needs it.\n"
         "- Never mention price, discounts, 'best', brands (also not DASHX), politics, religion, accidents, hospitals or police.\n"
+        "- Keep it SHORT: at most 5 spoken lines in the whole story, each at most 6 words (a 7 second end card follows, so long stories are rejected).\n"
         "- Each scene has 1 or 2 lines. With 2 lines the two speakers differ. The speaker of every line must be on stage in that scene, "
         "and a character named inside a line must be on stage in that scene too.\n"
         "- COLD OPEN: the FIRST spoken line is the conflict or the payoff already happening (a loss, a claim, a boast, a trick), 4 to 8 words, ends with ! (or a blaming question like 'मेरी गेंद कौन ले गया?'). "
@@ -649,6 +650,23 @@ def check_block(blk: str, prior: list[str]) -> tuple[list[str], str]:
     return res[-1]["problems"], res[-1]["last_template"]
 
 
+def check_blocks(blks: list[str], prior: list[str]) -> list[tuple[list[str], str]]:
+    """check_block for a whole batch in ONE checker run (the checker re-reads the whole bank, ~20 s): (problems, last template) per candidate.
+    Candidates are checked in order, so a later one is also compared with an earlier one that passed: stricter, never looser."""
+    if len(blks) <= 1:
+        return [check_block(b, prior) for b in blks]
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / "combined.md"
+        out = Path(d) / "result.json"
+        f.write_text(BANK.read_text(encoding="utf-8").rstrip() + "\n\n" + "\n\n".join(prior + blks) + "\n", encoding="utf-8")
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "check_dialogue_bank.py"), str(f), "--json", str(out)],
+                       cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
+        res = json.loads(out.read_text(encoding="utf-8")) if out.exists() else []
+    if len(res) < len(blks):
+        return [(["checker gave no result"], "")] * len(blks)
+    return [(r["problems"], r["last_template"]) for r in res[-len(blks):]]
+
+
 FIXABLE_NOT = ("too close", "repeats", "same word", "nearly the same", "similarity", "capped", "checker gave no result")
 
 
@@ -757,7 +775,7 @@ def run(a) -> int:
     accepted: list[tuple[str, dict]] = []
     tried = 0
     stop_msg = ""
-    pending: list[tuple[str, dict]] = []     # candidates from the last batch answer that are not checked yet (no new call needed)
+    pending: list[tuple[str, dict, tuple]] = []     # candidates of the last batch answer, with their checker result (no new call needed)
     while len(accepted) < a.target:
         if FAIL5["stopped"]:
             stop_msg = " (every provider answered a server error twice in a row: stopped)"
@@ -772,7 +790,7 @@ def run(a) -> int:
             stop_msg = " (time budget used up)"
             break
         if pending:
-            blk, seed = pending.pop(0)
+            blk, seed, pre = pending.pop(0)
         else:
             got = write_batch(a, cfg, situations, sits, fmt_offset, tried, existing, accepted, endings, ep_next)
             tried += 1
@@ -781,10 +799,11 @@ def run(a) -> int:
                 break
             if not got:
                 continue
-            pending = got
-            blk, seed = pending.pop(0)
+            prior = [b for b, _ in accepted]
+            pending = [(b, sd, r) for (b, sd), r in zip(got, check_blocks([b for b, _ in got], prior))]
+            blk, seed, pre = pending.pop(0)
         prior = [b for b, _ in accepted]
-        probs, last = check_block(blk, prior)
+        probs, last = pre
         print(f"  . {clean(title_of(blk), 60)}: {hook_log(blk)}")
         if time.time() - t0 > BUDGET_S:     # also checked inside the loop: one slow round must not run into the workflow step's hard timeout
             stop_msg = " (time budget used up)"
@@ -800,6 +819,8 @@ def run(a) -> int:
                 continue
             blk = tag_block(fixed, str(seed["formula"].get("name", "")))
             probs, last = check_block(blk, prior)
+            if not probs and pending:     # the later candidates were checked against the old text: check them again against this one
+                pending = [(b, sd, check_block(b, prior + [blk])) for b, sd, _ in pending]
         if probs:
             print(f"  x {clean(title_of(blk), 60)}: {clean('; '.join(probs))}")
             continue

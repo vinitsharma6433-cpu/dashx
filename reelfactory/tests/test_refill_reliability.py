@@ -397,5 +397,19 @@ class GroqRateLimit(unittest.TestCase):
         self.assertEqual(self.slept, [])
 
 
+class BatchCheck(unittest.TestCase):
+    def test_a_batch_is_checked_in_one_checker_run_and_a_single_block_uses_the_old_path(self):
+        runs = []
+        def fake_run(cmd, **kw):
+            runs.append(cmd)
+            Path(cmd[-1]).write_text(json.dumps([{"problems": [], "last_template": "shot"}] * 5 + [{"problems": ["x"], "last_template": "catch"}]), encoding="utf-8")
+        with mock.patch.object(rb.subprocess, "run", fake_run):
+            got = rb.check_blocks(["a", "b"], [])
+        self.assertEqual(len(runs), 1)
+        self.assertEqual(got, [([], "shot"), (["x"], "catch")])
+        with mock.patch.object(rb, "check_block", lambda b, p: (["one"], "")):
+            self.assertEqual(rb.check_blocks(["a"], []), [(["one"], "")])
+
+
 if __name__ == "__main__":
     unittest.main()
