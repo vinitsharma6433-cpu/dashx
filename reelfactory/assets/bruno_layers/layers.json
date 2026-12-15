@@ -1,0 +1,48 @@
+{
+ "source": "assets/bruno_bhai_ref.png",
+ "canvas": [
+  1116,
+  2000
+ ],
+ "made_by": "scripts/bruno_layers.py (rembg birefnet-general + OpenCV inpaint)",
+ "stack_order": [
+  "background",
+  "body",
+  "head",
+  "bat_arm",
+  "ball"
+ ],
+ "layers": {
+  "background": {
+   "what": "street, Bruno painted out",
+   "note": "smeary where Bruno stood; keep moves small or blur/zoom it"
+  },
+  "body": {
+   "what": "suit, chain, right paw, neck",
+   "note": "inpainted where the paw/bat and ball were"
+  },
+  "head": {
+   "what": "ears, cap, sunglasses, snout, neck",
+   "pivot": [
+    580,
+    940
+   ]
+  },
+  "bat_arm": {
+   "what": "DASHX bat + left paw on the handle",
+   "pivot": [
+    230,
+    1200
+   ]
+  },
+  "ball": {
+   "what": "DASHX tennis ball, whole (claws over it painted out)",
+   "center": [
+    836,
+    1800
+   ],
+   "radius": 53
+  }
+ },
+ "recomposite_mean_abs_diff": 0.76
+}
