@@ -1,14 +1,14 @@
 {
- "day": "2026-12-15",
- "calls": 11,
+ "day": "2026-12-16",
+ "calls": 7,
  "cap": 12,
  "providers": {
   "groq": {
-   "calls": 0,
+   "calls": 10,
    "cap": 40
   },
   "gemini": {
-   "calls": 11,
+   "calls": 7,
    "cap": 12
   }
  },
@@ -903,6 +903,105 @@
    "typos": 0,
    "issue": "The story lacks authentic Meerut dialect/gully vibe and a strong comedic punchline or surprise twist",
    "day": "2026-12-15"
+  },
+  "Bruno vs Monkey": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 5,
+   "funny": 6,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Some dialogues sound a bit forced and lack authentic Meerut flavor.",
+   "day": "2026-12-16"
+  },
+  "Bruno's Big Six": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 2,
+   "funny": 5,
+   "hindi": 5,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Story is fragmented and lacks a clear punchline.",
+   "day": "2026-12-16"
+  },
+  "Bruno Misses the Match": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 4,
+   "funny": 5,
+   "hindi": 6,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The punchline is weak and the Meerut vibe is minimal.",
+   "day": "2026-12-16"
+  },
+  "Bruno at the Wedding Band": {
+   "ok": false,
+   "meerut": 5,
+   "twist": 5,
+   "funny": 6,
+   "hindi": 6,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Story is a bit confusing and the plot description doesn’t fully match the dialogue.",
+   "day": "2026-12-16"
+  },
+  "Bruno Counts Overs": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 5,
+   "funny": 6,
+   "hindi": 4,
+   "kid_safe": true,
+   "typos": 1,
+   "issue": "Story lacks clear resolution.",
+   "day": "2026-12-16"
+  },
+  "Bruno the Night Guard": {
+   "ok": false,
+   "meerut": 2,
+   "twist": 2,
+   "funny": 4,
+   "hindi": 3,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Plot description is vague and mismatched.",
+   "day": "2026-12-16"
+  },
+  "Bruno vs the Broom": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 5,
+   "funny": 6,
+   "hindi": 6,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Story is a bit disjointed.",
+   "day": "2026-12-16"
+  },
+  "Bruno Picks the Winner": {
+   "ok": false,
+   "meerut": 2,
+   "twist": 3,
+   "funny": 3,
+   "hindi": 5,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "Story is confusing and the punchline feels weak.",
+   "day": "2026-12-16"
+  },
+  "Bruno Hears the Ice-cream Bell": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 5,
+   "funny": 6,
+   "hindi": 6,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "हिंदी में कुछ शब्द असामान्य और ग़ैर‑स्थानीय लगते हैं",
+   "day": "2026-12-16"
   }
  }
 }

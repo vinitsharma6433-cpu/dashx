@@ -83,3 +83,13 @@
 - 2026-12-14 grade FAIL | Meerut Market Match | meerut 7 twist 3 funny 5 hindi 7 typos 0 | Lacks an actual narrative punchline or visual comedic twist at the end.
 - 2026-12-15 grade FAIL | Last Ball of the Day | meerut 4 twist 2 funny 4 hindi 7 typos 0 | The scene lacks comedy, a proper twist, and distinct Meerut street flavor.
 - 2026-12-15 grade FAIL | Bruno the Referee | meerut 3 twist 3 funny 4 hindi 6 typos 0 | The story lacks authentic Meerut dialect/gully vibe and a strong comedic punchline or surprise twist
+- 2026-12-16 grade FAIL | Bruno vs Monkey | meerut 3 twist 5 funny 6 hindi 7 typos 0 | Some dialogues sound a bit forced and lack authentic Meerut flavor.
+- 2026-12-16 grade FAIL | Bruno's Big Six | meerut 3 twist 2 funny 5 hindi 5 typos 0 | Story is fragmented and lacks a clear punchline.
+- 2026-12-16 grade FAIL | Bruno Misses the Match | meerut 3 twist 4 funny 5 hindi 6 typos 0 | The punchline is weak and the Meerut vibe is minimal.
+- 2026-12-16 grade FAIL | Bruno at the Wedding Band | meerut 5 twist 5 funny 6 hindi 6 typos 0 | Story is a bit confusing and the plot description doesn’t fully match the dialogue.
+- 2026-12-16 grade FAIL | Bruno Counts Overs | meerut 3 twist 5 funny 6 hindi 4 typos 1 | Story lacks clear resolution.
+- 2026-12-16 grade FAIL | Bruno the Night Guard | meerut 2 twist 2 funny 4 hindi 3 typos 0 | Plot description is vague and mismatched.
+- 2026-12-16 grade FAIL | Bruno vs the Broom | meerut 3 twist 5 funny 6 hindi 6 typos 0 | Story is a bit disjointed.
+- 2026-12-16 grade FAIL | Bruno Picks the Winner | meerut 2 twist 3 funny 3 hindi 5 typos 0 | Story is confusing and the punchline feels weak.
+- 2026-12-16 grade FAIL | Bruno Hears the Ice-cream Bell | meerut 4 twist 5 funny 6 hindi 6 typos 0 | हिंदी में कुछ शब्द असामान्य और ग़ैर‑स्थानीय लगते हैं
+- 2026-12-16 | gemini/gemini-3.6-flash | Garh Road Decision | गढ़ रोड का अंपायर | {"funny": 8, "clear": 9, "natural_hindi": 9, "meerut_feel": 8, "twist": 8, "plot_matches": 9, "complete_alone": 10, "kid_safe": true, "typos": [], "issue": "The story is engaging, clear, and lands a fun kid-friendly punchline."} | hook score 63 OK (weakest: STAKES)

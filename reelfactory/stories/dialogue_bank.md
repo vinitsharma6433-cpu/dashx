@@ -1453,3 +1453,16 @@ card: कल पेपर है!
 - run-up | golu | meena | | golu: पक्का एक ही गेंद?
 - shot | meena | golu | | meena: छक्का! एक और डालो!
 - catch | aunty | meena | golu | aunty: किताब पकड़ो, गेंद मैं पकड़ूँगी!
+
+<!-- auto-written 2026-12-16 by gemini/gemini-3.6-flash; passed the same checks as hand-written stories + editor grade >= 7 -->
+
+## Garh Road Decision | गढ़ रोड का अंपायर
+plot: Pappu claims a six on Garh Road, Coach says it was caught, Chhotu checks the ball weight, but Aunty gives the funny final decision.
+ending: खिड़की बची तो नॉटआउट!
+hook: गली क्रिकेट में अंपायर की बात कोई नहीं करता 🪟
+card: गढ़ रोड का फ़ैसला
+tags: hook_type=relatable_pain; first_3s=fast_action; emotion=laughter; structure=twist_ending; pacing_bucket=cuts_fast; ending_loop=punchline_freeze; shareable_because=unexpected_twist
+- face-off | pappu | coach | फ़ैसला | pappu: अबे, छक्का सीधा गढ़ रोड गया! // coach: शाबाश, लेकिन गेंद तो हवा में थी!
+- run-up | coach | chhotu | | chhotu: भैया, वज़न देखो, गेंद हल्की है!
+- catch | aunty | pappu | coach | aunty: ये क्या हो रहा है, खिड़की मेरी है!
+- face-off | aunty | pappu | नॉटआउट | aunty: शीशा बचा है, इसलिए नॉटआउट है!
