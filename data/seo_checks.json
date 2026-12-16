@@ -106,6 +106,32 @@
    "id": "links-related-blog",
    "source": "scout:puneetindersingh/open-seo-crawler",
    "added": "2026-12-09"
+  },
+  {
+   "type": "text_absent",
+   "params": {
+    "phrases": [
+     "click here",
+     "read more",
+     "here"
+    ]
+   },
+   "scope": "all",
+   "level": "WARN",
+   "id": "anchor-text",
+   "source": "scout:mitre-attack/attack-data-model",
+   "added": "2026-12-16"
+  },
+  {
+   "type": "link_rel_present",
+   "params": {
+    "rel": "icon"
+   },
+   "scope": "all",
+   "level": "WARN",
+   "id": "favicon",
+   "source": "scout:yuhonas/free-exercise-db",
+   "added": "2026-12-16"
   }
  ]
 }

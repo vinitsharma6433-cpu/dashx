@@ -1,61 +1,66 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-16",
  "queries": [
-  "website seo checker",
-  "seo linter html",
-  "robots.txt validator"
+  "structured data validator",
+  "lighthouse seo audit",
+  "website seo checker"
  ],
- "repos_seen": 4,
- "repos_vetted": 4,
+ "repos_seen": 20,
+ "repos_vetted": 12,
  "verdicts": {
-  "skip": 1,
-  "candidate": 2,
-  "injection": 1
+  "candidate": 4,
+  "skip": 8
  },
- "injection_repos": [
-  "rvalitov/backlink-checker-php"
- ],
+ "injection_repos": [],
  "good_repos": [
   {
-   "repo": "puneetindersingh/open-seo-crawler",
-   "stars": 92,
-   "license": "MIT",
-   "score": 4.0,
+   "repo": "yuhonas/free-exercise-db",
+   "stars": 2255,
+   "license": "Unlicense",
+   "score": 4.5,
    "ideas": [
-    "og-image",
-    "img-alt",
-    "single-h1",
-    "jsonld-breadcrumb",
-    "canonical-present",
-    "links-related-blog",
-    "links-product-blog"
+    "favicon"
    ]
   },
   {
-   "repo": "tooladda-online/website-seo-checker",
-   "stars": 26,
-   "license": "none",
-   "score": 4.5,
+   "repo": "mitre-attack/attack-data-model",
+   "stars": 99,
+   "license": "Apache-2.0",
+   "score": 5.0,
    "ideas": [
-    "viewport",
+    "anchor-text"
+   ]
+  },
+  {
+   "repo": "bids-standard/bids-validator",
+   "stars": 54,
+   "license": "MIT",
+   "score": 5.0,
+   "ideas": [
     "jsonld-faq-blog"
+   ]
+  },
+  {
+   "repo": "danielsogl/lighthouse-mcp-server",
+   "stars": 78,
+   "license": "MIT",
+   "score": 5.0,
+   "ideas": [
+    "img-dimensions",
+    "security-hsts"
    ]
   }
  ],
  "idea_counts": {
-  "og-image": 1,
-  "img-alt": 1,
-  "single-h1": 1,
-  "jsonld-breadcrumb": 1,
-  "canonical-present": 1,
-  "links-related-blog": 1,
-  "links-product-blog": 1,
-  "viewport": 1,
-  "jsonld-faq-blog": 1
+  "favicon": 1,
+  "anchor-text": 1,
+  "jsonld-faq-blog": 1,
+  "img-dimensions": 1,
+  "security-hsts": 1
  },
  "new_checks": [
-  "links-product-blog",
-  "links-related-blog"
+  "anchor-text",
+  "favicon"
  ],
  "rejected_now": []
 }
