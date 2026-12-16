@@ -316,5 +316,100 @@ class DryRunNeverPushes(unittest.TestCase):
         self.assertNotIn("||", cond)                                      # nothing can switch the step back on in a dry run
 
 
+class BatchWriter(unittest.TestCase):
+    """One writer call gives up to 3 candidates (most fail a mechanical check), so the 12-call cap gives about 3x the tries."""
+    BLK = "## T{i} | शीर्षक {i}\nplot: P{i}\nending: अंत {i}!\nhook: हुक {i} 🏏\ncard: कार्ड {i}\n- face-off | sachin | surya | सचिन बोला! | |"
+    SEED = {"situation": "a lost ball", "formula": {"name": "dare", "pattern": "p", "example": "e"}}
+
+    def test_extract_blocks_splits_a_batch_answer_and_drops_junk(self):
+        txt = "Here you go:\n```\n" + "\n\n".join(self.BLK.format(i=i) for i in range(1, 4)) + "\n```\n## broken block without a bar\n"
+        got = rb.extract_blocks(txt, 3)
+        self.assertEqual([rb.title_of(b) for b in got], ["T1", "T2", "T3"])
+        self.assertEqual(len(rb.extract_blocks(txt, 2)), 2)
+        self.assertEqual(rb.extract_blocks("no story here", 3), [])
+        self.assertEqual(rb.extract_blocks(self.BLK.format(i=1), 3), [rb.extract_block(self.BLK.format(i=1))])
+
+    def test_batch_prompt_asks_for_n_stories_and_keeps_every_fixed_rule(self):
+        one = rb.prompt_for(self.SEED, [], [], "normal", 1)
+        three = rb.prompt_for(self.SEED, [], [], "normal", 1, 3)
+        self.assertIn("ONE short funny", one[0]["content"])
+        self.assertIn("3 DIFFERENT", three[0]["content"])
+        self.assertIn("3 new story blocks", three[1]["content"])
+        for fixed in ("COLD OPEN", "at most 34 spoken words", "aim for 25 to 30 words", "exactly ONE emoji", "real TWIST"):
+            self.assertIn(fixed, three[0]["content"])
+
+    def test_write_batch_uses_one_call_and_a_series_episode_is_asked_alone(self):
+        cfg = [self.SEED["formula"]]
+        sits = {"situations": ["s"], "meerut_anchors": ["Ghanta Ghar"]}
+        answer = "\n\n".join(self.BLK.format(i=i) for i in range(1, 4))
+        for fmt, want in (("normal", 3), ("series", 1)):
+            asked = []
+            def fake_ask(messages, temperature=0.9, max_tokens=4000):
+                asked.append(messages)
+                return 200, answer
+            with mock.patch.object(rb, "ask", fake_ask), mock.patch.object(rb, "steer_format", lambda d: fmt), mock.patch.object(rb, "steer_formula", lambda c: c[0]):
+                got = rb.write_batch(None, cfg, sits, ["s"], 0, 0, [], [], [], 2)
+            self.assertEqual(len(asked), 1)
+            self.assertEqual(len(got), want, fmt)
+
+    def test_write_batch_reports_a_failed_call_as_a_stop_message(self):
+        with mock.patch.object(rb, "ask", lambda *a, **k: (503, "busy")), mock.patch.object(rb, "steer_format", lambda d: "normal"):
+            got = rb.write_batch(None, [self.SEED["formula"]], {"situations": ["s"]}, ["s"], 0, 0, [], [], [], 1)
+        self.assertIsInstance(got, str)
+        self.assertIn("503", got)
+
+
+class GroqRateLimit(unittest.TestCase):
+    """Groq's free tier answers 429 when the per-minute token limit is hit: a short wait, then the next large model, never straight to a busy Gemini."""
+    def setUp(self):
+        self.p = [mock.patch.object(rb, "GROQ_KEY", "k"), mock.patch.dict(rb.GROQ, {"n": 0, "cap": 40, "idx": 0, "quota_hit": False, "waits": 0}),
+                  mock.patch.object(rb, "SLEEP", lambda s: self.slept.append(s))]
+        self.slept = []
+        for x in self.p:
+            x.start()
+
+    def tearDown(self):
+        for x in self.p:
+            x.stop()
+
+    def fake(self, answers):
+        calls = []
+        def http(url, body, timeout, headers=None, provider="gemini"):
+            calls.append(body["model"])
+            rb.GROQ["n"] += 1
+            return answers.pop(0)
+        return http, calls
+
+    def test_a_short_429_waits_and_retries_the_same_model(self):
+        http, calls = self.fake([(429, "Rate limit reached ... Please try again in 6.5s."), OK])
+        with mock.patch.object(rb, "http", http):
+            code, txt = rb.groq_ask(MSG, 0.9, 100)
+        self.assertEqual((code, txt), (200, "STORY"))
+        self.assertEqual(calls, [rb.GROQ_MODELS[0]] * 2)
+        self.assertEqual(self.slept, [7.5])
+
+    def test_a_long_429_switches_to_the_next_large_model(self):
+        http, calls = self.fake([(429, "Please try again in 12m3.2s."), OK])
+        with mock.patch.object(rb, "http", http):
+            code, _ = rb.groq_ask(MSG, 0.9, 100)
+        self.assertEqual(code, 200)
+        self.assertEqual(calls, rb.GROQ_MODELS[:2])
+        self.assertEqual(self.slept, [])
+
+
+class BatchCheck(unittest.TestCase):
+    def test_a_batch_is_checked_in_one_checker_run_and_a_single_block_uses_the_old_path(self):
+        runs = []
+        def fake_run(cmd, **kw):
+            runs.append(cmd)
+            Path(cmd[-1]).write_text(json.dumps([{"problems": [], "last_template": "shot"}] * 5 + [{"problems": ["x"], "last_template": "catch"}]), encoding="utf-8")
+        with mock.patch.object(rb.subprocess, "run", fake_run):
+            got = rb.check_blocks(["a", "b"], [])
+        self.assertEqual(len(runs), 1)
+        self.assertEqual(got, [([], "shot"), (["x"], "catch")])
+        with mock.patch.object(rb, "check_block", lambda b, p: (["one"], "")):
+            self.assertEqual(rb.check_blocks(["a"], []), [(["one"], "")])
+
+
 if __name__ == "__main__":
     unittest.main()
