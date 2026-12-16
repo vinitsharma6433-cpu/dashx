@@ -1,0 +1,165 @@
+{
+  "id": "raksha-bandhan-match",
+  "title": "राखी का मैच",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Meena ties a rakhi on Surya's wrist, and Surya cannot bowl fast to his sister while Bruno waits.",
+    "idea": "Raksha Bandhan Match",
+    "generated": "2026-12-16",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "बहन को देखकर सूर्या की गेंद क्यों रुकी? 🧵",
+    "card": "राखी बँधी, मैच रुका!",
+    "closing": "राखी बँधी, गेंद धीमी!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "meena",
+        "right": "surya",
+        "boardText": "राखी"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "सूर्या, आज तेरी कलाई पर राखी बँधेगी!",
+      "subtitle": "सूर्या, आज तेरी कलाई पर राखी बँधेगी!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "सूर्या, आज तेरी कलाई पर राखी बँधेगी!",
+          "start": 0.25,
+          "end": 2.66,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "सूर्या, आज तेरी कलाई पर राखी बँधेगी!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "meena",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "बहन को तेज़ गेंद कैसे डालूँ?",
+      "subtitle": "बहन को तेज़ गेंद कैसे डालूँ?",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "बहन को तेज़ गेंद कैसे डालूँ?",
+          "start": 0.25,
+          "end": 2.35,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "बहन को तेज़ गेंद कैसे डालूँ?"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "meena",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "धीमी गेंद पर छक्का तो पक्का!",
+      "subtitle": "धीमी गेंद पर छक्का तो पक्का!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "धीमी गेंद पर छक्का तो पक्का!",
+          "start": 0.25,
+          "end": 2.15,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "धीमी गेंद पर छक्का तो पक्का!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "meena",
+        "boardText": "भाई"
+      },
+      "duration": 4.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "अब मैं सिर्फ़ धीमी गेंद डालूँगा! बहन के लिए इतनी मेहरबानी!",
+      "subtitle": "अब मैं सिर्फ़ धीमी गेंद डालूँगा! बहन के लिए इतनी मेहरबानी!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "अब मैं सिर्फ़ धीमी गेंद डालूँगा!",
+          "start": 0.25,
+          "end": 2.31,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "meena",
+          "line": "बहन के लिए इतनी मेहरबानी!",
+          "start": 2.41,
+          "end": 4.24,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "अब मैं सिर्फ़ धीमी गेंद डालूँगा!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
