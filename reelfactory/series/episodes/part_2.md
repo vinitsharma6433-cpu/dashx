@@ -1,28 +1,28 @@
 # Bruno Bhai ka Pehla Chhakka 😎🏏 | Part 2 | Gully Cricket
-Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"hook": 7, "clear": 8, "funny": 6, "cliffhanger": 7, "voice": 6, "kid_safe": true, "issue": "Voice lines lack authentic Meerut gully slang", "ok": false}
+Status: ok | provider: groq/openai/gpt-oss-120b | grade: {"hook": 7, "clear": 8, "funny": 6, "cliffhanger": 7, "voice": 7, "kid_safe": true, "issue": "none", "ok": true}
 
-**Logline:** Bruno Bhai apni pehli chhakka maar ke ball ko roof ke upar se Tiger Bhai ke paas le jaata hai!
+**Logline:** Bruno Bhai apni pehli chhakka se Tiger Bhai ko gully ke upar se hairaan kar deta hai!
 
 **Beats**
-1. Hook: Tiger Bhai ka challenge aata hai, sab dekhte hain ki ball phategi ya nahi.
-2. Bruno swag se swing karta hai, ball DASHX style mein upar jaati hai.
-3. Ball roof ko chhoo kar Tiger Bhai ke pairon ke paas girti hai, cliffhanger ke saath.
+1. Bruno daringly tees up the yellow DASHX ball, eyes on the sky.
+2. He smashes it with his cricket bat, the ball rockets past Aunty's balcony.
+3. The ball lands with a thump at Tiger Bhai's black paws, leaving everyone stunned.
 
 **Captions**
-- Tiger Bhai ka challenge! / Ye ball phategi ya nahi?
-- Bruno ka swag swing! / DASHX ball sky tak!
-- Ball roof chadh gayi! / Part 3 kal
+- Tiger Bhai ka challenge! / Bruno ready?
+- Ye ball phategi ya nahi? / DASHX power!
+- Part 3 kal / Stay tuned!
 
 **Voice lines**
-- अबे, देखो ये बॉल कहाँ जा रही है!
-- ओ भाई, ये तो बवाल है!
+- अबे, देख ये चक्की!
+- ओ भाई, बवाल हो गया!
 
 **Video prompts**
-1. From the reference image of Bruno Bhai, a close‑up static shot of Bruno standing in the gully lane, his eyes narrowed as he hears a distant bark, the camera holds for 3 seconds.
-2. From the reference image of Bruno Bhai, a medium shot as Bruno lifts his cricket bat, swings with a smooth arc, the ball whizzes forward, camera follows the ball for 4 seconds with a slight pan upward.
-3. From the reference image of Bruno Bhai, a wide shot of the gully lane showing the ball soaring over the balcony roof, then landing near black paws at the edge of the frame, camera tracks the ball’s arc and ends on the black paws for 4 seconds.
+1. From the reference image of Bruno Bhai, a close‑up low angle shows him holding the yellow DASHX ball, camera pushes in as he raises the bat, bright gully light glints on his sunglasses.
+2. From the reference image of Bruno Bhai, a medium shot follows Bruno’s powerful swing, the bat blurs, and the ball streaks upward with a motion trail, sunlight catching the ball’s DASHX logo.
+3. From the reference image of Bruno Bhai, a wide static frame captures the ball soaring over Aunty’s balcony, then landing with a soft bounce beside black paws peeking from the edge.
 
 **Description**
-Bruno ki pehli chhakka, sabko hairaan!
-Ball roof ke upar se Tiger Bhai tak – Part 2 ka maza.
+Bruno ki pehli chhakka se sabki dhadkan tez!
+Tiger Bhai ki black paws pe ball, dekhna mat bhoolna!
 https://www.amazon.in/dp/B0H4QG8FKG

@@ -1,16 +1,16 @@
 {
  "part": 2,
- "episode_status": "weak",
+ "episode_status": "ok",
  "title": "Bruno Bhai ka Pehla Chhakka 😎🏏 | Part 2 | Gully Cricket",
  "grade": {
   "hook": 7,
   "clear": 8,
   "funny": 6,
   "cliffhanger": 7,
-  "voice": 6,
+  "voice": 7,
   "kid_safe": true,
-  "issue": "Voice lines lack authentic Meerut gully slang",
-  "ok": false
+  "issue": "none",
+  "ok": true
  },
  "queued": false,
  "shots": [
@@ -22,7 +22,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 60
+     "wall_s": 57
     }
    ]
   },
@@ -33,20 +33,33 @@
    "tries": [
     {
      "seconds": 5.0,
+     "ok": false,
+     "wall_s": 1,
+     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 75s left). Try again in 19:58:16. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+    },
+    {
+     "seconds": 3.5,
      "ok": true,
-     "wall_s": 61
+     "wall_s": 35
     }
    ]
   },
   {
    "shot": 3,
-   "source": "ai",
-   "ok": true,
+   "source": "cpu-cutout",
+   "ok": false,
    "tries": [
     {
      "seconds": 5.0,
-     "ok": true,
-     "wall_s": 56
+     "ok": false,
+     "wall_s": 1,
+     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 41s left). Try again in 19:57:39. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+    },
+    {
+     "seconds": 3.5,
+     "ok": false,
+     "wall_s": 1,
+     "error": "You have exceeded your free ZeroGPU quota (68s requested vs. 41s left). Try again in 19:57:38. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
     }
    ]
   }
@@ -61,5 +74,5 @@
   "audio_present": true,
   "loudness_-14_LUFS": true
  },
- "duration": 15.23
+ "duration": 20.68
 }
