@@ -1,6 +1,8 @@
 {
-  "level": "green",
-  "reasons": [],
+  "level": "yellow",
+  "reasons": [
+    "Gemini calls used up for today"
+  ],
   "alerts": 0,
   "trend": {
     "topic": "Gully cricket house rules",
@@ -28,7 +30,7 @@
     "drop_alert_until": null,
     "last_drop": "",
     "owner_ready": false,
-    "progress": "24 of 30 days",
+    "progress": "25 of 30 days",
     "blocker": "",
     "evidence": ""
   },
@@ -38,5 +40,5 @@
     "before": 0,
     "streak": 0
   },
-  "updated": "2026-12-16T20:12+05:30"
+  "updated": "2026-12-17T03:58+05:30"
 }

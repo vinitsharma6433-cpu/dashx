@@ -3,13 +3,13 @@ Written by the machine every day around 21:00 IST (autonomy/report.py). Newest f
 
 ## 2026-12-16
 <!-- day: 2026-12-16 -->
-Report time: 12:57 IST. Autonomy status: **GREEN**
+Report time: 23:59 IST. Autonomy status: **YELLOW** (Gemini calls used up for today)
 
 ### Reels today (3 networks)
 | Reel | Slot | YouTube | Instagram | Facebook |
 |---|---|---|---|---|
 | bruno-and-the-tiffin | 12:30 | posted | posted | posted |
-| chhotu-s-shop-match | 20:30 | scheduled | waiting | scheduled |
+| chhotu-s-shop-match | 20:30 | posted | posted | posted |
 
 ### Failures
 None today.
@@ -36,12 +36,12 @@ None today.
 - Data source facebook_counts: ok
 
 ### Story bank and Gemini quota
-- Stories left: 28 = about 14 days at 2 reels a day
-- Gemini calls used in this quota day: 11/12
+- Stories left: 37 = about 18 days at 2 reels a day
+- Gemini calls used in this quota day: 12/12
 
 ### Trust Ladder
 - Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
-- Gate to Step 4 (owner's yes in chat): 24 of 30 days
+- Gate to Step 4 (owner's yes in chat): 25 of 30 days
 - Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
 - Blocker: none
 - Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
@@ -54,7 +54,7 @@ None today.
 - Experiment first_3s=character_closeup: n=0, lift n/a, WAIT (needs 3 reels).
 - Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=character_closeup.
 - Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
-- Editor grade of the hand-imported stories: 81 graded so far, 68 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
+- Editor grade of the hand-imported stories: 90 graded so far, 77 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
 
 ## 2026-12-15
 <!-- day: 2026-12-15 -->
