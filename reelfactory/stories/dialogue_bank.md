@@ -1351,3 +1351,105 @@ tags: hook_type=absurdity; first_3s=fast_action; emotion=laughter; structure=twi
 - run-up | pappu | chhotu | | pappu: देख मेरी सबसे तेज़ गेंद!
 - shot | chhotu | coach | | chhotu: ये गया सीधा छक्का!
 - catch | dadaji | pappu | coach | dadaji: वाह, गेंद सीधी झोली में! // coach: हा हा, कप्तान का पोपट!
+
+<!-- hand-written 2026-12-15 by Claude (Code session) for owner Vineet: 10 stories, each passed scripts/check_dialogue_bank.py on the full bank (score 85-95, 18-23 spoken words) -->
+
+## Gajak Deal | गजक वाली डील
+plot: Surya promises Golu gajak for every wicket, Golu takes a wicket off Sachin at once, and Surya finds his own gajak box already empty because Bruno ate it.
+ending: गजक गई ब्रूनो के पेट!
+hook: एक विकेट पर एक गजक, पर डिब्बा कहाँ? 🍬
+card: गजक के बदले विकेट
+- face-off | surya | golu | गजक | surya: हर विकेट पर गजक मिलेगी! // golu: पक्का वादा?
+- run-up | golu | sachin | | golu: ये लो, सीधा स्टंप!
+- shot | sachin | bruno | | sachin: अरे, मैं आउट! // bruno: भौं भौं!
+- face-off | surya | bruno | खाली | surya: मेरा गजक का डिब्बा खाली!
+
+## Kite Season Six | पतंग वाला छक्का
+plot: Meena hits a high six during kite season, the ball gets stuck in Aunty's kite string, and Aunty catches it while flying her kite on the roof.
+ending: छत वाली फ़ील्डर!
+hook: छत पर पतंग उड़ा रही आंटी ने क्या पकड़ा? 🪁
+card: पतंग के बीच छक्का
+- face-off | meena | aunty | पतंग | meena: आज छत तक छक्का जाएगा! // aunty: मेरी पतंग बचाकर मारना!
+- run-up | surya | meena | | surya: ले, ये रही फुल टॉस!
+- shot | meena | surya | | meena: ऊपर देखो, ऊपर!
+- catch | aunty | meena | surya | aunty: पतंग भी उड़ी, कैच भी हुआ!
+
+## Ghanta Ghar Alarm | घंटाघर का अलार्म
+plot: Pappu claims he never gets out before the Ghanta Ghar bell, the bell rings early, and Coach catches his shot right on the stroke.
+ending: घंटाघर जीत गया!
+hook: घंटाघर की घंटी ने पप्पू का खेल बिगाड़ा 🔔
+card: घंटी से पहले आउट?
+- face-off | pappu | coach | घंटी | pappu: घंटी से पहले मैं आउट नहीं!
+- run-up | surya | pappu | | surya: तो लो, आखिरी गेंद!
+- shot | pappu | surya | | pappu: टन टन! ये क्या बजा?
+- catch | coach | pappu | surya | coach: घंटी बजी, कप्तान बाहर!
+
+## Nauchandi Balloon | नौचंदी का गुब्बारा
+plot: Chhotu brings a balloon from the Nauchandi mela as a new ball, Mintu bowls it and it floats away, and Pintu declares the balloon out of the match.
+ending: मेले की गेंद हवा!
+hook: मेले का गुब्बारा बना गेंद, फिर क्या हुआ? 🎈
+card: मेले से नई गेंद
+- face-off | chhotu | pintu | मेला | chhotu: नौचंदी से नई गेंद लाया! // pintu: ये गेंद है या गुब्बारा?
+- run-up | mintu | chhotu | | mintu: ले, मेरी फिरकी!
+- shot | chhotu | mintu | | mintu: गेंद तो आसमान में चली!
+- face-off | pintu | chhotu | उड़ी | pintu: गुब्बारा भी आउट, तुम भी!
+
+## Dadaji's Radio Score | दादाजी का रेडियो
+plot: Dadaji listens to a match on his radio and keeps shouting the radio score, Sachin thinks it is his own score, and Dadaji catches his ball without looking up.
+ending: रेडियो सुना, कैच भी लिया!
+hook: दादाजी किसका स्कोर बोल रहे थे? 📻
+card: स्कोर किसका है?
+- face-off | sachin | dadaji | रेडियो | dadaji: वाह, चौका पर चौका! // sachin: दादाजी, मेरा स्कोर?
+- run-up | golu | sachin | | golu: पहले मेरी गेंद खेलो!
+- shot | sachin | golu | | sachin: लो, एक और चौका!
+- catch | dadaji | sachin | golu | dadaji: रेडियो वाला चौका, तेरा कैच!
+
+## Sadar Bazaar Bat | सदर बाज़ार का बल्ला
+plot: Mintu shows off a shiny bat from Sadar bazaar, Chhotu warns it is only a toy, and the bat breaks on the very first ball from Meena.
+ending: चमक गई, बल्ला टूटा!
+hook: चमकीला बल्ला पहली गेंद पर ही बोल गया 😂
+card: चमकीला बल्ला आया
+- face-off | mintu | chhotu | चमक | mintu: सदर का सबसे चमकीला बल्ला! // chhotu: वो तो खिलौना है!
+- run-up | meena | mintu | | meena: चलो, देखते हैं चमक!
+- shot | mintu | chhotu | | mintu: अरे, बल्ला दो टुकड़े!
+- face-off | chhotu | mintu | टुकड़े | chhotu: अब इससे पतंग उड़ाना!
+
+## Fog Match | कोहरे वाला मैच
+plot: Thick winter fog covers the gali, Surya bowls a ball nobody can see, Sachin edges it blindly, and Coach catches it and asks who even hit it.
+ending: कोहरे में सब गायब!
+hook: कोहरे में गेंद दिखी ही नहीं, फिर कैच कैसे? 🌫️
+card: कोहरे में क्रिकेट
+- face-off | surya | sachin | कोहरा | surya: आज मेरी गेंद कोई नहीं देखेगा!
+- run-up | surya | sachin | | sachin: गेंद कहाँ है, सूर्या?
+- shot | sachin | surya | | sachin: कुछ तो लगा बल्ले पर!
+- catch | coach | sachin | surya | coach: कैच पकड़ा, पर मारा किसने?
+
+## Rewri for the Umpire | रेवड़ी वाला अंपायर
+plot: Golu gives Pintu rewri so he will not give him out, Pintu eats the rewri, and then gives Golu out anyway with a loud whistle.
+ending: रेवड़ी खाई, फ़ैसला वही!
+hook: अंपायर को रेवड़ी खिलाई, फिर भी आउट! 🍭
+card: अंपायर को रेवड़ी
+- face-off | golu | pintu | रेवड़ी | golu: आज मुझे आउट मत देना! // pintu: रेवड़ी अच्छी है!
+- run-up | meena | golu | | meena: गोलू, ये रही गेंद!
+- shot | golu | meena | | golu: बस छू गई, आउट नहीं!
+- face-off | pintu | golu | सीटी | pintu: रेवड़ी मीठी, नियम कड़वे!
+
+## Bruno's Slipper Ball | चप्पल वाली गेंद
+plot: The ball goes missing and Bruno proudly brings Dadaji's slipper instead, Surya bowls with it anyway, and Dadaji catches his own slipper.
+ending: चप्पल लौटी, दादाजी खुश!
+hook: ब्रूनो की चप्पल-गेंद से दादाजी चौंके 🩴
+card: गेंद की जगह चप्पल
+- face-off | surya | bruno | चप्पल | surya: ब्रूनो, गेंद ला, चप्पल नहीं! // bruno: भौं भौं!
+- run-up | surya | meena | | surya: चलो, आज चप्पल से खेलो!
+- shot | meena | surya | | meena: चप्पल भी उड़ गई!
+- catch | dadaji | surya | bruno | dadaji: मेरी चप्पल, मेरा कैच!
+
+## Exam Tomorrow | कल पेपर है
+plot: Meena says she must study for tomorrow's exam and will play only one ball, hits a six, and then keeps playing while Aunty reminds her of the exam.
+ending: किताबें करें इंतज़ार!
+hook: बस एक गेंद बोला था, फिर क्या हुआ? 📚
+card: कल पेपर है!
+- face-off | meena | aunty | पेपर | meena: बस एक गेंद, फिर पढ़ाई!
+- run-up | golu | meena | | golu: पक्का एक ही गेंद?
+- shot | meena | golu | | meena: छक्का! एक और डालो!
+- catch | aunty | meena | golu | aunty: किताब पकड़ो, गेंद मैं पकड़ूँगी!
