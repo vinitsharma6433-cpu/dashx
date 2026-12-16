@@ -3,13 +3,13 @@ Written by the machine every day around 21:00 IST (autonomy/report.py). Newest f
 
 ## 2026-12-15
 <!-- day: 2026-12-15 -->
-Report time: 17:39 IST. Autonomy status: **GREEN**
+Report time: 23:59 IST. Autonomy status: **GREEN**
 
 ### Reels today (3 networks)
 | Reel | Slot | YouTube | Instagram | Facebook |
 |---|---|---|---|---|
 | dadaji-s-old-bat | 12:30 | posted | posted | posted |
-| pappu-becomes-captain | 20:30 | scheduled | waiting | scheduled |
+| pappu-becomes-captain | 20:30 | posted | posted | posted |
 
 ### Failures
 None today.
@@ -41,7 +41,7 @@ None today.
 
 ### Trust Ladder
 - Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
-- Gate to Step 4 (owner's yes in chat): 23 of 30 days
+- Gate to Step 4 (owner's yes in chat): 24 of 30 days
 - Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
 - Blocker: none
 - Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
