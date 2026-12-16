@@ -81,3 +81,5 @@
 - 2026-12-14 grade FAIL | New Neighbour | meerut 2 twist 1 funny 2 hindi 7 typos 0 | Lacks any comedy, surprise twist, or local Meerut flavor, reading more like a plain moral statement 
 - 2026-12-14 grade FAIL | Old Ball Retires | meerut 3 twist 1 funny 2 hindi 7 typos 0 | Lacks any comedy, conflict, punchline, or local Meerut flavor.
 - 2026-12-14 grade FAIL | Meerut Market Match | meerut 7 twist 3 funny 5 hindi 7 typos 0 | Lacks an actual narrative punchline or visual comedic twist at the end.
+- 2026-12-15 grade FAIL | Last Ball of the Day | meerut 4 twist 2 funny 4 hindi 7 typos 0 | The scene lacks comedy, a proper twist, and distinct Meerut street flavor.
+- 2026-12-15 grade FAIL | Bruno the Referee | meerut 3 twist 3 funny 4 hindi 6 typos 0 | The story lacks authentic Meerut dialect/gully vibe and a strong comedic punchline or surprise twist

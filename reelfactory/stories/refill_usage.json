@@ -1,5 +1,5 @@
 {
- "day": "2026-12-14",
+ "day": "2026-12-15",
  "calls": 11,
  "cap": 12,
  "providers": {
@@ -881,6 +881,28 @@
    "typos": 0,
    "issue": "Lacks an actual narrative punchline or visual comedic twist at the end.",
    "day": "2026-12-14"
+  },
+  "Last Ball of the Day": {
+   "ok": false,
+   "meerut": 4,
+   "twist": 2,
+   "funny": 4,
+   "hindi": 7,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The scene lacks comedy, a proper twist, and distinct Meerut street flavor.",
+   "day": "2026-12-15"
+  },
+  "Bruno the Referee": {
+   "ok": false,
+   "meerut": 3,
+   "twist": 3,
+   "funny": 4,
+   "hindi": 6,
+   "kid_safe": true,
+   "typos": 0,
+   "issue": "The story lacks authentic Meerut dialect/gully vibe and a strong comedic punchline or surprise twist",
+   "day": "2026-12-15"
   }
  }
 }
