@@ -55,7 +55,7 @@ CALLS = {"n": 0, "cap": 12}
 STATE: dict = {"models": [], "idx": 0, "quota_hit": False, "last_raw": "", "net_retried": False, "native_tried": False}
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_KEY = os.environ.get("GROQ_API_KEY", "").strip()           # Groq is the PRIMARY writer when this key is set; Gemini is the fallback
-GROQ_LIVE = False                                               # owner's yes needed: until it is True, Groq writes ONLY in dry runs (real runs stay Gemini-only)
+GROQ_LIVE = True                                                # owner said yes on 16 Dec 2026: Groq writes first in real runs too (same checker + editor grade); False = Gemini-only
 GROQ_MODELS = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"]  # large models only, never a small (8B) model
 GROQ = {"n": 0, "cap": 40, "idx": 0, "quota_hit": False}       # Groq calls per quota day, counted like Gemini's
 FAIL5 = {"streak": 0, "stopped": False}                         # 2 questions in a row where EVERY provider answered 5xx / no answer = stop for the run

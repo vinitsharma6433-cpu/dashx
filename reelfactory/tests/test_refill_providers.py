@@ -105,10 +105,12 @@ class Providers(Base):
             rb.grade_step(persist=False, reserve=8)
             self.assertEqual(rb.calls_left(), 8)
 
-    def test_a_real_run_stays_gemini_only_until_the_owner_says_yes(self):
-        self.assertFalse(rb.GROQ_LIVE)
+    def test_groq_is_live_since_the_owner_said_yes_on_16_dec(self):
+        self.assertTrue(rb.GROQ_LIVE)
+
+    def test_with_the_switch_off_a_real_run_stays_gemini_only(self):
         a = mock.Mock(dry_run=False, max_calls=12)
-        with mock.patch.object(rb, "load_usage", lambda: 0), mock.patch.object(rb, "usable_count", mock.Mock(side_effect=RuntimeError("stop here"))):
+        with mock.patch.object(rb, "GROQ_LIVE", False), mock.patch.object(rb, "load_usage", lambda: 0), mock.patch.object(rb, "usable_count", mock.Mock(side_effect=RuntimeError("stop here"))):
             with self.assertRaises(RuntimeError):
                 rb.run(a)
         self.assertEqual(rb.GROQ_KEY, "")
