@@ -1,0 +1,84 @@
+{
+ "part": 3,
+ "provider": "groq/openai/gpt-oss-120b",
+ "tries": [
+  {
+   "attempt": 1,
+   "http": 200,
+   "problems": [
+    "a caption line is longer than 28 characters"
+   ],
+   "grade": {
+    "ok": false,
+    "issue": "a caption line is longer than 28 characters"
+   }
+  },
+  {
+   "attempt": 2,
+   "http": 200,
+   "problems": [
+    "a caption line is longer than 28 characters"
+   ],
+   "grade": {
+    "ok": false,
+    "issue": "a caption line is longer than 28 characters"
+   }
+  },
+  {
+   "attempt": 3,
+   "http": 200,
+   "problems": [
+    "a caption line is longer than 28 characters"
+   ],
+   "grade": {
+    "ok": false,
+    "issue": "a caption line is longer than 28 characters"
+   }
+  }
+ ],
+ "episode": {
+  "logline": "Bruno Bhai faces Tiger Bhai's daring over‑challenge in the gully, and his flashy swing sends the ball straight to Aunty's roof!",
+  "beats": [
+   "Tiger Bhai's black paws appear with a daring dare.",
+   "Bruno readies his DASHX bat, swag overload causes a funny slip.",
+   "The hit lands on Aunty's roof, ending on a cliffhanger."
+  ],
+  "captions": [
+   [
+    "Tiger Bhai ka challenge!",
+    "Kal 5 baje over!"
+   ],
+   [
+    "Bruno ki swag, bat bhi heavy!",
+    "DASHX ball aayegi?"
+   ],
+   [
+    "Aunty ki roof pe ball!",
+    "Part 4 kal"
+   ]
+  ],
+  "voice_lines": [
+   "ओ भाई, ये बॉल फेंक दूँ?",
+   "अबे, देखो बवाल!"
+  ],
+  "video_prompts": [
+   "From the reference image of Bruno Bhai, a quick dolly‑in as his ears twitch and black paws of Tiger Bhai flash at the edge, camera holds 3‑seconds, bright midday gully light.",
+   "From the reference image of Bruno Bhai, he swings the DASHX cricket bat in a slow‑motion arc, eyes narrowed, crowd of gully kids blurred behind, 4‑seconds steady cam, sun low creating warm shadows.",
+   "From the reference image of Bruno Bhai, he looks up as the ball rockets upward, then points toward Aunty’s balcony where the ball lands, 3‑seconds pan up, golden hour glow."
+  ],
+  "description": [
+   "Bruno vs Tiger ka ultimate over – kaun jeetega?",
+   "Aunty ki roof pe ball, Part 4 kal!"
+  ],
+  "title": "Bruno Bhai aur Tiger Bhai ka Challenge 😎🏏 | Part 3 | Gully Cricket",
+  "link": "https://www.amazon.in/dp/B0H4QG8FKG",
+  "grade": {
+   "ok": false,
+   "issue": "a caption line is longer than 28 characters"
+  },
+  "problems": [
+   "a caption line is longer than 28 characters"
+  ]
+ },
+ "status": "weak"
+}
