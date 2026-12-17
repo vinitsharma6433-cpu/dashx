@@ -5515,10 +5515,18 @@
           "scheduled": true,
           "publish_at": "2026-12-18T20:30:00+05:30",
           "at": "2026-12-17T08:33:13.502640+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1484923477124781",
+          "scheduled": true,
+          "publish_at": "2026-12-18T20:30:00+05:30",
+          "at": "2026-12-17T20:34:42.787559+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "XABbUFg4wvc"
+        "yt_video_id": "XABbUFg4wvc",
+        "fb_video_id": "1484923477124781"
       }
     },
     {
