@@ -129,3 +129,5 @@
 - 2026-12-15 | bruno-finds-the-bat | ब्रूनो को बल्ला मिला (Bruno Finds the Bat) | The only bat is missing, so Bruno brings Dadaji's walking stick and Sachin goes on playing with Dadaji's stick as a bat. | लाठी ने सँभाली पारी!
 - 2026-12-16 | bruno-the-slip-fielder | ब्रूनो स्लिप में (Bruno the Slip Fielder) | Bruno stands in the slips and catches the ball in his mouth, so Sachin is out and Coach gives Bruno a biscuit. | कुत्ते को मिला इनाम!
 - 2026-12-16 | raksha-bandhan-match | राखी का मैच (Raksha Bandhan Match) | Meena ties a rakhi on Surya's wrist, and Surya cannot bowl fast to his sister while Bruno waits. | राखी बँधी, गेंद धीमी!
+- 2026-12-17 | nauchandi-balloon | नौचंदी का गुब्बारा (Nauchandi Balloon) | Chhotu brings a balloon from the Nauchandi mela as a new ball, Mintu bowls it and it floats away, and Pintu declares the balloon out of the match. | मेले की गेंद हवा!
+- 2026-12-17 | exam-tomorrow | कल पेपर है (Exam Tomorrow) | Meena says she must study for tomorrow's exam and will play only one ball, hits a six, and then keeps playing while Aunty reminds her of the exam. | किताबें करें इंतज़ार!

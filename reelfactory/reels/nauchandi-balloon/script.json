@@ -1,0 +1,165 @@
+{
+  "id": "nauchandi-balloon",
+  "title": "नौचंदी का गुब्बारा",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Chhotu brings a balloon from the Nauchandi mela as a new ball, Mintu bowls it and it floats away, and Pintu declares the balloon out of the match.",
+    "idea": "Nauchandi Balloon",
+    "generated": "2026-12-17",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "मेले का गुब्बारा बना गेंद, फिर क्या हुआ? 🎈",
+    "card": "मेले से नई गेंद",
+    "closing": "मेले की गेंद हवा!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "chhotu",
+        "right": "pintu",
+        "boardText": "मेला"
+      },
+      "duration": 4.3,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "नौचंदी से नई गेंद लाया! ये गेंद है या गुब्बारा?",
+      "subtitle": "नौचंदी से नई गेंद लाया! ये गेंद है या गुब्बारा?",
+      "dialogue": [
+        {
+          "speaker": "chhotu",
+          "line": "नौचंदी से नई गेंद लाया!",
+          "start": 0.25,
+          "end": 2.06,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "pintu",
+          "line": "ये गेंद है या गुब्बारा?",
+          "start": 2.16,
+          "end": 3.92,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "chhotu",
+      "line": "नौचंदी से नई गेंद लाया!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "chhotu",
+        "bowler": "mintu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "ले, मेरी फिरकी!",
+      "subtitle": "ले, मेरी फिरकी!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "ले, मेरी फिरकी!",
+          "start": 0.25,
+          "end": 1.63,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "ले, मेरी फिरकी!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "chhotu",
+        "watcher": "mintu"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "गेंद तो आसमान में चली!",
+      "subtitle": "गेंद तो आसमान में चली!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "गेंद तो आसमान में चली!",
+          "start": 0.25,
+          "end": 2.2,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "गेंद तो आसमान में चली!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "chhotu",
+        "boardText": "उड़ी"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "गुब्बारा भी आउट, तुम भी!",
+      "subtitle": "गुब्बारा भी आउट, तुम भी!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "गुब्बारा भी आउट, तुम भी!",
+          "start": 0.25,
+          "end": 2.17,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "गुब्बारा भी आउट, तुम भी!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

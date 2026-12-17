@@ -1,0 +1,159 @@
+{
+  "id": "exam-tomorrow",
+  "title": "कल पेपर है",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Meena says she must study for tomorrow's exam and will play only one ball, hits a six, and then keeps playing while Aunty reminds her of the exam.",
+    "idea": "Exam Tomorrow",
+    "generated": "2026-12-17",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "बस एक गेंद बोला था, फिर क्या हुआ? 📚",
+    "card": "कल पेपर है!",
+    "closing": "किताबें करें इंतज़ार!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "meena",
+        "right": "aunty",
+        "boardText": "पेपर"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "बस एक गेंद, फिर पढ़ाई!",
+      "subtitle": "बस एक गेंद, फिर पढ़ाई!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "बस एक गेंद, फिर पढ़ाई!",
+          "start": 0.25,
+          "end": 1.91,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "बस एक गेंद, फिर पढ़ाई!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "meena",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "पक्का एक ही गेंद?",
+      "subtitle": "पक्का एक ही गेंद?",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "पक्का एक ही गेंद?",
+          "start": 0.25,
+          "end": 1.58,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "पक्का एक ही गेंद?"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "meena",
+        "watcher": "golu"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "छक्का! एक और डालो!",
+      "subtitle": "छक्का! एक और डालो!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "छक्का! एक और डालो!",
+          "start": 0.25,
+          "end": 1.59,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "छक्का! एक और डालो!"
+    },
+    {
+      "id": 4,
+      "template": "catch",
+      "params": {
+        "catcher": "aunty",
+        "watchers": [
+          "meena",
+          "golu"
+        ]
+      },
+      "duration": 3.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "किताब पकड़ो, गेंद मैं पकड़ूँगी!",
+      "subtitle": "किताब पकड़ो, गेंद मैं पकड़ूँगी!",
+      "dialogue": [
+        {
+          "speaker": "aunty",
+          "line": "किताब पकड़ो, गेंद मैं पकड़ूँगी!",
+          "start": 0.25,
+          "end": 2.53,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "aunty",
+      "line": "किताब पकड़ो, गेंद मैं पकड़ूँगी!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
