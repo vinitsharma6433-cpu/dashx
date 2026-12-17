@@ -1,0 +1,159 @@
+{
+  "id": "ghanta-ghar-alarm",
+  "title": "घंटाघर का अलार्म",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Pappu claims he never gets out before the Ghanta Ghar bell, the bell rings early, and Coach catches his shot right on the stroke.",
+    "idea": "Ghanta Ghar Alarm",
+    "generated": "2026-12-17",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "घंटाघर की घंटी ने पप्पू का खेल बिगाड़ा 🔔",
+    "card": "घंटी से पहले आउट?",
+    "closing": "घंटाघर जीत गया!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "pappu",
+        "right": "coach",
+        "boardText": "घंटी"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "घंटी से पहले मैं आउट नहीं!",
+      "subtitle": "घंटी से पहले मैं आउट नहीं!",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "घंटी से पहले मैं आउट नहीं!",
+          "start": 0.25,
+          "end": 2.54,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "घंटी से पहले मैं आउट नहीं!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "pappu",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "तो लो, आखिरी गेंद!",
+      "subtitle": "तो लो, आखिरी गेंद!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "तो लो, आखिरी गेंद!",
+          "start": 0.25,
+          "end": 1.73,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "तो लो, आखिरी गेंद!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "pappu",
+        "watcher": "surya"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "टन टन! ये क्या बजा?",
+      "subtitle": "टन टन! ये क्या बजा?",
+      "dialogue": [
+        {
+          "speaker": "pappu",
+          "line": "टन टन! ये क्या बजा?",
+          "start": 0.25,
+          "end": 1.78,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pappu",
+      "line": "टन टन! ये क्या बजा?"
+    },
+    {
+      "id": 4,
+      "template": "catch",
+      "params": {
+        "catcher": "coach",
+        "watchers": [
+          "pappu",
+          "surya"
+        ]
+      },
+      "duration": 3.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "घंटी बजी, कप्तान बाहर!",
+      "subtitle": "घंटी बजी, कप्तान बाहर!",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "घंटी बजी, कप्तान बाहर!",
+          "start": 0.25,
+          "end": 2.21,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "घंटी बजी, कप्तान बाहर!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
