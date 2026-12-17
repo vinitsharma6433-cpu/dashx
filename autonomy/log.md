@@ -70,3 +70,6 @@
 - 2026-12-15 13:21 IST | info | learning | 25 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
 - 2026-12-16 12:57 IST | info | trend_radar | top: gully_rules, match_fever, meerut_touch; seen 599, dropped 206, failed sources 0 | written
 - 2026-12-16 12:57 IST | info | learning | 25 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
+- 2026-12-17 14:39 IST | info | trend_radar | top: gully_rules, match_fever, meerut_touch; seen 590, dropped 225, failed sources 0 | written
+- 2026-12-17 14:39 IST | info | learning | 26 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
+- 2026-12-17 14:39 IST | ladder | drop | 3->2 | missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network | DASHX ALERT raised

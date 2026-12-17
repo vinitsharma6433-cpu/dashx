@@ -1,16 +1,16 @@
 {
-  "level": "yellow",
+  "level": "red",
   "reasons": [
-    "Gemini calls used up for today"
+    "Machine ek Trust Ladder step neeche aa gayi"
   ],
-  "alerts": 0,
+  "alerts": 1,
   "trend": {
     "topic": "Gully cricket house rules",
     "angle": "A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument."
   },
   "ladder": {
-    "step": 3,
-    "step_since": "2026-11-22T02:30+05:30",
+    "step": 2,
+    "step_since": "2026-12-17T14:39+05:30",
     "first_run": "2026-11-14T03:02+05:30",
     "history": [
       {
@@ -24,13 +24,21 @@
         "from": 2,
         "to": 3,
         "why": "7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings"
+      },
+      {
+        "at": "2026-12-17T14:39+05:30",
+        "from": 3,
+        "to": 2,
+        "why": "missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network"
       }
     ],
-    "handled": [],
-    "drop_alert_until": null,
-    "last_drop": "",
+    "handled": [
+      "missed:2026-12-17T12:30:00+05:30"
+    ],
+    "drop_alert_until": "2026-12-24T14:39+05:30",
+    "last_drop": "missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network",
     "owner_ready": false,
-    "progress": "25 of 30 days",
+    "progress": "0 of 7 days",
     "blocker": "",
     "evidence": ""
   },
@@ -40,5 +48,5 @@
     "before": 0,
     "streak": 0
   },
-  "updated": "2026-12-17T08:11+05:30"
+  "updated": "2026-12-17T14:39+05:30"
 }
