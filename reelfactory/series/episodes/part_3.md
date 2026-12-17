@@ -1,28 +1,28 @@
 # Bruno Bhai aur Tiger Bhai ka Challenge 😎🏏 | Part 3 | Gully Cricket
-Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"ok": false, "issue": "a caption line is longer than 28 characters"}
+Status: ok | provider: groq/openai/gpt-oss-120b | grade: {"hook": 7, "clear": 8, "funny": 6, "cliffhanger": 7, "voice": 8, "kid_safe": true, "issue": "Cliffhanger reference to Part 4 may confuse viewers without prior context.", "ok": true}
 
-**Logline:** Bruno Bhai faces Tiger Bhai's daring over‑challenge in the gully, and his flashy swing sends the ball straight to Aunty's roof!
+**Logline:** Bruno Bhai ko Tiger Bhai ka daring over challenge milta hai – kya Bruno DASHX ball se jeetega?
 
 **Beats**
-1. Tiger Bhai's black paws appear with a daring dare.
-2. Bruno readies his DASHX bat, swag overload causes a funny slip.
-3. The hit lands on Aunty's roof, ending on a cliffhanger.
+1. Bruno stylish pose, sunglasses glint, sees mysterious black paw print on ground.
+2. Tiger Bhai’s black paws appear, a yellow DASHX ball rolls toward Bruno, Aunty shouts from balcony.
+3. Bruno swings the cricket bat, ball rockets over the roof, Dadaji cheers, cliffhanger ‘Part 4 kal’.
 
 **Captions**
-- Tiger Bhai ka challenge! / Kal 5 baje over!
-- Bruno ki swag, bat bhi heavy! / DASHX ball aayegi?
-- Aunty ki roof pe ball! / Part 4 kal
+- Tiger Bhai ka challenge! / Bruno ready?
+- Yellow DASHX ball aayi! / Aunty roof pe dekho!
+- Bruno ki swing! / Part 4 kal
 
 **Voice lines**
-- ओ भाई, ये बॉल फेंक दूँ?
-- अबे, देखो बवाल!
+- अबे, ओ भाई, देख ये बॉल!
+- तगड़ा swing, दादाजी बोले बवाल!
 
 **Video prompts**
-1. From the reference image of Bruno Bhai, a quick dolly‑in as his ears twitch and black paws of Tiger Bhai flash at the edge, camera holds 3‑seconds, bright midday gully light.
-2. From the reference image of Bruno Bhai, he swings the DASHX cricket bat in a slow‑motion arc, eyes narrowed, crowd of gully kids blurred behind, 4‑seconds steady cam, sun low creating warm shadows.
-3. From the reference image of Bruno Bhai, he looks up as the ball rockets upward, then points toward Aunty’s balcony where the ball lands, 3‑seconds pan up, golden hour glow.
+1. From the reference image of Bruno Bhai, a steady medium shot of Bruno standing in the gully lane, his aviator sunglasses reflecting the sun, as he looks down at a fresh black paw print appearing on the dusty ground.
+2. From the reference image of Bruno Bhai, a smooth dolly‑in as a yellow DASHX ball rolls toward Bruno while black paws tiptoe into the frame’s edge, with Aunty’s balcony silhouette in the background.
+3. From the reference image of Bruno Bhai, a dynamic low‑angle follow as Bruno swings his cricket bat, the ball soaring upward past the balcony roof, Dadaji’s cheering hands appear in the foreground, ending on Bruno’s confident grin.
 
 **Description**
-Bruno vs Tiger ka ultimate over – kaun jeetega?
-Aunty ki roof pe ball, Part 4 kal!
+Bruno Bhai vs Tiger Bhai ka over challenge – kaun jeetega?
+Gully cricket ka maza, next part ka intezaar!
 https://www.amazon.in/dp/B0H4QG8FKG

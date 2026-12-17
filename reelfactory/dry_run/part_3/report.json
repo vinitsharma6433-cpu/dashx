@@ -1,67 +1,52 @@
 {
  "part": 3,
- "episode_status": "weak",
+ "episode_status": "ok",
  "title": "Bruno Bhai aur Tiger Bhai ka Challenge 😎🏏 | Part 3 | Gully Cricket",
  "grade": {
-  "ok": false,
-  "issue": "a caption line is longer than 28 characters"
+  "hook": 7,
+  "clear": 8,
+  "funny": 6,
+  "cliffhanger": 7,
+  "voice": 8,
+  "kid_safe": true,
+  "issue": "Cliffhanger reference to Part 4 may confuse viewers without prior context.",
+  "ok": true
  },
  "queued": false,
  "shots": [
   {
    "shot": 1,
-   "source": "cpu-cutout",
-   "ok": false,
+   "source": "ai",
+   "ok": true,
    "tries": [
     {
      "seconds": 5.0,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 41s left). Try again in 8:21:46. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
-    },
-    {
-     "seconds": 3.5,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (68s requested vs. 41s left). Try again in 8:21:46. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+     "ok": true,
+     "wall_s": 60
     }
    ]
   },
   {
    "shot": 2,
-   "source": "cpu-cutout",
-   "ok": false,
+   "source": "ai",
+   "ok": true,
    "tries": [
     {
      "seconds": 5.0,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 41s left). Try again in 8:20:46. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
-    },
-    {
-     "seconds": 3.5,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (68s requested vs. 41s left). Try again in 8:20:45. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+     "ok": true,
+     "wall_s": 56
     }
    ]
   },
   {
    "shot": 3,
-   "source": "cpu-cutout",
-   "ok": false,
+   "source": "ai",
+   "ok": true,
    "tries": [
     {
      "seconds": 5.0,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 41s left). Try again in 8:20:44. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
-    },
-    {
-     "seconds": 3.5,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (68s requested vs. 41s left). Try again in 8:20:43. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+     "ok": true,
+     "wall_s": 56
     }
    ]
   }
@@ -76,5 +61,5 @@
   "audio_present": true,
   "loudness_-14_LUFS": true
  },
- "duration": 18.05
+ "duration": 15.3
 }
