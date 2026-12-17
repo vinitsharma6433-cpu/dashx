@@ -1,1 +1,1 @@
-Story refill 2026-12-16: 37 stories left in the bank, 0 added today, Gemini calls used 12/12, Groq calls 18/40 (call limit reached)
+Story refill 2026-12-17: 35 stories left in the bank, 0 added today, Gemini calls used 9/12, Groq calls 6/40 (time budget used up)
