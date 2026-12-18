@@ -77,6 +77,11 @@ section{position:relative;padding:70px 18px;text-align:center}
 #hero .names .n{font-family:'Cormorant Garamond',serif;font-size:52px;color:var(--mar);line-height:1.05;margin-top:10px}
 #hero .names .amp{font-family:'Great Vibes';font-size:42px;color:var(--gold);line-height:1}
 #hero .names .d{margin-top:14px;letter-spacing:6px;font-weight:600;color:var(--mar)}
+.favs{display:flex;flex-direction:column;gap:26px;margin-top:26px;align-items:center}
+.fv{background:linear-gradient(145deg,#f6dfa0,#c9962f,#f3d690);padding:8px;border-radius:18px;box-shadow:0 14px 30px rgba(80,40,20,.25);width:min(86vw,380px)}
+.fv img{display:block;width:100%;border-radius:12px}
+.fv.wide{width:min(92vw,440px)}
+.wa{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:#25d366;color:#fff;border:0;border-radius:30px;padding:11px 20px;font:600 14px Jost,sans-serif;letter-spacing:1px;text-decoration:none;box-shadow:0 6px 16px rgba(37,211,102,.35);cursor:pointer}
 .cue{margin-top:24px;font-size:12px;letter-spacing:5px;color:#a07a5a}
 .cue i{display:block;width:1px;height:34px;background:var(--gold);margin:8px auto 0;animation:cue 1.6s infinite}
 @keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
@@ -122,7 +127,7 @@ section{position:relative;padding:70px 18px;text-align:center}
 .knob.drag{transition:none}
 .hint{position:absolute;left:0;right:0;bottom:22px;letter-spacing:4px;font-size:12px;font-weight:600;color:var(--gold)}
 .reveal{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transform:translateY(30px);transition:1s;padding:16px}
-.sdcard.done .reveal{opacity:1;transform:none}
+.reveal{pointer-events:none}.sdcard.done .reveal{opacity:1;transform:none;pointer-events:auto}.sdcard{transition:background 1s}.sdcard.done{background:linear-gradient(160deg,#fff6e3,#f1d9a8)}.sdcard.done .bd{animation:sdpop .9s ease}@keyframes sdpop{0%{transform:scale(.9)}60%{transform:scale(1.04)}100%{transform:scale(1)}}
 .sdcard.done .knob,.sdcard.done .pull,.sdcard.done .hint{opacity:0;pointer-events:none;transition:.6s}
 .reveal .day{font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:3px}
 .reveal .big{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:86px;line-height:1.1;margin-bottom:6px}
@@ -236,6 +241,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
     <div class="amp">&amp;</div>
     <div class="n" style="margin-top:0">Prachi Sharma</div>
     <div class="d">27 · 01 · 2027</div>
+    <a class="wa" id="waShare" href="#" rel="noopener">&#x1F4AC; Share on WhatsApp</a>
     <div class="cue">SCROLL<i></i></div>
   </div>
 </section>
@@ -325,6 +331,16 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 </div><div class="torn-top torn-bot"></div></section>
 
 <!-- THANK YOU -->
+<!-- FAVOURITE MOMENTS -->
+<section id="fav"><div class="wrap">
+  <div class="rv"><div class="kick">Our favourite</div><div class="h2">Special Moments</div><div class="rule"></div><div class="sub">A few frames we will treasure forever.</div></div>
+  <div class="favs">
+    <div class="fv rv"><img src="fav1.jpg" alt="Nishant and Prachi" loading="lazy"></div>
+    <div class="fv rv wide"><img src="fav2.jpg" alt="Nishant and Prachi entry" loading="lazy"></div>
+    <div class="fv rv"><img src="fav3.jpg" alt="Nishant and Prachi" loading="lazy"></div>
+  </div>
+</div></section>
+
 <section class="ty" id="ty"><div class="hearts" id="hearts"></div><div class="wrap rv">
   <div class="sealm"><svg viewBox="0 0 120 120"><defs><radialGradient id="wx2" cx="40%" cy="35%"><stop offset="0" stop-color="#c0364c"/><stop offset=".6" stop-color="#8a1a2e"/><stop offset="1" stop-color="#5c0c1b"/></radialGradient></defs><path fill="url(#wx2)" d="M60 4c6 0 8 6 14 7s11-3 15 1 1 10 5 14 10 3 12 9-4 9-3 15 6 9 4 15-9 5-11 10 2 11-3 15-10 0-15 3-6 10-12 11-9-5-15-5-9 6-15 4-4-9-9-12-12-1-15-6 1-10-1-16-8-7-7-13 7-7 7-13-5-10-1-15 10-2 14-6 2-11 7-14 10 1 15-1 7-8 13-8z"/><circle cx="60" cy="60" r="38" fill="none" stroke="#e3bd6a" stroke-width="2.5"/><text x="60" y="68" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700" font-size="26" fill="#f6d79a">N &amp; P</text></svg></div>
   <div class="h2" style="margin-top:14px">Nishant &amp; Prachi</div>
@@ -332,6 +348,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
   <div class="serif" style="font-size:26px;color:var(--mar)">“Thank you for being part of our celebration”</div>
   <div class="sub" style="margin-top:18px">With best compliments<br><b style="color:var(--mar)">Mrs. Pratibha Sharma &amp; Mr. Sanjay Kumar Sharma</b><br>and all the Sharma family</div>
   <div class="sub" style="margin-top:14px">Wed, 27 Jan 2027 · Riviera Banquet &amp; Resort, Meerut</div>
+  <a class="wa" href="#" rel="noopener">&#x1F4AC; Share on WhatsApp</a>
   <div class="foot">✦ WITH LOVE ✦</div>
 </div></section>
 </main>
@@ -365,12 +382,24 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 document.querySelectorAll('.rv,#patra').forEach(function(el){io.observe(el)});
 if(Q.has('all'))document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')}),$('patra').classList.add('open');
 
+/* WhatsApp share */
+(function(){var L='https://vinitsharma6433-cpu.github.io/dashx/shaadi/',T='Nishant weds Prachi \uD83D\uDC8D\nAapko hamari shaadi mein sadar aamantrit karte hain.\n'+L;
+ function sh(e){e.preventDefault();e.stopPropagation();location.href='https://wa.me/?text='+encodeURIComponent(T)}
+ [].forEach.call(document.querySelectorAll('.wa'),function(b){b.addEventListener('click',sh)})})();
+
 /* pull to reveal */
 (function(){var k=$('knob'),c=$('sdc'),sy=0,dy=0,dn=false;
- function done(){c.classList.add('done')}
- k.addEventListener('pointerdown',function(e){dn=true;sy=e.clientY;k.classList.add('drag');k.setPointerCapture(e.pointerId)});
- k.addEventListener('pointermove',function(e){if(!dn)return;dy=Math.max(0,Math.min(150,e.clientY-sy));k.style.top=(60+dy)+'px'});
- k.addEventListener('pointerup',function(){dn=false;k.classList.remove('drag');if(dy>70||dy<4)done();k.style.top='60px';dy=0});
+  function done(){if(c.classList.contains('done'))return;c.classList.add('done');AS.pause=performance.now()+7000;if(navigator.vibrate)try{navigator.vibrate(40)}catch(e){}}
+ function st(y){dn=true;sy=y;dy=0;k.classList.add('drag')}
+ function mv(y){if(!dn)return;dy=Math.max(0,Math.min(150,y-sy));k.style.top=(60+dy)+'px';if(dy>55){dn=false;k.classList.remove('drag');done()}}
+ function en(){if(!dn)return;dn=false;k.classList.remove('drag');done();k.style.top='60px';dy=0}
+ k.addEventListener('pointerdown',function(e){st(e.clientY);try{k.setPointerCapture(e.pointerId)}catch(x){}});
+ k.addEventListener('pointermove',function(e){mv(e.clientY)});
+ k.addEventListener('pointerup',en);k.addEventListener('pointercancel',en);
+ k.addEventListener('touchstart',function(e){st(e.touches[0].clientY)},{passive:true});
+ k.addEventListener('touchmove',function(e){e.preventDefault();mv(e.touches[0].clientY)},{passive:false});
+ k.addEventListener('touchend',en);
+ c.addEventListener('click',done);
  if(Q.has('date'))done();
  var T=new Date('2027-01-27T17:00:00+05:30').getTime();
  function tick(){var d=Math.max(0,T-Date.now())/1000;$('c0').textContent=Math.floor(d/86400);$('c1').textContent=Math.floor(d%86400/3600);$('c2').textContent=Math.floor(d%3600/60);$('c3').textContent=Math.floor(d%60)}
