@@ -217,6 +217,10 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 .repbtn{display:inline-block;margin-top:18px;padding:12px 26px;border-radius:30px;border:2px solid var(--gold);background:var(--mar);color:#fff;font:600 14px 'Jost';letter-spacing:2px;cursor:pointer}
 .vimg{display:block;width:100%;border-radius:14px;margin:0 0 16px;border:2px solid var(--gold);box-shadow:0 10px 24px rgba(0,0,0,.3)}
 .vsub{text-align:center;font-size:14px;letter-spacing:2px;margin:-4px 0 8px;opacity:.85}
+.vgal{position:relative;width:100%;aspect-ratio:16/10;border-radius:14px;overflow:hidden;margin:0 0 16px;border:2px solid var(--gold);box-shadow:0 10px 24px rgba(0,0,0,.3);background:#111}
+.vgal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:vfade 12s infinite}
+.vgal img:nth-child(2){animation-delay:4s}.vgal img:nth-child(3){animation-delay:8s}
+@keyframes vfade{0%{opacity:0}6%{opacity:1}33%{opacity:1}39%{opacity:0}100%{opacity:0}}
 </style>
 </head>
 <body class="lock">
@@ -346,7 +350,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 <section id="venue" class="velvet"><div class="torn-top"></div><div class="wrap">
   <div class="rv"><div class="kick" style="color:#f1cf7c">Kindly respond</div><div class="h2">Will You Be Joining Us?</div><div class="rule"></div><div class="sub">We would love to know if you will celebrate with us.</div></div>
   <div class="vcard rv">
-    <img class="vimg" src="venue_riyasat.jpg" alt="Riyasat at Riviera Banquet and Resort, Meerut">
+    <div class="vgal"><img src="venue_royal.jpg" alt="Riviera, The Royal Experience"><img src="venue_lawn.jpg" alt="Riviera lawn at night" style="object-position:85% 50%"><img src="venue_riyasat.jpg" alt="Riviera Hotel and Resort entrance"></div>
     <h3>Riyasat</h3><div class="vsub">Riviera Banquet &amp; Resort</div>
     <div class="ad">NH-58, Meerut Bypass, near Kailashi Hospital, Kanker Khera, Meerut</div>
     <div class="map"><iframe src="https://maps.google.com/maps?q=29.0239557,77.6656977&amp;z=15&amp;output=embed" title="Riviera Banquet and Resort location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
