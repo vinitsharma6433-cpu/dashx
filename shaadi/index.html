@@ -249,7 +249,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 <!-- GANESH VIDEO with mantra -->
 <div id="gv"><video id="gvv" src="ganesh.mp4?v=2" muted playsinline preload="auto"></video></div>
 <!-- PARDA VIDEO (unchanged scene) -->
-<div id="pv"><video id="pvv" src="parda_khulta.mp4" muted playsinline preload="auto"></video><button id="skip">SKIP ›</button></div>
+<div id="pv"><video id="pvv" src="parda_khulta.mp4" muted playsinline preload="auto"></video></div>
 
 <main>
 <!-- HERO -->
@@ -394,7 +394,6 @@ function playParda(){var pv=$('pv'),v=$('pvv');mantra.pause();mus.currentTime=0;
   v.currentTime=0;var p=v.play();if(p)p.catch(function(){showSite()});v.onended=function(){setTimeout(showSite,900)};setTimeout(function(){if($('pv').style.display!=='none'&&v.paused)showSite()},15000)}
 function playGanesh(){var g=$('gv'),v=$('gvv');g.style.display='block';g.style.opacity=1;$('env').style.opacity=0;v.currentTime=0;var done=false;function next(){if(done)return;done=true;playParda();setTimeout(function(){g.style.opacity=0;setTimeout(function(){g.style.display='none'},1000)},300)}v.onerror=next;var p=v.play();if(p)p.catch(next);var dur=Math.max(8,(mantra.duration||9));setTimeout(next,dur*1000);v.onended=function(){v.currentTime=Math.max(0,v.duration-0.05)}}
 $('envl').addEventListener('click',function(){if(opened)return;opened=true;this.classList.add('open');mantra.currentTime=0;mantra.play().catch(function(){});var pm=mus.play();if(pm)pm.then(function(){if(!musOn){mus.pause();mus.currentTime=0}}).catch(function(){});setTimeout(playGanesh,1800)});
-$('skip').addEventListener('click',function(e){e.stopPropagation();$('pvv').pause();showSite()});
 if(Q.has('skip')){$('env').style.display='none';document.body.classList.remove('lock');if(!Q.has('all'))setTimeout(asStart,1500)}
 
 
