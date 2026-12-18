@@ -5637,10 +5637,18 @@
           "scheduled": true,
           "publish_at": "2026-12-19T20:30:00+05:30",
           "at": "2026-12-18T08:31:33.277396+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/30486447997624699",
+          "scheduled": true,
+          "publish_at": "2026-12-19T20:30:00+05:30",
+          "at": "2026-12-18T20:34:19.763418+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "ZHhv_mQ24Do"
+        "yt_video_id": "ZHhv_mQ24Do",
+        "fb_video_id": "30486447997624699"
       }
     },
     {
