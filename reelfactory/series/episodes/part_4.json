@@ -1,0 +1,96 @@
+{
+ "part": 4,
+ "provider": "groq/openai/gpt-oss-120b",
+ "tries": [
+  {
+   "attempt": 1,
+   "http": 200,
+   "problems": [],
+   "grade": {
+    "hook": 7,
+    "clear": 6,
+    "funny": 7,
+    "cliffhanger": 6,
+    "voice": 7,
+    "kid_safe": true,
+    "issue": "mild slang could be toned down",
+    "ok": false
+   }
+  },
+  {
+   "attempt": 2,
+   "http": 200,
+   "problems": [],
+   "grade": {
+    "hook": 6,
+    "clear": 8,
+    "funny": 6,
+    "cliffhanger": 7,
+    "voice": 5,
+    "kid_safe": true,
+    "issue": "Voice lines sound slightly unnatural for a Meerut gully kid",
+    "ok": false
+   }
+  },
+  {
+   "attempt": 3,
+   "http": 200,
+   "problems": [
+    "a video prompt leaves the reference lane (cut to / next gully): keep every shot in the same lane"
+   ],
+   "grade": {
+    "ok": false,
+    "issue": "a video prompt leaves the reference lane (cut to / next gully): keep every shot in the same lane"
+   }
+  }
+ ],
+ "episode": {
+  "logline": "Bruno Bhai ka swag ball phat jata hai, aur Tiger Bhai chhupke se DASHX ball chura leta hai!",
+  "beats": [
+   "Bruno tees up the flashy DASHX ball, crowd cheers.",
+   "Tiger's cheap ball bursts on impact, causing a funny slip.",
+   "Tiger's black paws snatch the DASHX ball as Aunty shouts from her balcony."
+  ],
+  "captions": [
+   [
+    "Tiger Bhai ka challenge!",
+    "DASHX ball aayega?"
+   ],
+   [
+    "Ball phat gaya!",
+    "Ab kya hoga?"
+   ],
+   [
+    "Aunty ki roof pe!",
+    "Part 5 kal"
+   ]
+  ],
+  "voice_lines": [
+   "अबे, ये बॉल फट गया!",
+   "ओ भाई, DASHX बॉल ले ले!"
+  ],
+  "video_prompts": [
+   "From the reference image of Bruno Bhai, a steady mid‑shot as he holds the yellow DASHX tennis ball, sunglasses glinting, then tosses it up with a swaggering grin.",
+   "From the reference image of Bruno Bhai, a quick pan right to capture the cheap black ball hitting the ground, bursting with a puff of dust, while Bruno’s eyes widen.",
+   "From the reference image of Bruno Bhai, a low angle follow as black paws creep in from the edge, snatch the DASHX ball, and disappear, with Aunty’s balcony silhouette in the background."
+  ],
+  "description": [
+   "Bruno ka swag aur Tiger ki chalaki ka ultimate showdown!",
+   "Dekho kaun jeetega, next reel mein!"
+  ],
+  "title": "Bruno Bhai aur Nakli Ball 😎🏏 | Part 4 | Gully Cricket",
+  "link": "https://www.amazon.in/dp/B0H4QG8FKG",
+  "grade": {
+   "hook": 7,
+   "clear": 6,
+   "funny": 7,
+   "cliffhanger": 6,
+   "voice": 7,
+   "kid_safe": true,
+   "issue": "mild slang could be toned down",
+   "ok": false
+  },
+  "problems": []
+ },
+ "status": "weak"
+}
