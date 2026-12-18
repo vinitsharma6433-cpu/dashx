@@ -1,0 +1,165 @@
+{
+  "id": "sadar-bazaar-bat",
+  "title": "सदर बाज़ार का बल्ला",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Mintu shows off a shiny bat from Sadar bazaar, Chhotu warns it is only a toy, and the bat breaks on the very first ball from Meena.",
+    "idea": "Sadar Bazaar Bat",
+    "generated": "2026-12-18",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "चमकीला बल्ला पहली गेंद पर ही बोल गया 😂",
+    "card": "चमकीला बल्ला आया",
+    "closing": "चमक गई, बल्ला टूटा!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "mintu",
+        "right": "chhotu",
+        "boardText": "चमक"
+      },
+      "duration": 4.3,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "सदर का सबसे चमकीला बल्ला! वो तो खिलौना है!",
+      "subtitle": "सदर का सबसे चमकीला बल्ला! वो तो खिलौना है!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "सदर का सबसे चमकीला बल्ला!",
+          "start": 0.25,
+          "end": 2.57,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "chhotu",
+          "line": "वो तो खिलौना है!",
+          "start": 2.67,
+          "end": 3.94,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "सदर का सबसे चमकीला बल्ला!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "mintu",
+        "bowler": "meena",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "चलो, देखते हैं चमक!",
+      "subtitle": "चलो, देखते हैं चमक!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "चलो, देखते हैं चमक!",
+          "start": 0.25,
+          "end": 1.71,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "चलो, देखते हैं चमक!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "mintu",
+        "watcher": "chhotu"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "अरे, बल्ला दो टुकड़े!",
+      "subtitle": "अरे, बल्ला दो टुकड़े!",
+      "dialogue": [
+        {
+          "speaker": "mintu",
+          "line": "अरे, बल्ला दो टुकड़े!",
+          "start": 0.25,
+          "end": 2.02,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "mintu",
+      "line": "अरे, बल्ला दो टुकड़े!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "chhotu",
+        "right": "mintu",
+        "boardText": "टुकड़े"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "अब इससे पतंग उड़ाना!",
+      "subtitle": "अब इससे पतंग उड़ाना!",
+      "dialogue": [
+        {
+          "speaker": "chhotu",
+          "line": "अब इससे पतंग उड़ाना!",
+          "start": 0.25,
+          "end": 1.92,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "chhotu",
+      "line": "अब इससे पतंग उड़ाना!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

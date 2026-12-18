@@ -1,0 +1,173 @@
+{
+  "id": "gajak-deal",
+  "title": "गजक वाली डील",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Surya promises Golu gajak for every wicket, Golu takes a wicket off Sachin at once, and Surya finds his own gajak box already empty because Bruno ate it.",
+    "idea": "Gajak Deal",
+    "generated": "2026-12-18",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "एक विकेट पर एक गजक, पर डिब्बा कहाँ? 🍬",
+    "card": "गजक के बदले विकेट",
+    "closing": "गजक गई ब्रूनो के पेट!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "golu",
+        "boardText": "गजक"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "हर विकेट पर गजक मिलेगी! पक्का वादा?",
+      "subtitle": "हर विकेट पर गजक मिलेगी! पक्का वादा?",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "हर विकेट पर गजक मिलेगी!",
+          "start": 0.25,
+          "end": 2.08,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "golu",
+          "line": "पक्का वादा?",
+          "start": 2.18,
+          "end": 3.15,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "हर विकेट पर गजक मिलेगी!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "ये लो, सीधा स्टंप!",
+      "subtitle": "ये लो, सीधा स्टंप!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "ये लो, सीधा स्टंप!",
+          "start": 0.25,
+          "end": 1.57,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "ये लो, सीधा स्टंप!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "bruno"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "अरे, मैं आउट! भौं भौं!",
+      "subtitle": "अरे, मैं आउट! भौं भौं!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "अरे, मैं आउट!",
+          "start": 0.25,
+          "end": 1.36,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "bruno",
+          "line": "भौं भौं!",
+          "start": 1.46,
+          "end": 1.95,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "अरे, मैं आउट!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "bruno",
+        "boardText": "खाली"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "मेरा गजक का डिब्बा खाली!",
+      "subtitle": "मेरा गजक का डिब्बा खाली!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "मेरा गजक का डिब्बा खाली!",
+          "start": 0.25,
+          "end": 2.16,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "मेरा गजक का डिब्बा खाली!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

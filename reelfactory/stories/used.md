@@ -133,3 +133,5 @@
 - 2026-12-17 | exam-tomorrow | कल पेपर है (Exam Tomorrow) | Meena says she must study for tomorrow's exam and will play only one ball, hits a six, and then keeps playing while Aunty reminds her of the exam. | किताबें करें इंतज़ार!
 - 2026-12-17 | ghanta-ghar-alarm | घंटाघर का अलार्म (Ghanta Ghar Alarm) | Pappu claims he never gets out before the Ghanta Ghar bell, the bell rings early, and Coach catches his shot right on the stroke. | घंटाघर जीत गया!
 - 2026-12-17 | bruno-s-slipper-ball | चप्पल वाली गेंद (Bruno's Slipper Ball) | The ball goes missing and Bruno proudly brings Dadaji's slipper instead, Surya bowls with it anyway, and Dadaji catches his own slipper. | चप्पल लौटी, दादाजी खुश!
+- 2026-12-18 | sadar-bazaar-bat | सदर बाज़ार का बल्ला (Sadar Bazaar Bat) | Mintu shows off a shiny bat from Sadar bazaar, Chhotu warns it is only a toy, and the bat breaks on the very first ball from Meena. | चमक गई, बल्ला टूटा!
+- 2026-12-18 | gajak-deal | गजक वाली डील (Gajak Deal) | Surya promises Golu gajak for every wicket, Golu takes a wicket off Sachin at once, and Surya finds his own gajak box already empty because Bruno ate it. | गजक गई ब्रूनो के पेट!
