@@ -196,12 +196,31 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 #mus{position:fixed;right:14px;bottom:16px;z-index:45;width:50px;height:50px;border-radius:50%;border:0;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.2);color:var(--mar);font-size:20px;cursor:pointer;display:none}
 #demo{position:fixed;top:0;left:0;right:0;z-index:70;background:#7A1E2E;color:#fff;text-align:center;font:600 12px 'Jost';letter-spacing:3px;padding:4px}
 .foot{font-size:12px;letter-spacing:3px;color:#b09080;margin-top:30px}
+
+/* focus + glow names */
+#hero .names .n,#hero .names .amp{opacity:0;filter:blur(10px);transform:scale(1.15);transition:opacity 2.6s ease,filter 2.6s ease,transform 2.6s ease}
+#hero.in .names .n,#hero.in .names .amp{opacity:1;filter:blur(0);transform:none}
+#hero.in .names .amp{transition-delay:1.6s}#hero.in .names .n+.amp+.n{transition-delay:2.8s}
+#hero.in .names .n{animation:nglow 4s ease-in-out 4s infinite}
+@keyframes nglow{0%,100%{text-shadow:0 0 0 rgba(212,160,60,0)}50%{text-shadow:0 0 18px rgba(212,160,60,.85),0 0 34px rgba(212,160,60,.45)}}
+.seal .mono{animation:mglow 2.6s ease-in-out infinite}
+@keyframes mglow{0%,100%{text-shadow:0 0 0 rgba(255,215,130,0)}50%{text-shadow:0 0 12px rgba(255,220,140,1),0 0 22px rgba(255,200,100,.7)}}
+/* little hands */
+.hand{position:absolute;font-size:34px;line-height:1;pointer-events:none;z-index:6;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+.seal .hand{left:70%;top:74%;animation:htap 1.4s ease-in-out infinite}
+.envl.open .hand{display:none}
+@keyframes htap{0%,100%{transform:translate(0,0) scale(1)}45%{transform:translate(-6px,-8px) scale(.88)}}
+.sdcard .hand{left:50%;top:150px;margin-left:6px;animation:hpull 2s ease-in-out infinite}
+.sdcard.done .hand{display:none}
+@keyframes hpull{0%{transform:translateY(-40px);opacity:0}20%{opacity:1}75%{transform:translateY(40px);opacity:1}100%{transform:translateY(50px);opacity:0}}
+#rep{position:fixed;right:14px;bottom:76px;z-index:45;width:50px;height:50px;border-radius:50%;border:0;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.2);color:var(--mar);font-size:24px;cursor:pointer;display:none}
+.repbtn{display:inline-block;margin-top:18px;padding:12px 26px;border-radius:30px;border:2px solid var(--gold);background:var(--mar);color:#fff;font:600 14px 'Jost';letter-spacing:2px;cursor:pointer}
 </style>
 </head>
 <body class="lock">
 <div id="demo">DEMO ONLY</div>
 <canvas id="petals"></canvas>
-<button id="mus" aria-label="Music on or off">♪</button>
+<button id="mus" aria-label="Music on or off">♪</button><button id="rep" aria-label="Replay the card from the start">↻</button>
 
 <!-- ENVELOPE -->
 <div id="env">
@@ -218,6 +237,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
         <path fill="url(#wx)" d="M60 4c6 0 8 6 14 7s11-3 15 1 1 10 5 14 10 3 12 9-4 9-3 15 6 9 4 15-9 5-11 10 2 11-3 15-10 0-15 3-6 10-12 11-9-5-15-5-9 6-15 4-4-9-9-12-12-1-15-6 1-10-1-16-8-7-7-13 7-7 7-13-5-10-1-15 10-2 14-6 2-11 7-14 10 1 15-1 7-8 13-8z"/>
         <circle cx="60" cy="60" r="38" fill="none" stroke="#e3bd6a" stroke-width="2.5" opacity=".85"/><circle cx="60" cy="60" r="33" fill="none" stroke="#e3bd6a" stroke-width="1" opacity=".6"/></svg>
       <div class="mono"><small>ॐ</small>N &amp; P</div>
+      <div class="hand">👆</div>
     </div>
     <div class="envtxt">
       <div class="t1 dev">शुभ विवाह</div>
@@ -281,6 +301,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
   <div class="sdcard rv" id="sdc"><div class="bd">
     <div class="pull"></div>
     <div class="knob" id="knob">PULL</div>
+    <div class="hand">👆</div>
     <div class="hint">PULL DOWN TO REVEAL ↓</div>
     <div class="reveal">
       <div class="day">WEDNESDAY</div><div class="big">27</div><div class="mon">JANUARY 2027</div>
@@ -352,6 +373,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
   <div class="sub" style="margin-top:18px">With best compliments<br><b style="color:var(--mar)">Mrs. Pratibha Sharma &amp; Mr. Sanjay Kumar Sharma</b><br>and all the Sharma family</div>
   <div class="sub" style="margin-top:14px">Wed, 27 Jan 2027 · Riviera Banquet &amp; Resort, Meerut</div>
   <div class="foot">✦ WITH LOVE ✦</div>
+  <button class="repbtn" onclick="replay()">↻ REPLAY THE CARD</button>
 </div></section>
 </main>
 
@@ -360,7 +382,9 @@ var $=function(i){return document.getElementById(i)};
 var Q=new URLSearchParams(location.search);
 var mus=new Audio('music.mp3');mus.loop=true;mus.volume=.55;var musOn=false;
 var mantra=new Audio('mantra_audio.m4a');mantra.volume=.9;
-function startMusic(){musOn=true;mus.play().catch(function(){});$('mus').style.display='block';$('mus').textContent='♪'}
+function startMusic(){musOn=true;mus.play().catch(function(){});$('mus').style.display='block';$('rep').style.display='block';$('mus').textContent='♪'}
+function replay(){try{mus.pause()}catch(e){}location.href=location.pathname+'?r='+Date.now()}
+$('rep').addEventListener('click',replay);
 $('mus').addEventListener('click',function(){if(musOn){mus.pause();musOn=false;this.textContent='✕'}else{startMusic()}});
 
 /* intro: envelope -> parda -> site */
