@@ -201,7 +201,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 #hero .names .n,#hero .names .amp{opacity:0;filter:blur(10px);transform:scale(1.15);transition:opacity 2.6s ease,filter 2.6s ease,transform 2.6s ease}
 #hero.in .names .n,#hero.in .names .amp{opacity:1;filter:blur(0);transform:none}
 #hero.in .names .amp{transition-delay:1.6s}#hero.in .names .n+.amp+.n{transition-delay:2.8s}
-#hero.in .names .n{animation:nglow 4s ease-in-out 4s infinite}
+#hero.in .names .n{text-shadow:0 0 14px rgba(212,160,60,.45)}
 @keyframes nglow{0%,100%{text-shadow:0 0 0 rgba(212,160,60,0)}50%{text-shadow:0 0 18px rgba(212,160,60,.85),0 0 34px rgba(212,160,60,.45)}}
 .seal .mono{animation:mglow 2.6s ease-in-out infinite}
 @keyframes mglow{0%,100%{text-shadow:0 0 0 rgba(255,215,130,0)}50%{text-shadow:0 0 12px rgba(255,220,140,1),0 0 22px rgba(255,200,100,.7)}}
@@ -442,7 +442,7 @@ if(Q.has('all'))document.querySelectorAll('.rv').forEach(function(el){el.classLi
  function upd(){b.classList.toggle('open',cur>=0);pages.forEach(function(p,i){p.classList.toggle('turned',i<cur)});$('bcount').textContent=cur<0?'Cover':('0'+(cur+1)+' / 0'+L+' · '+names[cur])}
  var man=false,auto=null;function stop(){man=true;clearInterval(auto)}
  $('cover').addEventListener('click',function(){stop();cur=0;upd()});
- var seen=false;new IntersectionObserver(function(e){if(e[0].isIntersecting&&!seen&&!man){seen=true;var hold=function(ms){if(window.AS)AS.pause=Math.max(AS.pause||0,performance.now()+ms)};hold(5000);setTimeout(function(){if(cur<0){cur=0;upd()}hold(4500);auto=setInterval(function(){if(man||cur>=L-1){clearInterval(auto);return}cur++;upd();if(cur<L-1)hold(4500);else hold(3000)},3500)},1200)}},{threshold:.55}).observe(b);
+ var seen=false;new IntersectionObserver(function(e){if(e[0].isIntersecting&&!seen&&!man){seen=true;var hold=function(ms){};hold(5000);setTimeout(function(){if(cur<0){cur=0;upd()}hold(4500);auto=setInterval(function(){if(man||cur>=L-1){clearInterval(auto);return}cur++;upd();if(cur<L-1)hold(4500);else hold(3000)},3500)},1200)}},{threshold:.55}).observe(b);
  $('bnext').addEventListener('click',function(){stop();if(cur<L-1){cur++;upd()}});
  $('bprev').addEventListener('click',function(){stop();if(cur>-1){cur--;upd()}});
  pages.forEach(function(p){p.addEventListener('click',function(e){if(e.target.closest('a'))return;stop();if(cur<L-1){cur++;upd()}})});
