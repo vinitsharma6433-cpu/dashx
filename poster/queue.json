@@ -5582,7 +5582,18 @@
         "DASHX cricket tennis ball yahan se lo:\nAmazon: https://www.amazon.in/dp/B0H4QG8FKG\nFlipkart: https://dl.flipkart.com/dl/product/p/itme?pid=BALHZ5DAYUNTZD82&lid=LSTBALHZ5DAYUNTZD82W6Z0R4\nMeesho: https://meesho.com/dash-x-power-yellow/p/hetayl?_ms=1.3\nMystore: https://www.mystore.in/product/dash-x-extra-duty-cricket-tennis-balls-pack-of-3\nWebsite: https://vinitsharma6433-cpu.github.io/dashx/"
       ],
       "status": "scheduled",
-      "results": {}
+      "results": {
+        "youtube": {
+          "ok": true,
+          "link": "https://www.youtube.com/shorts/ZHhv_mQ24Do",
+          "scheduled": true,
+          "publish_at": "2026-12-19T20:30:00+05:30",
+          "at": "2026-12-18T08:31:33.277396+05:30"
+        }
+      },
+      "notes": {
+        "yt_video_id": "ZHhv_mQ24Do"
+      }
     },
     {
       "title": "bruno-bhai-part-2 DASHX",
