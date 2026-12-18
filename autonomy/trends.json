@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T14:39+05:30",
-  "day": "2026-12-17",
+  "generated": "2026-12-18T15:46+05:30",
+  "day": "2026-12-18",
   "topics": [
     {
       "id": "gully_rules",
@@ -12,7 +12,7 @@
       "sources": [
         "news_gully_cricket"
       ],
-      "expires": "2026-12-20"
+      "expires": "2026-12-21"
     },
     {
       "id": "match_fever",
@@ -24,10 +24,9 @@
       "sources": [
         "news_cricket",
         "news_gully_cricket",
-        "news_meerut",
-        "news_school"
+        "news_meerut"
       ],
-      "expires": "2026-12-20"
+      "expires": "2026-12-21"
     },
     {
       "id": "meerut_touch",
@@ -39,7 +38,7 @@
       "sources": [
         "news_meerut"
       ],
-      "expires": "2026-12-20"
+      "expires": "2026-12-21"
     },
     {
       "id": "school_exams",
@@ -49,25 +48,24 @@
       "story_situation": "a kid sneaks one over while he should be studying and a parent spots the ball",
       "strength": 5,
       "sources": [
-        "news_cricket",
+        "google_trends_in",
         "news_gully_cricket",
-        "news_meerut",
-        "news_school",
-        "news_wedding"
+        "news_meerut"
       ],
-      "expires": "2026-12-20"
+      "expires": "2026-12-21"
     },
     {
-      "id": "school_holidays",
-      "topic": "Holiday-mood gali",
-      "why_fits": "Holiday talk means kids can play all day.",
-      "story_angle": "The whole gali plays all day and one small plan (shade, water, one broken rule) runs the story.",
-      "story_situation": "holiday day: the whole gali plays and one small plan runs the story",
+      "id": "wedding_gali",
+      "topic": "Wedding-season gali",
+      "why_fits": "Wedding season fills the streets and families talk about it.",
+      "story_angle": "A decorated street and a band block the pitch; the kids negotiate a match around it. Keep it about the street and the match only.",
+      "story_situation": "a decorated street and a band block the pitch and the kids negotiate a match",
       "strength": 5,
       "sources": [
-        "news_school"
+        "news_meerut",
+        "news_wedding"
       ],
-      "expires": "2026-12-20"
+      "expires": "2026-12-21"
     },
     {
       "id": "weather_twist",
@@ -75,29 +73,28 @@
       "why_fits": "Weather is in everyone's day and it changes how kids play.",
       "story_angle": "Sudden rain, heat or fog changes the match and the characters invent a new rule to keep playing safely.",
       "story_situation": "sudden rain, heat or fog changes the game and a new rule is invented",
-      "strength": 5,
+      "strength": 4,
       "sources": [
         "news_cricket",
-        "news_school",
-        "news_weather",
         "news_wedding"
       ],
-      "expires": "2026-12-20"
+      "expires": "2026-12-21"
     }
   ],
   "stats": {
-    "headlines_seen": 590,
-    "dropped_unsafe": 225,
+    "headlines_seen": 421,
+    "dropped_unsafe": 205,
     "sources_ok": [
       "google_trends_in",
       "news_cricket",
       "news_gully_cricket",
       "news_meerut",
-      "news_school",
-      "news_weather",
       "news_wedding"
     ],
-    "sources_failed": []
+    "sources_failed": [
+      "news_school",
+      "news_weather"
+    ]
   },
   "note": "Headlines are never stored or copied. Topics are our own safe themes, ranked by how many safe headlines matched."
 }

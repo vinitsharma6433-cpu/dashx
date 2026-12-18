@@ -73,3 +73,5 @@
 - 2026-12-17 14:39 IST | info | trend_radar | top: gully_rules, match_fever, meerut_touch; seen 590, dropped 225, failed sources 0 | written
 - 2026-12-17 14:39 IST | info | learning | 26 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
 - 2026-12-17 14:39 IST | ladder | drop | 3->2 | missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network | DASHX ALERT raised
+- 2026-12-18 15:46 IST | info | trend_radar | top: gully_rules, match_fever, meerut_touch; seen 421, dropped 205, failed sources 2 | written
+- 2026-12-18 15:46 IST | info | learning | 25 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
