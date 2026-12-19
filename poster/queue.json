@@ -5668,7 +5668,13 @@
       },
       "notes": {
         "yt_video_id": "ZHhv_mQ24Do",
-        "fb_video_id": "30486447997624699"
+        "fb_video_id": "30486447997624699",
+        "yt_comment": [
+          "ok"
+        ],
+        "yt_like": "ok",
+        "yt_engage_tries": 1,
+        "yt_engaged": true
       }
     },
     {
