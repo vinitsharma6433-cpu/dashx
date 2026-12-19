@@ -43,10 +43,10 @@
     "evidence": ""
   },
   "refill_errors": {
-    "day": "2026-12-17",
-    "error": false,
+    "day": "2026-12-19",
+    "error": true,
     "before": 0,
-    "streak": 0
+    "streak": 1
   },
-  "updated": "2026-12-19T16:52+05:30"
+  "updated": "2026-12-19T21:29+05:30"
 }
