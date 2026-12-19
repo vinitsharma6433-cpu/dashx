@@ -437,7 +437,7 @@ if(Q.has('all'))document.querySelectorAll('.rv').forEach(function(el){el.classLi
 (function(){var g=$('bl1'),s='';for(var i=0;i<9;i++){var x=20+i*45,t=x/400,y=10+60*t*(1-t)*2*.5*2;s+='<line x1="'+x+'" y1="'+(y-2)+'" x2="'+x+'" y2="'+(y+8)+'" stroke="#6b4a3a"/><circle class="bulb" style="animation-delay:'+(i*.3)+'s" cx="'+x+'" cy="'+(y+14)+'" r="6" fill="#ffe88a"/><circle cx="'+x+'" cy="'+(y+14)+'" r="12" fill="#ffe88a" opacity=".25" class="bulb" style="animation-delay:'+(i*.3)+'s"/>'}g.innerHTML=s})();
 
 /* polaroid stack */
-(function(){var W=$('stack'),PH=['gm_ghudchadi','gm_varmala2','m9'],N=PH.length,idx=0,cards=[],rot=[-3,4,-5,3];
+(function(){var W=$('stack'),PH=['gm_ghudchadi','gm_bride','gm_varmala2','m9'],N=PH.length,idx=0,cards=[],rot=[-3,4,-5,3];
  for(var i=N;i>=1;i--){var d=document.createElement('div');d.className='pol';d.innerHTML='<img src="'+PH[i-1]+'.jpg" alt="Nishant and Prachi photo '+i+'">';W.appendChild(d);cards.unshift(d)}
  function lay(){cards.forEach(function(c,i){var p=(i-idx+N)%N;c.style.zIndex=N-p;c.style.transform='rotate('+rot[i]+'deg) translateY('+(p*4)+'px)';c.classList.remove('out')});$('pcount').textContent=('0'+(idx+1)).slice(-2)+' / '+N}
  function next(){var c=cards[idx];c.classList.add('out');setTimeout(function(){idx=(idx+1)%N;lay()},600)}
