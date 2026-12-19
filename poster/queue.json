@@ -5759,10 +5759,18 @@
           "scheduled": true,
           "publish_at": "2026-12-20T12:30:00+05:30",
           "at": "2026-12-19T00:30:06.199881+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1173516858914235",
+          "scheduled": true,
+          "publish_at": "2026-12-20T12:30:00+05:30",
+          "at": "2026-12-19T12:31:58.901740+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "hhbT81mu3zw"
+        "yt_video_id": "hhbT81mu3zw",
+        "fb_video_id": "1173516858914235"
       }
     },
     {
