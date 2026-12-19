@@ -70,7 +70,7 @@ section{position:relative;padding:70px 18px;text-align:center}
 /* ---------- HERO ---------- */
 #hero{padding:0;background:#f7e6d4}
 #hero .img{position:relative;max-width:620px;margin:0 auto;overflow:hidden}
-#hero img{display:block;width:100%;transform:scale(1.08);transition:transform 6s ease}
+#hero img{display:block;width:100%;transform:scale(1.08);transition:transform 4s ease}
 #hero.in img{transform:scale(1)}
 #hero .names{padding:34px 18px 70px;background:linear-gradient(180deg,#f7e6d4,var(--cream))}
 #hero .names .k{letter-spacing:5px;font-size:13px;color:var(--gold);font-weight:500}
@@ -150,7 +150,7 @@ section{position:relative;padding:70px 18px;text-align:center}
 .circ{width:46px;height:46px;border-radius:50%;border:1px solid #d9b98a;background:#fff;color:var(--mar);font-size:20px;cursor:pointer}
 /* ---------- DIARY ---------- */
 .book{position:relative;width:min(92vw,360px);height:510px;margin:34px auto 0;perspective:1800px}
-.cover,.page{position:absolute;inset:0;border-radius:6px 14px 14px 6px;transform-origin:left center;transition:transform 1.2s cubic-bezier(.5,.05,.25,1),box-shadow 1.2s;backface-visibility:hidden}
+.cover,.page{position:absolute;inset:0;border-radius:6px 14px 14px 6px;transform-origin:left center;transition:transform 1.8s cubic-bezier(.5,.05,.25,1),box-shadow 1.8s;backface-visibility:hidden}
 .cover{z-index:30;cursor:pointer;background:radial-gradient(ellipse at 30% 20%,#9e2a3e,#6e1022 70%);box-shadow:inset 8px 0 14px rgba(0,0,0,.35),0 18px 34px rgba(60,10,20,.4);color:#f6dca0;padding:22px}
 .cover .fr{position:absolute;inset:14px;border:2px solid #d8ac57;border-radius:4px 10px 10px 4px;outline:1px solid rgba(216,172,87,.5);outline-offset:-8px}
 .cover .ct{position:relative;padding-top:26px}
@@ -198,9 +198,9 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 .foot{font-size:12px;letter-spacing:3px;color:#b09080;margin-top:30px}
 
 /* focus + glow names */
-#hero .names .n,#hero .names .amp{opacity:0;filter:blur(10px);transform:scale(1.15);transition:opacity 2.6s ease,filter 2.6s ease,transform 2.6s ease}
+#hero .names .n,#hero .names .amp{opacity:0;filter:blur(10px);transform:scale(1.15);transition:opacity 1.8s ease,filter 1.8s ease,transform 1.8s ease}
 #hero.in .names .n,#hero.in .names .amp{opacity:1;filter:blur(0);transform:none}
-#hero.in .names .amp{transition-delay:1.6s}#hero.in .names .n+.amp+.n{transition-delay:2.8s}
+#hero.in .names .amp{transition-delay:1.1s}#hero.in .names .n+.amp+.n{transition-delay:2s}
 #hero.in .names .n{text-shadow:0 0 14px rgba(212,160,60,.45)}
 @keyframes nglow{0%,100%{text-shadow:0 0 0 rgba(212,160,60,0)}50%{text-shadow:0 0 18px rgba(212,160,60,.85),0 0 34px rgba(212,160,60,.45)}}
 .seal .mono{animation:mglow 2.6s ease-in-out infinite}
@@ -445,7 +445,7 @@ if(Q.has('all'))document.querySelectorAll('.rv').forEach(function(el){el.classLi
  function upd(){b.classList.toggle('open',cur>=0);pages.forEach(function(p,i){p.classList.toggle('turned',i<cur)});$('bcount').textContent=cur<0?'Cover':('0'+(cur+1)+' / 0'+L+' · '+names[cur])}
  var man=false,auto=null;function stop(){man=true;clearInterval(auto)}
  $('cover').addEventListener('click',function(){stop();cur=0;upd()});
- var seen=false;new IntersectionObserver(function(e){if(e[0].isIntersecting&&!seen&&!man){seen=true;var hold=function(ms){};hold(5000);setTimeout(function(){if(cur<0){cur=0;upd()}hold(4500);auto=setInterval(function(){if(man||cur>=L-1){clearInterval(auto);return}cur++;upd();if(cur<L-1)hold(4500);else hold(3000)},3500)},1200)}},{threshold:.55}).observe(b);
+ var seen=false;new IntersectionObserver(function(e){if(e[0].isIntersecting&&!seen&&!man){seen=true;var hold=function(ms){};hold(5000);setTimeout(function(){if(cur<0){cur=0;upd()}hold(4500);auto=setInterval(function(){if(man||cur>=L-1){clearInterval(auto);return}cur++;upd();if(cur<L-1)hold(4500);else hold(3000)},5000)},2000)}},{threshold:.55}).observe(b);
  $('bnext').addEventListener('click',function(){stop();if(cur<L-1){cur++;upd()}});
  $('bprev').addEventListener('click',function(){stop();if(cur>-1){cur--;upd()}});
  pages.forEach(function(p){p.addEventListener('click',function(e){if(e.target.closest('a'))return;stop();if(cur<L-1){cur++;upd()}})});
