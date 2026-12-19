@@ -641,6 +641,28 @@ body.np-hidden #npDust i{animation-play-state:paused}
 .page .ph{box-shadow:0 6px 14px rgba(0,0,0,.15),0 0 18px rgba(255,200,80,.25)}
 .h2{text-shadow:0 0 8px rgba(255,215,100,.35),0 0 18px rgba(255,200,50,.18)}
 </style>
+<style id="np-five-colour">
+/* Vineet's 5 colour changing text: Gold, Silver, Rose Gold, Pink, Emerald (card headings use class .h2) */
+h1,h2,h3,.h2{
+  background:linear-gradient(90deg,
+    #b8860b,#ffd700,#fff8dc,#ffd700,#b8860b,
+    #808080,#c0c0c0,#ffffff,#c0c0c0,#808080,
+    #b76e79,#e8b4a0,#ffe5d9,#e8b4a0,#b76e79,
+    #c2185b,#ff2e88,#ffd1e8,#ff2e88,#c2185b,
+    #00695c,#00bfa6,#ccfff5,#00bfa6,#00695c,
+    #b8860b,#ffd700,#fff8dc,#ffd700,#b8860b
+  )!important;
+  background-size:600% auto!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  color:transparent!important;
+  text-shadow:none!important;
+  animation:fiveColour 12s linear infinite;
+  filter:drop-shadow(0 2px 6px rgba(0,0,0,.35));
+}
+@keyframes fiveColour{to{background-position:600% center}}
+</style>
 <script id="np-royal-script">
 (function(){
   var byId=function(id){return document.getElementById(id)};
