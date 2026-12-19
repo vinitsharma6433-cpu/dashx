@@ -223,7 +223,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 @keyframes vfade{0%{opacity:0}6%{opacity:1}33%{opacity:1}39%{opacity:0}100%{opacity:0}}
 
 /* tap effect */
-.tfx{position:fixed;left:0;top:0;z-index:90;pointer-events:none;font-size:20px;line-height:1;color:#f3c04f;text-shadow:0 0 6px #ffd56b,0 0 12px rgba(255,190,60,.8);will-change:transform,opacity;animation:tfx 1.8s cubic-bezier(.15,.75,.35,1) forwards}
+.tfx{position:fixed;left:0;top:0;z-index:90;pointer-events:none;font-size:20px;line-height:1;opacity:.85;will-change:transform,opacity;animation:tfx 1.4s ease-out forwards}
 @keyframes tfx{0%{transform:translate(var(--x0),var(--y0)) scale(.6) rotate(0);opacity:1}60%{opacity:1}100%{transform:translate(var(--x1),var(--y1)) scale(1) rotate(var(--r));opacity:0}}
 /* ring */.tring{position:fixed;z-index:90;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;border:2px solid #f3c04f;box-shadow:0 0 12px #ffd56b;pointer-events:none;animation:tring .8s ease-out forwards}@keyframes tring{to{transform:scale(6);opacity:0}}
 #taphint{position:fixed;left:50%;bottom:22px;z-index:46;transform:translateX(-50%);background:rgba(122,30,46,.92);color:#fff;font:600 13px 'Jost';letter-spacing:3px;padding:10px 18px 10px 14px;border-radius:30px;box-shadow:0 6px 16px rgba(0,0,0,.25);display:none;align-items:center;gap:8px;pointer-events:none;transition:opacity .6s}
@@ -234,7 +234,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 <body class="lock">
 <div id="demo">DEMO ONLY</div>
 <canvas id="petals"></canvas>
-<button id="mus" aria-label="Music on or off">♪</button><div id="taphint"><b>👆</b>TAP TAP</div><button id="rep" aria-label="Replay the card from the start">↻</button>
+<button id="mus" aria-label="Music on or off">♪</button><button id="rep" aria-label="Replay the card from the start">↻</button>
 
 <!-- ENVELOPE -->
 <div id="env">
@@ -302,7 +302,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 <section id="couple"><div class="wrap">
   <div class="rv"><div class="kick">Getting to know us</div><div class="h2">Meet the Couple</div><div class="rule"></div><div class="sub">Two hearts, one beautiful journey together.</div></div>
   <div class="couple">
-    <div class="pc rv"><div class="jf"><img src="groom_c.jpg?v=3" alt="Nishant"></div><div class="role">THE GROOM</div><div class="nm">Nishant Sharma</div><div class="of">Son of Mrs. Pratibha Sharma &amp; Mr. Sanjay Kumar Sharma</div><div class="gp">Grandson of Mrs. Santosh Sharma &amp; Mr. Budh Prakash Sharma</div></div>
+    <div class="pc rv"><div class="jf"><img src="groom_c.jpg?v=4" alt="Nishant"></div><div class="role">THE GROOM</div><div class="nm">Nishant Sharma</div><div class="of">Son of Mrs. Pratibha Sharma &amp; Mr. Sanjay Kumar Sharma</div><div class="gp">Grandson of Mrs. Santosh Sharma &amp; Mr. Budh Prakash Sharma</div></div>
     <div class="pc rv"><div class="jf"><img src="bride_c.jpg?v=3" alt="Prachi"></div><div class="role">THE BRIDE</div><div class="nm">Prachi Sharma</div><div class="of">Daughter of Mrs. Anjani Sharma &amp; Mr. Ravindra Sharma</div><div class="gp">Granddaughter of Mrs. Dayawati Sharma &amp; Late Mr. Shreechand Sharma</div></div>
   </div>
   <div class="rv" style="margin-top:40px"><div class="jf arch" style="width:280px;height:360px;border-radius:140px 140px 18px 18px;margin:0 auto"><img src="balcony_arch.jpg" alt="Nishant and Prachi" style="border-radius:130px 130px 10px 10px"></div></div>
@@ -356,16 +356,12 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 
 <!-- VENUE + RSVP -->
 <section id="venue" class="velvet"><div class="torn-top"></div><div class="wrap">
-  <div class="rv"><div class="kick" style="color:#f1cf7c">Kindly respond</div><div class="h2">Will You Be Joining Us?</div><div class="rule"></div><div class="sub">We would love to know if you will celebrate with us.</div></div>
   <div class="vcard rv">
     <div class="vgal"><img src="venue_royal.jpg" alt="Riviera, The Royal Experience"><img src="venue_lawn.jpg" alt="Riviera lawn at night" style="object-position:85% 50%"><img src="venue_riyasat.jpg" alt="Riviera Hotel and Resort entrance"></div>
     <h3>Riyasat</h3><div class="vsub">Riviera Banquet &amp; Resort</div>
     <div class="ad">NH-58, Meerut Bypass, near Kailashi Hospital, Kanker Khera, Meerut</div>
     <div class="map"><iframe src="https://maps.google.com/maps?q=29.0239557,77.6656977&amp;z=15&amp;output=embed" title="Riviera Banquet and Resort location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     <div class="row"><a class="pill m" href="https://maps.google.com/?q=29.0239557,77.6656977" target="_blank" rel="noopener">📍 Open Location</a><a class="pill" href="tel:+919870973920">📞 98709 73920</a><a class="pill" href="tel:+919410452263">📞 94104 52263</a></div>
-    <label for="rn">Your Name</label><input type="text" id="rn" placeholder="Full name">
-    <label>Number of Guests</label><div class="ctr"><button id="gm" aria-label="Fewer guests">−</button><b id="gn">1</b><button id="gp" aria-label="More guests">+</button></div>
-    <button class="send" id="rsvp">Send RSVP on WhatsApp</button>
   </div>
 </div><div class="torn-top torn-bot"></div></section>
 
@@ -397,7 +393,7 @@ $('mus').addEventListener('click',function(){if(musOn){mus.pause();musOn=false;t
 
 /* intro: envelope -> parda -> site */
 var opened=false;
-function showSite(){$('pv').style.opacity=0;setTimeout(function(){$('pv').style.display='none'},1200);document.body.classList.remove('lock');if(!musOn)startMusic();mantra.pause();setTimeout(asStart,1500);if(window.showTapHint)showTapHint()}
+function showSite(){$('pv').style.opacity=0;setTimeout(function(){$('pv').style.display='none'},1200);document.body.classList.remove('lock');if(!musOn)startMusic();mantra.pause();setTimeout(asStart,1500)}
 function playParda(){var pv=$('pv'),v=$('pvv');mantra.pause();mus.currentTime=0;startMusic();pv.style.display='flex';pv.style.opacity=1;$('env').style.opacity=0;setTimeout(function(){$('env').style.display='none'},1000);
   v.currentTime=0;var p=v.play();if(p)p.catch(function(){showSite()});v.onended=function(){setTimeout(showSite,900)};setTimeout(function(){if($('pv').style.display!=='none'&&v.paused)showSite()},15000)}
 function playGanesh(){var g=$('gv'),v=$('gvv');g.style.display='block';g.style.opacity=1;$('env').style.opacity=0;v.currentTime=0;var done=false;function next(){if(done)return;done=true;playParda();setTimeout(function(){g.style.opacity=0;setTimeout(function(){g.style.display='none'},1000)},300)}v.onerror=next;var p=v.play();if(p)p.catch(next);var dur=Math.max(8,(mantra.duration||9));setTimeout(next,dur*1000);v.onended=function(){v.currentTime=Math.max(0,v.duration-0.05)}}
@@ -457,8 +453,7 @@ if(Q.has('all'))document.querySelectorAll('.rv').forEach(function(el){el.classLi
  var o=Q.get('book');if(o!==null){man=true;cur=+o;upd()}})();
 
 /* RSVP */
-(function(){var n=1;$('gm').addEventListener('click',function(){n=Math.max(1,n-1);$('gn').textContent=n});$('gp').addEventListener('click',function(){n=Math.min(20,n+1);$('gn').textContent=n});
- $('rsvp').addEventListener('click',function(){var nm=$('rn').value.trim()||'Guest';var t='Namaste! '+nm+' will attend Nishant & Prachi\'s wedding. Guests: '+n;window.open('https://wa.me/919870973920?text='+encodeURIComponent(t),'_blank','noopener')})})();
+
 
 /* hearts */
 (function(){var h=$('hearts'),s='';for(var i=0;i<14;i++)s+='<i style="left:'+(Math.random()*100)+'%;font-size:'+(10+Math.random()*16)+'px;animation-duration:'+(6+Math.random()*6)+'s;animation-delay:'+(Math.random()*6)+'s">♥</i>';h.innerHTML=s})();
@@ -470,10 +465,8 @@ if(Q.has('all'))document.querySelectorAll('.rv').forEach(function(el){el.classLi
 
 /* tap: golden star sparkle + hint */
 (function(){var F=['✦','✧','★','✦','✶','❋'],hinted=false,h=$('taphint');
- function burst(x,y){var CL=['#f3c04f','#ff5d8f','#ff3b3b','#3ddc84','#4aa8ff','#b46cff','#ff9f1c','#ffffff'];for(var i=0;i<20;i++){var e=document.createElement('span');e.className='tfx';e.textContent=F[i%F.length];var a=Math.random()*Math.PI*2,d=110+Math.random()*170;
-  e.style.setProperty('--x0',(x-10)+'px');e.style.setProperty('--y0',(y-10)+'px');e.style.setProperty('--x1',(x-10+Math.cos(a)*d)+'px');e.style.setProperty('--y1',(y-10+Math.sin(a)*d)+'px');e.style.setProperty('--r',(Math.random()*360-180)+'deg');e.style.fontSize=(16+Math.random()*18)+'px';var c=CL[(Math.random()*CL.length)|0];e.style.color=c;e.style.textShadow='0 0 8px '+c;
-  document.body.appendChild(e);setTimeout(function(n){return function(){n.remove()}}(e),1900)}var r=document.createElement('span');r.className='tring';r.style.left=x+'px';r.style.top=y+'px';document.body.appendChild(r);setTimeout(function(){r.remove()},900)}
- document.addEventListener('pointerdown',function(ev){if(ev.target.closest('input,textarea,#gv,#pv'))return;burst(ev.clientX,ev.clientY);if(h.classList.contains('show')){h.style.opacity=0;setTimeout(function(){h.classList.remove('show')},600)}});
+ function burst(x,y){var CL=['#f7a8b8','#f4b6c2','#e98fa5'];for(var i=0;i<5;i++){var e=document.createElement('span');e.className='tfx';e.textContent='♥';var a=-Math.PI/2+(Math.random()-.5)*1.6,d=40+Math.random()*50;e.style.setProperty('--x0',(x-6)+'px');e.style.setProperty('--y0',(y-8)+'px');e.style.setProperty('--x1',(x-6+Math.cos(a)*d)+'px');e.style.setProperty('--y1',(y-8+Math.sin(a)*d)+'px');e.style.setProperty('--r',(Math.random()*40-20)+'deg');e.style.fontSize=(10+Math.random()*8)+'px';e.style.color=CL[i%3];document.body.appendChild(e);setTimeout(function(n){return function(){n.remove()}}(e),1500)}}
+ document.addEventListener('pointerdown',function(ev){if(ev.target.closest('input,textarea,#gv,#pv'))return;burst(ev.clientX,ev.clientY);if(h&&h.classList.contains('show')){h.style.opacity=0;setTimeout(function(){h.classList.remove('show')},600)}});
  window.showTapHint=function(){if(hinted)return;hinted=true;setTimeout(function(){h.classList.add('show');h.style.opacity=1;setTimeout(function(){h.style.opacity=0;setTimeout(function(){h.classList.remove('show')},600)},7000)},2500)};
 })();
 </script>
