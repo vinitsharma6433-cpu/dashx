@@ -5820,10 +5820,18 @@
           "scheduled": true,
           "publish_at": "2026-12-20T20:30:00+05:30",
           "at": "2026-12-19T08:31:22.518854+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1541068077885282",
+          "scheduled": true,
+          "publish_at": "2026-12-20T20:30:00+05:30",
+          "at": "2026-12-19T20:32:52.192507+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "pGYBQ9XLdw8"
+        "yt_video_id": "pGYBQ9XLdw8",
+        "fb_video_id": "1541068077885282"
       }
     },
     {
