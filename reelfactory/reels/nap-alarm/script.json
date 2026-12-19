@@ -1,0 +1,183 @@
+{
+  "id": "nap-alarm",
+  "title": "दादाजी की झपकी",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Dadaji dozes off, Sachin's shot falls in his lap, Dadaji says wide ball without opening his eyes, and throws the ball back.",
+    "idea": "Nap Alarm",
+    "generated": "2026-12-19",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "सोते दादाजी की गोद में गेंद आ गिरी! 🥱",
+    "closing": "आँखें बंद, नज़र चालू!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "dadaji",
+        "boardText": "श्श"
+      },
+      "duration": 4.3,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "श्श! दादाजी सो रहे हैं! खर्र, खर्र, खर्र!",
+      "subtitle": "श्श! दादाजी सो रहे हैं! खर्र, खर्र, खर्र!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "श्श! दादाजी सो रहे हैं!",
+          "start": 0.25,
+          "end": 1.83,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "खर्र, खर्र, खर्र!",
+          "start": 1.93,
+          "end": 3.88,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "श्श! दादाजी सो रहे हैं!"
+    },
+    {
+      "id": 2,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "dadaji"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "धीरे से मारा शॉट! वाइड बॉल!",
+      "subtitle": "धीरे से मारा शॉट! वाइड बॉल!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "धीरे से मारा शॉट!",
+          "start": 0.25,
+          "end": 1.79,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "वाइड बॉल!",
+          "start": 1.89,
+          "end": 3.23,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "धीरे से मारा शॉट!"
+    },
+    {
+      "id": 3,
+      "template": "catch",
+      "params": {
+        "catcher": "dadaji",
+        "watchers": [
+          "surya",
+          "sachin"
+        ]
+      },
+      "duration": 3.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "लो, वापस फेंक दी!",
+      "subtitle": "लो, वापस फेंक दी!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "लो, वापस फेंक दी!",
+          "start": 0.25,
+          "end": 2.36,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "लो, वापस फेंक दी!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "dadaji",
+        "boardText": "नींद"
+      },
+      "duration": 6.7,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, आप तो सोते हुए भी अंपायर हो! सोया नहीं, आँखों को आराम दे रहा था!",
+      "subtitle": "दादाजी, आप तो सोते हुए भी अंपायर हो! सोया नहीं, आँखों को आराम दे रहा था!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "दादाजी, आप तो सोते हुए भी अंपायर हो!",
+          "start": 0.25,
+          "end": 2.7,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "सोया नहीं, आँखों को आराम दे रहा था!",
+          "start": 2.8,
+          "end": 6.29,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "दादाजी, आप तो सोते हुए भी अंपायर हो!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

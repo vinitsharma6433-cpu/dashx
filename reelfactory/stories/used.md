@@ -135,3 +135,5 @@
 - 2026-12-17 | bruno-s-slipper-ball | चप्पल वाली गेंद (Bruno's Slipper Ball) | The ball goes missing and Bruno proudly brings Dadaji's slipper instead, Surya bowls with it anyway, and Dadaji catches his own slipper. | चप्पल लौटी, दादाजी खुश!
 - 2026-12-18 | sadar-bazaar-bat | सदर बाज़ार का बल्ला (Sadar Bazaar Bat) | Mintu shows off a shiny bat from Sadar bazaar, Chhotu warns it is only a toy, and the bat breaks on the very first ball from Meena. | चमक गई, बल्ला टूटा!
 - 2026-12-18 | gajak-deal | गजक वाली डील (Gajak Deal) | Surya promises Golu gajak for every wicket, Golu takes a wicket off Sachin at once, and Surya finds his own gajak box already empty because Bruno ate it. | गजक गई ब्रूनो के पेट!
+- 2026-12-19 | garh-road-decision | गढ़ रोड का अंपायर (Garh Road Decision) | Pappu claims a six on Garh Road, Coach says it was caught, Chhotu checks the ball weight, but Aunty gives the funny final decision. | खिड़की बची तो नॉटआउट!
+- 2026-12-19 | nap-alarm | दादाजी की झपकी (Nap Alarm) | Dadaji dozes off, Sachin's shot falls in his lap, Dadaji says wide ball without opening his eyes, and throws the ball back. | आँखें बंद, नज़र चालू!
