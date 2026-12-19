@@ -392,7 +392,8 @@ $('rep').addEventListener('click',replay);
 
 /* intro: envelope -> parda -> site */
 var opened=false;
-function showSite(){$('pv').style.opacity=0;setTimeout(function(){$('pv').style.display='none'},1200);document.body.classList.remove('lock');if(!musOn)startMusic();mantra.pause();setTimeout(asStart,1500)}
+function showSite(){$('pv').style.opacity=0;setTimeout(function(){$('pv').style.display='none'},1200);document.body.classList.remove('lock');if(!musOn)startMusic();mantra.pause();setTimeout(heroAway,1500)}
+function heroAway(){var n=document.querySelector('#hero .names');if(n&&scrollY<10)window.scrollTo({top:n.getBoundingClientRect().top+scrollY,behavior:'smooth'});setTimeout(asStart,1200)}
 function playParda(){var pv=$('pv'),v=$('pvv');mantra.pause();startMusic();pv.style.display='flex';pv.style.opacity=1;$('env').style.opacity=0;setTimeout(function(){$('env').style.display='none'},1000);
   v.currentTime=0;var p=v.play();if(p)p.catch(function(){showSite()});v.onended=function(){setTimeout(showSite,900)};setTimeout(function(){if($('pv').style.display!=='none'&&v.paused)showSite()},15000)}
 function playGanesh(){var g=$('gv'),v=$('gvv');g.style.display='block';g.style.opacity=1;$('env').style.opacity=0;v.currentTime=0;var done=false;function next(){if(done)return;done=true;playParda();setTimeout(function(){g.style.opacity=0;setTimeout(function(){g.style.display='none'},1000)},300)}v.onerror=next;var p=v.play();if(p)p.catch(next);var dur=Math.max(8,(mantra.duration||9));setTimeout(next,dur*1000);v.onended=function(){v.currentTime=Math.max(0,v.duration-0.05)}}
