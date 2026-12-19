@@ -389,6 +389,10 @@ var mantra=new Audio('mantra_audio.m4a');mantra.volume=.9;
 function startMusic(){musOn=true;$('rep').style.display='block'}
 function replay(){location.href=location.pathname+'?r='+Date.now()}
 $('rep').addEventListener('click',replay);
+/* always start from the cover on every open */
+if('scrollRestoration' in history)history.scrollRestoration='manual';window.scrollTo(0,0);
+addEventListener('pageshow',function(e){if(e.persisted)replay()});
+var hidAt=0;document.addEventListener('visibilitychange',function(){if(document.hidden){hidAt=Date.now()}else if(hidAt&&opened&&Date.now()-hidAt>60000){replay()}});
 
 /* intro: envelope -> parda -> site */
 var opened=false;
