@@ -400,10 +400,10 @@ $('envl').addEventListener('click',function(){if(opened)return;opened=true;this.
 if(Q.has('skip')){$('env').style.display='none';document.body.classList.remove('lock');if(!Q.has('all'))setTimeout(asStart,1500)}
 
 
-/* auto-scroll: slow, stops on touch, resumes after 6s idle */
+/* auto-scroll: faster, slow on the diary, stops on touch, resumes after 6s idle */
 var AS={on:false,last:0,pause:0,acc:0};
 function asStart(){AS.on=true;AS.last=performance.now();requestAnimationFrame(asTick)}
-function asTick(t){var dt=t-AS.last;AS.last=t;if(AS.on&&t>AS.pause&&!document.body.classList.contains('lock')){AS.acc+=dt*0.045;if(AS.acc>=1){var px=Math.floor(AS.acc);AS.acc-=px;window.scrollBy(0,px)}if(innerHeight+scrollY>=document.documentElement.scrollHeight-2)AS.on=false}requestAnimationFrame(asTick)}
+function asTick(t){var dt=t-AS.last;AS.last=t;if(AS.on&&t>AS.pause&&!document.body.classList.contains('lock')){var dr=$('diary').getBoundingClientRect(),onD=dr.top<innerHeight*.6&&dr.bottom>innerHeight*.4;AS.acc+=dt*(onD?0.025:0.075);if(AS.acc>=1){var px=Math.floor(AS.acc);AS.acc-=px;window.scrollBy(0,px)}if(innerHeight+scrollY>=document.documentElement.scrollHeight-2)AS.on=false}requestAnimationFrame(asTick)}
 ['touchstart','wheel','mousedown','keydown'].forEach(function(e){addEventListener(e,function(){AS.pause=performance.now()+6000;if(!AS.on&&innerHeight+scrollY<document.documentElement.scrollHeight-2){AS.on=true}},{passive:true})});
 /* reveal on scroll */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');if(e.target.id==='patra')e.target.classList.add('open')}})},{threshold:.18});
