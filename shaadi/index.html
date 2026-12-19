@@ -234,7 +234,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 <body class="lock">
 <div id="demo">DEMO ONLY</div>
 <canvas id="petals"></canvas>
-<button id="mus" aria-label="Music on or off">♪</button><button id="rep" aria-label="Replay the card from the start">↻</button>
+<button id="rep" aria-label="Replay the card from the start">↻</button>
 
 <!-- ENVELOPE -->
 <div id="env">
@@ -331,7 +331,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
   <div class="stackwrap" id="stack">
     <div class="lights" style="top:0"><svg viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M0 10Q200 40 400 10" stroke="#6b4a3a" stroke-width="1.2" fill="none"/><g id="bl1"></g></svg></div>
   </div>
-  <div class="navb"><button class="circ" id="pprev" aria-label="Previous photo">‹</button><span class="pcount" id="pcount">01 / 10</span><button class="circ" id="pnext" aria-label="Next photo">›</button></div>
+  <div class="navb" style="display:none"><button class="circ" id="pprev" aria-label="Previous photo">‹</button><span class="pcount" id="pcount">01 / 01</span><button class="circ" id="pnext" aria-label="Next photo">›</button></div>
 </div></section>
 
 <!-- DIARY -->
@@ -384,20 +384,19 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
 <script>
 var $=function(i){return document.getElementById(i)};
 var Q=new URLSearchParams(location.search);
-var mus=new Audio('music.mp3');mus.loop=true;mus.volume=.55;var musOn=false;
+var musOn=false;
 var mantra=new Audio('mantra_audio.m4a');mantra.volume=.9;
-function startMusic(){musOn=true;mus.play().catch(function(){});$('mus').style.display='block';$('rep').style.display='block';$('mus').textContent='♪'}
-function replay(){try{mus.pause()}catch(e){}location.href=location.pathname+'?r='+Date.now()}
+function startMusic(){musOn=true;$('rep').style.display='block'}
+function replay(){location.href=location.pathname+'?r='+Date.now()}
 $('rep').addEventListener('click',replay);
-$('mus').addEventListener('click',function(){if(musOn){mus.pause();musOn=false;this.textContent='✕'}else{startMusic()}});
 
 /* intro: envelope -> parda -> site */
 var opened=false;
 function showSite(){$('pv').style.opacity=0;setTimeout(function(){$('pv').style.display='none'},1200);document.body.classList.remove('lock');if(!musOn)startMusic();mantra.pause();setTimeout(asStart,1500)}
-function playParda(){var pv=$('pv'),v=$('pvv');mantra.pause();mus.currentTime=0;startMusic();pv.style.display='flex';pv.style.opacity=1;$('env').style.opacity=0;setTimeout(function(){$('env').style.display='none'},1000);
+function playParda(){var pv=$('pv'),v=$('pvv');mantra.pause();startMusic();pv.style.display='flex';pv.style.opacity=1;$('env').style.opacity=0;setTimeout(function(){$('env').style.display='none'},1000);
   v.currentTime=0;var p=v.play();if(p)p.catch(function(){showSite()});v.onended=function(){setTimeout(showSite,900)};setTimeout(function(){if($('pv').style.display!=='none'&&v.paused)showSite()},15000)}
 function playGanesh(){var g=$('gv'),v=$('gvv');g.style.display='block';g.style.opacity=1;$('env').style.opacity=0;v.currentTime=0;var done=false;function next(){if(done)return;done=true;playParda();setTimeout(function(){g.style.opacity=0;setTimeout(function(){g.style.display='none'},1000)},300)}v.onerror=next;var p=v.play();if(p)p.catch(next);var dur=Math.max(8,(mantra.duration||9));setTimeout(next,dur*1000);v.onended=function(){v.currentTime=Math.max(0,v.duration-0.05)}}
-$('envl').addEventListener('click',function(){if(opened)return;opened=true;this.classList.add('open');mantra.currentTime=0;mantra.play().catch(function(){});var pm=mus.play();if(pm)pm.then(function(){if(!musOn){mus.pause();mus.currentTime=0}}).catch(function(){});setTimeout(playGanesh,1800)});
+$('envl').addEventListener('click',function(){if(opened)return;opened=true;this.classList.add('open');mantra.currentTime=0;mantra.play().catch(function(){});setTimeout(playGanesh,1800)});
 if(Q.has('skip')){$('env').style.display='none';document.body.classList.remove('lock');if(!Q.has('all'))setTimeout(asStart,1500)}
 
 
@@ -433,12 +432,12 @@ if(Q.has('all'))document.querySelectorAll('.rv').forEach(function(el){el.classLi
 (function(){var g=$('bl1'),s='';for(var i=0;i<9;i++){var x=20+i*45,t=x/400,y=10+60*t*(1-t)*2*.5*2;s+='<line x1="'+x+'" y1="'+(y-2)+'" x2="'+x+'" y2="'+(y+8)+'" stroke="#6b4a3a"/><circle class="bulb" style="animation-delay:'+(i*.3)+'s" cx="'+x+'" cy="'+(y+14)+'" r="6" fill="#ffe88a"/><circle cx="'+x+'" cy="'+(y+14)+'" r="12" fill="#ffe88a" opacity=".25" class="bulb" style="animation-delay:'+(i*.3)+'s"/>'}g.innerHTML=s})();
 
 /* polaroid stack */
-(function(){var W=$('stack'),PH=['k1','m1','k2','m2','m3','m4','m5','m6','m7','m8','m9','m10'],N=PH.length,idx=0,cards=[],rot=[-6,4,-3,7,-8,5,-4,6,-7,3,-5,4];
+(function(){var W=$('stack'),PH=['m9'],N=PH.length,idx=0,cards=[],rot=[-3];
  for(var i=N;i>=1;i--){var d=document.createElement('div');d.className='pol';d.innerHTML='<img src="'+PH[i-1]+'.jpg" alt="Nishant and Prachi photo '+i+'">';W.appendChild(d);cards.unshift(d)}
  function lay(){cards.forEach(function(c,i){var p=(i-idx+N)%N;c.style.zIndex=N-p;c.style.transform='rotate('+rot[i]+'deg) translateY('+(p*4)+'px)';c.classList.remove('out')});$('pcount').textContent=('0'+(idx+1)).slice(-2)+' / '+N}
  function next(){var c=cards[idx];c.classList.add('out');setTimeout(function(){idx=(idx+1)%N;lay()},600)}
  function prev(){idx=(idx-1+N)%N;lay()}
- lay();$('pnext').addEventListener('click',next);$('pprev').addEventListener('click',prev);W.addEventListener('click',next);
+ lay();if(N<2)return;$('pnext').addEventListener('click',next);$('pprev').addEventListener('click',prev);W.addEventListener('click',next);
  var vis=false;new IntersectionObserver(function(e){vis=e[0].isIntersecting},{threshold:.4}).observe(W);setInterval(function(){if(vis)next()},4000)})();
 
 /* diary */
