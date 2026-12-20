@@ -1,6 +1,68 @@
 # DASHX daily report
 Written by the machine every day around 21:00 IST (autonomy/report.py). Newest first.
 
+## 2026-12-20
+<!-- day: 2026-12-20 -->
+Report time: 23:36 IST. Autonomy status: **RED** (Story Refill 2 din se Gemini errors par ruk raha hai; Machine ek Trust Ladder step neeche aa gayi)
+
+### Reels today (3 networks)
+| Reel | Slot | YouTube | Instagram | Facebook |
+|---|---|---|---|---|
+| exam-tomorrow | 12:30 | posted | posted | posted |
+| bruno-bhai-part-4 | 17:30 | posted | posted | posted |
+| nauchandi-balloon | 20:30 | posted | posted | posted |
+
+### Failures
+None today.
+
+### Post-mortem
+- Needs the owner: Story Refill 2 din se Gemini errors par ruk raha hai (see the DASHX ALERT issue).
+- Needs the owner: Machine ek Trust Ladder step neeche aa gayi (see the DASHX ALERT issue).
+
+### Fixes the machine made
+None needed.
+
+### Self-changes (made / reverted)
+None today.
+
+### Trends used in the story prompt
+- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
+- Big-match fever in the gali: The kids copy a big-match mood in the gali (TV-style commentary, a replay argument, a third-umpire fight) with a tennis ball. Name no real t
+
+### What the learning loop found
+- Reels with data: 25 (need 5). Steering: ON.
+- Best format: normal (average score 51.8, 25 reels).
+- Best hook_type: question (average score 51.8, 25 reels).
+- Data source youtube_statistics: ok
+- Data source instagram_counts: ok
+- Data source facebook_counts: ok
+
+### Story bank and Gemini quota
+- Stories left: 29 = about 14 days at 2 reels a day
+- Gemini calls used in this quota day: 7/12
+
+### Trust Ladder
+- Current: **Step 2 - Careful self-improvement (max 1 change a day, 3 files, allowed files only, auto-revert watch)**
+- Gate to Step 3: 3 of 7 days
+- Gate rule: 7 days with zero harmful reverts and zero missed slots.
+- Blocker: none
+- Last move: 3 -> 2 on 2026-12-17T14:39 (missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network)
+- DROPPED a step recently and an alert is open until 2026-12-24: missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network
+
+## Niche and genome brief (proposals only, nothing is applied)
+- Top combo: none proven yet (4 tagged reels; a pattern needs 3+ reels and 1.2x the average).
+- Weak reel surya-says-sorry (score 0.0): likely weak part no tag data yet.
+- Weak reel bruno-at-the-power-cut (score 0.0): likely weak part no tag data yet.
+- Experiment hook_type=curiosity_gap: n=0, lift n/a, WAIT (needs 3 reels).
+- Experiment first_3s=character_closeup: n=0, lift n/a, WAIT (needs 3 reels).
+- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=character_closeup.
+- Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
+- Editor grade of the hand-imported stories: 90 graded so far, 77 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
+
+### Open alerts (also in the GitHub issue DASHX ALERT)
+- Story Refill 2 din se Gemini errors par ruk raha hai
+- Machine ek Trust Ladder step neeche aa gayi
+
 ## 2026-12-19
 <!-- day: 2026-12-19 -->
 Report time: 23:59 IST. Autonomy status: **RED** (Machine ek Trust Ladder step neeche aa gayi)
@@ -741,59 +803,3 @@ None today.
 - Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=character_closeup.
 - Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
 - Editor grade of the hand-imported stories: 61 graded so far, 49 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
-
-## 2026-12-06
-<!-- day: 2026-12-06 -->
-Report time: 23:59 IST. Autonomy status: **GREEN**
-
-### Reels today (3 networks)
-| Reel | Slot | YouTube | Instagram | Facebook |
-|---|---|---|---|---|
-| coach-s-motivation | 12:30 | posted | posted | posted |
-| surya-says-sorry | 20:30 | posted | posted | posted |
-
-### Failures
-None today.
-
-### Post-mortem
-Nothing went wrong today.
-
-### Fixes the machine made
-None needed.
-
-### Self-changes (made / reverted)
-None today.
-
-### Trends used in the story prompt
-- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
-- Big-match fever in the gali: The kids copy a big-match mood in the gali (TV-style commentary, a replay argument, a third-umpire fight) with a tennis ball. Name no real t
-
-### What the learning loop found
-- Reels with data: 27 (need 5). Steering: ON.
-- Best format: rivalry (average score 57.3, 3 reels).
-- Best hook_type: question (average score 55.1, 27 reels).
-- Data source youtube_statistics: ok
-- Data source instagram_counts: ok
-- Data source facebook_counts: ok
-
-### Story bank and Gemini quota
-- Stories left: 54 = about 27 days at 2 reels a day
-- Gemini calls used in this quota day: 4/12
-
-### Trust Ladder
-- Current: **Step 3 - Wider self-improvement (same allowed files and blocked windows)**
-- Gate to Step 4 (owner's yes in chat): 15 of 30 days
-- Gate rule: 30 days, zero missed slots, zero Meta warnings, reel views not falling; then the owner says yes in chat.
-- Blocker: none
-- Last move: 2 -> 3 on 2026-11-22T02:30 (7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings)
-
-## Niche and genome brief (proposals only, nothing is applied)
-- Top combo: shareable_because=cute_bruno_moment (lift 1.4x on 4 reels, newer weeks count more).
-- Why: it beat the average reel in the same window; each reel is scored from views and reactions per day.
-- Weak reel meena-fixes-the-score (score 0.0): likely weak part no tag data yet.
-- Weak reel mintu-caught (score 0.2): likely weak part first_3s=bold_text_question.
-- Experiment emotion=suspense: n=0, lift n/a, WAIT (needs 3 reels).
-- Experiment ending_loop=cliffhanger_part2: n=0, lift n/a, WAIT (needs 3 reels).
-- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=character_closeup.
-- Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
-- Editor grade of the hand-imported stories: 60 graded so far, 48 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.

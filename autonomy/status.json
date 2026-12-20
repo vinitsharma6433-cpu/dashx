@@ -1,9 +1,10 @@
 {
   "level": "red",
   "reasons": [
+    "Story Refill 2 din se Gemini errors par ruk raha hai",
     "Machine ek Trust Ladder step neeche aa gayi"
   ],
-  "alerts": 1,
+  "alerts": 2,
   "trend": {
     "topic": "Gully cricket house rules",
     "angle": "A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument."
@@ -43,10 +44,10 @@
     "evidence": ""
   },
   "refill_errors": {
-    "day": "2026-12-19",
+    "day": "2026-12-20",
     "error": true,
-    "before": 0,
-    "streak": 1
+    "before": 1,
+    "streak": 2
   },
-  "updated": "2026-12-20T19:10+05:30"
+  "updated": "2026-12-20T23:36+05:30"
 }
