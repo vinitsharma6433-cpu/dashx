@@ -137,3 +137,5 @@
 - 2026-12-18 | gajak-deal | गजक वाली डील (Gajak Deal) | Surya promises Golu gajak for every wicket, Golu takes a wicket off Sachin at once, and Surya finds his own gajak box already empty because Bruno ate it. | गजक गई ब्रूनो के पेट!
 - 2026-12-19 | garh-road-decision | गढ़ रोड का अंपायर (Garh Road Decision) | Pappu claims a six on Garh Road, Coach says it was caught, Chhotu checks the ball weight, but Aunty gives the funny final decision. | खिड़की बची तो नॉटआउट!
 - 2026-12-19 | nap-alarm | दादाजी की झपकी (Nap Alarm) | Dadaji dozes off, Sachin's shot falls in his lap, Dadaji says wide ball without opening his eyes, and throws the ball back. | आँखें बंद, नज़र चालू!
+- 2026-12-20 | rewri-for-the-umpire | रेवड़ी वाला अंपायर (Rewri for the Umpire) | Golu gives Pintu rewri so he will not give him out, Pintu eats the rewri, and then gives Golu out anyway with a loud whistle. | रेवड़ी खाई, फ़ैसला वही!
+- 2026-12-20 | bruno-guards-the-wicket | ब्रूनो पहरेदार (Bruno Guards the Wicket) | Bruno lies in front of the stumps so no one can bowl, and when Surya bribes him with a biscuit he takes it and still does not move. | बिस्कुट लिया, जगह नहीं छोड़ी!

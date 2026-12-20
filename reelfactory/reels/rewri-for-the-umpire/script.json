@@ -1,0 +1,165 @@
+{
+  "id": "rewri-for-the-umpire",
+  "title": "रेवड़ी वाला अंपायर",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Golu gives Pintu rewri so he will not give him out, Pintu eats the rewri, and then gives Golu out anyway with a loud whistle.",
+    "idea": "Rewri for the Umpire",
+    "generated": "2026-12-20",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "अंपायर को रेवड़ी खिलाई, फिर भी आउट! 🍭",
+    "card": "अंपायर को रेवड़ी",
+    "closing": "रेवड़ी खाई, फ़ैसला वही!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "pintu",
+        "boardText": "रेवड़ी"
+      },
+      "duration": 3.7,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "आज मुझे आउट मत देना! रेवड़ी अच्छी है!",
+      "subtitle": "आज मुझे आउट मत देना! रेवड़ी अच्छी है!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "आज मुझे आउट मत देना!",
+          "start": 0.25,
+          "end": 1.96,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "pintu",
+          "line": "रेवड़ी अच्छी है!",
+          "start": 2.06,
+          "end": 3.35,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "आज मुझे आउट मत देना!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "golu",
+        "bowler": "meena",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "गोलू, ये रही गेंद!",
+      "subtitle": "गोलू, ये रही गेंद!",
+      "dialogue": [
+        {
+          "speaker": "meena",
+          "line": "गोलू, ये रही गेंद!",
+          "start": 0.25,
+          "end": 1.48,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "meena",
+      "line": "गोलू, ये रही गेंद!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "golu",
+        "watcher": "meena"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "बस छू गई, आउट नहीं!",
+      "subtitle": "बस छू गई, आउट नहीं!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "बस छू गई, आउट नहीं!",
+          "start": 0.25,
+          "end": 1.88,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "बस छू गई, आउट नहीं!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "pintu",
+        "right": "golu",
+        "boardText": "सीटी"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "रेवड़ी मीठी, नियम कड़वे!",
+      "subtitle": "रेवड़ी मीठी, नियम कड़वे!",
+      "dialogue": [
+        {
+          "speaker": "pintu",
+          "line": "रेवड़ी मीठी, नियम कड़वे!",
+          "start": 0.25,
+          "end": 2.33,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "pintu",
+      "line": "रेवड़ी मीठी, नियम कड़वे!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
