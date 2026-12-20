@@ -1,8 +1,8 @@
 {
-  "week": "2026-W51",
-  "updated": "2026-12-14T04:12+05:30",
-  "reels_with_data": 27,
-  "tagged_reels": 4,
+  "week": "2026-W52",
+  "updated": "2026-12-21T00:59+05:30",
+  "reels_with_data": 25,
+  "tagged_reels": 6,
   "score_mode": "views and reactions per day",
   "phase2": "off",
   "max_combination": 2,
@@ -13,19 +13,19 @@
   "rising": [],
   "niche_proposals": [],
   "patterns": {
+    "first_3s=bold_text_question": {
+      "n": 5,
+      "mean": 156.4,
+      "baseline": 130.6,
+      "lift": 1.2,
+      "verdict": "quarantined"
+    },
     "shareable_because=cute_bruno_moment": {
       "n": 4,
-      "mean": 124.0,
-      "baseline": 112.1,
-      "lift": 1.11,
-      "verdict": "wait"
-    },
-    "first_3s=bold_text_question": {
-      "n": 2,
-      "mean": 55.2,
-      "baseline": 116.2,
-      "lift": 0.47,
-      "verdict": "quarantined"
+      "mean": 166.4,
+      "baseline": 130.9,
+      "lift": 1.27,
+      "verdict": "keep"
     }
   },
   "experiments": [
@@ -43,15 +43,21 @@
     }
   ],
   "blueprint": {
-    "proven": [],
+    "proven": [
+      {
+        "key": "shareable_because=cute_bruno_moment",
+        "lift": 1.27,
+        "n": 4
+      }
+    ],
     "proven_stories": 12,
     "experiments": [
       {
-        "key": "hook_type=curiosity_gap",
+        "key": "emotion=laughter",
         "why": "never or rarely tried"
       },
       {
-        "key": "first_3s=character_closeup",
+        "key": "pacing_bucket=slow_build",
         "why": "never or rarely tried"
       }
     ],

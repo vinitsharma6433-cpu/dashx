@@ -3,7 +3,7 @@ Written by the machine every day around 21:00 IST (autonomy/report.py). Newest f
 
 ## 2026-12-20
 <!-- day: 2026-12-20 -->
-Report time: 23:36 IST. Autonomy status: **RED** (Story Refill 2 din se Gemini errors par ruk raha hai; Machine ek Trust Ladder step neeche aa gayi)
+Report time: 23:59 IST. Autonomy status: **RED** (Story Refill 2 din se Gemini errors par ruk raha hai; Machine ek Trust Ladder step neeche aa gayi)
 
 ### Reels today (3 networks)
 | Reel | Slot | YouTube | Instagram | Facebook |
