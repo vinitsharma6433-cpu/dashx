@@ -5797,10 +5797,10 @@
         "yt_video_id": "hhbT81mu3zw",
         "fb_video_id": "1173516858914235",
         "yt_comment": [
-          "failed 403 (forbidden)"
+          "ok"
         ],
         "yt_like": "ok",
-        "yt_engage_tries": 1,
+        "yt_engage_tries": 2,
         "ig_media_id": "17920465167559295",
         "ig_comment": [
           "ok"
@@ -5809,7 +5809,8 @@
         "fb_comment": [
           "ok"
         ],
-        "fb_engaged": true
+        "fb_engaged": true,
+        "yt_engaged": true
       }
     },
     {
