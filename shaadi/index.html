@@ -132,10 +132,10 @@ section{position:relative;padding:70px 18px;text-align:center}
 .reveal .day{font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:3px}
 .reveal .big{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:86px;line-height:1.1;margin-bottom:6px}
 .reveal .mon{letter-spacing:8px;font-weight:600}
-.cd{display:flex;gap:10px;justify-content:center;margin-top:16px}
-.cd div{background:var(--mar);color:#fff3e3;border-radius:10px;width:62px;padding:8px 0}
+.cd{display:flex;gap:6px;justify-content:center;margin-top:16px;padding:0 6px;box-sizing:border-box;width:100%}
+.cd div{background:var(--mar);color:#fff3e3;border-radius:10px;flex:1 1 0;min-width:0;max-width:62px;padding:8px 0;text-align:center}
 .cd b{display:block;font-family:'Cormorant Garamond',serif;font-size:26px}
-.cd span{font-size:10px;letter-spacing:2px}
+.cd span{font-size:9px;letter-spacing:1px}
 /* ---------- PHOTOS ---------- */
 .lights{position:absolute;left:0;right:0;height:60px;pointer-events:none}
 .lights svg{width:100%;height:100%}
@@ -369,7 +369,6 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
   <div class="sealm"><svg viewBox="0 0 120 120"><defs><radialGradient id="wx2" cx="40%" cy="35%"><stop offset="0" stop-color="#c0364c"/><stop offset=".6" stop-color="#8a1a2e"/><stop offset="1" stop-color="#5c0c1b"/></radialGradient></defs><path fill="url(#wx2)" d="M60 4c6 0 8 6 14 7s11-3 15 1 1 10 5 14 10 3 12 9-4 9-3 15 6 9 4 15-9 5-11 10 2 11-3 15-10 0-15 3-6 10-12 11-9-5-15-5-9 6-15 4-4-9-9-12-12-1-15-6 1-10-1-16-8-7-7-13 7-7 7-13-5-10-1-15 10-2 14-6 2-11 7-14 10 1 15-1 7-8 13-8z"/><circle cx="60" cy="60" r="38" fill="none" stroke="#e3bd6a" stroke-width="2.5"/><text x="60" y="68" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700" font-size="26" fill="#f6d79a">N &amp; P</text></svg></div>
   <div class="h2" style="margin-top:14px">Nishant &amp; Prachi</div>
   <div class="rule"></div>
-  <div class="serif" style="font-size:26px;color:var(--mar)">“Thank you for being part of our celebration”</div>
   <div class="sub" style="margin-top:18px">With best compliments<br><b style="color:var(--mar)">Mrs. Pratibha Sharma &amp; Mr. Sanjay Kumar Sharma</b><br>and all the Sharma family</div>
   <div class="sub" style="margin-top:14px">Wed, 27 Jan 2027 · Riyasat, Riviera Banquet &amp; Resort, Meerut</div>
   <div class="foot">✦ WITH LOVE ✦</div>
@@ -465,7 +464,7 @@ if(Q.has('all'))document.querySelectorAll('.rv').forEach(function(el){el.classLi
 (function(){var g=$('bl1'),s='';for(var i=0;i<9;i++){var x=20+i*45,t=x/400,y=10+60*t*(1-t)*2*.5*2;s+='<line x1="'+x+'" y1="'+(y-2)+'" x2="'+x+'" y2="'+(y+8)+'" stroke="#6b4a3a"/><circle class="bulb" style="animation-delay:'+(i*.3)+'s" cx="'+x+'" cy="'+(y+14)+'" r="6" fill="#ffe88a"/><circle cx="'+x+'" cy="'+(y+14)+'" r="12" fill="#ffe88a" opacity=".25" class="bulb" style="animation-delay:'+(i*.3)+'s"/>'}g.innerHTML=s})();
 
 /* polaroid stack */
-(function(){var W=$('stack'),PH=['gm_ghudchadi','gm_bride','gm_varmala2','m9'],N=PH.length,idx=0,cards=[],rot=[-3,4,-5,3];
+(function(){var W=$('stack'),PH=['gm_ghudchadi','groom_arch','gm_varmala2','m9'],N=PH.length,idx=0,cards=[],rot=[-3,4,-5,3];
  for(var i=N;i>=1;i--){var d=document.createElement('div');d.className='pol';d.innerHTML='<img src="'+PH[i-1]+'.jpg" alt="Nishant and Prachi photo '+i+'">';W.appendChild(d);cards.unshift(d)}
  function lay(){cards.forEach(function(c,i){var p=(i-idx+N)%N;c.style.zIndex=N-p;c.style.transform='rotate('+rot[i]+'deg) translateY('+(p*4)+'px)';c.classList.remove('out')});$('pcount').textContent=('0'+(idx+1)).slice(-2)+' / '+N}
  function next(){var c=cards[idx];c.classList.add('out');setTimeout(function(){idx=(idx+1)%N;lay()},600)}
