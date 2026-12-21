@@ -3,7 +3,7 @@ Written by the machine every day around 21:00 IST (autonomy/report.py). Newest f
 
 ## 2026-12-21
 <!-- day: 2026-12-21 -->
-Report time: 22:01 IST. Autonomy status: **RED** (Story Refill 2 din se Gemini errors par ruk raha hai; Machine ek Trust Ladder step neeche aa gayi)
+Report time: 23:59 IST. Autonomy status: **RED** (Story Refill 3 din se Gemini errors par ruk raha hai; Machine ek Trust Ladder step neeche aa gayi)
 
 ### Reels today (3 networks)
 | Reel | Slot | YouTube | Instagram | Facebook |
@@ -15,7 +15,7 @@ Report time: 22:01 IST. Autonomy status: **RED** (Story Refill 2 din se Gemini e
 None today.
 
 ### Post-mortem
-- Needs the owner: Story Refill 2 din se Gemini errors par ruk raha hai (see the DASHX ALERT issue).
+- Needs the owner: Story Refill 3 din se Gemini errors par ruk raha hai (see the DASHX ALERT issue).
 - Needs the owner: Machine ek Trust Ladder step neeche aa gayi (see the DASHX ALERT issue).
 
 ### Fixes the machine made
@@ -37,8 +37,8 @@ None today.
 - Data source facebook_counts: ok
 
 ### Story bank and Gemini quota
-- Stories left: 29 = about 14 days at 2 reels a day
-- Gemini calls used in this quota day: 0/12
+- Stories left: 27 = about 13 days at 2 reels a day
+- Gemini calls used in this quota day: 9/12
 
 ### Trust Ladder
 - Current: **Step 2 - Careful self-improvement (max 1 change a day, 3 files, allowed files only, auto-revert watch)**
@@ -60,7 +60,7 @@ None today.
 - Editor grade of the hand-imported stories: 90 graded so far, 77 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
 
 ### Open alerts (also in the GitHub issue DASHX ALERT)
-- Story Refill 2 din se Gemini errors par ruk raha hai
+- Story Refill 3 din se Gemini errors par ruk raha hai
 - Machine ek Trust Ladder step neeche aa gayi
 
 ## 2026-12-20
