@@ -65,7 +65,7 @@ section{position:relative;padding:70px 18px;text-align:center}
 /* ---------- PARDA VIDEO ---------- */
 #pv{position:fixed;inset:0;z-index:55;background:#000;display:none;align-items:center;justify-content:center;transition:opacity 1.2s}
 #pv video{height:100%;width:100%;object-fit:cover;max-width:620px}
-#gv{position:fixed;inset:0;z-index:57;background:#000;display:none;transition:opacity 1.4s ease}#gv video{width:100%;height:100%;object-fit:cover}
+#gv{position:fixed;inset:0;z-index:61;background:#000;display:none;transition:opacity 1.4s ease}#gv video{width:100%;height:100%;object-fit:cover}
 #skip{position:absolute;right:14px;bottom:18px;color:#fff;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.4);border-radius:30px;padding:8px 16px;font:500 13px 'Jost';letter-spacing:1px}
 /* ---------- HERO ---------- */
 #hero{padding:0;background:#f7e6d4}
@@ -404,7 +404,7 @@ function playParda(){var pv=$('pv'),v=$('pvv');mantra.pause();mus.currentTime=0;
   if(BL.p&&v.src.indexOf('blob:')!==0){v.src=BL.p;v.load()}v.currentTime=0;var p=v.play();if(p)p.catch(function(){showSite()});v.onended=function(){setTimeout(showSite,900)};setTimeout(function(){if($('pv').style.display!=='none'&&v.paused)showSite()},15000)}
 function playGanesh(){var g=$('gv'),v=$('gvv'),t0=Date.now(),started=false;
  function go(){if(started)return;started=true;if(BL.g&&v.src.indexOf('blob:')!==0){v.src=BL.g;v.load()}
-  g.style.transition='none';g.style.opacity=0;g.style.display='block';void g.offsetWidth;g.style.transition='opacity 1.2s ease';g.style.opacity=1;$('env').style.opacity=0;try{v.currentTime=0}catch(e){}var done=false,stall=null;
+  g.style.transition='none';g.style.opacity=0;g.style.display='block';void g.offsetWidth;g.style.transition='opacity 1.2s ease';g.style.opacity=1;try{v.currentTime=0}catch(e){}var done=false,stall=null;
   function next(){if(done)return;done=true;clearTimeout(stall);playParda();setTimeout(function(){g.style.transition='opacity 1.4s ease';g.style.opacity=0;setTimeout(function(){g.style.display='none'},1500)},200)}
   v.onerror=next;v.onwaiting=function(){clearTimeout(stall);stall=setTimeout(next,3000)};v.onplaying=function(){clearTimeout(stall)};
   var p=v.play();if(p)p.catch(next);var dur=Math.max(8,(mantra.duration||9));setTimeout(next,dur*1000);v.onended=function(){v.currentTime=Math.max(0,v.duration-0.05)}}
