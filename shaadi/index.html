@@ -354,8 +354,7 @@ input[type=text]{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;
   <div class="bnav"><button class="circ" id="bprev" aria-label="Previous page">‹</button><span class="pcount" id="bcount">Cover</span><button class="circ" id="bnext" aria-label="Next page">›</button></div>
 </div></section>
 <section id="carS"><div class="wrap">
-  <div class="kick" style="text-align:center">The Wedding Car</div>
-  <div class="carw"><img src="car_top.png" alt="Decorated wedding car" loading="lazy"><div class="carrib"><span>Nishant &amp; Prachi</span></div></div>
+  <div class="road"><i></i><div class="carw" id="carw"><img src="car_top.png" alt="Decorated wedding car" loading="lazy"><div class="carrib"><span>Nishant &amp; Prachi</span></div></div></div>
 </div></section>
 
 
@@ -685,11 +684,12 @@ body.np-hidden #npDust i{animation-play-state:paused}
 .np-big .pill{font-size:16px!important;font-weight:700!important;color:#8a1a2e!important;padding:12px 20px!important}
 .np-big .pill.m{background:#fff!important;border:2px solid #8a1a2e!important}
 /* wedding car, Ganesh blessing and swaying lanterns */
-#carS,#gnS{position:relative;text-align:center;padding:30px 0 20px;overflow:hidden}
-.carw{position:relative;width:200px;margin:8px auto 0;animation:npFloat 5s ease-in-out infinite}
+#carS,#gnS{position:relative;text-align:center;padding:30px 0 20px;overflow:hidden}#carS{padding:20px 0 20px}
+.road{position:relative;height:560px;width:150px;margin:0 auto;border-radius:20px;background:rgba(200,150,110,.13)}.road i{position:absolute;left:50%;top:10px;bottom:10px;width:0;border-left:3px dashed rgba(184,134,11,.55);transform:translateX(-50%)}
+.carw{position:absolute;left:50%;top:0;width:104px;margin-left:-52px;will-change:transform}
 .carw img{width:100%;display:block;filter:drop-shadow(0 8px 10px rgba(80,40,20,.3))}
-.carrib{position:absolute;left:-26px;right:-26px;top:44%;transform:rotate(-8deg);background:linear-gradient(90deg,#c0267a,#e0509a,#c0267a);color:#fff;border-radius:4px;padding:5px 6px;box-shadow:0 3px 8px rgba(0,0,0,.25);border-top:1.5px solid #ffe08a;border-bottom:1.5px solid #ffe08a}
-.carrib span{font:400 21px 'Great Vibes',cursive;letter-spacing:.5px;white-space:nowrap}
+.carrib{position:absolute;left:-18px;right:-18px;top:44%;transform:rotate(-8deg);background:linear-gradient(90deg,#c0267a,#e0509a,#c0267a);color:#fff;border-radius:4px;padding:5px 6px;box-shadow:0 3px 8px rgba(0,0,0,.25);border-top:1.5px solid #ffe08a;border-bottom:1.5px solid #ffe08a}
+.carrib span{font:400 15px 'Great Vibes',cursive;letter-spacing:.5px;white-space:nowrap}
 @keyframes npFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 .gnq{font:italic 600 27px 'Cormorant Garamond',serif;color:#b8860b;line-height:1.3;padding:0 46px;margin-top:8px}
 .gnimg{width:78%;max-width:340px;margin:12px auto 0;display:block;mix-blend-mode:multiply}
@@ -699,7 +699,7 @@ body.np-hidden #npDust i{animation-play-state:paused}
 .npLan::before{content:"";display:block;width:1.5px;height:var(--h,60px);background:#b8860b;margin:0 auto}
 .npLan svg{display:block;width:34px;height:52px}
 @keyframes npSway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
-@media (prefers-reduced-motion:reduce){.carw,.npLan{animation:none}}
+@media (prefers-reduced-motion:reduce){.npLan{animation:none}}
 
 /* colourful pulsing buttons: gold, orange, pink, emerald (glow = opacity/transform only, light on phones) */
 body .pill,body .np-big .pill,body .np-big .pill.m,body .repbtn{--c1:#ffd34e;--c2:#f5a50b;--tx:#3a1d00;background:linear-gradient(135deg,var(--c1),var(--c2))!important;color:var(--tx)!important;border:1.5px solid rgba(255,255,255,.85)!important;font-weight:700!important;box-shadow:0 4px 12px rgba(0,0,0,.22)!important;animation:npBtn 2s ease-in-out infinite;will-change:transform;position:relative}
@@ -856,5 +856,6 @@ body .pill::before,body .repbtn::before{content:"";position:absolute;inset:-5px;
 </script>
 
 <script>(function(){var svg='<svg viewBox="0 0 34 52"><defs><radialGradient id="lg" cx="50%" cy="55%" r="55%"><stop offset="0" stop-color="#fff4b8"/><stop offset=".6" stop-color="#f5b942"/><stop offset="1" stop-color="#b8760b"/></radialGradient></defs><rect x="12" y="0" width="10" height="5" rx="2" fill="#b8860b"/><path d="M7 7h20l3 8c2 8-1 18-6 24H10C5 33 2 23 4 15z" fill="url(#lg)" stroke="#b8860b" stroke-width="1.2"/><rect x="9" y="39" width="16" height="4" rx="1.5" fill="#b8860b"/><path d="M13 43v5M17 43v7M21 43v5" stroke="#d4a017" stroke-width="1.3" stroke-linecap="round"/></svg>';[['couple',70],['diary',40],['carS',30],['gnS',24]].forEach(function(a){var sec=document.getElementById(a[0]);if(!sec)return;if(getComputedStyle(sec).position==='static')sec.style.position='relative';['l','r'].forEach(function(c,k){var d=document.createElement('div');d.className='npLan '+c;d.style.setProperty('--h',(a[1]+k*22)+'px');d.innerHTML=svg;sec.appendChild(d)})})})()</script>
+<script>(function(){var c=document.getElementById('carw'),sec=document.getElementById('carS');if(!c||!sec)return;var tk=false;function upd(){tk=false;var r=sec.getBoundingClientRect(),H=innerHeight;var p=(H*0.85-r.top)/(H*0.85+r.height*0.55);p=Math.max(0,Math.min(1,p));var road=sec.querySelector('.road').clientHeight,ch=c.offsetHeight;var y=p*(road-ch);var sw=Math.sin(p*14)*6;c.style.transform='translate3d('+sw+'px,'+y+'px,0) rotate('+(Math.cos(p*14)*1.6)+'deg)'}function req(){if(!tk){tk=true;requestAnimationFrame(upd)}}addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd()})()</script>
 </body>
 </html>
