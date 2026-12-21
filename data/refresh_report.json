@@ -1,32 +1,17 @@
 {
- "date": "2026-12-14",
- "pages_read": 43,
- "blog_pages": 30,
+ "date": "2026-12-21",
+ "pages_read": 49,
+ "blog_pages": 36,
  "search_console": "no data (data/gsc_queries.json missing)",
  "findings": [
-  {
-   "rule": "overlap",
-   "page": "https://dashx-store-api.onrender.com/blog/tennis-ball-cricket-rules",
-   "detail": "shares 48% of its text with blog/heavy-tennis-ball-cricket-ball-pack-of-12 (differentiate, do not copy)",
-   "priority": 61
-  },
   {
    "rule": "overlap",
    "page": "https://dashx-store-api.onrender.com/blog/cosco-cricket-tennis-ball-pack-of-6",
    "detail": "shares 52% of its text with blog/heavy-tennis-ball-cricket-ball-pack-of-12 (differentiate, do not copy)",
    "priority": 63
-  },
-  {
-   "rule": "overlap",
-   "page": "https://dashx-store-api.onrender.com/blog/sixit-heavy-cricket-tennis-ball-pack-of-6",
-   "detail": "shares 45% of its text with blog/heavy-tennis-ball-cricket-ball-pack-of-12 (differentiate, do not copy)",
-   "priority": 60
   }
  ],
- "tasks_added": [
-  "2026-12-14-refresh-tennis-ball-cricket-rules-overlap",
-  "2026-12-14-refresh-sixit-heavy-cricket-tennis-ball-pack-of-6-overlap"
- ],
+ "tasks_added": [],
  "skipped": [
   "cosco-cricket-tennis-ball-pack-of-6 (no on-topic keyword)"
  ],
@@ -35,21 +20,6 @@
    "a": "cosco-cricket-tennis-ball-pack-of-6",
    "b": "heavy-tennis-ball-cricket-ball-pack-of-12",
    "overlap": 0.52
-  },
-  {
-   "a": "heavy-tennis-ball-cricket-ball-pack-of-12",
-   "b": "tennis-ball-cricket-rules",
-   "overlap": 0.48
-  },
-  {
-   "a": "heavy-tennis-ball-cricket-ball-pack-of-12",
-   "b": "sixit-heavy-cricket-tennis-ball-pack-of-6",
-   "overlap": 0.45
-  },
-  {
-   "a": "cosco-cricket-tennis-ball-pack-of-6",
-   "b": "sixit-heavy-cricket-tennis-ball-pack-of-6",
-   "overlap": 0.44
   },
   {
    "a": "cricket-tennis-ball-weights-packs-variants",
@@ -62,11 +32,6 @@
    "overlap": 0.43
   },
   {
-   "a": "cosco-cricket-tennis-ball-pack-of-6",
-   "b": "tennis-ball-cricket-rules",
-   "overlap": 0.43
-  },
-  {
    "a": "heavy-tennis-ball-cricket-ball-pack-of-12",
    "b": "tennis-ball-cricket-tournament-form-format",
    "overlap": 0.43
@@ -80,6 +45,26 @@
    "a": "cricket-tennis-ball-weights-packs-variants",
    "b": "tennis-ball-cricket-tournament-form-format",
    "overlap": 0.42
+  },
+  {
+   "a": "heavy-tennis-ball-cricket-ball-pack-of-12",
+   "b": "light-tennis-ball-cricket-90g",
+   "overlap": 0.42
+  },
+  {
+   "a": "heavy-tennis-ball-cricket-ball-pack-of-12",
+   "b": "tennis-ball-for-diwali-cricket-match",
+   "overlap": 0.42
+  },
+  {
+   "a": "cricket-tennis-ball-heavy",
+   "b": "red-tennis-ball-cricket-110g",
+   "overlap": 0.41
+  },
+  {
+   "a": "cosco-cricket-tennis-ball-pack-of-6",
+   "b": "tennis-ball-for-diwali-cricket-match",
+   "overlap": 0.4
   }
  ]
 }
