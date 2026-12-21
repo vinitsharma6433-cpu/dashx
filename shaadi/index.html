@@ -672,6 +672,16 @@ body.np-hidden #npDust i{animation-play-state:paused}
 <style>
 .np-big .pill{font-size:16px!important;font-weight:700!important;color:#8a1a2e!important;padding:12px 20px!important}
 .np-big .pill.m{background:#fff!important;border:2px solid #8a1a2e!important}
+/* colourful pulsing buttons: gold, orange, pink, emerald (glow = opacity/transform only, light on phones) */
+body .pill,body .np-big .pill,body .np-big .pill.m,body .repbtn{--c1:#ffd34e;--c2:#f5a50b;--tx:#3a1d00;background:linear-gradient(135deg,var(--c1),var(--c2))!important;color:var(--tx)!important;border:1.5px solid rgba(255,255,255,.85)!important;font-weight:700!important;box-shadow:0 4px 12px rgba(0,0,0,.22)!important;animation:npBtn 2s ease-in-out infinite;will-change:transform;position:relative}
+body .pill:nth-child(4n+2),body .np-big .pill:nth-child(4n+2),.page[data-i="1"] .pill,.page[data-i="5"] .pill{--c1:#ffa63d;--c2:#ff7a00}
+body .pill:nth-child(4n+3),body .np-big .pill:nth-child(4n+3),.page[data-i="2"] .pill,.page[data-i="6"] .pill,body .repbtn{--c1:#f472b6;--c2:#c0267a;--tx:#fff}
+body .pill:nth-child(4n),body .np-big .pill:nth-child(4n),.page[data-i="3"] .pill{--c1:#34d399;--c2:#0b8f63;--tx:#fff}
+body .pill::before,body .repbtn::before{content:"";position:absolute;inset:-5px;border-radius:inherit;pointer-events:none;box-shadow:0 0 14px 4px var(--c1);opacity:0;animation:npGlow 2s ease-in-out infinite}
+@keyframes npBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+@keyframes npGlow{0%,100%{opacity:0}50%{opacity:.75}}
+@media (prefers-reduced-motion:reduce){body .pill,body .repbtn,body .pill::before,body .repbtn::before{animation:none}}
+
 #npCredit{display:flex;align-items:center;gap:12px;width:max-content;max-width:92%;margin:26px 14px 30px auto;padding:10px 16px;border-radius:16px;background:#fff;border:2px solid #C0143C;box-shadow:0 4px 14px rgba(192,20,60,.25);text-decoration:none}
 #npCredit img{width:54px;height:54px;border-radius:12px;object-fit:cover}
 #npCredit small{display:block;font:600 10px Jost,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#8A5F00}
