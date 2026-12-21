@@ -1,7 +1,7 @@
 {
  "submitted": {
   "https://dashx-store-api.onrender.com/": "",
-  "https://dashx-store-api.onrender.com/blog": "2026-12-20",
+  "https://dashx-store-api.onrender.com/blog": "2026-12-21",
   "https://dashx-store-api.onrender.com/blog/cosco-cricket-tennis-ball-pack-of-6": "2026-12-07",
   "https://dashx-store-api.onrender.com/blog/cosco-rubber-light-cricket-tennis-ball-pack-of-6": "2026-12-12",
   "https://dashx-store-api.onrender.com/blog/cosco-rubber-light-cricket-tennis-ball-yellow-pack-of-6": "2026-12-14",
@@ -19,7 +19,7 @@
   "https://dashx-store-api.onrender.com/blog/hard-tennis-ball-pack-of-6": "2026-12-06",
   "https://dashx-store-api.onrender.com/blog/headly-cricket-tennis-balls-heavy": "2026-12-18",
   "https://dashx-store-api.onrender.com/blog/heavy-cricket-tennis-ball-weight": "2026-12-20",
-  "https://dashx-store-api.onrender.com/blog/heavy-tennis-ball-cricket-90g-110g": "2026-12-08",
+  "https://dashx-store-api.onrender.com/blog/heavy-tennis-ball-cricket-90g-110g": "2026-12-21",
   "https://dashx-store-api.onrender.com/blog/heavy-tennis-ball-cricket-ball-pack-of-12": "2026-11-18",
   "https://dashx-store-api.onrender.com/blog/heavy-tennis-cricket-ball-weight": "2026-11-17",
   "https://dashx-store-api.onrender.com/blog/light-tennis-ball-cricket-90g": "2026-12-10",
@@ -37,6 +37,7 @@
   "https://dashx-store-api.onrender.com/blog/tennis-ball-for-diwali-cricket-match": "2026-11-19",
   "https://dashx-store-api.onrender.com/blog/vicky-cricket-tennis-ball-pack-of-6-green": "2026-12-08",
   "https://dashx-store-api.onrender.com/blog/vicky-hard-cricket-tennis-balls-pack-of-6": "2026-12-11",
+  "https://dashx-store-api.onrender.com/blog/vicky-heavy-cricket-tennis-ball": "2026-12-21",
   "https://dashx-store-api.onrender.com/blog/yellow-tennis-ball-cricket-90g": "2026-12-12",
   "https://dashx-store-api.onrender.com/contact": "",
   "https://dashx-store-api.onrender.com/p/dashx-02-munna-red-pack-of-10": "",
@@ -57,7 +58,7 @@
   "https://dashx-store-api.onrender.com/terms": ""
  },
  "last_ping": {
-  "https://dashx-store-api.onrender.com/blog": "2026-12-20",
+  "https://dashx-store-api.onrender.com/blog": "2026-12-21",
   "https://dashx-store-api.onrender.com/blog/cosco-cricket-tennis-ball-pack-of-6": "2026-12-06",
   "https://dashx-store-api.onrender.com/blog/cosco-rubber-light-cricket-tennis-ball-pack-of-6": "2026-12-11",
   "https://dashx-store-api.onrender.com/blog/cosco-rubber-light-cricket-tennis-ball-yellow-pack-of-6": "2026-12-14",
@@ -75,7 +76,7 @@
   "https://dashx-store-api.onrender.com/blog/hard-tennis-ball-pack-of-6": "2026-12-05",
   "https://dashx-store-api.onrender.com/blog/headly-cricket-tennis-balls-heavy": "2026-12-18",
   "https://dashx-store-api.onrender.com/blog/heavy-cricket-tennis-ball-weight": "2026-12-20",
-  "https://dashx-store-api.onrender.com/blog/heavy-tennis-ball-cricket-90g-110g": "2026-12-08",
+  "https://dashx-store-api.onrender.com/blog/heavy-tennis-ball-cricket-90g-110g": "2026-12-21",
   "https://dashx-store-api.onrender.com/blog/heavy-tennis-ball-cricket-ball-pack-of-12": "2026-11-17",
   "https://dashx-store-api.onrender.com/blog/heavy-tennis-cricket-ball-weight": "2026-11-16",
   "https://dashx-store-api.onrender.com/blog/light-tennis-ball-cricket-90g": "2026-12-09",
@@ -93,6 +94,7 @@
   "https://dashx-store-api.onrender.com/blog/tennis-ball-for-diwali-cricket-match": "2026-11-18",
   "https://dashx-store-api.onrender.com/blog/vicky-cricket-tennis-ball-pack-of-6-green": "2026-12-08",
   "https://dashx-store-api.onrender.com/blog/vicky-hard-cricket-tennis-balls-pack-of-6": "2026-12-11",
+  "https://dashx-store-api.onrender.com/blog/vicky-heavy-cricket-tennis-ball": "2026-12-21",
   "https://dashx-store-api.onrender.com/blog/yellow-tennis-ball-cricket-90g": "2026-12-11"
  }
 }
