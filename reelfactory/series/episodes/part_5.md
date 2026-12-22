@@ -1,28 +1,28 @@
 # Bruno Bhai - Ball Chor Pakda Gaya 😎🏏 | Part 5 | Gully Cricket
-Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"ok": false, "issue": "a caption line is longer than 28 characters"}
+Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"hook": 7, "clear": 6, "funny": 5, "cliffhanger": 8, "voice": 4, "kid_safe": true, "issue": "Voice lines sound forced and not like a Meerut gully kid", "ok": false}
 
-**Logline:** Bruno Bhai ka DASH X ball chor pakda jaata hai, par reveal se sabki hansi thok jaati hai!
+**Logline:** Bruno Bhai chori hui cricket ball ko dhoondhta hai, par uska asli chor Aunty ka chhota beta hota hai!
 
 **Beats**
-1. Bruno ball ko tee‑shot ke liye tayar karta hai, Aunty ka balcony se cheekh aati hai.
-2. Ball gully ke beech girti hai, black paws (Tiger Bhai) se dikhte hain, sab sochte hain ki thief kaun hai.
-3. Aunty ka chhota beta ball leke aata hai, sab has padte hain, aur Bruno tease karta hai ‘Part 6 kal’.
+1. Bruno notice missing yellow DASHX ball, declares a daring hunt.
+2. He smashes the ball; it rockets toward Aunty’s balcony, black paws land nearby.
+3. Aunty’s kid appears, grabs the ball, and teases Bruno – cliffhanger for next part.
 
 **Captions**
-- Tiger Bhai ka challenge! / DASHX ball aaya?
-- Ball kahaan gayi? Black paws! / Aunty ki roof pe!
-- Aunty ka beta chhupa tha! / Part 6 kal
+- Ball gayi kahaan? 🤔 / DASHX chase start!
+- Upar jaa rahi hai! / Black paws ka clue!
+- Aunty ka beta? 😲 / Part 6 kal
 
 **Voice lines**
-- अबे, ball kaun le gaya?
-- तगड़ा! अब अगला मैच!
+- अबे, ball kahaan chhupi hai?
+- ओ भाई, ye toh badi badi baat ho gayi!
 
 **Video prompts**
-1. From the reference image of Bruno Bhai, a steady medium shot as he lifts the yellow DASHX ball and swings the cricket bat, sunlit gully lane background.
-2. From the reference image of Bruno Bhai, a quick pan right to capture black paws stepping into frame while Bruno looks up surprised, dust swirling.
-3. From the reference image of Bruno Bhai, a close‑up tilt up as a tiny hand (Aunty’s son) holds the ball, Bruno points and winks, balcony lights glowing.
+1. From the reference image of Bruno Bhai, start with a close‑up of Bruno looking determined, then slowly tilt up as he spots the missing yellow DASHX ball on the ground.
+2. From the reference image of Bruno Bhai, keep Bruno centered while he swings the cricket bat in a smooth arc, the ball flying upward; a quick pan follows the ball toward the balcony where black paws appear at the edge.
+3. From the reference image of Bruno Bhai, hold Bruno steady as he points up, then a short dolly‑in reveals Aunty’s little son reaching out from the balcony to catch the ball, ending with Bruno’s surprised expression.
 
 **Description**
-Bruno Bhai ki gully cricket mein naya twist!
-Dekho kaun tha asli ball chor – Part 5.
+Bruno Bhai ki ball chase mein twist!
+Dekho kaun hai asli chor, Part 5 ka mazaa.
 https://www.amazon.in/dp/B0H4QG8FKG
