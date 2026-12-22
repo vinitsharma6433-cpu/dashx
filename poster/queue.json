@@ -6247,10 +6247,18 @@
           "scheduled": true,
           "publish_at": "2026-12-23T12:30:00+05:30",
           "at": "2026-12-22T00:31:50.059646+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1807965627104044",
+          "scheduled": true,
+          "publish_at": "2026-12-23T12:30:00+05:30",
+          "at": "2026-12-22T12:33:14.765447+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "vCairvgg7Ig"
+        "yt_video_id": "vCairvgg7Ig",
+        "fb_video_id": "1807965627104044"
       }
     },
     {
