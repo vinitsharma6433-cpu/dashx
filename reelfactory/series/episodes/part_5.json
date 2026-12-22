@@ -5,16 +5,12 @@
   {
    "attempt": 1,
    "http": 200,
-   "problems": [],
+   "problems": [
+    "a caption line is longer than 28 characters"
+   ],
    "grade": {
-    "hook": 6,
-    "clear": 8,
-    "funny": 5,
-    "cliffhanger": 7,
-    "voice": 4,
-    "kid_safe": true,
-    "issue": "Voice lines lack authentic Meerut gully slang",
-    "ok": false
+    "ok": false,
+    "issue": "a caption line is longer than 28 characters"
    }
   },
   {
@@ -31,66 +27,59 @@
   {
    "attempt": 3,
    "http": 200,
-   "problems": [],
+   "problems": [
+    "captions must be 3 or 4 pairs of 2 lines",
+    "a caption line is longer than 28 characters"
+   ],
    "grade": {
-    "hook": 6,
-    "clear": 7,
-    "funny": 6,
-    "cliffhanger": 7,
-    "voice": 7,
-    "kid_safe": true,
-    "issue": "Hook could be more attention‑grabbing",
-    "ok": false
+    "ok": false,
+    "issue": "captions must be 3 or 4 pairs of 2 lines; a caption line is longer than 28 characters"
    }
   }
  ],
  "episode": {
-  "logline": "Bruno Bhai chases a missing cricket ball, only to discover Aunty’s little son is the cheeky thief.",
+  "logline": "Bruno Bhai ka DASH X ball chor pakda jaata hai, par reveal se sabki hansi thok jaati hai!",
   "beats": [
-   "Hook: Tiger Bhai throws a daring challenge.",
-   "Gully problem: The ball disappears and whispers of a thief spread.",
-   "DASHX payoff: Bruno confronts the surprise thief and the episode ends on a cliffhanger."
+   "Bruno ball ko tee‑shot ke liye tayar karta hai, Aunty ka balcony se cheekh aati hai.",
+   "Ball gully ke beech girti hai, black paws (Tiger Bhai) se dikhte hain, sab sochte hain ki thief kaun hai.",
+   "Aunty ka chhota beta ball leke aata hai, sab has padte hain, aur Bruno tease karta hai ‘Part 6 kal’."
   ],
   "captions": [
    [
     "Tiger Bhai ka challenge!",
-    "DASHX ball aayi!"
+    "DASHX ball aaya?"
    ],
    [
-    "Ball gully se chori hui!",
-    "Aunty ke bacche ne pakda!"
+    "Ball kahaan gayi? Black paws!",
+    "Aunty ki roof pe!"
    ],
    [
-    "Bruno ne dikhaya swag!",
+    "Aunty ka beta chhupa tha!",
     "Part 6 kal"
    ]
   ],
   "voice_lines": [
-   "अबे, ये बॉल कहाँ गई?",
-   "ओ भाई, अंटी का बेटा पकड़ लिया!"
+   "अबे, ball kaun le gaya?",
+   "तगड़ा! अब अगला मैच!"
   ],
   "video_prompts": [
-   "From the reference image of Bruno Bhai, a quick low‑angle tilt up as he spots the missing ball, sunlight glinting off his aviators.",
-   "From the reference image of Bruno Bhai, a smooth 3‑second pan right while he points toward the edge where black paws appear, crowd of gully kids cheering.",
-   "From the reference image of Bruno Bhai, a steady close‑up for 4 seconds as he swings his cricket bat, the DASHX‑stamped ball flying toward the roof."
+   "From the reference image of Bruno Bhai, a steady medium shot as he lifts the yellow DASHX ball and swings the cricket bat, sunlit gully lane background.",
+   "From the reference image of Bruno Bhai, a quick pan right to capture black paws stepping into frame while Bruno looks up surprised, dust swirling.",
+   "From the reference image of Bruno Bhai, a close‑up tilt up as a tiny hand (Aunty’s son) holds the ball, Bruno points and winks, balcony lights glowing."
   ],
   "description": [
-   "Bruno ki swag se gully mein dhamaka!",
-   "Aunty ke chote ke saath mazaa double!"
+   "Bruno Bhai ki gully cricket mein naya twist!",
+   "Dekho kaun tha asli ball chor – Part 5."
   ],
   "title": "Bruno Bhai - Ball Chor Pakda Gaya 😎🏏 | Part 5 | Gully Cricket",
   "link": "https://www.amazon.in/dp/B0H4QG8FKG",
   "grade": {
-   "hook": 6,
-   "clear": 7,
-   "funny": 6,
-   "cliffhanger": 7,
-   "voice": 7,
-   "kid_safe": true,
-   "issue": "Hook could be more attention‑grabbing",
-   "ok": false
+   "ok": false,
+   "issue": "a caption line is longer than 28 characters"
   },
-  "problems": []
+  "problems": [
+   "a caption line is longer than 28 characters"
+  ]
  },
  "status": "weak"
 }

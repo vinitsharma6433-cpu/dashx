@@ -3,14 +3,8 @@
  "episode_status": "weak",
  "title": "Bruno Bhai - Ball Chor Pakda Gaya 😎🏏 | Part 5 | Gully Cricket",
  "grade": {
-  "hook": 6,
-  "clear": 7,
-  "funny": 6,
-  "cliffhanger": 7,
-  "voice": 7,
-  "kid_safe": true,
-  "issue": "Hook could be more attention‑grabbing",
-  "ok": false
+  "ok": false,
+  "issue": "a caption line is longer than 28 characters"
  },
  "queued": false,
  "shots": [
@@ -22,7 +16,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 57
+     "wall_s": 56
     }
    ]
   },
@@ -34,7 +28,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 57
+     "wall_s": 56
     }
    ]
   },
@@ -46,7 +40,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 58
+     "wall_s": 56
     }
    ]
   }
@@ -61,5 +55,5 @@
   "audio_present": true,
   "loudness_-14_LUFS": true
  },
- "duration": 15.23
+ "duration": 15.3
 }

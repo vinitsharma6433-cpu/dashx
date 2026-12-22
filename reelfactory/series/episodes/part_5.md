@@ -1,28 +1,28 @@
 # Bruno Bhai - Ball Chor Pakda Gaya 😎🏏 | Part 5 | Gully Cricket
-Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"hook": 6, "clear": 7, "funny": 6, "cliffhanger": 7, "voice": 7, "kid_safe": true, "issue": "Hook could be more attention‑grabbing", "ok": false}
+Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"ok": false, "issue": "a caption line is longer than 28 characters"}
 
-**Logline:** Bruno Bhai chases a missing cricket ball, only to discover Aunty’s little son is the cheeky thief.
+**Logline:** Bruno Bhai ka DASH X ball chor pakda jaata hai, par reveal se sabki hansi thok jaati hai!
 
 **Beats**
-1. Hook: Tiger Bhai throws a daring challenge.
-2. Gully problem: The ball disappears and whispers of a thief spread.
-3. DASHX payoff: Bruno confronts the surprise thief and the episode ends on a cliffhanger.
+1. Bruno ball ko tee‑shot ke liye tayar karta hai, Aunty ka balcony se cheekh aati hai.
+2. Ball gully ke beech girti hai, black paws (Tiger Bhai) se dikhte hain, sab sochte hain ki thief kaun hai.
+3. Aunty ka chhota beta ball leke aata hai, sab has padte hain, aur Bruno tease karta hai ‘Part 6 kal’.
 
 **Captions**
-- Tiger Bhai ka challenge! / DASHX ball aayi!
-- Ball gully se chori hui! / Aunty ke bacche ne pakda!
-- Bruno ne dikhaya swag! / Part 6 kal
+- Tiger Bhai ka challenge! / DASHX ball aaya?
+- Ball kahaan gayi? Black paws! / Aunty ki roof pe!
+- Aunty ka beta chhupa tha! / Part 6 kal
 
 **Voice lines**
-- अबे, ये बॉल कहाँ गई?
-- ओ भाई, अंटी का बेटा पकड़ लिया!
+- अबे, ball kaun le gaya?
+- तगड़ा! अब अगला मैच!
 
 **Video prompts**
-1. From the reference image of Bruno Bhai, a quick low‑angle tilt up as he spots the missing ball, sunlight glinting off his aviators.
-2. From the reference image of Bruno Bhai, a smooth 3‑second pan right while he points toward the edge where black paws appear, crowd of gully kids cheering.
-3. From the reference image of Bruno Bhai, a steady close‑up for 4 seconds as he swings his cricket bat, the DASHX‑stamped ball flying toward the roof.
+1. From the reference image of Bruno Bhai, a steady medium shot as he lifts the yellow DASHX ball and swings the cricket bat, sunlit gully lane background.
+2. From the reference image of Bruno Bhai, a quick pan right to capture black paws stepping into frame while Bruno looks up surprised, dust swirling.
+3. From the reference image of Bruno Bhai, a close‑up tilt up as a tiny hand (Aunty’s son) holds the ball, Bruno points and winks, balcony lights glowing.
 
 **Description**
-Bruno ki swag se gully mein dhamaka!
-Aunty ke chote ke saath mazaa double!
+Bruno Bhai ki gully cricket mein naya twist!
+Dekho kaun tha asli ball chor – Part 5.
 https://www.amazon.in/dp/B0H4QG8FKG
