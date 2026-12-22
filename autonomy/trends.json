@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T12:15+05:30",
-  "day": "2026-12-21",
+  "generated": "2026-12-22T09:32+05:30",
+  "day": "2026-12-22",
   "topics": [
     {
       "id": "gully_rules",
@@ -12,7 +12,7 @@
       "sources": [
         "news_gully_cricket"
       ],
-      "expires": "2026-12-24"
+      "expires": "2026-12-25"
     },
     {
       "id": "match_fever",
@@ -28,7 +28,7 @@
         "news_school",
         "news_wedding"
       ],
-      "expires": "2026-12-24"
+      "expires": "2026-12-25"
     },
     {
       "id": "meerut_touch",
@@ -40,7 +40,7 @@
       "sources": [
         "news_meerut"
       ],
-      "expires": "2026-12-24"
+      "expires": "2026-12-25"
     },
     {
       "id": "school_exams",
@@ -50,12 +50,11 @@
       "story_situation": "a kid sneaks one over while he should be studying and a parent spots the ball",
       "strength": 5,
       "sources": [
-        "news_cricket",
         "news_gully_cricket",
         "news_meerut",
         "news_school"
       ],
-      "expires": "2026-12-24"
+      "expires": "2026-12-25"
     },
     {
       "id": "school_holidays",
@@ -67,7 +66,7 @@
       "sources": [
         "news_school"
       ],
-      "expires": "2026-12-24"
+      "expires": "2026-12-25"
     },
     {
       "id": "weather_twist",
@@ -81,12 +80,12 @@
         "news_weather",
         "news_wedding"
       ],
-      "expires": "2026-12-24"
+      "expires": "2026-12-25"
     }
   ],
   "stats": {
-    "headlines_seen": 601,
-    "dropped_unsafe": 203,
+    "headlines_seen": 599,
+    "dropped_unsafe": 216,
     "sources_ok": [
       "google_trends_in",
       "news_cricket",
