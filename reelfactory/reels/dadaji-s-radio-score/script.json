@@ -1,0 +1,167 @@
+{
+  "id": "dadaji-s-radio-score",
+  "title": "दादाजी का रेडियो",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Dadaji listens to a match on his radio and keeps shouting the radio score, Sachin thinks it is his own score, and Dadaji catches his ball without looking up.",
+    "idea": "Dadaji's Radio Score",
+    "generated": "2026-12-22",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "दादाजी किसका स्कोर बोल रहे थे? 📻",
+    "card": "स्कोर किसका है?",
+    "closing": "रेडियो सुना, कैच भी लिया!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "sachin",
+        "right": "dadaji",
+        "boardText": "रेडियो"
+      },
+      "duration": 4.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "वाह, चौका पर चौका! दादाजी, मेरा स्कोर?",
+      "subtitle": "वाह, चौका पर चौका! दादाजी, मेरा स्कोर?",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "वाह, चौका पर चौका!",
+          "start": 0.25,
+          "end": 2.46,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "sachin",
+          "line": "दादाजी, मेरा स्कोर?",
+          "start": 2.56,
+          "end": 4.1,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "वाह, चौका पर चौका!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "golu",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "पहले मेरी गेंद खेलो!",
+      "subtitle": "पहले मेरी गेंद खेलो!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "पहले मेरी गेंद खेलो!",
+          "start": 0.25,
+          "end": 1.82,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "पहले मेरी गेंद खेलो!"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "golu"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "लो, एक और चौका!",
+      "subtitle": "लो, एक और चौका!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "लो, एक और चौका!",
+          "start": 0.25,
+          "end": 1.63,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "लो, एक और चौका!"
+    },
+    {
+      "id": 4,
+      "template": "catch",
+      "params": {
+        "catcher": "dadaji",
+        "watchers": [
+          "sachin",
+          "golu"
+        ]
+      },
+      "duration": 3.6,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "रेडियो वाला चौका, तेरा कैच!",
+      "subtitle": "रेडियो वाला चौका, तेरा कैच!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "रेडियो वाला चौका, तेरा कैच!",
+          "start": 0.25,
+          "end": 3.21,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "रेडियो वाला चौका, तेरा कैच!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}

@@ -139,3 +139,5 @@
 - 2026-12-19 | nap-alarm | दादाजी की झपकी (Nap Alarm) | Dadaji dozes off, Sachin's shot falls in his lap, Dadaji says wide ball without opening his eyes, and throws the ball back. | आँखें बंद, नज़र चालू!
 - 2026-12-20 | rewri-for-the-umpire | रेवड़ी वाला अंपायर (Rewri for the Umpire) | Golu gives Pintu rewri so he will not give him out, Pintu eats the rewri, and then gives Golu out anyway with a loud whistle. | रेवड़ी खाई, फ़ैसला वही!
 - 2026-12-20 | bruno-guards-the-wicket | ब्रूनो पहरेदार (Bruno Guards the Wicket) | Bruno lies in front of the stumps so no one can bowl, and when Surya bribes him with a biscuit he takes it and still does not move. | बिस्कुट लिया, जगह नहीं छोड़ी!
+- 2026-12-22 | fog-match | कोहरे वाला मैच (Fog Match) | Thick winter fog covers the gali, Surya bowls a ball nobody can see, Sachin edges it blindly, and Coach catches it and asks who even hit it. | कोहरे में सब गायब!
+- 2026-12-22 | dadaji-s-radio-score | दादाजी का रेडियो (Dadaji's Radio Score) | Dadaji listens to a match on his radio and keeps shouting the radio score, Sachin thinks it is his own score, and Dadaji catches his ball without looking up. | रेडियो सुना, कैच भी लिया!

@@ -1,0 +1,159 @@
+{
+  "id": "fog-match",
+  "title": "कोहरे वाला मैच",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Thick winter fog covers the gali, Surya bowls a ball nobody can see, Sachin edges it blindly, and Coach catches it and asks who even hit it.",
+    "idea": "Fog Match",
+    "generated": "2026-12-22",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "कोहरे में गेंद दिखी ही नहीं, फिर कैच कैसे? 🌫️",
+    "card": "कोहरे में क्रिकेट",
+    "closing": "कोहरे में सब गायब!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "surya",
+        "right": "sachin",
+        "boardText": "कोहरा"
+      },
+      "duration": 3.5,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "आज मेरी गेंद कोई नहीं देखेगा!",
+      "subtitle": "आज मेरी गेंद कोई नहीं देखेगा!",
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "line": "आज मेरी गेंद कोई नहीं देखेगा!",
+          "start": 0.25,
+          "end": 2.25,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "surya",
+      "line": "आज मेरी गेंद कोई नहीं देखेगा!"
+    },
+    {
+      "id": 2,
+      "template": "run-up",
+      "params": {
+        "batter": "sachin",
+        "bowler": "surya",
+        "near": true
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "pan-left",
+        "zoom": 1.1
+      },
+      "voice": "गेंद कहाँ है, सूर्या?",
+      "subtitle": "गेंद कहाँ है, सूर्या?",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "गेंद कहाँ है, सूर्या?",
+          "start": 0.25,
+          "end": 1.7,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "गेंद कहाँ है, सूर्या?"
+    },
+    {
+      "id": 3,
+      "template": "shot",
+      "params": {
+        "batter": "sachin",
+        "watcher": "surya"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "कुछ तो लगा बल्ले पर!",
+      "subtitle": "कुछ तो लगा बल्ले पर!",
+      "dialogue": [
+        {
+          "speaker": "sachin",
+          "line": "कुछ तो लगा बल्ले पर!",
+          "start": 0.25,
+          "end": 1.92,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "sachin",
+      "line": "कुछ तो लगा बल्ले पर!"
+    },
+    {
+      "id": 4,
+      "template": "catch",
+      "params": {
+        "catcher": "coach",
+        "watchers": [
+          "sachin",
+          "surya"
+        ]
+      },
+      "duration": 3.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "कैच पकड़ा, पर मारा किसने?",
+      "subtitle": "कैच पकड़ा, पर मारा किसने?",
+      "dialogue": [
+        {
+          "speaker": "coach",
+          "line": "कैच पकड़ा, पर मारा किसने?",
+          "start": 0.25,
+          "end": 2.36,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "coach",
+      "line": "कैच पकड़ा, पर मारा किसने?"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.4,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
