@@ -1,16 +1,16 @@
 {
  "part": 5,
- "episode_status": "weak",
+ "episode_status": "ok",
  "title": "Bruno Bhai - Ball Chor Pakda Gaya 😎🏏 | Part 5 | Gully Cricket",
  "grade": {
   "hook": 7,
-  "clear": 6,
-  "funny": 5,
-  "cliffhanger": 8,
-  "voice": 4,
+  "clear": 8,
+  "funny": 6,
+  "cliffhanger": 7,
+  "voice": 7,
   "kid_safe": true,
-  "issue": "Voice lines sound forced and not like a Meerut gully kid",
-  "ok": false
+  "issue": "none",
+  "ok": true
  },
  "queued": false,
  "shots": [
@@ -22,7 +22,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 57
+     "wall_s": 60
     }
    ]
   },
@@ -33,33 +33,20 @@
    "tries": [
     {
      "seconds": 5.0,
-     "ok": false,
-     "wall_s": 2,
-     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 82s left). Try again in 1:34:57. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
-    },
-    {
-     "seconds": 3.5,
      "ok": true,
-     "wall_s": 36
+     "wall_s": 58
     }
    ]
   },
   {
    "shot": 3,
-   "source": "cpu-cutout",
-   "ok": false,
+   "source": "ai",
+   "ok": true,
    "tries": [
     {
      "seconds": 5.0,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 49s left). Try again in 1:34:19. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
-    },
-    {
-     "seconds": 3.5,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (68s requested vs. 49s left). Try again in 1:34:18. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+     "ok": true,
+     "wall_s": 56
     }
    ]
   }
@@ -74,5 +61,5 @@
   "audio_present": true,
   "loudness_-14_LUFS": true
  },
- "duration": 20.68
+ "duration": 15.23
 }
