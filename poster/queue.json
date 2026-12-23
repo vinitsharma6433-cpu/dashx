@@ -6570,10 +6570,18 @@
           "scheduled": true,
           "publish_at": "2026-12-24T17:30:00+05:30",
           "at": "2026-12-24T04:54:59.250302+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1865463167937846",
+          "scheduled": true,
+          "publish_at": "2026-12-24T17:30:00+05:30",
+          "at": "2026-12-24T04:54:59.250302+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "Gb-0mwfFS88"
+        "yt_video_id": "Gb-0mwfFS88",
+        "fb_video_id": "1865463167937846"
       }
     }
   ]
