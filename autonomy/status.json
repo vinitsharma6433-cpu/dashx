@@ -1,17 +1,16 @@
 {
   "level": "red",
   "reasons": [
-    "Story Refill 5 din se Gemini errors par ruk raha hai",
-    "Machine ek Trust Ladder step neeche aa gayi"
+    "Story Refill 5 din se Gemini errors par ruk raha hai"
   ],
-  "alerts": 2,
+  "alerts": 1,
   "trend": {
     "topic": "Gully cricket house rules",
     "angle": "A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument."
   },
   "ladder": {
-    "step": 2,
-    "step_since": "2026-12-17T14:39+05:30",
+    "step": 3,
+    "step_since": "2026-12-24T17:33+05:30",
     "first_run": "2026-11-14T03:02+05:30",
     "history": [
       {
@@ -31,6 +30,12 @@
         "from": 3,
         "to": 2,
         "why": "missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network"
+      },
+      {
+        "at": "2026-12-24T17:33+05:30",
+        "from": 2,
+        "to": 3,
+        "why": "7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings"
       }
     ],
     "handled": [
@@ -39,7 +44,7 @@
     "drop_alert_until": "2026-12-24T14:39+05:30",
     "last_drop": "missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network",
     "owner_ready": false,
-    "progress": "6 of 7 days",
+    "progress": "0 of 30 days",
     "blocker": "",
     "evidence": ""
   },
@@ -49,5 +54,5 @@
     "before": 4,
     "streak": 5
   },
-  "updated": "2026-12-24T10:03+05:30"
+  "updated": "2026-12-24T17:33+05:30"
 }
