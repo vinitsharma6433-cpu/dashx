@@ -1,0 +1,33 @@
+name: DASHX Cinema Alert
+# Looks at the Cinema machine after every nightly run and twice a day: failed night, failed post, few stories, short queue.
+# Problems go into ONE issue "DASHX CINEMA ALERT" that closes itself when all is well. See cinema/alert.py. It changes no file.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["DASHX Cinema"]
+    types: [completed]
+  schedule:
+    - cron: "20 3 * * *"    # 08:50 IST
+    - cron: "50 18 * * *"   # 00:20 IST, after the evening reel
+permissions:
+  contents: read
+  actions: read
+  issues: write
+concurrency:
+  group: dashx-cinema-alert
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python cinema/alert.py --issue
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

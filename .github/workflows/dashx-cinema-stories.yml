@@ -1,6 +1,6 @@
 name: DASHX Cinema Stories
-# The machine writes its own fact stories from OpenTriviaQA (cinema/trivia) and proves each one on Wikipedia and a second known site: see cinema/auto.py.
-# It only adds to cinema/stories.json, and only while fewer than 100 stories are unused. It never makes or posts a reel.
+# The machine writes its own Hindi voice stories: first the silent facts that were checked before, then new facts from OpenTriviaQA (cinema/trivia). See cinema/auto.py.
+# It only adds to cinema/stories.json, and only while fewer than 40 voice stories are ready. It never makes or posts a reel.
 # To pause: create a file named STOP_CINEMA in the repo root.
 on:
   workflow_dispatch:
@@ -8,6 +8,10 @@ on:
       want:
         description: "How many stories to add (1 to 4)"
         default: "2"
+      only_new:
+        description: "Only new facts from OpenTriviaQA"
+        type: boolean
+        default: false
       dry_run:
         description: "Dry run: only show the stories in the log, change nothing"
         type: boolean
@@ -22,10 +26,11 @@ concurrency:
 jobs:
   stories:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     env:
       PYTHONUTF8: "1"
       WANT: ${{ github.event.inputs.want || '3' }}
+      NEW: ${{ github.event.inputs.only_new == 'true' && '--new' || '' }}
       DRY: ${{ github.event.inputs.dry_run || 'false' }}
     steps:
       - uses: actions/checkout@v4
@@ -42,7 +47,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           case "$WANT" in 1|2|3|4) ;; *) echo "::error::want must be 1 to 4"; exit 1;; esac
-          if [ "$DRY" = "true" ]; then python cinema/auto.py --want "$WANT" --dry; else python cinema/auto.py --want "$WANT"; fi
+          if [ "$DRY" = "true" ]; then python cinema/auto.py --want "$WANT" $NEW --dry; else python cinema/auto.py --want "$WANT" $NEW; fi
       - name: Save the stories
         if: env.DRY != 'true'
         run: |
