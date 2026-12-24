@@ -6552,10 +6552,18 @@
           "scheduled": true,
           "publish_at": "2026-12-25T20:30:00+05:30",
           "at": "2026-12-24T08:30:55.513927+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1502310081854690",
+          "scheduled": true,
+          "publish_at": "2026-12-25T20:30:00+05:30",
+          "at": "2026-12-24T20:33:16.832464+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "zULVBTxYL00"
+        "yt_video_id": "zULVBTxYL00",
+        "fb_video_id": "1502310081854690"
       }
     },
     {
