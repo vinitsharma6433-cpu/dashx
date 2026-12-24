@@ -120,11 +120,12 @@ def inspect(mp4, total):
     return bad
 
 
-def pick(count, today, only=None):
+def pick(count, today, only=None, talking=False):
     u = used(); rows = [s for s in bank() if (s["id"] == only if only else s["id"] not in u)]
     if only: return rows
     md = today.strftime("%m-%d"); live = []
     for s in rows:
+        if talking and (s.get("hold") or not s["blocks"][0].get("say")): continue      # only reels with a voice are posted (owner, 2026-12-24); "hold" waits for the owner's OK
         w = s.get("dates")                                   # ["12-24","12-25"] = only on these days
         if w and not (w[0] <= md <= w[1]): continue
         live.append((0 if w else 1, s))
@@ -149,7 +150,7 @@ def queue(done, now):
     names = {p["media"].rsplit("/", 1)[-1] for p in posts}
     done = [(s, m) for s, m in done if m.name not in names and not (REPO / "social" / m.name).exists()]
     entries = []
-    for (s, m), when in zip(done, fq.free_slots([p["when"] for p in posts], now, cfg, len(done))):
+    for (s, m), when in zip(done, fq.free_slots([p["when"] for p in posts if not p.get("skipped")], now, cfg, len(done))):
         w = s.get("dates")
         if w and not (w[0] <= when[5:10] <= w[1]): print(f"NOT QUEUED {s['id']}: next free slot {when} is outside its dates"); continue
         yt, ig = fq.captions_for(s["hook"])
@@ -188,8 +189,8 @@ def main():
             for s in bank():
                 p = text_problems(s, st.lengths); n += bool(p); print("FAIL" if p else "ok  ", s["id"], "; ".join(p))
             return 1 if n else 0
-        todo = pick(a.count, now + dt.timedelta(days=0), a.id)
-        if not todo: print("::warning::no unused story fits today, add stories to cinema/stories.json"); return 0
+        todo = pick(a.count, now + dt.timedelta(days=0), a.id, talking=a.queue)
+        if not todo: print("::warning::no unused story fits today (only stories with a voice are queued), add stories to cinema/stories.json"); return 0
         if a.cmd == "stills":
             OUT.mkdir(exist_ok=True); st.load(todo[0]); t = 0
             for i, b in enumerate(todo[0]["blocks"]):
@@ -199,7 +200,8 @@ def main():
         for i, s in enumerate(todo):
             s = with_product(s, len(used()) + i, st, a.product); p = text_problems(s, st.lengths)
             if not p:
-                mp4, total = render(st, s, zlib.crc32(s["id"].encode())); p = inspect(mp4, total)
+                try: mp4, total = render(st, s, zlib.crc32(s["id"].encode())); p = inspect(mp4, total)
+                except Exception as e: p = [f"{type(e).__name__}: {e}"]              # one bad reel must not lose the others
             if p: failed += 1; print("FAILED", s["id"], "; ".join(p))
             else: done.append((s, mp4)); print("PASSED", s["id"], f"{total:.1f}s", mp4)
     if a.queue and done: queue(done, now)
