@@ -70,7 +70,7 @@ class Models:
                         if role != "judge": self.writer = n
                         return out
                 except urllib.error.HTTPError as e:
-                    said = e.read().decode("utf-8", "replace"); wait = re.search(r"(?:try again|retry) in (?:(\d+)m)?([\d.]+)s", said); s = int(wait[1] or 0) * 60 + float(wait[2]) if wait else None
+                    said = e.read().decode("utf-8", "replace"); wait = re.search(r"(?:try again|retry) in (?:(\d+)m)?([\d.]+)s", said); s = int(wait[1] or 0) * 60 + float(wait[2]) if wait else 1 if re.search(r"(?:try again|retry) in [\d.]+ms", said) else None
                     if e.code == 429 and s is not None and s <= 65: time.sleep(s + 1); continue
                     if e.code == 400 and attempt == 0: continue
                     if e.code in (500, 502, 503):                      # busy: a little patience, then the next model; it may answer again later
@@ -161,9 +161,10 @@ def prove(m, claim, pages):
     wurl = pages[0][0]; pages = [p for p in pages if p[1]]
     r = m.ask("judge", f'CLAIM: {claim}\n\n' + "\n".join(f'<page n="{i}">{" ".join(s)}</page>' for i, (_, s) in enumerate(pages)) +
               '\n\nWhich pages clearly state this WHOLE claim? A page that states only a part, says "may" or "thought to", or disagrees does not count. Be strict. '
-              'Answer {"wrong": true or false (does any page contradict the claim, or is it a known myth or disputed?), "proof": [{"n": page number, "sentence": "the proving sentence copied letter by letter"}]}')
+              'Answer {"wrong": true or false (does any page contradict the claim, or is it a known myth or disputed?), "proof": [{"n": page number, "sentence": "the proving sentence copied letter by letter"}], "surprise": 1 to 10 (how surprised is an Indian teenager? Scale: 9 = a frog freezes solid in winter and lives on; 8 = octopuses have three hearts; 4 = two countries share one island; 2 = a river gave its name to a state.)}')
     if not r: return "no judge"
     if r.get("wrong") is not False: return "a page disagrees, or it is disputed"
+    if not isinstance(r.get("surprise"), int) or r["surprise"] < 7: return f"true or not, not surprising ({r.get('surprise')})"
     ok = {}
     for q in r.get("proof") or []:
         try: u, ss = pages[int(q["n"])]
@@ -188,6 +189,7 @@ def wrong(s, lengths):
     if not any(b.get("prop") for b in B): p.append("no scene has a prop")
     for i, b in enumerate(B):
         if re.search(r"[A-Za-z0-9०-९]", b["say"]): p.append(f"scene {i}: say must be Hindi letters only, numbers written as words")
+        if re.search("[\u093e-\u094c]{2}", b["say"]): p.append(f"scene {i}: a Hindi word is misspelled (two vowel signs together)")
         if not 25 <= len(b["say"]) <= 150: p.append(f"scene {i}: say has {len(b['say'])} letters, must be 30 to 140")
         if not 1 <= len(b["text"]) <= 4 or any(not 3 <= len(t) <= 28 or not re.fullmatch(r"[A-Z ,.!?'-]+", t) for t in b["text"]): p.append(f"scene {i}: text must be 1 to 4 phrases in CAPITAL English letters, each at most 26 letters, no digits")
     return p
@@ -252,7 +254,7 @@ A good example of tone and format (another subject, do not copy its jokes): {jso
         if not p:
             ev = "\n".join(f"<page>{' '.join(dict.fromkeys(x for c in [fact, *claims] for x in best(t, c, 4)))[:4500]}</page>" for _, t in pages[:5])
             j = m.ask("judge", f"{ev}\n\nA 35 second Hindi reel for children and teenagers. Its fact: {fact}\nIt says:\n" + "\n".join(f"{i}. {b['say']}" for i, b in enumerate(s["blocks"])) + f"\nTitle: {s['yt_title']}\nCaption: {s['hook']}\nThe writer says these are its claims: {json.dumps(claims)}\n\n"
-                      'Be a strict editor. Jokes, questions, feelings, everyday comparisons and simplifications a science teacher would accept are fine. Report as unproven only a real factual statement that the pages contradict or that is important and missing there; report as bad Hindi only real mistakes a Hindi speaker would notice when hearing it. Answer {"unproven": [{"n": line number, "why": "what the pages do not say, or say differently"}], "bad_hindi": [{"n": line number, "why": "wrong grammar, unnatural or hard to understand"}], '
+                      'Be a strict editor. Jokes, questions, feelings, everyday comparisons and simplifications a science teacher would accept are fine. Report as unproven only a real factual statement that the pages contradict or that is important and missing there; report as bad Hindi only real mistakes a Hindi speaker would notice when hearing it (casual friendly talk with "तू", "भेज" and "फॉलो कर ले भाई" is wanted). Answer {"unproven": [{"n": line number, "why": "what the pages do not say, or say differently"}], "bad_hindi": [{"n": line number, "why": "wrong grammar, unnatural or hard to understand"}], '
                       '"explains": true or false (does the viewer understand the fact and its reason?), "safe": true or false (fine for children, no religion, politics, violence or sadness), "interesting": 1 to 10}')
             if not j: return "no judge"
             if j.get("safe") is not True: return "judge: not safe"
@@ -310,8 +312,8 @@ def main():
             if full(): break
             part = [r for c in CATS for r in [x for x in rows if x[0] == c][rnd * 30:(rnd + 1) * 30]]
             r = m.ask("write", "Quiz questions with answers:\n" + "\n".join(f"{i}. {q} => {x}" for i, (_, q, x) in enumerate(part)) +
-                      f"\n\nPick the 5 whose question and answer together make the most surprising TRUE fact for Indian teenagers, the kind they would tell a friend: strange animals, places, space, nature, inventions, old cities. It must have an interesting reason that can be explained. Skip word meanings, films, sport, people, dates, records that can change, and subjects close to these we already have: {have}. "
-                      'Answer {"picks": [{"n": number, "fact": "the fact as one clear English sentence", "wikipedia": "exact title of the English Wikipedia article that states it", "slug": "one or two words", "pages": ["2 or 3 full https addresses of pages about it on NASA, National Geographic, BBC, animaldiversity.org, UNESCO, a museum or a university"]}]}')
+                      f"\n\nPick the 5 whose question and answer together make the most surprising TRUE fact for Indian teenagers, the kind they would tell a friend: strange animals, places, space, nature, inventions, old cities. It must have an interesting reason that can be explained. Skip word meanings, films, sport, people, dates, records that can change, facts about names or sizes, and subjects close to these we already have: {have}. "
+                      'Only facts that score 8 or more. Scale: 9 = a frog freezes solid in winter and lives on; 8 = octopuses have three hearts; 4 = two countries share one island; 2 = a river gave its name to a state. Answer {"picks": [{"n": number, "surprise": 1 to 10, "fact": "the fact as one clear English sentence", "wikipedia": "exact title of the English Wikipedia article that states it", "slug": "one or two words", "pages": ["2 or 3 full https addresses of pages about it on NASA, National Geographic, BBC, animaldiversity.org, UNESCO, a museum or a university"]}]}')
             for x in part: tried[intake.norm(x[1])] = day
             for p in (r or {}).get("picks", [])[:5]:
                 if full(): break

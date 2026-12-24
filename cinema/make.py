@@ -72,6 +72,7 @@ def text_problems(s, lengths):
     elif not 10 <= d <= 20: out.append(f"length {d:.1f}s (must be 10-20s)")
     words = [s.get("yt_title", ""), s.get("hook", ""), s.get("word_before", ""), s.get("word_after", "")]
     for b in s["blocks"]: words += [" ".join(b.get("lines", [])), b.get("cap", ""), b.get("say", ""), " ".join(b.get("text", []))]
+    words = [re.sub("कमर[ाेों]|जंगल", "घर", w) for w in words]            # the word rules find "मरा" in कमरा (room) and "जंग" in जंगल (forest)
     for w in words: out += [f"'{w}': {p}" for p in fq.banned_problems(w)]
     return out
 
