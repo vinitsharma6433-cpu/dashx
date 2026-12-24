@@ -43,7 +43,9 @@ def problems(s, lengths, qs, seen):
         for i, l in enumerate([*b.get("lines", []), b.get("cap", "")]):
             if len(l) > (9 if i == 0 and b["scene"] in ("sky", "stumps") else 28): out.append(f"'{l}' is too long for {b['scene']}")
             if not l.isascii(): out.append(f"'{l}': the screen font has English letters only")
-        if b["scene"] == "rolo" and b.get("bg", "jungle") not in ("jungle", "city", "space", "fort", "dawn", "sea"): out.append(f"unknown rolo bg {b.get('bg')}")
+        if b["scene"] == "rolo" and b.get("bg", "jungle") not in ("jungle", "city", "space", "fort", "dawn", "sea", "ancient", "ice", "lab", "volcano", "desert"): out.append(f"unknown rolo bg {b.get('bg')}")
+        poses = b.get("pose") or []; poses = [poses] if isinstance(poses, str) else poses
+        if poses and (b["scene"] != "rolo" or len(poses) > 2 or any(x not in ("think", "shock", "laugh", "point", "angry") for x in poses)): out.append(f"bad pose {poses}")
     src = s.get("sources") or []
     if len({(urlparse(str(u)).hostname or "").removeprefix("www.") for u in src}) < 2: out.append("needs links from 2 different sites")
     if s.get("confidence") != "high": out.append("confidence is not high")

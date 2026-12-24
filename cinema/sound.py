@@ -117,6 +117,21 @@ def make(story, lengths, path, seed=0):
         elif name == "rolo":
             put(F, s, boom(), .8); put(F, s + 1.6, boom(), .7)
             for i in range(6): put(F, s + .3 + i * .13, kick(.18, 150, 70, 18), .5, (-1) ** i * .4)      # chest beat
+        elif name == "volcano":
+            put(F, s, whoosh(3.3, 40, 260, .5), .8); put(F, s + .45, boom(), .8); put(F, s + .5, whoosh(1.6, 300, 2600, .3), .4)
+        elif name == "ice":
+            put(F, s, whoosh(3.3, 500, 4200, .5), .3)
+            for i in range(9): t = T(.9); put(F, s + .15 + i * .33, np.sin(2 * np.pi * (1320, 1760, 1980, 2637)[i % 4] * t) * np.exp(-t * 6), .07, rng.uniform(-.6, .6))
+            for x in (1.17, 2.13, 3.1): put(F, s + x, kick(.16, 170, 80, 16), .5)
+        elif name == "lab":
+            put(F, s + .15, whoosh(.6, 2500, 400, .3), .4); put(F, s + .75, boom(), .5)
+            for i in range(18): t = T(.11); put(F, s + rng.random() * 3.1, np.sin(2 * np.pi * np.cumsum(500 + 5200 * t) / SR) * np.exp(-t * 32), .12, rng.uniform(-.6, .6))
+        elif name == "desert":
+            put(F, s, whoosh(3.3, 200, 1500, .5), .45)
+            for i, m in enumerate((62, 65, 69)): put(F, s + .1 + i * .2, brass(m, .5), .05)
+        elif name == "ancient":
+            for i, m in enumerate((57, 62, 64, 69)): put(F, s + .05 + i * .2, brass(m, .5), .06)
+            for x in (.55, 1.25, 1.85): put(F, s + x, whoosh(.45, 3800, 700, .15), .45); put(F, s + x, kick(.14, 260, 110, 20), .4)
         elif name == "fort":
             put(F, s, boom(), .5); put(F, s + .35, whoosh(2.4, 300, 3500, .4), .3)
             for i, m in enumerate((57, 64, 69)): put(F, s + .1 + i * .18, brass(m, .5), .07)
