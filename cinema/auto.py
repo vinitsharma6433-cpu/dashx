@@ -69,13 +69,13 @@ class Models:
                         if role != "judge": self.writer = n
                         return out
                 except urllib.error.HTTPError as e:
-                    wait = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", e.read().decode("utf-8", "replace")); s = int(wait[1] or 0) * 60 + float(wait[2]) if wait else None
+                    said = e.read().decode("utf-8", "replace"); wait = re.search(r"(?:try again|retry) in (?:(\d+)m)?([\d.]+)s", said); s = int(wait[1] or 0) * 60 + float(wait[2]) if wait else None
                     if e.code == 429 and s is not None and s <= 65: time.sleep(s + 1); continue
                     if e.code == 400 and attempt == 0: continue
                     if e.code in (500, 502, 503):                      # busy: a little patience, then the next model; it may answer again later
                         if attempt < 2: time.sleep(15 * (attempt + 1)); continue
                         print(f"{n}: busy"); break
-                    print(f"{n}: HTTP {e.code}, not used again in this run"); self.dead.add(n); break
+                    print(f"{n}: HTTP {e.code}, not used again in this run:", " ".join(re.sub(r"org_\w+", "", said).split())[:420]); self.dead.add(n); break
                 except Exception as e:
                     print(f"{n}: {type(e).__name__}"); slow += 1
                     if slow > 1: break
@@ -262,6 +262,11 @@ A good example of tone and format (another subject, do not copy its jokes): {jso
     return "not good enough: " + why[:300]
 
 
+def alive(m):
+    """Writing and judging need two models that still answer."""
+    return len([x for x in m.list if x[0] not in m.dead]) >= 2
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--want", type=int, default=3); ap.add_argument("--below", type=int, default=40); ap.add_argument("--dry", action="store_true"); ap.add_argument("--new", action="store_true", help="skip the silent stories, only new facts"); a = ap.parse_args()
     for f in ("STOP_QUEUE", "STOP_CINEMA"):
@@ -271,7 +276,7 @@ def main():
     tried = json.loads(TRIED.read_text(encoding="utf-8")) if TRIED.exists() else {}; added = []; day = f"{dt.datetime.now(make.IST):%Y-%m-%d}"; used = make.used()
     random.seed(os.environ.get("GITHUB_RUN_ID") or None); m = Models(); busy = lambda: next((s["blocks"][0]["scene"] for s in reversed(bank["stories"]) if s["blocks"][0].get("say")), "")
     if not m.list: print("::error::no AI key works, no new story"); return 1
-    full = lambda: len(added) >= a.want or m.calls > m.cap - 4
+    full = lambda: len(added) >= a.want or m.calls > m.cap - 4 or not alive(m)
     with make.Stage() as st:
         # first give a voice to the silent facts we already checked
         old = [s for s in bank["stories"] if s.get("source") and not s["blocks"][0].get("say") and not s.get("same_as") and s["id"] not in used and tried.get(s["id"], "") < f"{dt.datetime.now(make.IST) - dt.timedelta(days=20):%Y-%m-%d}"]
@@ -286,7 +291,10 @@ def main():
             name = words(fact); pages = [(u, " ".join(best(t, fact, 14)) or t[:1500]) if "wikipedia" not in u else (u, t) for u, t in pages if len(words(t) & name) >= .5 * len(name)]
             if not pages: print("DROP", s["id"], "| its pages do not open"); continue
             x = script(m, fact, pages, {k: s[k] for k in ("id", "yt_title", "hook", "ball")}, st.lengths, busy())
-            if isinstance(x, str): print("DROP", s["id"], "|", x); continue
+            if isinstance(x, str):
+                print("DROP", s["id"], "|", x)
+                if x in ("no writer", "no judge"): tried.pop(s["id"])          # the free limit ended, not the story's fault
+                continue
             s["blocks"] = x["blocks"]; s["voice_by"] = f"the machine, {day}"; bank["stories"].remove(s); bank["stories"].append(s); added.append(s); print("GOOD", json.dumps(s, ensure_ascii=False, indent=1))
         # then new facts from OpenTriviaQA
         rows = []; qs = {intake.norm(s.get("question", "")) for s in bank["stories"]}
@@ -311,6 +319,7 @@ def main():
                 if isinstance(pages, str): print("DROP", title, "|", pages); continue
                 proof = prove(m, fact, pages)
                 if isinstance(proof, str): print("DROP", fact, "|", proof); continue
+                if not alive(m): break
                 x = script(m, fact, pages, {"id": sid, "ball": random.choice(("red", "yellow"))}, st.lengths, busy())
                 if isinstance(x, str): print("DROP", fact, "|", x); continue
                 x = {"id": sid, "kind": "fact", "yt_title": x["yt_title"], "hook": x["hook"], "ball": x["ball"], "source": [u for u, _ in proof], "question": row[1], "proof": [t[:300] for _, t in proof], "voice_by": f"the machine, {day}", "blocks": x["blocks"]}
