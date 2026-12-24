@@ -185,6 +185,81 @@
    ]
   },
   {
+   "id": "fact-enceladus",
+   "yt_title": "Is Chaand Ke Andar Samundar Hai! | DASHX",
+   "hook": "Saturn ka chaand Enceladus apne chhupe samundar ka paani space mein udata hai! 💦",
+   "ball": "yellow",
+   "source": [
+    "https://science.nasa.gov/saturn/moons/enceladus/",
+    "https://www.esa.int/articles/about-us/directorates/science/cassini-huygens/cassini-samples-the-icy-spray-of-enceladus-water-plumes"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "deep",
+     "lines": [
+      "A SEA UNDER THE ICE.",
+      "ON A MOON!"
+     ]
+    },
+    {
+     "scene": "moon",
+     "lines": [
+      "NOT OUR MOON.",
+      "ONE OF SATURN'S."
+     ]
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "SPRAY!",
+      "IT SHOOTS INTO SPACE."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "FOLLOW FOR A NEW FACT DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-first-match",
+   "yt_title": "Pehla International Cricket Match? | DASHX Facts",
+   "hook": "Pehla international cricket match India ya England ka nahi tha. New York mein USA aur Canada khele the! 🏏",
+   "ball": "red",
+   "source": "https://en.wikipedia.org/wiki/Canadian_cricket_team_in_the_United_States_in_1844",
+   "blocks": [
+    {
+     "scene": "fort",
+     "lines": [
+      "FIRST INTERNATIONAL MATCH?",
+      "NOT INDIA. NOT ENGLAND."
+     ]
+    },
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "GUESS WHO?"
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "USA",
+      "VS CANADA, IN NEW YORK."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
    "id": "lazy-sunday",
    "yt_title": "Lazy Sunday Bowled! | DASHX Tennis Ball",
    "hook": "Sunday ko sona hai ya khelna hai? 😴🏏 💡 Tip: Yorker ke liye nazar stumps ki jad par rakho.",
@@ -220,29 +295,59 @@
    ]
   },
   {
-   "id": "fact-first-match",
-   "yt_title": "Pehla International Cricket Match? | DASHX Facts",
-   "hook": "Pehla international cricket match India ya England ka nahi tha. New York mein USA aur Canada khele the! 🏏",
-   "ball": "red",
-   "source": "https://en.wikipedia.org/wiki/Canadian_cricket_team_in_the_United_States_in_1844",
+   "id": "fact-antikythera",
+   "yt_title": "Hazaaron Saal Purana Calculator! | DASHX",
+   "hook": "Purane Greece ki ek machine gears se grahan ka andaza laga leti thi! ⚙️",
+   "ball": "yellow",
+   "source": [
+    "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+    "https://ora.ox.ac.uk/objects/uuid%3A77f8ec7e-2577-488d-ba87-a9aa07c82094"
+   ],
+   "idea": "ChatGPT batch 1",
    "blocks": [
     {
-     "scene": "fort",
+     "scene": "tv",
      "lines": [
-      "FIRST INTERNATIONAL MATCH?",
-      "NOT INDIA. NOT ENGLAND."
+      "LONG BEFORE TV,",
+      "GREEKS MADE A CALCULATOR."
      ]
     },
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "GUESS WHO?"
+     "scene": "planet",
+     "lines": [
+      "ITS GEARS",
+      "TRACKED THE SUN,",
+      "THE MOON",
+      "AND ECLIPSES."
+     ]
     },
     {
-     "scene": "stumps",
+     "scene": "end_space",
      "lines": [
-      "USA",
-      "VS CANADA, IN NEW YORK."
+      "FOLLOW FOR A NEW FACT DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-sunrise",
+   "yt_title": "Ek Desh, Do Sunrise! | DASHX Facts",
+   "hook": "Arunachal mein sooraj Gujarat se lagbhag do ghante pehle nikalta hai, par ghadi dono ki same! 🌅",
+   "ball": "yellow",
+   "source": "https://www.sbs.com.au/language/punjabi/en/article/should-india-have-different-time-zones/530q27nt8",
+   "blocks": [
+    {
+     "scene": "dawn",
+     "lines": [
+      "ONE COUNTRY.",
+      "TWO SUNRISES."
+     ]
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "ONE CLOCK!",
+      "ARUNACHAL SEES THE SUN FIRST."
      ]
     },
     {
@@ -292,66 +397,37 @@
    ]
   },
   {
-   "id": "new-tenant",
-   "yt_title": "Naye Kirayedaar Ka Swagat | DASHX",
-   "hook": "Gali mein naye log aaye, welcome toh banta hai! 🏠 💡 Tip: Gali ka rule bana lo: deewar ke paar gaya to out. Khidkiyan bachengi!",
-   "ball": "yellow",
+   "id": "fact-octopus",
+   "yt_title": "Is Jaanwar Ke Teen Dil Hain! | DASHX Facts",
+   "hook": "Octopus ke ek nahi, teen dil hote hain! Do dil gills ke liye, ek poore shareer ke liye 🐙",
+   "ball": "red",
+   "source": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+   "idea": "OpenTriviaQA",
    "blocks": [
     {
-     "scene": "window",
+     "scene": "deep",
      "lines": [
-      "NEW NEIGHBOUR.",
-      "DAY ONE."
+      "HOW MANY HEARTS",
+      "HAS AN OCTOPUS?"
      ]
     },
     {
-     "scene": "glass",
-     "lines": [
-      "WELCOME KA TARIKA?!"
-     ]
+     "scene": "bat",
+     "lines": [],
+     "cap": "ONE? TWO?"
     },
     {
-     "scene": "run",
+     "scene": "stumps",
      "lines": [
-      "SORRY AUNTY!"
+      "THREE!",
+      "ONE FOR EACH STUMP."
      ]
     },
     {
      "scene": "end_rays",
      "lines": [
-      "GALI RULE: OVER THE WALL IS OUT.",
+      "NOW YOU KNOW.",
       "FOLLOW FOR MORE."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fact-venus",
-   "yt_title": "Ek Din, Ek Saal Se Lamba! | DASHX Facts",
-   "hook": "Venus apni dhuri par itna dheere ghoomta hai ki uska ek chakkar uske saal se bhi lamba hai! 🪐",
-   "ball": "red",
-   "source": "https://solarsystem.nasa.gov/planets/venus/in-depth.amp",
-   "blocks": [
-    {
-     "scene": "planet",
-     "lines": [
-      "A DAY LONGER",
-      "THAN A YEAR?",
-      "VENUS SPINS",
-      "THAT SLOWLY."
-     ]
-    },
-    {
-     "scene": "stumps",
-     "lines": [
-      "SLOWEST",
-      "SPINNER OF ALL PLANETS."
-     ]
-    },
-    {
-     "scene": "end_space",
-     "lines": [
-      "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
    ]
@@ -396,6 +472,38 @@
    ]
   },
   {
+   "id": "fact-io",
+   "yt_title": "Sabse Zyada Jwalamukhi Wala Chaand! | DASHX",
+   "hook": "Jupiter ke chaand Io par sainkdon jwalamukhi hain. Hamare solar system mein sabse zyada halchal wahin hai! 🌋",
+   "ball": "red",
+   "source": "https://science.nasa.gov/jupiter/moons/io/facts",
+   "idea": "OpenTriviaQA",
+   "blocks": [
+    {
+     "scene": "moon",
+     "lines": [
+      "OUR MOON IS QUIET.",
+      "THIS ONE IS NOT."
+     ]
+    },
+    {
+     "scene": "planet",
+     "lines": [
+      "MEET IO.",
+      "JUPITER'S MOON.",
+      "HUNDREDS OF",
+      "VOLCANOES."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "FOLLOW FOR A NEW FACT DAILY."
+     ]
+    }
+   ]
+  },
+  {
    "id": "fact-white-ball",
    "yt_title": "Tennis Ball Pehle Safed Thi! | DASHX Facts",
    "hook": "Tennis ball pehle safed hoti thi. TV par saaf dikhe, isliye peeli bani! 📺🎾",
@@ -414,6 +522,1034 @@
      "lines": [
       "WHY?",
       "EASIER TO SEE ON TV."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-lonar",
+   "yt_title": "Space Se Aaya Patthar, Bani Jheel! | DASHX",
+   "hook": "Maharashtra ki Lonar jheel ek ulkapind ke girne se bane gaddhe mein hai! ☄️",
+   "ball": "red",
+   "source": [
+    "https://science.nasa.gov/earth/earth-observatory/lonar-crater-india-8654/",
+    "https://maharashtratourism.gov.in/nature/lonar-crater/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "meteor",
+     "lines": [
+      "A SPACE ROCK FELL",
+      "IN MAHARASHTRA."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "BOOM!",
+      "IT LEFT A HUGE HOLE."
+     ]
+    },
+    {
+     "scene": "deep",
+     "lines": [
+      "NOW IT HOLDS WATER.",
+      "THIS IS LONAR LAKE."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "FOLLOW FOR A NEW FACT DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-sundial",
+   "yt_title": "Patthar Ki Ghadi, Jaipur Mein! | DASHX",
+   "hook": "Jaipur ke Jantar Mantar mein patthar ki badi ghadi hai, jo dhoop aur parchhai se time batati hai! ☀️",
+   "ball": "red",
+   "source": [
+    "https://www.tourism.rajasthan.gov.in/jantar-mantar.html",
+    "https://incois.gov.in/Tutor/science%2Bsociety/lectures/illustrations/lecture21/jaipur.html"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "fort",
+     "lines": [
+      "A CLOCK MADE OF STONE.",
+      "IT STANDS IN JAIPUR."
+     ]
+    },
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "WHERE IS THE BATTERY?"
+    },
+    {
+     "scene": "dawn",
+     "lines": [
+      "NO BATTERY.",
+      "JUST SUN AND SHADOW."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mobile-bowled",
+   "yt_title": "ROLO Bola: Mobile Chhodo, Khelo! | DASHX",
+   "hook": "🦍 Screen time bowled! Ab game time 📵🏏 💡 Tip: Batting mein ball ko bowler ke haath se hi dekhna shuru karo.",
+   "ball": "yellow",
+   "word_before": "REEL",
+   "word_after": "REAL",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "ONE MORE",
+      "REEL?"
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "TIP: WATCH THE BALL FROM THE HAND."
+     ]
+    },
+    {
+     "scene": "rolo",
+     "lines": [
+      "PUT THE PHONE DOWN!",
+      "ROLO IS WATCHING."
+     ],
+     "bg": "city"
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "FOLLOW. PLAY BETTER DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-venus",
+   "yt_title": "Ek Din, Ek Saal Se Lamba! | DASHX Facts",
+   "hook": "Venus apni dhuri par itna dheere ghoomta hai ki uska ek chakkar uske saal se bhi lamba hai! 🪐",
+   "ball": "red",
+   "source": "https://solarsystem.nasa.gov/planets/venus/in-depth.amp",
+   "blocks": [
+    {
+     "scene": "planet",
+     "lines": [
+      "A DAY LONGER",
+      "THAN A YEAR?",
+      "VENUS SPINS",
+      "THAT SLOWLY."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "SLOWEST",
+      "SPINNER OF ALL PLANETS."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "FOLLOW FOR A NEW FACT DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new-tenant",
+   "yt_title": "Naye Kirayedaar Ka Swagat | DASHX",
+   "hook": "Gali mein naye log aaye, welcome toh banta hai! 🏠 💡 Tip: Gali ka rule bana lo: deewar ke paar gaya to out. Khidkiyan bachengi!",
+   "ball": "yellow",
+   "blocks": [
+    {
+     "scene": "window",
+     "lines": [
+      "NEW NEIGHBOUR.",
+      "DAY ONE."
+     ]
+    },
+    {
+     "scene": "glass",
+     "lines": [
+      "WELCOME KA TARIKA?!"
+     ]
+    },
+    {
+     "scene": "run",
+     "lines": [
+      "SORRY AUNTY!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "GALI RULE: OVER THE WALL IS OUT.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-moon-golf",
+   "yt_title": "Chaand Par Golf Khela Gaya! | DASHX Facts",
+   "hook": "Ek astronaut ne chaand par golf khela tha! Wahan gravity dharti ki sirf chhathi hissa hai 🌙",
+   "ball": "red",
+   "source": "https://www.smithsonianmag.com/smithsonian-institution/when-astronaut-alan-shepard-hit-golf-shot-heard-round-world-180976903/",
+   "blocks": [
+    {
+     "scene": "moon",
+     "lines": [
+      "SPORT ON THE MOON?",
+      "YES. GOLF!"
+     ]
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "TRUE!",
+      "AN ASTRONAUT DID IT."
+     ]
+    },
+    {
+     "scene": "meteor",
+     "lines": [
+      "MOON HAS ONLY",
+      "ONE SIXTH THE GRAVITY."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "FOLLOW FOR A NEW FACT DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-steam-metro",
+   "yt_title": "Pehli Metro Bhaap Se Chalti Thi! | DASHX",
+   "hook": "Duniya ki pehli underground railway London mein bhaap ke engine se chali thi! 🚇",
+   "ball": "red",
+   "source": [
+    "https://foi.tfl.gov.uk/FOI-0773-2324/TUBE160%20Heritage%20Leaflet.pdf",
+    "https://ltmuseum.co.uk/visit/museum-guide/worlds-first-underground"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "tv",
+     "lines": [
+      "A METRO BEFORE TV?",
+      "YES. IN LONDON."
+     ]
+    },
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "DID IT RUN ON BIJLI?"
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "NO!",
+      "IT RAN ON STEAM."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "FOLLOW FOR A NEW FACT DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-two-rivers",
+   "yt_title": "ROLO Hairan: Do Nadiyan Milti Nahi! | DASHX",
+   "hook": "🦍 Brazil mein do nadiyan kai kilometre tak saath behti hain, bina mile! 🌊",
+   "ball": "red",
+   "source": [
+    "https://science.nasa.gov/earth/earth-observatory/meeting-of-the-waters-79111/",
+    "https://www.esa.int/es/media/meeting-of-waters-en-377402"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "deep",
+     "lines": [
+      "TWO RIVERS MEET.",
+      "THEY REFUSE TO MIX."
+     ]
+    },
+    {
+     "scene": "rolo",
+     "lines": [
+      "SIDE BY SIDE?!",
+      "ROLO IS SHOCKED."
+     ],
+     "bg": "jungle"
+    },
+    {
+     "scene": "dawn",
+     "lines": [
+      "AFTER MANY KILOMETRES",
+      "THEY FINALLY MIX."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "slow-fast",
+   "yt_title": "Slow Net? Fast Bowling! | DASHX",
+   "hook": "Net slow hai, par bowling fast hai! 📶⚡ 💡 Tip: Slower ball mein haath ki speed wahi rakho, sirf grip badlo.",
+   "ball": "yellow",
+   "word_before": "SLOW",
+   "word_after": "FAST",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "NET IS",
+      "BUFFERING."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "TIP: SLOWER BALL, SAME ARM SPEED."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "FOLLOW FOR A NEW TIP DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-mercury",
+   "yt_title": "Ek Din Mein Do Saal! | DASHX",
+   "hook": "Mercury par ek din, uske do saal jitna lamba hota hai! ☀️",
+   "ball": "yellow",
+   "source": [
+    "https://science.nasa.gov/mercury/facts/",
+    "https://www.esa.int/ga/articles/about-us/directorates/science/bepicolombo/meet-mercury"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "dawn",
+     "lines": [
+      "ONE SUNRISE HERE.",
+      "NEXT ONE: AFTER TWO YEARS!"
+     ]
+    },
+    {
+     "scene": "planet",
+     "lines": [
+      "ON MERCURY",
+      "ONE DAY LASTS",
+      "TWO OF",
+      "ITS OWN YEARS."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "FOLLOW FOR A NEW FACT DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-burhanpur",
+   "yt_title": "Zameen Ke Neeche Paani Ka Raasta! | DASHX",
+   "hook": "Burhanpur mein sadiyon pehle zameen ke neeche surangein bani, jo shehar tak paani laati thi! 💧",
+   "ball": "red",
+   "source": [
+    "https://burhanpur.nic.in/en/tourist-place/kundi-bhandara-timeless-water-wonder/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "fort",
+     "lines": [
+      "WATER FOR A WHOLE CITY?",
+      "BURHANPUR HAD A PLAN."
+     ]
+    },
+    {
+     "scene": "deep",
+     "lines": [
+      "SECRET TUNNELS",
+      "BROUGHT THE WATER."
+     ]
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "WOW!",
+      "ABOUT FOUR CENTURIES AGO."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-three-ways",
+   "yt_title": "Ek Pahad, Teen Raaste! | DASHX",
+   "hook": "Triple Divide Peak par gira paani teen alag nadi systems mein ja sakta hai! 🏔️",
+   "ball": "yellow",
+   "source": [
+    "https://www.nps.gov/places/triple-divide-exhibit-geology-tour.htm",
+    "https://openrivers.lib.umn.edu/article/where-the-water-flows-understanding-glaciers-triple-divide-peak/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "peak",
+     "lines": [
+      "ONE MOUNTAIN PEAK.",
+      "WATER LEAVES THREE WAYS."
+     ]
+    },
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "WHICH WAY TODAY?"
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "THREE!",
+      "THREE RIVER SYSTEMS."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-tardigrade",
+   "yt_title": "Bina Suit Space Mein Zinda! | DASHX",
+   "hook": "Tardigrade itna chhota jeev hai, par inme se kuch khule space mein bhi zinda bach gaye! 🚀",
+   "ball": "red",
+   "source": [
+    "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/tiny-animals-survive-exposure-to-space",
+    "https://askabiologist.asu.edu/space-tardigrades"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "moon",
+     "lines": [
+      "ALIVE IN OPEN SPACE?",
+      "NO SUIT. NO HELMET."
+     ]
+    },
+    {
+     "scene": "planet",
+     "lines": [
+      "MEET THE",
+      "TARDIGRADE.",
+      "SOME OF THEM",
+      "SURVIVED IT."
+     ]
+    },
+    {
+     "scene": "meteor",
+     "lines": [
+      "THEN THEY",
+      "CAME BACK HOME."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "FOLLOW FOR A NEW FACT DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rain-play",
+   "yt_title": "Baarish Bowled! | DASHX Cricket",
+   "hook": "Baarish ruki, match shuru! 🌧️🏏 💡 Tip: Geeli ball haath se phisalti hai, har ball se pehle pochh lo.",
+   "ball": "yellow",
+   "word_before": "RAIN",
+   "word_after": "PLAY",
+   "dates": [
+    "06-15",
+    "09-20"
+   ],
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "MATCH",
+      "DELAYED."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "TIP: WET BALL? DRY IT FIRST."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "NEW TIP TOMORROW. FOLLOW."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-toy-train",
+   "yt_title": "ROLO Dara: Train Ke Daant! | DASHX",
+   "hook": "🦍 Nilgiri ki pahadi train daant wale pahiye se khadi chadhai chadhti hai! 🚂",
+   "ball": "yellow",
+   "source": [
+    "https://whc.unesco.org/en/list/944",
+    "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "dawn",
+     "lines": [
+      "A TRAIN WITH TEETH?",
+      "YES. IN THE NILGIRIS."
+     ]
+    },
+    {
+     "scene": "rolo",
+     "lines": [
+      "WILL IT BITE ME?!",
+      "ROLO IS SCARED."
+     ],
+     "bg": "jungle"
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "GRIP!",
+      "IT CLIMBS STEEP HILLS."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red-moon",
+   "yt_title": "Laal Chaand Ka Raaz | DASHX Cricket",
+   "hook": "Raat ko laal chaand dikha, phir pata chala... 🔴 💡 Tip: Full aur seedhi ball daalo, batsman chooka to stump gaya.",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "planet",
+     "lines": [
+      "A RED MOON TONIGHT?",
+      "WAIT A SECOND.",
+      "SOMEONE HIT IT",
+      "TOO HARD."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "FOUND!",
+      "TIP: BOWL FULL AND STRAIGHT."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "FOLLOW. PLAY BETTER DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-phonautograph",
+   "yt_title": "Awaaz Record Hui, Par Suni Nahi! | DASHX",
+   "hook": "Ek purani machine awaaz ko kaagaz par lakeeron mein likhti thi, par suna nahi sakti thi! 🎙️",
+   "ball": "red",
+   "source": [
+    "https://americanhistory.si.edu/explore/exhibitions/hear-my-voice/online/picturing-sound",
+    "https://home.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "tv",
+     "lines": [
+      "IT RECORDED SOUND.",
+      "NOBODY COULD PLAY IT."
+     ]
+    },
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "THEN WHAT DID IT DO?"
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "IT DREW!",
+      "SOUND AS LINES ON PAPER."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heat-play",
+   "yt_title": "Garmi Bowled! | DASHX Cricket",
+   "hook": "Garmi ho ya sardi, shaam ko match pakka! ☀️🏏 💡 Tip: Garmi mein har kuch over ke baad paani piyo aur shaam ko khelo.",
+   "ball": "yellow",
+   "word_before": "HEAT",
+   "word_after": "PLAY",
+   "dates": [
+    "04-15",
+    "06-14"
+   ],
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "TOO HOT",
+      "OUTSIDE."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "TIP: DRINK WATER EVERY FEW OVERS."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "FOLLOW FOR A NEW TIP DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-old-shark",
+   "yt_title": "Mughal Zamane Ki Shark? | DASHX",
+   "hook": "Scientists ka andaza hai ki Greenland shark sadiyon tak zinda reh sakti hai! 🦈",
+   "ball": "red",
+   "source": [
+    "https://science.ku.dk/english/press/news/2024/the-longest-living-vertebrate-genome/",
+    "https://pubmed.ncbi.nlm.nih.gov/27516602/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "deep",
+     "lines": [
+      "HOW OLD CAN A SHARK GET?",
+      "THINK BIG."
+     ]
+    },
+    {
+     "scene": "fort",
+     "lines": [
+      "ALIVE SINCE MUGHAL TIMES?",
+      "SCIENTISTS SAY: MAYBE."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "NOT OUT!",
+      "THE GREENLAND SHARK."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "satellite",
+   "yt_title": "Satellite Ne Pakda Six | DASHX",
+   "hook": "Satellite se replay aaya: SIX! 🛰️ 💡 Tip: Bada shot khelte waqt sir hilna nahi chahiye, swing poora karo.",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "THIRD UMPIRE?"
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "SIX!",
+      "TIP: HEAD STILL, FULL SWING."
+     ]
+    },
+    {
+     "scene": "planet",
+     "lines": [
+      "VIEW FROM SPACE.",
+      "ZOOM. ZOOM.",
+      "DECISION:",
+      "SIX."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "NEW TIP TOMORROW. FOLLOW."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-everest",
+   "yt_title": "ROLO Hairan: Everest Samundar Mein Tha! | DASHX",
+   "hook": "🦍 Everest ki choti ke pattharon mein samundri jeevon ke fossil mile hain. Wo kabhi samundar ka tal tha! 🏔️🌊",
+   "ball": "red",
+   "source": "https://eos.org/features/how-to-build-the-worlds-highest-mountain",
+   "blocks": [
+    {
+     "scene": "peak",
+     "lines": [
+      "THIS WAS A SEA.",
+      "NOW IT IS EVEREST."
+     ]
+    },
+    {
+     "scene": "rolo",
+     "lines": [
+      "SEA LIFE ON EVEREST?!",
+      "ROLO IS SHOCKED."
+     ],
+     "bg": "sea"
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "TRUE!",
+      "FOSSILS PROVE IT."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue-game",
+   "yt_title": "Monday Bowled! | DASHX Cricket Tennis Ball",
+   "hook": "Monday ko bowled karne ka tarika! 😎🏏 💡 Tip: Pichhli ball bhool jao, bas agli ball par dhyan do.",
+   "ball": "yellow",
+   "word_before": "MOOD",
+   "word_after": "GOOD",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "MONDAY.",
+      "AGAIN."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "FIXED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "TIP: FORGET THE LAST BALL."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "FOLLOW. PLAY BETTER DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-okavango",
+   "yt_title": "Ye Nadi Samundar Tak Nahi Jaati! | DASHX",
+   "hook": "Okavango nadi samundar tak pahunchti hi nahi, Botswana mein zameen par phail jaati hai! 🌿",
+   "ball": "red",
+   "source": [
+    "https://whc.unesco.org/en/list/1432",
+    "https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/okavango-delta/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "dawn",
+     "lines": [
+      "RIVERS REACH THE SEA.",
+      "THIS ONE NEVER DOES."
+     ]
+    },
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "WHERE DOES IT GO?"
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "INLAND!",
+      "IT SPREADS IN BOTSWANA."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alien-umpire",
+   "yt_title": "Space Se Aayi Ball | DASHX Cricket",
+   "hook": "NASA dhoondhta reh gaya, ball Meerut ki nikli! 🪐 💡 Tip: Uncha catch ho to pehle ball ke neeche pahuncho, phir haath uthao.",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "planet",
+     "lines": [
+      "SIGNAL FROM SPACE.",
+      "ZOOM IN.",
+      "IT IS JUST",
+      "OUR BALL."
+     ]
+    },
+    {
+     "scene": "meteor",
+     "lines": [
+      "HIGH CATCH TIP:",
+      "GET UNDER IT EARLY."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "OUT",
+      "SAYS EARTH."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "NEW TIP TOMORROW. FOLLOW."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-diomede",
+   "yt_title": "ROLO Confused: Do Tapu, Do Tareekh! | DASHX",
+   "hook": "🦍 Diomede ke do tapu paas-paas hain, par unke beech se Date Line guzarti hai! 🏝️",
+   "ball": "yellow",
+   "source": [
+    "https://science.nasa.gov/photojournal/diomede-islands-bering-straight/",
+    "https://www.usgs.gov/media/images/diomede-islands"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "sky",
+     "lines": [
+      "TODAY!",
+      "NEXT DOOR IT IS TOMORROW."
+     ]
+    },
+    {
+     "scene": "rolo",
+     "lines": [
+      "TWO ISLANDS, TWO DATES?",
+      "ROLO LOST A DAY."
+     ],
+     "bg": "dawn"
+    },
+    {
+     "scene": "deep",
+     "lines": [
+      "THE DATE LINE",
+      "RUNS BETWEEN THEM."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holi-play",
+   "yt_title": "Happy Holi! | DASHX Gali Cricket",
+   "hook": "Rang bhi, run bhi! Happy Holi 🎨🏏 💡 Tip: Rang khelne se pehle tel laga lo, rang jaldi utrega.",
+   "ball": "red",
+   "word_before": "DULL",
+   "word_after": "HOLI",
+   "dates": [
+    "03-18",
+    "03-23"
+   ],
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "COLOURS FIRST.",
+      "THEN CRICKET."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "RANG BARSE!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "TIP: OIL YOUR SKIN BEFORE COLOURS."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "FOLLOW FOR A NEW TIP DAILY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-mantis",
+   "yt_title": "Is Jhinge Ka Punch Dekho! | DASHX",
+   "hook": "Mantis shrimp itni tez maarta hai ki paani mein bulbule ban jaate hain! 🦐",
+   "ball": "yellow",
+   "source": [
+    "https://www.si.edu/collections/snapshot/behold-mantis-shrimp",
+    "https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/mechanics-of-movement-mantis-shrimp/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "deep",
+     "lines": [
+      "A SMALL SHRIMP.",
+      "A VERY FAST PUNCH."
+     ]
+    },
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "HOW FAST?"
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "BOOM!",
+      "IT MAKES THE WATER BUBBLE."
      ]
     },
     {
@@ -465,71 +1601,116 @@
    ]
   },
   {
-   "id": "fact-io",
-   "yt_title": "Sabse Zyada Jwalamukhi Wala Chaand! | DASHX",
-   "hook": "Jupiter ke chaand Io par sainkdon jwalamukhi hain. Hamare solar system mein sabse zyada halchal wahin hai! 🌋",
+   "id": "fact-two-stumps",
+   "yt_title": "ROLO Ko Gussa Aaya: Sirf Do Stumps! | DASHX",
+   "hook": "🦍 Pehle sirf do stumps hote the. Ball beech se nikal jaati thi aur batsman out nahi hota tha! 😲",
    "ball": "red",
-   "source": "https://science.nasa.gov/jupiter/moons/io/facts",
-   "idea": "OpenTriviaQA",
+   "source": "https://en.wikipedia.org/wiki/Lumpy_Stevens",
    "blocks": [
     {
-     "scene": "moon",
+     "scene": "fort",
      "lines": [
-      "OUR MOON IS QUIET.",
-      "THIS ONE IS NOT."
-     ]
-    },
-    {
-     "scene": "planet",
-     "lines": [
-      "MEET IO.",
-      "JUPITER'S MOON.",
-      "HUNDREDS OF",
-      "VOLCANOES."
-     ]
-    },
-    {
-     "scene": "end_space",
-     "lines": [
-      "FOLLOW FOR A NEW FACT DAILY."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mobile-bowled",
-   "yt_title": "ROLO Bola: Mobile Chhodo, Khelo! | DASHX",
-   "hook": "🦍 Screen time bowled! Ab game time 📵🏏 💡 Tip: Batting mein ball ko bowler ke haath se hi dekhna shuru karo.",
-   "ball": "yellow",
-   "word_before": "REEL",
-   "word_after": "REAL",
-   "blocks": [
-    {
-     "scene": "countdown",
-     "lines": [
-      "ONE MORE",
-      "REEL?"
-     ]
-    },
-    {
-     "scene": "bowled",
-     "lines": [
-      "BOWLED!"
-     ]
-    },
-    {
-     "scene": "rise",
-     "lines": [
-      "TIP: WATCH THE BALL FROM THE HAND."
+      "OLD CRICKET HAD TWO STUMPS.",
+      "BALL WENT BETWEEN THEM."
      ]
     },
     {
      "scene": "rolo",
      "lines": [
-      "PUT THE PHONE DOWN!",
-      "ROLO IS WATCHING."
+      "NOT OUT?!",
+      "ROLO IS ANGRY."
      ],
-     "bg": "city"
+     "bg": "fort"
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "SO CAME",
+      "THE MIDDLE STUMP."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-bees",
+   "yt_title": "Phool Mein Bijli Hoti Hai! | DASHX",
+   "hook": "Bumblebee apne chhote baalon se phoolon ki halki bijli mehsoos kar leti hai! 🐝",
+   "ball": "yellow",
+   "source": [
+    "https://www.bristol.ac.uk/news/2016/may/dancing-hairs-alert-bees.html",
+    "https://www.smithsonianmag.com/smart-news/bumblebees-detect-flowers-electric-buzz-their-fuzz-180959270/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "dawn",
+     "lines": [
+      "FLOWERS HAVE ELECTRICITY?",
+      "YES. A TINY BIT."
+     ]
+    },
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "WHO CAN FEEL IT?"
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "BEES!",
+      "TINY HAIRS FEEL IT."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work-play",
+   "yt_title": "ROLO Bola: Office Bowled! | DASHX",
+   "hook": "🦍 Office se nikle, seedha ground! 💼➡️🏏 💡 Tip: Ground na mile to ghar par bina ball ke shot ki practice karo.",
+   "ball": "yellow",
+   "word_before": "WORK",
+   "word_after": "PLAY",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "LAST EMAIL",
+      "OF THE DAY."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "SENT!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "TIP: SHADOW BAT EVERY DAY."
+     ]
+    },
+    {
+     "scene": "rolo",
+     "lines": [
+      "NO GROUND? NO PROBLEM!",
+      "ROLO PLAYS ANYWHERE."
+     ],
+     "bg": "jungle"
     },
     {
      "scene": "end_city",
@@ -540,97 +1721,32 @@
    ]
   },
   {
-   "id": "fact-sunrise",
-   "yt_title": "Ek Desh, Do Sunrise! | DASHX Facts",
-   "hook": "Arunachal mein sooraj Gujarat se lagbhag do ghante pehle nikalta hai, par ghadi dono ki same! 🌅",
+   "id": "fact-sargasso",
+   "yt_title": "Bina Kinare Ka Samundar! | DASHX Facts",
+   "hook": "Sargasso Sea duniya ka akela samundar hai jiska koi kinara nahi! Use sirf samundri dhaarayein gherti hain 🌊",
    "ball": "yellow",
-   "source": "https://www.sbs.com.au/language/punjabi/en/article/should-india-have-different-time-zones/530q27nt8",
-   "blocks": [
-    {
-     "scene": "dawn",
-     "lines": [
-      "ONE COUNTRY.",
-      "TWO SUNRISES."
-     ]
-    },
-    {
-     "scene": "sky",
-     "lines": [
-      "ONE CLOCK!",
-      "ARUNACHAL SEES THE SUN FIRST."
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "alien-umpire",
-   "yt_title": "Space Se Aayi Ball | DASHX Cricket",
-   "hook": "NASA dhoondhta reh gaya, ball Meerut ki nikli! 🪐 💡 Tip: Uncha catch ho to pehle ball ke neeche pahuncho, phir haath uthao.",
-   "ball": "red",
-   "blocks": [
-    {
-     "scene": "planet",
-     "lines": [
-      "SIGNAL FROM SPACE.",
-      "ZOOM IN.",
-      "IT IS JUST",
-      "OUR BALL."
-     ]
-    },
-    {
-     "scene": "meteor",
-     "lines": [
-      "HIGH CATCH TIP:",
-      "GET UNDER IT EARLY."
-     ]
-    },
-    {
-     "scene": "stumps",
-     "lines": [
-      "OUT",
-      "SAYS EARTH."
-     ]
-    },
-    {
-     "scene": "end_space",
-     "lines": [
-      "NEW TIP TOMORROW. FOLLOW."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fact-octopus",
-   "yt_title": "Is Jaanwar Ke Teen Dil Hain! | DASHX Facts",
-   "hook": "Octopus ke ek nahi, teen dil hote hain! Do dil gills ke liye, ek poore shareer ke liye 🐙",
-   "ball": "red",
-   "source": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+   "source": "https://oceanservice.noaa.gov/facts/sargassosea.html",
    "idea": "OpenTriviaQA",
    "blocks": [
     {
      "scene": "deep",
      "lines": [
-      "HOW MANY HEARTS",
-      "HAS AN OCTOPUS?"
+      "A SEA WITH NO SHORE?",
+      "IT IS REAL."
      ]
     },
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "ONE? TWO?"
+     "scene": "meteor",
+     "lines": [
+      "SARGASSO SEA.",
+      "ONLY CURRENTS AROUND IT."
+     ]
     },
     {
-     "scene": "stumps",
+     "scene": "sky",
      "lines": [
-      "THREE!",
-      "ONE FOR EACH STUMP."
+      "NO LAND!",
+      "WHERE DO WE BAT?"
      ]
     },
     {
@@ -643,72 +1759,120 @@
    ]
   },
   {
-   "id": "slow-fast",
-   "yt_title": "Slow Net? Fast Bowling! | DASHX",
-   "hook": "Net slow hai, par bowling fast hai! 📶⚡ 💡 Tip: Slower ball mein haath ki speed wahi rakho, sirf grip badlo.",
-   "ball": "yellow",
-   "word_before": "SLOW",
-   "word_after": "FAST",
+   "id": "homework-meteor",
+   "yt_title": "Homework Pe Meteor | DASHX Cricket",
+   "hook": "Sir, homework meteor le gaya! ☄️😂 💡 Tip: Homework pehle khatam karo, phir match beech mein nahi rukega.",
+   "ball": "red",
    "blocks": [
     {
-     "scene": "countdown",
+     "scene": "meteor",
      "lines": [
-      "NET IS",
-      "BUFFERING."
+      "DEAR TEACHER,",
+      "A METEOR CAME."
      ]
     },
     {
-     "scene": "bowled",
+     "scene": "stumps",
      "lines": [
-      "BOWLED!"
+      "GONE!",
+      "MY HOMEWORK TOO."
      ]
     },
     {
-     "scene": "rise",
+     "scene": "window",
      "lines": [
-      "TIP: SLOWER BALL, SAME ARM SPEED."
+      "NOBODY",
+      "BELIEVED ME."
      ]
     },
     {
-     "scene": "end_city",
+     "scene": "glass",
      "lines": [
-      "FOLLOW FOR A NEW TIP DAILY."
+      "JHOOTH MAT BOLO!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "TIP: HOMEWORK FIRST, PLAY LONGER.",
+      "FOLLOW FOR MORE."
      ]
     }
    ]
   },
   {
-   "id": "fact-moon-golf",
-   "yt_title": "Chaand Par Golf Khela Gaya! | DASHX Facts",
-   "hook": "Ek astronaut ne chaand par golf khela tha! Wahan gravity dharti ki sirf chhathi hissa hai 🌙",
+   "id": "last-ball-gone",
+   "yt_title": "Aakhri Ball Kho Gayi | DASHX",
+   "hook": "Aakhri ball kho gayi, ab kya hoga? 😱 💡 Tip: Match mein ek extra ball hamesha saath rakho.",
    "ball": "red",
-   "source": "https://www.smithsonianmag.com/smithsonian-institution/when-astronaut-alan-shepard-hit-golf-shot-heard-round-world-180976903/",
    "blocks": [
     {
-     "scene": "moon",
-     "lines": [
-      "SPORT ON THE MOON?",
-      "YES. GOLF!"
-     ]
+     "scene": "bat",
+     "lines": [],
+     "cap": "ONLY ONE BALL LEFT."
     },
     {
      "scene": "sky",
      "lines": [
-      "TRUE!",
-      "AN ASTRONAUT DID IT."
+      "GONE!",
+      "NOT COMING BACK."
      ]
     },
     {
-     "scene": "meteor",
+     "scene": "planet",
      "lines": [
-      "MOON HAS ONLY",
-      "ONE SIXTH THE GRAVITY."
+      "STILL MISSING...",
+      "SEARCHING.",
+      "NEW HOME:",
+      "SPACE."
      ]
     },
     {
-     "scene": "end_space",
+     "scene": "end_rays",
      "lines": [
-      "FOLLOW FOR A NEW FACT DAILY."
+      "TIP: ALWAYS CARRY A SPARE BALL.",
+      "FOLLOW FOR MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact-ocean-cable",
+   "yt_title": "Samundar Ke Neeche Taar! | DASHX",
+   "hook": "Atlantic ke neeche bichha pehla taar kuch hafton mein hi band ho gaya, par log haare nahi! 🌊",
+   "ball": "yellow",
+   "source": [
+    "https://www.sil.si.edu/exhibitions/underwater-web/uw-bold-and-cautious-02.htm",
+    "https://www.thehenryford.org/collections/explore/sets/detail/starts-and-stalls-creating-a-successful-transatlantic-cable"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "deep",
+     "lines": [
+      "A WIRE UNDER THE OCEAN?",
+      "LONG BEFORE PHONES."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "OUT!",
+      "IT STOPPED IN WEEKS."
+     ]
+    },
+    {
+     "scene": "dawn",
+     "lines": [
+      "THEY TRIED AGAIN.",
+      "AND IT WORKED."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
      ]
     }
    ]
@@ -762,305 +1926,6 @@
    ]
   },
   {
-   "id": "red-moon",
-   "yt_title": "Laal Chaand Ka Raaz | DASHX Cricket",
-   "hook": "Raat ko laal chaand dikha, phir pata chala... 🔴 💡 Tip: Full aur seedhi ball daalo, batsman chooka to stump gaya.",
-   "ball": "red",
-   "blocks": [
-    {
-     "scene": "planet",
-     "lines": [
-      "A RED MOON TONIGHT?",
-      "WAIT A SECOND.",
-      "SOMEONE HIT IT",
-      "TOO HARD."
-     ]
-    },
-    {
-     "scene": "stumps",
-     "lines": [
-      "FOUND!",
-      "TIP: BOWL FULL AND STRAIGHT."
-     ]
-    },
-    {
-     "scene": "end_space",
-     "lines": [
-      "FOLLOW. PLAY BETTER DAILY."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fact-sargasso",
-   "yt_title": "Bina Kinare Ka Samundar! | DASHX Facts",
-   "hook": "Sargasso Sea duniya ka akela samundar hai jiska koi kinara nahi! Use sirf samundri dhaarayein gherti hain 🌊",
-   "ball": "yellow",
-   "source": "https://oceanservice.noaa.gov/facts/sargassosea.html",
-   "idea": "OpenTriviaQA",
-   "blocks": [
-    {
-     "scene": "deep",
-     "lines": [
-      "A SEA WITH NO SHORE?",
-      "IT IS REAL."
-     ]
-    },
-    {
-     "scene": "meteor",
-     "lines": [
-      "SARGASSO SEA.",
-      "ONLY CURRENTS AROUND IT."
-     ]
-    },
-    {
-     "scene": "sky",
-     "lines": [
-      "NO LAND!",
-      "WHERE DO WE BAT?"
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "rain-play",
-   "yt_title": "Baarish Bowled! | DASHX Cricket",
-   "hook": "Baarish ruki, match shuru! 🌧️🏏 💡 Tip: Geeli ball haath se phisalti hai, har ball se pehle pochh lo.",
-   "ball": "yellow",
-   "word_before": "RAIN",
-   "word_after": "PLAY",
-   "dates": [
-    "06-15",
-    "09-20"
-   ],
-   "blocks": [
-    {
-     "scene": "countdown",
-     "lines": [
-      "MATCH",
-      "DELAYED."
-     ]
-    },
-    {
-     "scene": "bowled",
-     "lines": [
-      "BOWLED!"
-     ]
-    },
-    {
-     "scene": "rise",
-     "lines": [
-      "TIP: WET BALL? DRY IT FIRST."
-     ]
-    },
-    {
-     "scene": "end_city",
-     "lines": [
-      "NEW TIP TOMORROW. FOLLOW."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fact-two-stumps",
-   "yt_title": "ROLO Ko Gussa Aaya: Sirf Do Stumps! | DASHX",
-   "hook": "🦍 Pehle sirf do stumps hote the. Ball beech se nikal jaati thi aur batsman out nahi hota tha! 😲",
-   "ball": "red",
-   "source": "https://en.wikipedia.org/wiki/Lumpy_Stevens",
-   "blocks": [
-    {
-     "scene": "fort",
-     "lines": [
-      "OLD CRICKET HAD TWO STUMPS.",
-      "BALL WENT BETWEEN THEM."
-     ]
-    },
-    {
-     "scene": "rolo",
-     "lines": [
-      "NOT OUT?!",
-      "ROLO IS ANGRY."
-     ],
-     "bg": "fort"
-    },
-    {
-     "scene": "stumps",
-     "lines": [
-      "SO CAME",
-      "THE MIDDLE STUMP."
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "satellite",
-   "yt_title": "Satellite Ne Pakda Six | DASHX",
-   "hook": "Satellite se replay aaya: SIX! 🛰️ 💡 Tip: Bada shot khelte waqt sir hilna nahi chahiye, swing poora karo.",
-   "ball": "red",
-   "blocks": [
-    {
-     "scene": "bat",
-     "lines": [],
-     "cap": "THIRD UMPIRE?"
-    },
-    {
-     "scene": "sky",
-     "lines": [
-      "SIX!",
-      "TIP: HEAD STILL, FULL SWING."
-     ]
-    },
-    {
-     "scene": "planet",
-     "lines": [
-      "VIEW FROM SPACE.",
-      "ZOOM. ZOOM.",
-      "DECISION:",
-      "SIX."
-     ]
-    },
-    {
-     "scene": "end_space",
-     "lines": [
-      "NEW TIP TOMORROW. FOLLOW."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "homework-meteor",
-   "yt_title": "Homework Pe Meteor | DASHX Cricket",
-   "hook": "Sir, homework meteor le gaya! ☄️😂 💡 Tip: Homework pehle khatam karo, phir match beech mein nahi rukega.",
-   "ball": "red",
-   "blocks": [
-    {
-     "scene": "meteor",
-     "lines": [
-      "DEAR TEACHER,",
-      "A METEOR CAME."
-     ]
-    },
-    {
-     "scene": "stumps",
-     "lines": [
-      "GONE!",
-      "MY HOMEWORK TOO."
-     ]
-    },
-    {
-     "scene": "window",
-     "lines": [
-      "NOBODY",
-      "BELIEVED ME."
-     ]
-    },
-    {
-     "scene": "glass",
-     "lines": [
-      "JHOOTH MAT BOLO!"
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "TIP: HOMEWORK FIRST, PLAY LONGER.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "heat-play",
-   "yt_title": "Garmi Bowled! | DASHX Cricket",
-   "hook": "Garmi ho ya sardi, shaam ko match pakka! ☀️🏏 💡 Tip: Garmi mein har kuch over ke baad paani piyo aur shaam ko khelo.",
-   "ball": "yellow",
-   "word_before": "HEAT",
-   "word_after": "PLAY",
-   "dates": [
-    "04-15",
-    "06-14"
-   ],
-   "blocks": [
-    {
-     "scene": "countdown",
-     "lines": [
-      "TOO HOT",
-      "OUTSIDE."
-     ]
-    },
-    {
-     "scene": "bowled",
-     "lines": [
-      "BOWLED!"
-     ]
-    },
-    {
-     "scene": "rise",
-     "lines": [
-      "TIP: DRINK WATER EVERY FEW OVERS."
-     ]
-    },
-    {
-     "scene": "end_city",
-     "lines": [
-      "FOLLOW FOR A NEW TIP DAILY."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fact-everest",
-   "yt_title": "ROLO Hairan: Everest Samundar Mein Tha! | DASHX",
-   "hook": "🦍 Everest ki choti ke pattharon mein samundri jeevon ke fossil mile hain. Wo kabhi samundar ka tal tha! 🏔️🌊",
-   "ball": "red",
-   "source": "https://eos.org/features/how-to-build-the-worlds-highest-mountain",
-   "blocks": [
-    {
-     "scene": "peak",
-     "lines": [
-      "THIS WAS A SEA.",
-      "NOW IT IS EVEREST."
-     ]
-    },
-    {
-     "scene": "rolo",
-     "lines": [
-      "SEA LIFE ON EVEREST?!",
-      "ROLO IS SHOCKED."
-     ],
-     "bg": "sea"
-    },
-    {
-     "scene": "sky",
-     "lines": [
-      "TRUE!",
-      "FOSSILS PROVE IT."
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ]
-  },
-  {
    "id": "moon-shot",
    "yt_title": "Chaand Tak Six! | DASHX Cricket Ball",
    "hook": "Chaand ne bhi field set kar li! 🌙 💡 Tip: Catch lete waqt haath dheele rakho aur ball ke saath peeche le jao.",
@@ -1096,41 +1961,6 @@
      "scene": "end_space",
      "lines": [
       "FOLLOW FOR A NEW TIP DAILY."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "blue-game",
-   "yt_title": "Monday Bowled! | DASHX Cricket Tennis Ball",
-   "hook": "Monday ko bowled karne ka tarika! 😎🏏 💡 Tip: Pichhli ball bhool jao, bas agli ball par dhyan do.",
-   "ball": "yellow",
-   "word_before": "MOOD",
-   "word_after": "GOOD",
-   "blocks": [
-    {
-     "scene": "countdown",
-     "lines": [
-      "MONDAY.",
-      "AGAIN."
-     ]
-    },
-    {
-     "scene": "bowled",
-     "lines": [
-      "FIXED!"
-     ]
-    },
-    {
-     "scene": "rise",
-     "lines": [
-      "TIP: FORGET THE LAST BALL."
-     ]
-    },
-    {
-     "scene": "end_city",
-     "lines": [
-      "FOLLOW. PLAY BETTER DAILY."
      ]
     }
    ]
@@ -1178,80 +2008,41 @@
    ]
   },
   {
-   "id": "last-ball-gone",
-   "yt_title": "Aakhri Ball Kho Gayi | DASHX",
-   "hook": "Aakhri ball kho gayi, ab kya hoga? 😱 💡 Tip: Match mein ek extra ball hamesha saath rakho.",
+   "id": "fact-cuttlefish",
+   "yt_title": "ROLO Jala: Aankh Mein W! | DASHX",
+   "hook": "🦍 Cuttlefish ki aankh ki putli W jaisi hoti hai! 👁️",
    "ball": "red",
+   "source": [
+    "https://ocean.si.edu/ocean-life/invertebrates/dazzling-eyes",
+    "https://www.whoi.edu/ocean-learning-hub/multimedia/sensitive-creature/"
+   ],
+   "idea": "ChatGPT batch 1",
    "blocks": [
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "ONLY ONE BALL LEFT."
-    },
-    {
-     "scene": "sky",
+     "scene": "deep",
      "lines": [
-      "GONE!",
-      "NOT COMING BACK."
-     ]
-    },
-    {
-     "scene": "planet",
-     "lines": [
-      "STILL MISSING...",
-      "SEARCHING.",
-      "NEW HOME:",
-      "SPACE."
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "TIP: ALWAYS CARRY A SPARE BALL.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "work-play",
-   "yt_title": "ROLO Bola: Office Bowled! | DASHX",
-   "hook": "🦍 Office se nikle, seedha ground! 💼➡️🏏 💡 Tip: Ground na mile to ghar par bina ball ke shot ki practice karo.",
-   "ball": "yellow",
-   "word_before": "WORK",
-   "word_after": "PLAY",
-   "blocks": [
-    {
-     "scene": "countdown",
-     "lines": [
-      "LAST EMAIL",
-      "OF THE DAY."
-     ]
-    },
-    {
-     "scene": "bowled",
-     "lines": [
-      "SENT!"
-     ]
-    },
-    {
-     "scene": "rise",
-     "lines": [
-      "TIP: SHADOW BAT EVERY DAY."
+      "AN EYE SHAPED LIKE A W?",
+      "MEET THE CUTTLEFISH."
      ]
     },
     {
      "scene": "rolo",
      "lines": [
-      "NO GROUND? NO PROBLEM!",
-      "ROLO PLAYS ANYWHERE."
+      "MINE ARE JUST ROUND!",
+      "ROLO IS JEALOUS."
      ],
-     "bg": "jungle"
+     "bg": "sea"
     },
     {
-     "scene": "end_city",
+     "scene": "bat",
+     "lines": [],
+     "cap": "NICE EYES!"
+    },
+    {
+     "scene": "end_rays",
      "lines": [
-      "FOLLOW. PLAY BETTER DAILY."
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
      ]
     }
    ]
@@ -1303,40 +2094,43 @@
    ]
   },
   {
-   "id": "holi-play",
-   "yt_title": "Happy Holi! | DASHX Gali Cricket",
-   "hook": "Rang bhi, run bhi! Happy Holi 🎨🏏 💡 Tip: Rang khelne se pehle tel laga lo, rang jaldi utrega.",
-   "ball": "red",
-   "word_before": "DULL",
-   "word_after": "HOLI",
-   "dates": [
-    "03-18",
-    "03-23"
+   "id": "fact-glassfrog",
+   "yt_title": "ROLO Dhoondh Raha: Mendhak Kahan Gaya? | DASHX",
+   "hook": "🦍 Glassfrog sote waqt apna zyadatar laal khoon liver mein chhupa leta hai, isliye dikhta hi nahi! 🐸",
+   "ball": "yellow",
+   "source": [
+    "https://scholars.duke.edu/publication/1560515",
+    "https://www.amnh.org/explore/news-blogs/glassfrogs-camouflage"
    ],
+   "idea": "ChatGPT batch 1",
    "blocks": [
     {
-     "scene": "countdown",
+     "scene": "rolo",
      "lines": [
-      "COLOURS FIRST.",
-      "THEN CRICKET."
+      "WHERE IS THE FROG?",
+      "ROLO CANNOT SEE IT."
+     ],
+     "bg": "jungle"
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "HIDDEN!",
+      "IT HIDES ITS RED BLOOD."
      ]
     },
     {
-     "scene": "bowled",
+     "scene": "stumps",
      "lines": [
-      "RANG BARSE!"
+      "LIVER!",
+      "THAT IS WHERE IT GOES."
      ]
     },
     {
-     "scene": "rise",
+     "scene": "end_rays",
      "lines": [
-      "TIP: OIL YOUR SKIN BEFORE COLOURS."
-     ]
-    },
-    {
-     "scene": "end_city",
-     "lines": [
-      "FOLLOW FOR A NEW TIP DAILY."
+      "NOW YOU KNOW.",
+      "FOLLOW FOR MORE."
      ]
     }
    ]
