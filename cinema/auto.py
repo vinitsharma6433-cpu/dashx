@@ -40,13 +40,15 @@ def http(url, body=None, headers=None, timeout=60, limit=3_000_000):
 class Models:
     """Two different large models: one writes, the other judges. A model that is gone, busy or out of quota is skipped."""
     def __init__(self):
-        self.calls = 0; self.cap = 40; g, m = os.environ.get("GROQ_API_KEY", ""), os.environ.get("GEMINI_API_KEY", ""); self.list = []
+        self.calls = 0; self.cap = 60; self.web = (None, "", ""); g, m = os.environ.get("GROQ_API_KEY", ""), os.environ.get("GEMINI_API_KEY", ""); self.list = []
         def names(url, key):
             try: return [x["id"].split("/", 1)[-1] if "models/" in x["id"] else x["id"] for x in json.loads(http(url + "/models", headers={"Authorization": "Bearer " + key}))["data"]]
             except Exception as e: print("model list failed:", type(e).__name__, getattr(e, "code", "")); return []
         if g:
             url = "https://api.groq.com/openai/v1"; have = names(url, g)
-            self.list += [(n, url, g) for n in ("openai/gpt-oss-120b", "llama-3.3-70b-versatile", "moonshotai/kimi-k2-instruct-0905", "qwen/qwen3-32b") if n in have]
+            print("groq offers:", ", ".join(sorted(have)))
+            big = [n for n in have if re.search(r"(llama|qwen|kimi|mistral|deepseek|gemma|glm)", n) and max([int(x) for x in re.findall(r"(\d+)b\b", n)] + [70 if "kimi" in n else 0]) >= 27 and not re.search(r"guard|safeguard|tts|whisper|vision", n)]
+            self.list += [(n, url, g) for n in ["openai/gpt-oss-120b"] * ("openai/gpt-oss-120b" in have) + sorted(big, reverse=True)]; self.web = (next((n for n in ("groq/compound-mini", "groq/compound") if n in have), None), url, g)
         if m:
             url = "https://generativelanguage.googleapis.com/v1beta/openai"
             have = sorted((n for n in names(url, m) if re.fullmatch(r"gemini-[\d.]+-flash", n)), reverse=True)
@@ -73,10 +75,20 @@ class Models:
                     wait = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", e.read().decode("utf-8", "replace")); s = int(wait[1] or 0) * 60 + float(wait[2]) if wait else None
                     if e.code == 429 and s is not None and s <= 65: time.sleep(s + 1); continue
                     if e.code == 400 and attempt == 0: continue
+                    if e.code in (500, 502, 503) and attempt < 3: time.sleep(12 * (attempt + 1)); continue
                     print(f"{n}: HTTP {e.code}, not used again in this run"); self.dead.add(n); break
                 except Exception as e: print(f"{n}: {type(e).__name__}"); time.sleep(5)
             else: self.dead.add(n)
         return None
+
+
+    def search(self, claim):
+        """Web addresses that a model with web search suggests. They count for nothing until prove() has read the page itself."""
+        n, url, key = self.web
+        if not n or n in self.dead or self.calls >= self.cap: return []
+        self.calls += 1
+        try: return re.findall(r"https://[^\s\"'<>)\]|]+", json.loads(http(url + "/chat/completions", {"model": n, "messages": [{"role": "user", "content": f"Find 5 web pages of museums, universities, governments, NASA, Britannica, National Geographic or BBC (not Wikipedia) that state this fact: {claim} Answer only with the full web addresses."}]}, {"Authorization": "Bearer " + key}, 90))["choices"][0]["message"]["content"])[:8]
+        except Exception as e: print("web search:", type(e).__name__, getattr(e, "code", "")); self.dead.add(n) if getattr(e, "code", 0) != 429 else time.sleep(20); return []
 
 
 # ---------------------------------------------------------------- the proof
@@ -111,13 +123,18 @@ def wiki(title):
     return {"title": p["title"], "url": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(p["title"].replace(" ", "_")), "text": p["extract"], "links": links}
 
 
-def prove(m, claim, title):
+def host(u): return (urllib.parse.urlparse(u).hostname or "").removeprefix("www.")
+
+
+def prove(m, claim, title, hints=()):
     """[(url, sentence)] with Wikipedia and one other site, or the reason why not."""
     w = wiki(title)
     if not w: return "no Wikipedia page"
-    links = sorted(w["links"], key=lambda u: -len(words(re.sub(r"[/_.-]", " ", u)) & words(claim + " " + title)))[:24]; pages = [(w["url"], best(clean(w["text"]), claim, 5))]
-    with ThreadPoolExecutor(8) as ex: pages += [(u, best(t, claim, 2)) for u, t in zip(links, ex.map(page, links))]
+    links = sorted(w["links"], key=lambda u: -len(words(re.sub(r"[/_.-]", " ", u)) & words(claim + " " + title)))[:24]
+    pages = [(w["url"], best(clean(w["text"]), claim, 5))]
     if not pages[0][1]: return "Wikipedia does not say it"
+    links = [u for u in dict.fromkeys([str(u) for u in hints] + m.search(claim)) if u.startswith("https://") and TRUST.search(host(u)) and "wiki" not in host(u)][:10] + links
+    with ThreadPoolExecutor(8) as ex: pages += [(u, best(t, claim, 2)) for u, t in zip(links, ex.map(page, links))]
     others = sorted((p for p in pages[1:] if p[1]), key=lambda p: -max(len(words(s) & words(claim)) for s in p[1]))[:5]
     if not others: return f"no second site ({len(links)} looked at)"
     pages = pages[:1] + others
@@ -205,19 +222,19 @@ def main():
     if not m.list: print("::error::no AI key works, no new story"); return 1
     have = ", ".join(s["id"].removeprefix("fact-") for s in bank["stories"] if s["id"].startswith("fact-")); day = f"{dt.datetime.now(make.IST):%Y-%m-%d}"
     with make.Stage() as st:
-        for rnd in range(4):
+        for rnd in range(6):
             if len(added) >= a.want or m.calls > m.cap - 5: break
-            part = [r for c in CATS for r in [x for x in rows if x[0] == c][rnd * 12:(rnd + 1) * 12]]
+            part = [r for c in CATS for r in [x for x in rows if x[0] == c][rnd * 25:(rnd + 1) * 25]]
             r = m.ask("write", "Quiz questions with answers:\n" + "\n".join(f"{i}. {q} => {x}" for i, (_, q, x) in enumerate(part)) +
-                      f"\n\nPick the 5 that make the most surprising TRUE facts for Indian teenagers: strange animals, places, space, inventions, old times. Skip common school knowledge, films, sport, anything that changes with time, disputed firsts, and anything close to these we already have: {have}. "
-                      'Answer {"picks": [{"n": number, "claim": "one exact English sentence with the full surprising fact", "wikipedia": "title of the English Wikipedia article that states it", "slug": "one or two words"}]}')
+                      f"\n\nPick the 5 that make the most surprising TRUE facts for Indian teenagers, the kind they would tell a friend: strange animals, places, space, inventions, old times. You may use a stronger well known fact about the same subject than the answer itself. Never a word meaning, a date, a list, a count or who invented what. Skip common school knowledge, films, sport, anything that changes with time, disputed firsts, and anything close to these we already have: {have}. "
+                      'Answer {"picks": [{"n": number, "claim": "one exact English sentence with the full surprising fact", "wikipedia": "title of the English Wikipedia article that states it", "slug": "one or two words", "pages": ["3 or 4 full https addresses of pages on Britannica, National Geographic, NASA, BBC, a museum or a university that state it"]}]}')
             for x in part: tried[intake.norm(x[1])] = day
             for p in (r or {}).get("picks", [])[:5]:
                 if len(added) >= a.want: break
                 try: row = part[int(p["n"])][1:]; claim, title = clean(p["claim"])[:300], str(p["wikipedia"])[:100]; sid = "fact-" + re.sub(r"[^a-z0-9]+", "-", p["slug"].lower()).strip("-")[:30]
                 except Exception: continue
                 if sid in seen or AVOID.search(claim): print("SKIP", claim); continue
-                proof = prove(m, claim, title)
+                proof = prove(m, claim, title, p.get("pages") or [])
                 if isinstance(proof, str): print("DROP", claim, "|", proof); continue
                 last = [s["blocks"][0]["scene"] for s in bank["stories"][-3:]]; s = write(m, claim, proof, st.lengths, qs, seen, ", ".join(last), row, sid)
                 if isinstance(s, str): print("DROP", claim, "|", s); continue
