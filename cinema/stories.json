@@ -168,7 +168,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-gold-volcano"
   },
   {
    "id": "fact-sunrise",
@@ -464,7 +465,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-first-match"
   },
   {
    "id": "fact-near-sun",
@@ -719,7 +721,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-yellow-ball"
   },
   {
    "id": "fact-olympus",
@@ -759,7 +762,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-olympus"
   },
   {
    "id": "fact-two-rivers",
@@ -1282,7 +1286,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-lonar"
   },
   {
    "id": "eleven-balls",
@@ -1732,7 +1737,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-wood-frog"
   },
   {
    "id": "fact-sargasso",
@@ -2230,7 +2236,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-mariana"
   },
   {
    "id": "homework-meteor",
@@ -2320,7 +2327,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-two-islands"
   },
   {
    "id": "fact-caspian",
@@ -2532,7 +2540,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-india-name"
   },
   {
    "id": "fact-toad",
@@ -2908,7 +2917,8 @@
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "same_as": "talk-two-stumps"
   },
   {
    "id": "fact-icefish",
