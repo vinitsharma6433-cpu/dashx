@@ -95,7 +95,7 @@ def render(stage, s, seed):
     p.stdin.close()
     if p.wait(): raise RuntimeError("ffmpeg failed")
     mp4 = OUT / f"{name}.mp4"
-    r = ff("-y", "-i", silent, "-i", OUT / f"{name}.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14.5:TP=-2.5:LRA=9,aresample=48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", mp4)
+    r = ff("-y", "-i", silent, "-i", OUT / f"{name}.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14.5:TP=-2.5:LRA=9,aresample=48000,alimiter=limit=0.75:attack=2:release=60:level=false", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", mp4)
     if r.returncode: raise RuntimeError(r.stderr[-300:])
     silent.unlink(); (OUT / f"{name}.wav").unlink()
     return mp4, total
