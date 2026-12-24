@@ -138,7 +138,7 @@ def with_product(s, n, stage, force=False):
     every = json.loads((HERE / "config.json").read_text()).get("product_every", 0); f = HERE / "products.json"
     if not f.exists() or not (force or every and n % every == every - 1): return s
     rows = json.loads(f.read_text(encoding="utf-8")); p = rows[n // (every or 1) % len(rows)]
-    new = {**s, "blocks": s["blocks"][:-1] + [{"scene": "end_product", "lines": p["lines"], "img": p["img"], "ball": p["ball"]}], "product": p}
+    new = {**s, "blocks": s["blocks"][:-1] + [{**{k: v for k, v in s["blocks"][-1].items() if k in ("say", "text")}, "scene": "end_product", "lines": p["lines"], "img": p["img"], "ball": p["ball"]}], "product": p}
     if text_problems(new, stage.lengths) or not (HERE / "a" / "p" / p["img"]).exists(): print("::warning::product ad left out:", p["img"]); return s
     stage.g.evaluate("n=>loadProduct(n)", p["img"]); print("PRODUCT", s["id"], "ends with", p["lines"][0]); return new
 
