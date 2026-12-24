@@ -1,0 +1,38 @@
+name: DASHX Cinema Voice Test
+# Only by hand: makes the same Hindi lines with several free voices to compare. It posts and saves nothing in the repo.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [gemini, chatterbox, kokoro]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          pip install -q numpy
+          if [ "${{ matrix.engine }}" = chatterbox ]; then pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q chatterbox-tts; fi
+          if [ "${{ matrix.engine }}" = kokoro ]; then
+            pip install -q kokoro-onnx==0.4.7
+            for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -fsSL --retry 3 -o $f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+          fi
+      - name: Speak
+        env:
+          GEMINI_API_KEY: ${{ matrix.engine == 'gemini' && secrets.GEMINI_API_KEY || '' }}
+          PYTHONUNBUFFERED: "1"
+        run: python cinema/voice_test.py ${{ matrix.engine }} out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-${{ matrix.engine }}
+          path: out/*.wav
+          retention-days: 7
+          if-no-files-found: ignore
