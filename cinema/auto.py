@@ -48,12 +48,12 @@ class Models:
             url = "https://generativelanguage.googleapis.com/v1beta/openai"
             have = sorted((n for n in names(url, m) if re.fullmatch(r"gemini-[\d.]+-flash(-lite)?", n)), reverse=True); lite = [n for n in have if n.endswith("lite")]
             self.list += [(n, url, m) for n in [n for n in have if n not in lite][:2] + lite[:2]]; self.list.sort(key=lambda x: "qwen" in x[0])      # each has its own free daily limit; qwen may answer only briefly
-        print("models:", ", ".join(n for n, *_ in self.list) or "none"); self.dead = set(); self.writer = None
+        print("models:", ", ".join(n for n, *_ in self.list) or "none"); self.dead = set(); self.writer = None; self.lite = False
 
     def ask(self, role, prompt):
         """The answer as JSON, or None. The judge is never the model that wrote."""
-        gem = [x for x in self.list if x[0].startswith("gemini")]; rest = [x for x in self.list if x not in gem]
-        order = gem + rest if role == "hindi" else self.list if role == "write" else self.list[1:] + self.list[:1] if (self.writer or "") == self.list[0][0] else self.list      # Gemini writes the best Hindi
+        gem = [x for x in self.list if x[0].startswith("gemini") and (self.lite or not x[0].endswith("lite"))]
+        order = gem if role == "hindi" else self.list if role == "write" else self.list[1:] + self.list[:1] if (self.writer or "") == self.list[0][0] else self.list      # Gemini writes the best Hindi
         for n, url, key in order:
             if n in self.dead or (role == "judge" and n == self.writer): continue
             slow = 0
@@ -183,6 +183,7 @@ def wrong(s, lengths):
     if sc[0] == "rolo" or not 1 <= sc.count("rolo") <= 2: p.append("rolo must come 1 or 2 times, not first")
     if any(mid.count(x) > 2 for x in mid) or any(a == b for a, b in zip(sc, sc[1:])): p.append("a scene is used three times, or twice in a row")
     if len({b.get("bg") for b in B if b["scene"] == "rolo"}) != sc.count("rolo"): p.append("the two rolo scenes need different bg")
+    if re.search("पता है|जानते|सुनो|नमस्ते", B[0]["say"]): p.append("the first say must start with the strange thing itself, not with a question like 'do you know'")
     if "फॉलो" not in B[-1]["say"]: p.append("the last say must ask to follow (फॉलो कर ले भाई)")
     if not any(b.get("prop") for b in B): p.append("no scene has a prop")
     for i, b in enumerate(B):
@@ -207,7 +208,7 @@ def tidy(r, base):
     """The model's answer as a story, only with fields we know."""
     out = []; n = len(r["blocks"])
     for i, b in enumerate(r["blocks"]):
-        sc = str(b["scene"]); k = {"scene": sc if sc == "rolo" or sc in PLACES else "?", "say": clean(str(b["say"])), "text": short(b["text"])}
+        sc = str(b["scene"]); k = {"scene": sc if sc == "rolo" or sc in PLACES else "?", "say": re.sub(r"\.(?=\s|$)", "।", clean(str(b["say"]))), "text": short(b["text"])}
         if i == n - 1: k["scene"] = "end_space" if {"moon", "planet", "sky"} & {x["scene"] for x in out} else "end_rays"
         elif sc == "rolo": k["bg"] = b.get("bg") if b.get("bg") in BGS else "jungle"; k["pose"] = [x for x in b.get("pose") or [] if x in ("think", "shock", "laugh", "point")][:2] or ["shock", "think"]
         else:
@@ -277,13 +278,14 @@ def main():
     tried = json.loads(TRIED.read_text(encoding="utf-8")) if TRIED.exists() else {}; added = []; day = f"{dt.datetime.now(make.IST):%Y-%m-%d}"; used = make.used()
     random.seed(os.environ.get("GITHUB_RUN_ID") or None); m = Models(); busy = lambda: next((s["blocks"][0]["scene"] for s in reversed(bank["stories"]) if s["blocks"][0].get("say")), "")
     if not m.list: print("::error::no AI key works, no new story"); return 1
+    m.lite = left < 6 or a.dry                      # the light models write flatter Hindi: only when the stock is low (or to test)
     full = lambda: len(added) >= a.want or m.calls > m.cap - 4 or not alive(m)
     with make.Stage() as st:
         # first give a voice to the silent facts we already checked
         old = [s for s in bank["stories"] if s.get("source") and not s["blocks"][0].get("say") and not s.get("same_as") and s["id"] not in used and tried.get(s["id"], "") < f"{dt.datetime.now(make.IST) - dt.timedelta(days=20):%Y-%m-%d}"]
         random.shuffle(old)
         for s in [] if a.new else old:
-            if full(): break
+            if full() or len(added) >= max(1, a.want - 1): break          # the last one of the day is a new fact
             tried[s["id"]] = day; src = [s["source"]] if isinstance(s["source"], str) else s["source"]; screen = " ".join(" ".join(b.get("lines", [])) for b in s["blocks"][:-1])
             r = m.ask("write", f'A short reel says: {screen}\nCaption: {s["hook"]}\nSources: {src}\nAnswer {{"fact": "the fact as one clear English sentence with the name of the animal, place or thing", "wikipedia": "exact title of the English Wikipedia article about it"}}')
             if not r: break

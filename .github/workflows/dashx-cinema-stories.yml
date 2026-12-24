@@ -16,8 +16,8 @@ on:
         description: "Dry run: only show the stories in the log, change nothing"
         type: boolean
         default: true
-  # schedule:   (switched on after the first dry run is read)
-  #   - cron: "15 22 * * *"   # 03:45 IST, after the nightly reels
+  schedule:
+    - cron: "5 8 * * *"   # 13:35 IST: Google's free daily limit starts again at 13:30 IST (12:30 in summer), and the old Story Refill (14:00) uses the same one
 permissions:
   contents: write
 concurrency:
