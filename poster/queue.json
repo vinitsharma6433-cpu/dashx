@@ -6491,10 +6491,18 @@
           "scheduled": true,
           "publish_at": "2026-12-25T12:30:00+05:30",
           "at": "2026-12-24T00:37:03.318157+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1586352906585003",
+          "scheduled": true,
+          "publish_at": "2026-12-25T12:30:00+05:30",
+          "at": "2026-12-24T12:32:32.734971+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "ZdyJkvwn30E"
+        "yt_video_id": "ZdyJkvwn30E",
+        "fb_video_id": "1586352906585003"
       }
     },
     {
