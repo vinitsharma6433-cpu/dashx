@@ -143,3 +143,5 @@
 - 2026-12-22 | dadaji-s-radio-score | दादाजी का रेडियो (Dadaji's Radio Score) | Dadaji listens to a match on his radio and keeps shouting the radio score, Sachin thinks it is his own score, and Dadaji catches his ball without looking up. | रेडियो सुना, कैच भी लिया!
 - 2026-12-23 | bruno-and-the-rain | ब्रूनो और बारिश (Bruno and the Rain) | It starts raining, and Bruno shakes the water off his coat onto Pintu just as Surya asks for a decision. | ब्रूनो ने किया छिड़काव!
 - 2026-12-23 | bruno-files-bell-trap | ब्रूनो फ़ाइल्स: घंटी का जाल (Bruno Files Bell Trap) | Meena and Golu tie a bell to a new ball as a trap, the bell rings at night, and in the morning Bruno finds only a black feather. | जाल बजा, चोर उड़ा!
+- 2026-12-24 | bruno-files-bench-secret | ब्रूनो और बैग की गुत्थी (Bruno Files Bench Secret) | Bruno's paw prints lead to the missing school bag wicket on the tea bench, where Sachin hits a shot while Coach laughs at Bruno's trick. | चाय पर विकेट, तगड़ा मैच!
+- 2026-12-24 | walking-stick | दादाजी की लाठी (Walking Stick) | Golu has no bat so he borrows Dadaji's walking stick, hits a big shot, and Dadaji catches the ball without his stick. | लाठी बनी बल्ला!

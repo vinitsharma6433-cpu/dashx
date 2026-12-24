@@ -1,0 +1,183 @@
+{
+  "id": "walking-stick",
+  "title": "दादाजी की लाठी",
+  "language": "hi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "spelling": "DASHX",
+    "line": "DASHX by Nav Durga Sports, Meerut",
+    "notes": "Generated story. No price, no 'best/no.1/premium/guaranteed' claim, no other brands, no sensitive news."
+  },
+  "story": {
+    "plot": "Golu has no bat so he borrows Dadaji's walking stick, hits a big shot, and Dadaji catches the ball without his stick.",
+    "idea": "Walking Stick",
+    "generated": "2026-12-24",
+    "writer": "hand-written story bank (stories/dialogue_bank.md)",
+    "durations_are_estimates": "scripts/fit_reel.py sets the real durations after the voice is made.",
+    "hook": "बल्ला न मिला तो गोलू ने क्या उठा लिया? 🤔",
+    "closing": "लाठी बनी बल्ला!"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "dadaji",
+        "boardText": "लाठी"
+      },
+      "duration": 4.7,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, आपकी लाठी दे दो! बेटा, लाठी से बल्ला?",
+      "subtitle": "दादाजी, आपकी लाठी दे दो! बेटा, लाठी से बल्ला?",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "दादाजी, आपकी लाठी दे दो!",
+          "start": 0.25,
+          "end": 2.13,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "बेटा, लाठी से बल्ला?",
+          "start": 2.23,
+          "end": 4.55,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "दादाजी, आपकी लाठी दे दो!"
+    },
+    {
+      "id": 2,
+      "template": "shot",
+      "params": {
+        "batter": "golu",
+        "watcher": "surya"
+      },
+      "duration": 4.1,
+      "camera": {
+        "move": "tilt-up",
+        "zoom": 1.1
+      },
+      "voice": "ये लो लाठी वाला शॉट! ओहो, गेंद उड़ गई!",
+      "subtitle": "ये लो लाठी वाला शॉट! ओहो, गेंद उड़ गई!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "ये लो लाठी वाला शॉट!",
+          "start": 0.25,
+          "end": 1.92,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "surya",
+          "line": "ओहो, गेंद उड़ गई!",
+          "start": 2.02,
+          "end": 3.35,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "ये लो लाठी वाला शॉट!"
+    },
+    {
+      "id": 3,
+      "template": "catch",
+      "params": {
+        "catcher": "dadaji",
+        "watchers": [
+          "golu",
+          "surya"
+        ]
+      },
+      "duration": 3.3,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.15
+      },
+      "voice": "बिना लाठी के कैच पकड़ लिया!",
+      "subtitle": "बिना लाठी के कैच पकड़ लिया!",
+      "dialogue": [
+        {
+          "speaker": "dadaji",
+          "line": "बिना लाठी के कैच पकड़ लिया!",
+          "start": 0.25,
+          "end": 3.15,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "dadaji",
+      "line": "बिना लाठी के कैच पकड़ लिया!"
+    },
+    {
+      "id": 4,
+      "template": "face-off",
+      "params": {
+        "left": "golu",
+        "right": "dadaji",
+        "boardText": "बल्ला"
+      },
+      "duration": 6.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.12
+      },
+      "voice": "दादाजी, आपकी लाठी तो बल्ला बन गई! बेटा, अब मुझे नई लाठी चाहिए!",
+      "subtitle": "दादाजी, आपकी लाठी तो बल्ला बन गई! बेटा, अब मुझे नई लाठी चाहिए!",
+      "dialogue": [
+        {
+          "speaker": "golu",
+          "line": "दादाजी, आपकी लाठी तो बल्ला बन गई!",
+          "start": 0.25,
+          "end": 2.76,
+          "width": 900,
+          "lines": 1
+        },
+        {
+          "speaker": "dadaji",
+          "line": "बेटा, अब मुझे नई लाठी चाहिए!",
+          "start": 2.86,
+          "end": 5.99,
+          "width": 900,
+          "lines": 1
+        }
+      ],
+      "speaker": "golu",
+      "line": "दादाजी, आपकी लाठी तो बल्ला बन गई!"
+    },
+    {
+      "id": 5,
+      "template": "end-card",
+      "params": {},
+      "duration": 6.2,
+      "camera": {
+        "move": "zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "voice": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitle": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "speaker": "narrator",
+      "line": "अमेज़न, फ्लिपकार्ट या मीशो पर डैश एक्स क्रिकेट टेनिस बॉल सर्च करो और ले लो।",
+      "subtitleWidth": 850
+    }
+  ],
+  "dialogue_format": 2
+}
