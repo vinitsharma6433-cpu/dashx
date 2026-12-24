@@ -1,0 +1,905 @@
+{
+ "_help": "Add a story here to get a new reel. Scenes and how many text lines each needs: run `python cinema/make.py check`. dates = [\"MM-DD\",\"MM-DD\"] limits a story to those days.",
+ "stories": [
+  {
+   "id": "exam-bowled",
+   "yt_title": "Exam Bowled! | DASHX Cricket Tennis Ball",
+   "hook": "Exam khatam, ab asli paper gali mein! 📚🏏",
+   "ball": "yellow",
+   "word_before": "EXAM",
+   "word_after": "PLAY",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "LAST PAPER",
+      "IS OVER."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "NOW WE PLAY."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "BOOKS CLOSED. GALI OPEN."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "up-and-down",
+   "yt_title": "Jo Upar Gaya, Wo Neeche Aaya | DASHX",
+   "hook": "Chhakka itna uncha ki wapas aane mein time laga! 🚀",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "HIT IT HIGH."
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "SIX!",
+      "STILL GOING..."
+     ]
+    },
+    {
+     "scene": "meteor",
+     "lines": [
+      "WHAT GOES UP",
+      "COMES DOWN."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "OUT",
+      "BY HIS OWN SIX."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "EVEN THE SKY PLAYS."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meeting-window",
+   "yt_title": "Uncle Ki Meeting Mein Six! | DASHX",
+   "hook": "Uncle ki online meeting mein sixer! 😂",
+   "ball": "yellow",
+   "blocks": [
+    {
+     "scene": "window",
+     "lines": [
+      "UNCLE IS IN",
+      "A MEETING."
+     ]
+    },
+    {
+     "scene": "glass",
+     "lines": [
+      "YOU ARE ON MUTE!"
+     ]
+    },
+    {
+     "scene": "run",
+     "lines": [
+      "MEETING OVER!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "NEXT MATCH:",
+      "OTHER GALI."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lazy-sunday",
+   "yt_title": "Lazy Sunday Bowled! | DASHX Tennis Ball",
+   "hook": "Sunday ko sona hai ya khelna hai? 😴🏏",
+   "ball": "yellow",
+   "word_before": "LAZY",
+   "word_after": "PLAY",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "SUNDAY,",
+      "SUBAH SUBAH."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "GET UP!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "PADS ON."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "SUNDAY IS MATCH DAY."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alien-umpire",
+   "yt_title": "Space Se Aayi Ball | DASHX Cricket",
+   "hook": "NASA dhoondhta reh gaya, ball Meerut ki nikli! 🪐",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "planet",
+     "lines": [
+      "SIGNAL FROM SPACE.",
+      "ZOOM IN.",
+      "IT IS JUST",
+      "OUR BALL."
+     ]
+    },
+    {
+     "scene": "meteor",
+     "lines": [
+      "WHO HIT IT",
+      "THIS FAR?"
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "OUT",
+      "SAYS EARTH."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "LOST IN SPACE. FOUND IN GALI."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "six-to-window",
+   "yt_title": "Six To Tha, Par Khidki... | DASHX",
+   "hook": "Six maara, khushi do pal chali! 😅",
+   "ball": "yellow",
+   "blocks": [
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "WATCH THIS."
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "SIX!",
+      "WAIT. NOT THERE."
+     ]
+    },
+    {
+     "scene": "window",
+     "lines": [
+      "PLEASE,",
+      "NOT THE WINDOW."
+     ]
+    },
+    {
+     "scene": "glass",
+     "lines": [
+      "PAPA KO BULAO!"
+     ]
+    },
+    {
+     "scene": "run",
+     "lines": [
+      "BHAAGO!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "WORTH IT.",
+      "EVERY TIME."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mobile-bowled",
+   "yt_title": "Mobile Chhodo, Cricket Khelo! | DASHX",
+   "hook": "Screen time bowled! Ab game time 📵🏏",
+   "ball": "yellow",
+   "word_before": "REEL",
+   "word_after": "REAL",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "ONE MORE",
+      "REEL?"
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "THE REAL GAME."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "PHONE DOWN. BAT UP."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eleven-balls",
+   "yt_title": "Aunty Ki Ball Collection | DASHX",
+   "hook": "Aunty ke paas humse zyada balls hain! 🤣",
+   "ball": "yellow",
+   "blocks": [
+    {
+     "scene": "window",
+     "lines": [
+      "AUNTY IS",
+      "WATCHING."
+     ]
+    },
+    {
+     "scene": "glass",
+     "lines": [
+      "PHIR SE?!"
+     ]
+    },
+    {
+     "scene": "run",
+     "lines": [
+      "PHIR SE BHAAGO!"
+     ]
+    },
+    {
+     "scene": "shelf",
+     "lines": [
+      "HER TEAM IS READY."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "AUNTY XI",
+      "VS GALI XI."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moon-shot",
+   "yt_title": "Chaand Tak Six! | DASHX Cricket Ball",
+   "hook": "Chaand ne bhi field set kar li! 🌙",
+   "ball": "yellow",
+   "blocks": [
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "AIM FOR THE MOON."
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "GONE!",
+      "MOON, CATCH IT!"
+     ]
+    },
+    {
+     "scene": "meteor",
+     "lines": [
+      "MOON",
+      "DROPPED IT."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "OUT",
+      "OF THE SKY."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "NEXT TIME, MARS."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cold-bowled",
+   "yt_title": "Thand Bowled! | Winter Cricket | DASHX",
+   "hook": "Thand lag rahi hai? Do over daal lo! 🥶🏏",
+   "ball": "yellow",
+   "word_before": "COLD",
+   "word_after": "PLAY",
+   "dates": [
+    "01-01",
+    "02-15"
+   ],
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "TOO COLD",
+      "TO PLAY?"
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "WARMED UP."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "WINTER IS CRICKET SEASON."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "homework-meteor",
+   "yt_title": "Homework Pe Meteor | DASHX Cricket",
+   "hook": "Sir, homework meteor le gaya! ☄️😂",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "meteor",
+     "lines": [
+      "DEAR TEACHER,",
+      "A METEOR CAME."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "GONE!",
+      "MY HOMEWORK TOO."
+     ]
+    },
+    {
+     "scene": "window",
+     "lines": [
+      "NOBODY",
+      "BELIEVED ME."
+     ]
+    },
+    {
+     "scene": "glass",
+     "lines": [
+      "JHOOTH MAT BOLO!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "TRUE STORY.",
+      "ALMOST."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work-play",
+   "yt_title": "Office Bowled! | DASHX Cricket Tennis Ball",
+   "hook": "Office se nikle, seedha ground! 💼➡️🏏",
+   "ball": "yellow",
+   "word_before": "WORK",
+   "word_after": "PLAY",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "LAST EMAIL",
+      "OF THE DAY."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "SENT!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "LOG OUT. PAD UP."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "SHAAM KO. SAME GALI."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new-tenant",
+   "yt_title": "Naye Kirayedaar Ka Swagat | DASHX",
+   "hook": "Gali mein naye log aaye, welcome toh banta hai! 🏠",
+   "ball": "yellow",
+   "blocks": [
+    {
+     "scene": "window",
+     "lines": [
+      "NEW NEIGHBOUR.",
+      "DAY ONE."
+     ]
+    },
+    {
+     "scene": "glass",
+     "lines": [
+      "WELCOME KA TARIKA?!"
+     ]
+    },
+    {
+     "scene": "run",
+     "lines": [
+      "SORRY AUNTY!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "WELCOME",
+      "TO OUR GALI."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red-moon",
+   "yt_title": "Laal Chaand Ka Raaz | DASHX Cricket",
+   "hook": "Raat ko laal chaand dikha, phir pata chala... 🔴",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "planet",
+     "lines": [
+      "A RED MOON TONIGHT?",
+      "WAIT A SECOND.",
+      "SOMEONE HIT IT",
+      "TOO HARD."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "FOUND!",
+      "MIDDLE STUMP."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "MOON OR BALL? ASK THE GALI."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "slow-fast",
+   "yt_title": "Slow Net? Fast Bowling! | DASHX",
+   "hook": "Net slow hai, par bowling fast hai! 📶⚡",
+   "ball": "yellow",
+   "word_before": "SLOW",
+   "word_after": "FAST",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "NET IS",
+      "BUFFERING."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "NO BUFFERING HERE."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "ZERO LAG. FULL SWING."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sorry-letter",
+   "yt_title": "Sorry Aunty, Last Ball Thi | DASHX",
+   "hook": "Last ball thi aunty, pakka! 🙏",
+   "ball": "yellow",
+   "blocks": [
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "LAST BALL. PROMISE."
+    },
+    {
+     "scene": "window",
+     "lines": [
+      "THIS IS",
+      "NOT GOOD."
+     ]
+    },
+    {
+     "scene": "glass",
+     "lines": [
+      "KAL BHI YAHI BOLA!"
+     ]
+    },
+    {
+     "scene": "shelf",
+     "lines": [
+      "ANOTHER BROKEN PROMISE."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "OK, ONE",
+      "MORE BALL."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "satellite",
+   "yt_title": "Satellite Ne Pakda Six | DASHX",
+   "hook": "Satellite se replay aaya: SIX! 🛰️",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "THIRD UMPIRE?"
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "SIX!",
+      "CHECK SATELLITE."
+     ]
+    },
+    {
+     "scene": "planet",
+     "lines": [
+      "VIEW FROM SPACE.",
+      "ZOOM. ZOOM.",
+      "DECISION:",
+      "SIX."
+     ]
+    },
+    {
+     "scene": "end_space",
+     "lines": [
+      "REPLAY FROM ORBIT."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rain-play",
+   "yt_title": "Baarish Bowled! | DASHX Cricket",
+   "hook": "Baarish ruki, match shuru! 🌧️🏏",
+   "ball": "yellow",
+   "word_before": "RAIN",
+   "word_after": "PLAY",
+   "dates": [
+    "06-15",
+    "09-20"
+   ],
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "MATCH",
+      "DELAYED."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "COVERS OFF."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "GALI NEVER CALLS IT OFF."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dadaji-window",
+   "yt_title": "Dadaji Ka Six! | DASHX Gali Cricket",
+   "hook": "Is baar khidki dadaji ne todi! 👴🏏",
+   "ball": "yellow",
+   "blocks": [
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "DADAJI IS BATTING."
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "SIX!",
+      "AGE? DO NOT ASK."
+     ]
+    },
+    {
+     "scene": "glass",
+     "lines": [
+      "KISNE MAARA?!"
+     ]
+    },
+    {
+     "scene": "run",
+     "lines": [
+      "DADAJI, BHAAGO!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "AGE IS",
+      "JUST A SCORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heat-play",
+   "yt_title": "Garmi Bowled! | DASHX Cricket",
+   "hook": "Garmi ho ya sardi, shaam ko match pakka! ☀️🏏",
+   "ball": "yellow",
+   "word_before": "HEAT",
+   "word_after": "PLAY",
+   "dates": [
+    "04-15",
+    "06-14"
+   ],
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "TOO HOT",
+      "OUTSIDE."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "BOWLED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "WAIT FOR EVENING."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "SUN DOWN. GAME ON."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delivery",
+   "yt_title": "Sabse Fast Delivery | DASHX Cricket",
+   "hook": "Is delivery ko OTP nahi chahiye! 📦⚡",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "meteor",
+     "lines": [
+      "YOUR DELIVERY",
+      "IS ON THE WAY."
+     ]
+    },
+    {
+     "scene": "stumps",
+     "lines": [
+      "DELIVERED!",
+      "AT MIDDLE STUMP."
+     ]
+    },
+    {
+     "scene": "window",
+     "lines": [
+      "WRONG",
+      "ADDRESS?"
+     ]
+    },
+    {
+     "scene": "glass",
+     "lines": [
+      "RETURN KARO!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "THIS ONE",
+      "WE KEEP."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue-game",
+   "yt_title": "Monday Bowled! | DASHX Cricket Tennis Ball",
+   "hook": "Monday ko bowled karne ka tarika! 😎🏏",
+   "ball": "yellow",
+   "word_before": "MOOD",
+   "word_after": "GOOD",
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "MONDAY.",
+      "AGAIN."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "FIXED!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "ONE OVER IS ENOUGH."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "BAD DAY? PLAY ONE OVER."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "last-ball-gone",
+   "yt_title": "Aakhri Ball Kho Gayi | DASHX",
+   "hook": "Aakhri ball kho gayi, ab kya hoga? 😱",
+   "ball": "red",
+   "blocks": [
+    {
+     "scene": "bat",
+     "lines": [],
+     "cap": "ONLY ONE BALL LEFT."
+    },
+    {
+     "scene": "sky",
+     "lines": [
+      "GONE!",
+      "NOT COMING BACK."
+     ]
+    },
+    {
+     "scene": "planet",
+     "lines": [
+      "STILL MISSING...",
+      "SEARCHING.",
+      "NEW HOME:",
+      "SPACE."
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "lines": [
+      "THIS IS WHY",
+      "WE CARRY MORE."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holi-play",
+   "yt_title": "Happy Holi! | DASHX Gali Cricket",
+   "hook": "Rang bhi, run bhi! Happy Holi 🎨🏏",
+   "ball": "red",
+   "word_before": "DULL",
+   "word_after": "HOLI",
+   "dates": [
+    "03-18",
+    "03-23"
+   ],
+   "blocks": [
+    {
+     "scene": "countdown",
+     "lines": [
+      "COLOURS FIRST.",
+      "THEN CRICKET."
+     ]
+    },
+    {
+     "scene": "bowled",
+     "lines": [
+      "RANG BARSE!"
+     ]
+    },
+    {
+     "scene": "rise",
+     "lines": [
+      "HAPPY HOLI."
+     ]
+    },
+    {
+     "scene": "end_city",
+     "lines": [
+      "COLOUR THE GALI."
+     ]
+    }
+   ]
+  }
+ ]
+}

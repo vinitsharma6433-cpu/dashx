@@ -11,10 +11,12 @@ on:
         description: "Test run: make and check the reels but do NOT push anything (reels are kept as a download only)"
         type: boolean
         default: true
-  # ENABLED (owner OK): every night at 02:00 IST it makes 2 reels (count 2, test_only OFF) and queues them for the next two free
+  # OFF since 2026-12-24 (owner OK): DASHX Cinema makes the daily reels now. This factory is the backup: autonomy/heal.py starts it when
+  # fewer than 2 reels are queued ahead. To make it nightly again, remove the # from the 2 schedule lines.
+  # When it was on: every night at 02:00 IST it made 2 reels (count 2, test_only OFF) and queues them for the next two free
   # slots, 12:30 and 20:30 IST. To pause: create a file named STOP_QUEUE in the repo root (or in reelfactory/), or comment these 2 lines out.
-  schedule:
-    - cron: "30 20 * * *"   # 20:30 UTC = 02:00 IST
+  # schedule:
+  #   - cron: "30 20 * * *"   # 20:30 UTC = 02:00 IST
 permissions:
   contents: write
   actions: write               # to restart the poster chain at the end
