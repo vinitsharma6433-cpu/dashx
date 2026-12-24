@@ -55,7 +55,7 @@ def make(story, lengths, path, seed=0, voice=None):
         t = T(.06); return filt(nz(.06), 7000, 15000) * np.exp(-t * 70)
 
     def whoosh(d, lo, hi, pk):
-        k = T(d) / d; return filt(nz(d), lo, hi) * np.where(k < pk, (k / pk) ** 2, ((1 - k) / (1 - pk)) ** 1.5)
+        k = T(d) / d; return filt(nz(d), min(lo, hi), max(lo, hi)) * np.where(k < pk, (k / pk) ** 2, ((1 - k) / (1 - pk)) ** 1.5)
 
     boom = lambda: kick(1.6, 190, 34, 2.6) + .5 * filt(nz(1.6), 60, 500) * np.exp(-T(1.6) * 4)
     bounce = lambda: kick(.3, 260, 85, 15) + .5 * filt(nz(.3), 300, 2500) * np.exp(-T(.3) * 45)
