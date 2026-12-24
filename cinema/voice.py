@@ -23,7 +23,7 @@ def sound_in(d):
         x = d.get("data")
         if isinstance(x, str) and len(x) > 5000:
             raw = base64.b64decode(x); rate = int((re.search(r"rate=(\d+)", str(d.get("mime_type") or d.get("mimeType") or "")) or [0, 24000])[1])
-            if raw[:4] == b"RIFF": rate = int.from_bytes(raw[24:28], "little"); k = raw.index(b"data") + 8; raw = raw[k:]
+            if raw[:4] == b"RIFF": rate = int.from_bytes(raw[24:28], "little"); k = raw.index(b"data") + 8; n = int.from_bytes(raw[k - 4:k], "little"); raw = raw[k:k + n] if 5000 < n <= len(raw) - k else raw[k:]    # what follows the sound is not sound
             return np.frombuffer(raw[:len(raw) // 2 * 2], "<i2").astype(np.float32) / 32768, rate
         d = list(d.values())
     if isinstance(d, list):
@@ -117,7 +117,7 @@ def speak(story, folder):
     if wav.exists() and info.exists() and (d := json.loads(info.read_text(encoding="utf-8")))["lines"] == lines: return wav, d["dur"]
     why = ""
     for voice in (story.get("voice", "Achird"), "Puck"):
-        x, sr = gemini(lines, voice); x = tidy(x, sr); x = x / np.abs(x).max() * .89
+        x, sr = gemini(lines, voice); x = tidy(x, sr); k = sr // 50; x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k); x = x / np.abs(x).max() * .89
         with wave.open(str(wav), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x * 32767).astype("<i2").tobytes())
         t = heard(wav); text = (t or {}).get("text", ""); same = 1 if t is None else difflib.SequenceMatcher(None, norm(text), norm("".join(lines)), autojunk=False).ratio(); print(f"voice {len(x) / sr:.1f}s, match {same:.2f}"); print("heard:", text)
         if same < .8 or len(re.findall("[A-Za-z]", text)) > 25: why = f"the voice says something else ({same:.2f})"; print(why); continue
