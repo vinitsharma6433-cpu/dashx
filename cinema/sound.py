@@ -114,6 +114,26 @@ def make(story, lengths, path, seed=0):
             put(F, s + 1.1, whoosh(.65, 500, 5000, .7), .35)
         elif name == "shelf":
             for i in range(11): put(F, s + .3 + i * .09, pizz(60 + [0, 2, 4, 5, 7, 9, 11, 12, 14, 16, 19][i]), .34, -.5 + i * .1)
+        elif name == "rolo":
+            put(F, s, boom(), .8); put(F, s + 1.6, boom(), .7)
+            for i in range(6): put(F, s + .3 + i * .13, kick(.18, 150, 70, 18), .5, (-1) ** i * .4)      # chest beat
+        elif name == "fort":
+            put(F, s, boom(), .5); put(F, s + .35, whoosh(2.4, 300, 3500, .4), .3)
+            for i, m in enumerate((57, 64, 69)): put(F, s + .1 + i * .18, brass(m, .5), .07)
+        elif name == "peak":
+            put(F, s, whoosh(1.4, 80, 700, .3), .45); put(F, s + .7, whoosh(1.9, 200, 2600, .75), .5); put(F, s + 2.5, boom(), .6)
+            for i in range(8): t = T(.12); put(F, s + rng.random() * 1.2, np.sin(2 * np.pi * np.cumsum(500 + 5000 * t) / SR) * np.exp(-t * 30), .12, rng.uniform(-.6, .6))      # bubbles
+        elif name == "deep":
+            put(F, s, whoosh(3.0, 80, 600, .4), .5)
+            for i in range(16): t = T(.12); put(F, s + rng.random() * 2.8, np.sin(2 * np.pi * np.cumsum(450 + 5000 * t) / SR) * np.exp(-t * 30), .13, rng.uniform(-.6, .6))      # bubbles
+        elif name == "dawn":
+            for i, m in enumerate((72, 76, 79, 84, 88)): put(F, s + .3 + i * .28, bell(m), .1, (-1) ** i * .4)
+            put(F, s, whoosh(2.8, 200, 2500, .8), .22)
+        elif name == "moon":
+            put(F, s, kick(.5, 170, 50, 8), .7); put(F, s + .75, boom(), .6); put(F, s + .8, whoosh(2.2, 150, 1200, .4), .25)
+        elif name == "tv":
+            t = T(1.5); put(F, s, filt(nz(1.5), 1500, 7000) * (.5 + .5 * np.sin(2 * np.pi * 9 * t)), .07); put(F, s + 1.55, bell(91, .8), .2); put(F, s + 1.55, boom(), .6)
+            for i in range(3): put(F, s + .62 + i * 1.25, bounce(), .4)
         elif name.startswith("end_"):
             put(F, s - .15, whoosh(.4, 600, 5000, .4), .3); put(F, s, kick(.6, 180, 45, 7), .7)
 

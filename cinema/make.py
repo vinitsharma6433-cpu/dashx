@@ -2,6 +2,7 @@
 
   python cinema/make.py list                     show the story bank and what is used
   python cinema/make.py check                    check every story (scenes, text, DASHX word rules), render nothing
+  python cinema/make.py ideas animals heart      questions from cinema/trivia (category, then a word) to turn into new fact stories; check each fact first
   python cinema/make.py stills ID                draw one picture per scene (fast preview)
   python cinema/make.py run --count 1            TEST: render + check, videos stay in cinema/out/, nothing is queued
   python cinema/make.py run --count 2 --queue    also copy passed reels to social/ and append them to poster/queue.json
@@ -140,12 +141,20 @@ def queue(done, now):
     q.write_bytes(new.encode("utf-8")); USED.write_text(json.dumps(u, indent=1) + "\n")
 
 
+def ideas(cat, word):
+    for f in sorted((HERE / "trivia" / "categories").iterdir()):
+        if cat and f.name != cat: continue
+        for q, a in re.findall(r"#Q (.+?)\n\^ (.+?)\n", f.read_text(encoding="utf-8", errors="replace"), re.S):
+            if not word or word.lower() in (q + a).lower(): print(f"[{f.name}] {' '.join(q.split())} => {a}")
+
+
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["list", "check", "stills", "run"]); ap.add_argument("id", nargs="?")
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["list", "check", "stills", "run", "ideas"]); ap.add_argument("id", nargs="?"); ap.add_argument("word", nargs="?")
     ap.add_argument("--count", type=int, default=1); ap.add_argument("--queue", action="store_true"); a = ap.parse_args()
     for f in ("STOP_QUEUE", "STOP_CINEMA"):
         if (REPO / f).exists(): print(f, "exists: nothing was done"); return 0
     now = dt.datetime.now(IST)
+    if a.cmd == "ideas": ideas(a.id, a.word); return 0
     if a.cmd == "list":
         u = used()
         for s in bank(): print(("used " + u[s["id"]][:10] if s["id"] in u else "ready          "), s["id"], "|", s["yt_title"], "|", s.get("dates", ""))
