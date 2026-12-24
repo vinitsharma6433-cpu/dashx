@@ -40,7 +40,7 @@ def http(url, body=None, headers=None, timeout=60, limit=3_000_000):
 class Models:
     """Two different large models: one writes, the other judges. A model that is gone, busy or out of quota is skipped."""
     def __init__(self):
-        self.calls = 0; self.cap = 60; self.web = (None, "", ""); g, m = os.environ.get("GROQ_API_KEY", ""), os.environ.get("GEMINI_API_KEY", ""); self.list = []
+        self.calls = 0; self.cap = 60; g, m = os.environ.get("GROQ_API_KEY", ""), os.environ.get("GEMINI_API_KEY", ""); self.list = []
         def names(url, key):
             try: return [x["id"].split("/", 1)[-1] if "models/" in x["id"] else x["id"] for x in json.loads(http(url + "/models", headers={"Authorization": "Bearer " + key}))["data"]]
             except Exception as e: print("model list failed:", type(e).__name__, getattr(e, "code", "")); return []
@@ -48,7 +48,7 @@ class Models:
             url = "https://api.groq.com/openai/v1"; have = names(url, g)
             print("groq offers:", ", ".join(sorted(have)))
             big = [n for n in have if re.search(r"(llama|qwen|kimi|mistral|deepseek|gemma|glm)", n) and max([int(x) for x in re.findall(r"(\d+)b\b", n)] + [70 if "kimi" in n else 0]) >= 27 and not re.search(r"guard|safeguard|tts|whisper|vision", n)]
-            self.list += [(n, url, g) for n in ["openai/gpt-oss-120b"] * ("openai/gpt-oss-120b" in have) + sorted(big, reverse=True)]; self.web = (next((n for n in ("groq/compound-mini", "groq/compound") if n in have), None), url, g)
+            self.list += [(n, url, g) for n in ["openai/gpt-oss-120b"] * ("openai/gpt-oss-120b" in have) + sorted(big, reverse=True)]
         if m:
             url = "https://generativelanguage.googleapis.com/v1beta/openai"
             have = sorted((n for n in names(url, m) if re.fullmatch(r"gemini-[\d.]+-flash", n)), reverse=True)
@@ -82,15 +82,6 @@ class Models:
         return None
 
 
-    def search(self, claim):
-        """Web addresses that a model with web search suggests. They count for nothing until prove() has read the page itself."""
-        n, url, key = self.web
-        if not n or n in self.dead or self.calls >= self.cap: return []
-        self.calls += 1
-        try: return re.findall(r"https://[^\s\"'<>)\]|]+", json.loads(http(url + "/chat/completions", {"model": n, "messages": [{"role": "user", "content": f"Find 5 web pages of museums, universities, governments, NASA, Britannica, National Geographic or BBC (not Wikipedia) that state this fact: {claim} Answer only with the full web addresses."}]}, {"Authorization": "Bearer " + key}, 90))["choices"][0]["message"]["content"])[:8]
-        except Exception as e: print("web search:", type(e).__name__, getattr(e, "code", "")); self.dead.add(n) if getattr(e, "code", 0) != 429 else time.sleep(20); return []
-
-
 # ---------------------------------------------------------------- the proof
 clean = lambda s: re.sub(r"\s+", " ", html.unescape(s)).strip()
 STOP = set("the a an of is are was were in on to and or its it that this than with for from by as at be has have had not no only most more which who what can one all".split())
@@ -113,8 +104,10 @@ def best(text, claim, n):
 
 def wiki(title):
     api = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "prop": "extracts|extlinks|pageprops", "explaintext": 1, "ellimit": 500, "redirects": 1, "titles": title})
-    try: p = next(iter(json.loads(http(api, timeout=20))["query"]["pages"].values()))
-    except Exception: return None
+    for i in range(4):
+        try: p = next(iter(json.loads(http(api, timeout=20))["query"]["pages"].values())); break
+        except Exception: time.sleep(6 * (i + 1))
+    else: return None
     if "extract" not in p or "disambiguation" in p.get("pageprops", {}): return None
     links = []
     for l in p.get("extlinks", []):
@@ -126,18 +119,58 @@ def wiki(title):
 def host(u): return (urllib.parse.urlparse(u).hostname or "").removeprefix("www.")
 
 
-def prove(m, claim, title, hints=()):
-    """[(url, sentence)] with Wikipedia and one other site, or the reason why not."""
+def papers(title):
+    """Short texts from two open archives: summaries of research papers (Europe PMC) and NASA's picture captions."""
+    out = []
+    try:
+        q = urllib.parse.urlencode({"query": f'TITLE:"{title}" AND LANG:eng AND HAS_ABSTRACT:y', "resultType": "core", "format": "json", "pageSize": 12, "sort": "CITED desc"})
+        for x in json.loads(http("https://www.ebi.ac.uk/europepmc/webservices/rest/search?" + q, timeout=25))["resultList"]["result"]:
+            if x.get("pmid"): out.append((f"https://pubmed.ncbi.nlm.nih.gov/{x['pmid']}/", clean(re.sub(r"<[^>]+>", " ", x.get("title", "") + ". " + x.get("abstractText", "")))))
+    except Exception: pass
+    try:
+        for x in json.loads(http("https://images-api.nasa.gov/search?" + urllib.parse.urlencode({"q": title, "media_type": "image", "page_size": 8}), timeout=25))["collection"]["items"]:
+            d = x["data"][0]; out.append((f"https://images.nasa.gov/details/{d['nasa_id']}", clean(re.sub(r"<[^>]+>", " ", d.get("description", "")))))
+    except Exception: pass
+    return out
+
+
+def gather(title, hints):
+    """[(url, text)]: Wikipedia first, then up to 5 other known sites that talk about the same subject. Or the reason why not."""
     w = wiki(title)
     if not w: return "no Wikipedia page"
-    links = sorted(w["links"], key=lambda u: -len(words(re.sub(r"[/_.-]", " ", u)) & words(claim + " " + title)))[:24]
-    pages = [(w["url"], best(clean(w["text"]), claim, 5))]
+    name = words(re.sub(r"\(.*?\)", "", w["title"])); text = clean(re.split(r"\n== *(See also|References|Notes|Gallery)", w["text"])[0])
+    links = sorted(w["links"], key=lambda u: -len(words(re.sub(r"[/_.-]", " ", u)) & name))[:24]
+    links = list(dict.fromkeys([str(u) for u in hints if str(u).startswith("https://") and TRUST.search(host(str(u))) and "wiki" not in host(str(u))][:5] + links))
+    with ThreadPoolExecutor(8) as ex: other = list(zip(links, ex.map(page, links)))
+    about = []
+    for u, t in other + papers(w["title"]):
+        ss = [x for x in re.split(r"(?<=[.!?])\s+", t) if 40 < len(x) < 450]; hit = [i for i, x in enumerate(ss) if len(words(x) & name) >= max(1, len(name) - 1)]
+        if hit: keep = sorted({j for i in hit[:14] for j in (i, i + 1) if j < len(ss)}); about.append((len(hit) * (3 if "pubmed" not in u else 1), u, " ".join(ss[j] for j in keep)[:3500]))
+    best_of, sites = [], []
+    for _, u, t in sorted(about, reverse=True):
+        if sites.count(host(u)) < 2: sites.append(host(u)); best_of.append((u, t))
+    return [(w["url"], text)] + best_of[:5] if best_of else f"no other site found ({len(links)} looked at)"
+
+
+def find(m, title, pages, have):
+    """The most surprising simple fact that Wikipedia and one other page both state."""
+    r = m.ask("write", "\n".join(f'<page n="{i}">{t[:7000 if i == 0 else 2200]}</page>' for i, (_, t) in enumerate(pages)) +
+              f'\n\nSubject: {title}. Find the ONE most surprising simple fact, the kind an Indian teenager would tell a friend, that page 0 states AND at least one other page states too. '
+              f'One short sentence of at most 16 words, only one idea, without numbers, dates or person names. It must stay true next year and be safe for children. It must not be close to these we already have: {have}. '
+              'Answer {"claim": "the fact, or empty when there is none that is really surprising", "surprise": 1 to 10}')
+    c = clean(str((r or {}).get("claim") or ""))
+    if not r: return None, "no writer"
+    if len(c) < 15 or not isinstance(r.get("surprise"), int) or r["surprise"] < 7: return None, f"nothing surprising on two sites ({c[:80]})"
+    if AVOID.search(c) or re.search(r"\d", c): return None, "avoided topic or number: " + c
+    return c, ""
+
+
+def prove(m, claim, pages):
+    """[(url, sentence)] with Wikipedia and one other site, or the reason why not."""
+    pages = [(u, best(t, claim, 5 if i == 0 else 3)) for i, (u, t) in enumerate(pages)]
     if not pages[0][1]: return "Wikipedia does not say it"
-    links = [u for u in dict.fromkeys([str(u) for u in hints] + m.search(claim)) if u.startswith("https://") and TRUST.search(host(u)) and "wiki" not in host(u)][:10] + links
-    with ThreadPoolExecutor(8) as ex: pages += [(u, best(t, claim, 2)) for u, t in zip(links, ex.map(page, links))]
-    others = sorted((p for p in pages[1:] if p[1]), key=lambda p: -max(len(words(s) & words(claim)) for s in p[1]))[:5]
-    if not others: return f"no second site ({len(links)} looked at)"
-    pages = pages[:1] + others
+    wurl = pages[0][0]; pages = [p for p in pages if p[1]]
+    if len(pages) < 2: return "no second site says it"
     r = m.ask("judge", f'CLAIM: {claim}\n\n' + "\n".join(f'<page n="{i}">{" ".join(s)}</page>' for i, (_, s) in enumerate(pages)) +
               '\n\nWhich pages clearly state this WHOLE claim? A page that states only a part, says "may" or "thought to", or disagrees does not count. Be strict. '
               'Answer {"wrong": true or false (does any page contradict the claim, or is it a known myth or disputed?), "proof": [{"n": page number, "sentence": "the proving sentence copied letter by letter"}]}')
@@ -149,8 +182,8 @@ def prove(m, claim, title, hints=()):
         except Exception: continue
         k = intake.norm(q.get("sentence", ""))
         if len(k) > 25 and k in intake.norm(" ".join(ss)): ok[u] = clean(q["sentence"])
-    if w["url"] not in ok: return "Wikipedia does not prove it"
-    if len(ok) < 2: return "no second site proves it"
+    if wurl not in ok: return "Wikipedia does not prove it"
+    if len({host(u) for u in ok}) < 2: return "no second site proves it"
     return list(ok.items())[:3]
 
 
@@ -226,15 +259,19 @@ def main():
             if len(added) >= a.want or m.calls > m.cap - 5: break
             part = [r for c in CATS for r in [x for x in rows if x[0] == c][rnd * 25:(rnd + 1) * 25]]
             r = m.ask("write", "Quiz questions with answers:\n" + "\n".join(f"{i}. {q} => {x}" for i, (_, q, x) in enumerate(part)) +
-                      f"\n\nPick the 5 that make the most surprising TRUE facts for Indian teenagers, the kind they would tell a friend: strange animals, places, space, inventions, old times. You may use a stronger well known fact about the same subject than the answer itself. Never a word meaning, a date, a list, a count or who invented what. Skip common school knowledge, films, sport, anything that changes with time, disputed firsts, and anything close to these we already have: {have}. "
-                      'Answer {"picks": [{"n": number, "claim": "one exact English sentence with the full surprising fact", "wikipedia": "title of the English Wikipedia article that states it", "slug": "one or two words", "pages": ["3 or 4 full https addresses of pages on Britannica, National Geographic, NASA, BBC, a museum or a university that state it"]}]}')
+                      f"\n\nPick the 6 whose SUBJECT hides the most surprising facts for Indian teenagers: strange animals, places, space, nature, inventions, old cities. Skip words and their meaning, films, sport, people, dates, and subjects close to these we already have: {have}. "
+                      'Answer {"picks": [{"n": number, "wikipedia": "exact title of the English Wikipedia article about the subject", "slug": "one or two words", "pages": ["3 or 4 full https addresses of pages about it on NASA, National Geographic, BBC, animaldiversity.org, UNESCO, a museum or a university"]}]}')
             for x in part: tried[intake.norm(x[1])] = day
-            for p in (r or {}).get("picks", [])[:5]:
-                if len(added) >= a.want: break
-                try: row = part[int(p["n"])][1:]; claim, title = clean(p["claim"])[:300], str(p["wikipedia"])[:100]; sid = "fact-" + re.sub(r"[^a-z0-9]+", "-", p["slug"].lower()).strip("-")[:30]
+            for p in (r or {}).get("picks", [])[:6]:
+                if len(added) >= a.want or m.calls > m.cap - 5: break
+                try: row = part[int(p["n"])][1:]; title = str(p["wikipedia"])[:100]; sid = "fact-" + re.sub(r"[^a-z0-9]+", "-", p["slug"].lower()).strip("-")[:30]
                 except Exception: continue
-                if sid in seen or AVOID.search(claim): print("SKIP", claim); continue
-                proof = prove(m, claim, title, p.get("pages") or [])
+                if sid in seen: print("SKIP", sid); continue
+                pages = gather(title, p.get("pages") or [])
+                if isinstance(pages, str): print("DROP", title, "|", pages); continue
+                claim, why = find(m, title, pages, have)
+                if why: print("DROP", title, "|", why); continue
+                proof = prove(m, claim, pages)
                 if isinstance(proof, str): print("DROP", claim, "|", proof); continue
                 last = [s["blocks"][0]["scene"] for s in bank["stories"][-3:]]; s = write(m, claim, proof, st.lengths, qs, seen, ", ".join(last), row, sid)
                 if isinstance(s, str): print("DROP", claim, "|", s); continue
