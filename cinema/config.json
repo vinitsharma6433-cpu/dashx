@@ -1,5 +1,13 @@
 {
-  "slots": ["12:30", "20:30"],
-  "networks": ["youtube", "instagram", "facebook"],
-  "product_every": 4
+  "slots": [
+    "12:30",
+    "20:30"
+  ],
+  "networks": [
+    "youtube",
+    "instagram",
+    "facebook"
+  ],
+  "product_every": 4,
+  "ahead": 10
 }

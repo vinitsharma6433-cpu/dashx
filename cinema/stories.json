@@ -34,7 +34,8 @@
       "BOOKS CLOSED. GALI OPEN."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "up-and-down",
@@ -74,7 +75,8 @@
       "EVEN THE SKY PLAYS."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-mars",
@@ -117,7 +119,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-erebus",
@@ -164,7 +167,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-sunrise",
@@ -194,7 +198,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-steam-metro",
@@ -232,7 +237,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "meeting-window",
@@ -266,7 +272,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-antikythera",
@@ -301,7 +308,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-burhanpur",
@@ -341,7 +349,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "lazy-sunday",
@@ -376,7 +385,8 @@
       "FOLLOW FOR A NEW TIP DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-shooting-star",
@@ -417,7 +427,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-first-match",
@@ -452,7 +463,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-near-sun",
@@ -487,7 +499,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "new-tenant",
@@ -521,7 +534,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-enceladus",
@@ -561,7 +575,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-red-falls",
@@ -600,7 +615,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "cold-bowled",
@@ -639,7 +655,8 @@
       "NEW TIP TOMORROW. FOLLOW."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-venus",
@@ -670,7 +687,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-white-ball",
@@ -700,7 +718,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-olympus",
@@ -739,7 +758,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-two-rivers",
@@ -785,7 +805,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-tardigrade",
@@ -825,7 +846,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "slow-fast",
@@ -860,7 +882,8 @@
       "FOLLOW FOR A NEW TIP DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-okavango",
@@ -899,7 +922,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-mercury",
@@ -934,7 +958,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-everest",
@@ -975,7 +1000,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "rain-play",
@@ -1014,7 +1040,8 @@
       "NEW TIP TOMORROW. FOLLOW."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-io",
@@ -1049,7 +1076,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-old-shark",
@@ -1090,7 +1118,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-jupiter-day",
@@ -1131,7 +1160,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "heat-play",
@@ -1170,7 +1200,8 @@
       "FOLLOW FOR A NEW TIP DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-phonautograph",
@@ -1209,7 +1240,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-lonar",
@@ -1249,7 +1281,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "eleven-balls",
@@ -1300,7 +1333,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-ganymede",
@@ -1336,7 +1370,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-sundial",
@@ -1375,7 +1410,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "blue-game",
@@ -1410,7 +1446,8 @@
       "FOLLOW. PLAY BETTER DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-moon-dark",
@@ -1451,7 +1488,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-dholavira",
@@ -1497,7 +1535,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "red-moon",
@@ -1527,7 +1566,8 @@
       "FOLLOW. PLAY BETTER DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-virga",
@@ -1567,7 +1607,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-titan",
@@ -1603,7 +1644,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "holi-play",
@@ -1642,7 +1684,8 @@
       "FOLLOW FOR A NEW TIP DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-wood-frog",
@@ -1688,7 +1731,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-sargasso",
@@ -1726,7 +1770,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "alien-umpire",
@@ -1763,7 +1808,8 @@
       "NEW TIP TOMORROW. FOLLOW."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-september",
@@ -1802,7 +1848,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-moon-golf",
@@ -1838,7 +1885,8 @@
       "FOLLOW FOR A NEW FACT DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "mobile-bowled",
@@ -1885,7 +1933,8 @@
       "FOLLOW. PLAY BETTER DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-three-ways",
@@ -1924,7 +1973,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-baikal",
@@ -1966,7 +2016,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "satellite",
@@ -2001,7 +2052,8 @@
       "NEW TIP TOMORROW. FOLLOW."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-flamingo",
@@ -2048,7 +2100,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-old-coins",
@@ -2087,7 +2140,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "work-play",
@@ -2134,7 +2188,8 @@
       "FOLLOW. PLAY BETTER DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-mariana",
@@ -2174,7 +2229,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "homework-meteor",
@@ -2216,7 +2272,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-diomede",
@@ -2262,7 +2319,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-caspian",
@@ -2302,7 +2360,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "moon-shot",
@@ -2342,7 +2401,8 @@
       "FOLLOW FOR A NEW TIP DAILY."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-atacama",
@@ -2381,7 +2441,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "delivery",
@@ -2423,7 +2484,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-india-name",
@@ -2469,7 +2531,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-toad",
@@ -2509,7 +2572,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "sorry-letter",
@@ -2548,7 +2612,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-toy-train",
@@ -2593,7 +2658,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-polar-bear",
@@ -2633,7 +2699,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-ocean-cable",
@@ -2674,7 +2741,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-barren",
@@ -2720,7 +2788,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-step-pyramid",
@@ -2759,7 +2828,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "last-ball-gone",
@@ -2795,7 +2865,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-two-stumps",
@@ -2836,7 +2907,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-icefish",
@@ -2875,7 +2947,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-bees",
@@ -2914,7 +2987,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-wombat",
@@ -2961,7 +3035,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-platypus",
@@ -3001,7 +3076,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "six-to-window",
@@ -3047,7 +3123,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-moa",
@@ -3094,7 +3171,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-octopus",
@@ -3130,7 +3208,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-hummingbird",
@@ -3170,7 +3249,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-namib",
@@ -3216,7 +3296,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-mantis",
@@ -3255,7 +3336,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-pompeii",
@@ -3299,7 +3381,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-glassfrog",
@@ -3344,7 +3427,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "fact-cuttlefish",
@@ -3388,7 +3472,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "dadaji-window",
@@ -3439,7 +3524,8 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "cricket"
   },
   {
    "id": "fact-pangolin",
@@ -3484,12 +3570,12 @@
       "FOLLOW FOR MORE."
      ]
     }
-   ]
+   ],
+   "kind": "fact"
   },
   {
    "id": "talk-two-stumps",
    "kind": "cricket",
-   "hold": true,
    "yt_title": "Cricket Mein Pehle Do Hi Stump The! | DASHX",
    "hook": "Do stump, aur gend beech se nikal jaati thi! Phir aaya teesra stump. 🏏😲",
    "ball": "red",
@@ -3578,7 +3664,6 @@
   },
   {
    "id": "talk-gold-volcano",
-   "hold": true,
    "yt_title": "Ye Pahad Roz Sona Ugalta Hai! | DASHX",
    "hook": "Antarctica ka ek jwalamukhi hawa mein asli sone ke kan udaata hai! 🌋✨",
    "ball": "red",
@@ -3711,7 +3796,6 @@
   {
    "id": "talk-lonar",
    "kind": "fact",
-   "hold": true,
    "yt_title": "Aasmaan Se Patthar Gira, Jheel Ban Gayi | DASHX",
    "hook": "Maharashtra ki Lonar jheel antariksh se aaye patthar ne banayi! ☄️",
    "ball": "red",
@@ -3808,7 +3892,6 @@
   {
    "id": "talk-long-match",
    "kind": "cricket",
-   "hold": true,
    "yt_title": "Match Itna Lamba, Jahaaz Nikalne Laga! | DASHX",
    "hook": "Das din khele, phir bhi match draw! Kyunki ghar ka jahaaz nikal raha tha. 🚢🏏",
    "ball": "red",
@@ -3907,7 +3990,6 @@
   {
    "id": "talk-tape-swing",
    "kind": "cricket",
-   "hold": true,
    "yt_title": "Aadhi Ball Par Tape, Phir Dekh Jaadu! | DASHX",
    "hook": "Tennis ball swing kaise hoti hai? Aadhi ball par tape laga ke dekh! 🎾🌀",
    "ball": "red",
@@ -4002,7 +4084,6 @@
   {
    "id": "talk-wood-frog",
    "kind": "fact",
-   "hold": true,
    "yt_title": "Ye Mendhak Baraf Ban Ke Bhi Zinda! | DASHX",
    "hook": "Sardi mein jam jaata hai, garmi mein phir kood padta hai! 🐸❄️",
    "ball": "red",
@@ -4098,7 +4179,6 @@
   {
    "id": "talk-mariana",
    "kind": "fact",
-   "hold": true,
    "yt_title": "Everest Bhi Is Khaai Mein Doob Jaye! | DASHX",
    "hook": "Samundar ki sabse gehri khaai, jahan Everest bhi gaayab ho jaye! 🌊",
    "ball": "red",
@@ -4193,7 +4273,6 @@
   {
    "id": "talk-old-bat",
    "kind": "cricket",
-   "hold": true,
    "yt_title": "Ye Hockey Nahi, Cricket Ka Bat Hai! | DASHX",
    "hook": "Purane zamane ka cricket bat mudi hui stick jaisa tha! 🏏😮",
    "ball": "red",
@@ -4282,7 +4361,6 @@
   {
    "id": "talk-first-match",
    "kind": "cricket",
-   "hold": true,
    "yt_title": "Pehla International Match Kisne Khela? | DASHX",
    "hook": "India nahi, England nahi. Jawab sunke dimaag ghoom jayega! 🏏🤯",
    "ball": "red",
@@ -4364,7 +4442,6 @@
   {
    "id": "talk-olympus",
    "kind": "fact",
-   "hold": true,
    "yt_title": "Everest Se Bhi Dhai Guna Ooncha Pahad! | DASHX",
    "hook": "Ye pahad dharti par nahi, Mangal grah par hai! 🌋🔴",
    "ball": "red",
@@ -4466,7 +4543,6 @@
   {
    "id": "talk-two-islands",
    "kind": "fact",
-   "hold": true,
    "yt_title": "Yahan Aaj Hai, Saamne Wale Taapu Par Kal! | DASHX",
    "hook": "Do taapu, beech mein thoda sa paani, aur tareekh alag! 🏝️📅",
    "ball": "red",
@@ -4562,7 +4638,6 @@
   {
    "id": "talk-cold-ball",
    "kind": "cricket",
-   "hold": true,
    "yt_title": "Sardi Mein Ball Kam Kyun Uchhalti Hai? | DASHX",
    "hook": "Ball kharaab nahi hai bhai, thand ka khel hai! ❄️🎾",
    "ball": "red",
@@ -4650,7 +4725,6 @@
   {
    "id": "talk-yellow-ball",
    "kind": "cricket",
-   "hold": true,
    "yt_title": "Tennis Ball Peeli Kyun Hoti Hai? | DASHX",
    "hook": "Pehle safed thi! Rang badla TV ne. 📺🎾",
    "ball": "yellow",
@@ -4739,7 +4813,6 @@
   {
    "id": "talk-india-name",
    "kind": "fact",
-   "hold": true,
    "yt_title": "India Naam Kahan Se Aaya? | DASHX",
    "hook": "Ye naam kisi raja ne nahi, ek nadi ne diya! 🇮🇳🌊",
    "ball": "red",

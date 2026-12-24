@@ -120,17 +120,30 @@ def inspect(mp4, total):
     return bad
 
 
-def pick(count, today, only=None, talking=False):
-    u = used(); rows = [s for s in bank() if (s["id"] == only if only else s["id"] not in u)]
-    if only: return rows
-    md = today.strftime("%m-%d"); live = []
-    for s in rows:
-        if talking and (s.get("hold") or not s["blocks"][0].get("say")): continue      # only reels with a voice are posted (owner, 2026-12-24); "hold" waits for the owner's OK
-        w = s.get("dates")                                   # ["12-24","12-25"] = only on these days
-        if w and not (w[0] <= md <= w[1]): continue
-        live.append((0 if w else 1, s))
-    live = [s for _, s in sorted(live, key=lambda x: x[0])]
-    return live[:count]
+def fits(s, md): w = s.get("dates"); return not w or w[0] <= md <= w[1]          # ["12-24","12-25"] = only on these days
+
+
+def pick(count, today, only=None):
+    """Stories for a test run."""
+    if only: return [s for s in bank() if s["id"] == only]
+    u = used(); return sorted((s for s in bank() if s["id"] not in u and fits(s, today.strftime("%m-%d"))), key=lambda s: not s.get("dates"))[:count]
+
+
+def ready():
+    """Stories the nightly run may post: with a voice (owner, 2026-12-24), not used yet, not on "hold"."""
+    u = used(); return [s for s in bank() if s["id"] not in u and s["blocks"][0].get("say") and not s.get("hold")]
+
+
+def wanted(when):
+    """One cricket and one fact reel a day; which of them comes at 12:30 swaps every day (test plan from 2026-12-28)."""
+    d = dt.datetime.fromisoformat(when); noon = d.hour < 16
+    return "cricket" if noon == ((d.date() - dt.date(2026, 12, 28)).days % 2 == 0) else "fact"
+
+
+def choose(rows, when):
+    """The next story for this slot, or None. The wanted kind first, any other kind when that has run out."""
+    ok = [s for s in rows if fits(s, when[5:10])]
+    return next(iter(sorted(ok, key=lambda s: (not s.get("dates"), s.get("kind", "fact") != wanted(when)))), None)
 
 
 def with_product(s, n, stage, force=False):
@@ -143,16 +156,26 @@ def with_product(s, n, stage, force=False):
     stage.g.evaluate("n=>loadProduct(n)", p["img"]); print("PRODUCT", s["id"], "ends with", p["lines"][0]); return new
 
 
-def queue(done, now):
+def queued():
+    """(text of poster/queue.json, its posts, settings)"""
+    from factory import queue as fq
+    old = (REPO / "poster" / "queue.json").read_bytes().decode("utf-8")
+    return old, json.loads(old)["posts"], {**fq.load_config(), **json.loads((HERE / "config.json").read_text())}
+
+
+def open_slots(now, most):
+    """The slots to fill tonight: the queue is kept "ahead" posts long, so one bad night never leaves a day empty."""
+    from factory import queue as fq
+    _, posts, cfg = queued(); whens = [p["when"] for p in posts if not p.get("skipped")]
+    coming = sum(dt.datetime.fromisoformat(w) > now for w in whens); n = min(most, cfg.get("ahead", 10) - coming); print(coming, "posts are waiting in the queue")
+    return fq.free_slots(whens, now, cfg, n) if n > 0 else []
+
+
+def queue(done):
     from factory import queue as fq, seo
-    q = REPO / "poster" / "queue.json"; old = q.read_bytes().decode("utf-8"); posts = json.loads(old)["posts"]
-    cfg = {**fq.load_config(), **json.loads((HERE / "config.json").read_text())}
-    names = {p["media"].rsplit("/", 1)[-1] for p in posts}
-    done = [(s, m) for s, m in done if m.name not in names and not (REPO / "social" / m.name).exists()]
-    entries = []
-    for (s, m), when in zip(done, fq.free_slots([p["when"] for p in posts if not p.get("skipped")], now, cfg, len(done))):
-        w = s.get("dates")
-        if w and not (w[0] <= when[5:10] <= w[1]): print(f"NOT QUEUED {s['id']}: next free slot {when} is outside its dates"); continue
+    old, posts, cfg = queued(); names = {p["media"].rsplit("/", 1)[-1] for p in posts}; entries = []
+    for s, m, when in done:
+        if m.name in names or (REPO / "social" / m.name).exists(): print("NOT QUEUED, already there:", m.name); continue
         yt, ig = fq.captions_for(s["hook"])
         entries.append((s, m, {"title": f"{m.stem} DASHX", "yt_title": fq.youtube_title(s["yt_title"]), "media": cfg["pages_base"] + m.name, "when": when, "networks": cfg["networks"],
                                "caption": yt, "captions": {"youtube": yt, "instagram": ig, "facebook": ig}, "comments": [seo.first_comment() + (f"\n\nIs reel wala {s['product']['lines'][0]}: {s['product']['link']}" if s.get("product") else "")], "status": "scheduled"}))
@@ -160,7 +183,7 @@ def queue(done, now):
     new = fq.append_entries(old, [e for _, _, e in entries]); fq.verify_append_only(old, new, len(entries))
     u = used()
     for s, m, e in entries: shutil.copy2(m, REPO / "social" / m.name); u[s["id"]] = e["when"]; print("QUEUED", s["id"], e["when"])
-    q.write_bytes(new.encode("utf-8")); USED.write_text(json.dumps(u, indent=1) + "\n")
+    (REPO / "poster" / "queue.json").write_bytes(new.encode("utf-8")); USED.write_text(json.dumps(u, indent=1) + "\n")
 
 
 def ideas(cat, word):
@@ -189,25 +212,32 @@ def main():
             for s in bank():
                 p = text_problems(s, st.lengths); n += bool(p); print("FAIL" if p else "ok  ", s["id"], "; ".join(p))
             return 1 if n else 0
-        todo = pick(a.count, now + dt.timedelta(days=0), a.id, talking=a.queue)
-        if not todo: print("::warning::no unused story fits today (only stories with a voice are queued), add stories to cinema/stories.json"); return 0
+        def one(s, n):
+            """Make one reel. The video, or None when a check failed: a bad reel never stops the others."""
+            try:
+                s = with_product(s, n, st, a.product); p = text_problems(s, st.lengths)
+                if not p: mp4, total = render(st, s, zlib.crc32(s["id"].encode())); p = inspect(mp4, total)
+            except Exception as e: p = [f"{type(e).__name__}: {e}"]
+            if p: print("FAILED", s["id"], "; ".join(p)); st.err.clear(); return None
+            print("PASSED", s["id"], f"{total:.1f}s", mp4); return s, mp4
+        if a.queue:
+            slots, rows, done, tries = open_slots(now, a.count), ready(), [], 0
+            for when in slots:
+                while tries < len(slots) + 3 and (s := choose(rows, when)):           # after a failed reel the next story takes its place; it is tried again another night
+                    rows.remove(s); tries += 1; r = one(s, len(used()) + len(done))
+                    if r: done.append((*r, when)); break
+            if done: queue(done)
+            print(f"{len(done)} of {len(slots)} reels made and queued, {len(ready())} voice stories left")
+            if len(done) < len(slots): print("::error::fewer reels than planned")
+            return 1 if len(done) < len(slots) else 0
+        todo = pick(a.count, now, a.id)
+        if not todo: print("::warning::no unused story, add stories to cinema/stories.json"); return 0
         if a.cmd == "stills":
             OUT.mkdir(exist_ok=True); st.load(todo[0]); t = 0
             for i, b in enumerate(todo[0]["blocks"]):
                 d = st.lengths[b["scene"]][0]; (OUT / f"still-{i}.jpg").write_bytes(st.frame(t + d * .72)); t += d
             return 0
-        done, failed = [], 0
-        for i, s in enumerate(todo):
-            s = with_product(s, len(used()) + i, st, a.product); p = text_problems(s, st.lengths)
-            if not p:
-                try: mp4, total = render(st, s, zlib.crc32(s["id"].encode())); p = inspect(mp4, total)
-                except Exception as e: p = [f"{type(e).__name__}: {e}"]              # one bad reel must not lose the others
-            if p: failed += 1; print("FAILED", s["id"], "; ".join(p))
-            else: done.append((s, mp4)); print("PASSED", s["id"], f"{total:.1f}s", mp4)
-    if a.queue and done: queue(done, now)
-    left = sum(s["id"] not in used() for s in bank())
-    if left < 6: print(f"::warning::only {left} cinema stories left, add more to cinema/stories.json")
-    return 1 if failed else 0
+        return 0 if all([one(s, len(used()) + i) for i, s in enumerate(todo)]) else 1
 
 
 if __name__ == "__main__": sys.exit(main())

@@ -19,7 +19,7 @@ on:
       story:
         description: "Test only: make this story (id from cinema/stories.json)"
         default: ""
-  # ON (owner OK, 2026-12-24): every night at 01:15 IST it makes 2 reels and queues them for the next free 12:30 and 20:30 IST slots.
+  # ON (owner OK, 2026-12-24): every night at 01:15 IST it fills the queue up to "ahead" posts (cinema/config.json), normally 2 reels, up to 4 after a bad night.
   schedule:
     - cron: "45 19 * * *"
 permissions:
@@ -34,7 +34,7 @@ jobs:
     timeout-minutes: 60
     env:
       PYTHONUTF8: "1"
-      COUNT: ${{ github.event.inputs.count || '2' }}
+      COUNT: ${{ github.event.inputs.count || '4' }}
       TEST_ONLY: ${{ github.event.inputs.test_only || 'false' }}
     steps:
       - uses: actions/checkout@v4
