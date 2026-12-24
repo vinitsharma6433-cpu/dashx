@@ -12,6 +12,10 @@ on:
         description: "Test run: make and check, do NOT queue or push anything (download only)"
         type: boolean
         default: true
+      product:
+        description: "Test only: end the reel(s) with a product ad"
+        type: boolean
+        default: false
   # ON (owner OK, 2026-12-24): every night at 01:15 IST it makes 2 reels and queues them for the next free 12:30 and 20:30 IST slots.
   schedule:
     - cron: "45 19 * * *"
@@ -46,7 +50,7 @@ jobs:
         id: make
         run: |
           case "$COUNT" in 1|2|3|4) ;; *) echo "::error::count must be 1 to 4"; exit 1;; esac
-          if [ "$TEST_ONLY" = "true" ]; then python cinema/make.py run --count "$COUNT"; else python cinema/make.py run --count "$COUNT" --queue; fi
+          if [ "$TEST_ONLY" = "true" ]; then python cinema/make.py run --count "$COUNT" ${{ github.event.inputs.product == 'true' && '--product' || '' }}; else python cinema/make.py run --count "$COUNT" --queue; fi
       - name: Save the queue
         if: always() && env.TEST_ONLY != 'true'
         run: |

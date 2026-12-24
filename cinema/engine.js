@@ -97,6 +97,24 @@ function sceneE(t){const u=t-11.2;X.save();X.translate(540,900);const z=1.18+.01
  const b=back(P(u,.4,.8));if(u>.4)bow(540,y-h*sc+212*sc,1.05*b);X.drawImage(vig,0,0);
  words('GIFT THE GAME.',335,154,t,11.3,99);const q=eo(P(u,.8,1.25));if(q>0){X.globalAlpha=q;const ww=500,wh=ww*I.word.height/I.word.width;X.drawImage(I.word,540-ww/2,1378+(1-q)*30,ww,wh);X.font='42px Po';X.textAlign='center';X.fillStyle='#ffe2a8';X.shadowColor='#000';X.shadowBlur=14;X.fillText('by Nav Durga Sports, Meerut',540,1572+(1-q)*30);X.shadowBlur=0;X.globalAlpha=1}
  const f=1-P(t,11.2,11.45);if(f>0){X.fillStyle=`rgba(255,225,170,${f*.6})`;X.fillRect(0,0,W,H)}}
+// ---------- a real product (cinema/products.json): a big ball flies in and knocks the photo card into place ----------
+function prod(t){const p=OPT.prod||{},im=I['p/'+(p.img||'').split('.')[0]],red=p.ball=='red',ballImg=(ORIG||I)[red?'spin':'spiny'],hit=.62;
+ const g=X.createLinearGradient(0,0,0,H);(red?['#1c2f6e','#13204f','#080e28']:['#3a1a6b','#27114c','#10061f']).forEach((c,i)=>g.addColorStop(i/2,c));X.fillStyle=g;X.fillRect(0,0,W,H);
+ X.save();X.translate(540,960);X.rotate(t*.07);for(let i=0;i<16;i++){X.rotate(6.2832/16);X.fillStyle='rgba(255,255,255,.045)';X.beginPath();X.moveTo(0,0);X.lineTo(1500,-150);X.lineTo(1500,150);X.fill()}X.restore();
+ add(()=>{G(red?'red':'green',540,960,900,.35);G('gold',540,960,620,.4);const r=R(5);for(let i=0;i<34;i++){const x=r()*W,y=((r()*H-t*(40+r()*90))%H+H)%H;B('gold',x,y,5+r()*20,.25+.3*Math.sin(t*3+i))}});
+ X.save();shake(t,hit,20,.4);
+ if(im){const k=back(P(t,hit-.05,hit+.5)),q=P(t,hit-.05,hit+.12),sw=Math.sin((t-hit)*7)*Math.exp(-Math.max(0,t-hit)*2.6),s=Math.min(760/im.width,860/im.height),w=im.width*s,h=im.height*s,z=1+.012*Math.sin(t*2);
+  if(q>0){X.save();X.translate(540+(1-k)*380,975);X.rotate(.05*Math.sin(t*1.3)+sw*.16+(1-k)*.5);X.transform(Math.cos(sw*.7),0,0,1,0,0);X.scale(z*(.35+.65*k),z*(.35+.65*k));X.globalAlpha=q;
+   X.shadowColor='rgba(0,0,0,.55)';X.shadowBlur=60;X.shadowOffsetY=34;X.fillStyle='#fff';X.beginPath();X.roundRect(-w/2-26,-h/2-26,w+52,h+52,46);X.fill();X.shadowColor='transparent';
+   X.beginPath();X.roundRect(-w/2,-h/2,w,h,28);X.clip();X.drawImage(im,-w/2,-h/2,w,h);const u=P(t,1.5,2.3);if(u>0&&u<1){X.rotate(.35);const a=lerp(-w,w,u),l=X.createLinearGradient(a-130,0,a+130,0);l.addColorStop(0,'rgba(255,255,255,0)');l.addColorStop(.5,'rgba(255,255,255,.55)');l.addColorStop(1,'rgba(255,255,255,0)');X.fillStyle=l;X.fillRect(-w*1.5,-h,w*3,h*2)}X.restore()}}
+ // the ball: from far away to the card, then it rolls round to the front and stays spinning
+ if(t<hit){const k=P(t,0,hit),e=k*k;spinY(t*40,lerp(-160,560,k),lerp(300,980,k)-240*Math.sin(Math.PI*k),lerp(330,190,e),1,ballImg)}
+ else{const k=io(P(t,hit,hit+.95)),x=lerp(560,205,k),b=Math.abs(Math.cos(P(t,hit,hit+1.5)*7.85))*(1-P(t,hit,hit+1.5)),y=lerp(980,1478,k)-190*b;X.fillStyle='rgba(0,0,0,.35)';X.beginPath();X.ellipse(x,1622,130-60*b,24-10*b,0,0,7);if(k>.6)X.fill();spinY(t*(30-16*k),x,y,lerp(190,142,k),1,ballImg)}
+ X.restore();flash(t,hit,.12,'255,250,220');
+ dpop('PROD ONE',300,128,t,hit+.25,99);dpop('PROD TWO',430,84,t,hit+.65,99,'#ffe14a');
+ const a=P(t,1.7,2.1);if(a>0){X.save();X.globalAlpha=a;X.fillStyle='#fff';X.beginPath();X.roundRect(392,1508,560,104,52);X.fill();X.fillStyle='#14306e';X.font='46px Po';X.textAlign='center';X.textBaseline='middle';X.fillText('Flipkart par milega',672,1563);X.restore()}
+ logo(t,1.9,1690,360,'#fff3cf')}
+
 window.frame=t=>{X=C;X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;(t<3.2?sceneA:t<4.8?sceneB:t<8?sceneC:t<11.2?sceneD:sceneE)(t);return cv.toDataURL('image/jpeg',.93)};window.ready=init().then(()=>1);
 
 // ---------- shared ----------
@@ -322,13 +340,14 @@ const BLOCKS={
  planet:[planet,0,4.6,['A NEW RED PLANET?','LOOK CLOSER.','DISCOVERED IN','MEERUT.']],meteor:[planet,4.6,7.2,['NEXT STOP:','YOUR GALI.']],stumps:[planet,7.2,10,['OUT','OF THIS WORLD.']],
  countdown:[ny,0,3.6,['LAST BALL','OF THE YEAR.']],bowled:[ny,3.6,5.6,['BOWLED!']],rise:[ny,5.6,9.6,['NEW INNINGS.']],
  window:[win,0,2.9,['EVERY GALI HAS','THAT ONE WINDOW.']],glass:[win,2.9,5.8,['KISKI BALL HAI?!']],run:[win,5.8,7.5,['BHAAGO!']],shelf:[win,7.5,9.9,['AUNTY NOW HAS 11.']],
- end_gift:[xmas,11.2,14.8,['GIFT THE GAME.']],end_city:[ny,9.6,13.2,['NEW YEAR. NEW OVER.']],end_space:[planet,10,13.6,['YOUR GALI. YOUR GALAXY.']],end_rays:[win,9.9,13.5,['GOOD THING IT','COMES IN 12.']]};
+ end_gift:[xmas,11.2,14.8,['GIFT THE GAME.']],end_city:[ny,9.6,13.2,['NEW YEAR. NEW OVER.']],end_space:[planet,10,13.6,['YOUR GALI. YOUR GALAXY.']],end_rays:[win,9.9,13.5,['GOOD THING IT','COMES IN 12.']],end_product:[prod,0,4.4,['PROD ONE','PROD TWO']]};
 window.lengths=()=>Object.fromEntries(Object.entries(BLOCKS).map(([k,b])=>[k,[+(b[2]-b[1]).toFixed(3),b[3].length]]));
 let ST=null,ORIG=null;
 window.setStory=s=>{ST=s;let t=0;for(const b of s.blocks){b.t0=t;t+=BLOCKS[b.scene][2]-BLOCKS[b.scene][1]}
  const K={red:['ball','spin','pack'],yellow:['bally','spiny','packy']}[s.ball];ORIG||=Object.fromEntries(['ball','spin','pack','bally','spiny','packy'].map(k=>[k,I[k]]));const pick=K.map(k=>ORIG[k]);[I.ball,I.spin,I.pack]=pick;[I.bally,I.spiny,I.packy]=pick;
  OPT.sleigh=!!s.sleigh;OPT.w1=s.word_before||'2026';OPT.w2=s.word_after||'2027';return +t.toFixed(3)};
-window.at=t=>{let b=ST.blocks[0];for(const q of ST.blocks)if(t>=q.t0-1e-6)b=q;const[f,a,e,slots]=BLOCKS[b.scene],u=t-b.t0;OPT.bg=b.bg;OPT.pose=b.pose;for(const k in TXT)delete TXT[k];slots.forEach((s,i)=>TXT[s]=(b.lines||[])[i]??'');
+window.at=t=>{let b=ST.blocks[0];for(const q of ST.blocks)if(t>=q.t0-1e-6)b=q;const[f,a,e,slots]=BLOCKS[b.scene],u=t-b.t0;OPT.bg=b.bg;OPT.pose=b.pose;OPT.prod=b;for(const k in TXT)delete TXT[k];slots.forEach((s,i)=>TXT[s]=(b.lines||[])[i]??'');
  X=C;X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.filter='none';X.globalCompositeOperation='source-over';f(Math.min(a+u,e-.001));
  if(b.cap){const d=e-a;if(b.t0==0)text(b.cap,540,430,140,{a:1-P(u,d-.12,d)});else words(b.cap,430,140,u,.1,d+.05)}return cv.toDataURL('image/jpeg',.93)};
+window.loadProduct=n=>load('p/'+n);
 window.ready=window.ready.then(async()=>{await Promise.all(['bally.webp','spiny.webp','packy.webp','gullyc.jpg','space.jpg','rolo.webp','rolo-think.webp','rolo-shock.webp','rolo-laugh.webp','rolo-point.webp','ancient.webp','ice.webp','lab.webp','volcano.webp','desert.webp'].map(load));for(let i=0;i<150;i++)await new Promise(r=>{const m=new Image;m.onload=()=>{pl[i]=m;r()};m.src=`a/pl/${i}.jpg`});return 1});

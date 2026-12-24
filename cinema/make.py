@@ -60,6 +60,7 @@ def text_problems(s, lengths):
         n = lengths[b["scene"]][1]
         if len(b.get("lines", [])) != n: out.append(f"{b['scene']} needs {n} line(s)")
     if not s["blocks"][-1]["scene"].startswith("end_"): out.append("the last scene must be an end_ scene")
+    if s["blocks"][-1]["scene"] == "end_product" and not s["blocks"][-1].get("img"): out.append("end_product is added by the machine, use another end_ scene")
     b0 = s["blocks"][0]
     if not (b0.get("cap") or any(b0.get("lines", []))): out.append("the first scene needs text")
     d = sum(lengths[b["scene"]][0] for b in s["blocks"] if b["scene"] in lengths)
@@ -121,6 +122,16 @@ def pick(count, today, only=None):
     return live[:count]
 
 
+def with_product(s, n, stage, force=False):
+    """Every config "product_every"-th reel ends with a real product (4 = one reel every second day; 0 = never). The next product each time, see products.json."""
+    every = json.loads((HERE / "config.json").read_text()).get("product_every", 0); f = HERE / "products.json"
+    if not f.exists() or not (force or every and n % every == every - 1): return s
+    rows = json.loads(f.read_text(encoding="utf-8")); p = rows[n // (every or 1) % len(rows)]
+    new = {**s, "blocks": s["blocks"][:-1] + [{"scene": "end_product", "lines": p["lines"], "img": p["img"], "ball": p["ball"]}], "product": p}
+    if text_problems(new, stage.lengths) or not (HERE / "a" / "p" / p["img"]).exists(): print("::warning::product ad left out:", p["img"]); return s
+    stage.g.evaluate("n=>loadProduct(n)", p["img"]); print("PRODUCT", s["id"], "ends with", p["lines"][0]); return new
+
+
 def queue(done, now):
     from factory import queue as fq, seo
     q = REPO / "poster" / "queue.json"; old = q.read_bytes().decode("utf-8"); posts = json.loads(old)["posts"]
@@ -133,7 +144,7 @@ def queue(done, now):
         if w and not (w[0] <= when[5:10] <= w[1]): print(f"NOT QUEUED {s['id']}: next free slot {when} is outside its dates"); continue
         yt, ig = fq.captions_for(s["hook"])
         entries.append((s, m, {"title": f"{m.stem} DASHX", "yt_title": fq.youtube_title(s["yt_title"]), "media": cfg["pages_base"] + m.name, "when": when, "networks": cfg["networks"],
-                               "caption": yt, "captions": {"youtube": yt, "instagram": ig, "facebook": ig}, "comments": [seo.first_comment()], "status": "scheduled"}))
+                               "caption": yt, "captions": {"youtube": yt, "instagram": ig, "facebook": ig}, "comments": [seo.first_comment() + (f"\n\nIs reel wala {s['product']['lines'][0]}: {s['product']['link']}" if s.get("product") else "")], "status": "scheduled"}))
     if not entries: return
     new = fq.append_entries(old, [e for _, _, e in entries]); fq.verify_append_only(old, new, len(entries))
     u = used()
@@ -150,7 +161,7 @@ def ideas(cat, word):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["list", "check", "stills", "run", "ideas"]); ap.add_argument("id", nargs="?"); ap.add_argument("word", nargs="?")
-    ap.add_argument("--count", type=int, default=1); ap.add_argument("--queue", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--count", type=int, default=1); ap.add_argument("--queue", action="store_true"); ap.add_argument("--product", action="store_true", help="end every reel of this run with a product"); a = ap.parse_args()
     for f in ("STOP_QUEUE", "STOP_CINEMA"):
         if (REPO / f).exists(): print(f, "exists: nothing was done"); return 0
     now = dt.datetime.now(IST)
@@ -175,8 +186,8 @@ def main():
                 d = st.lengths[b["scene"]][0]; (OUT / f"still-{i}.jpg").write_bytes(st.frame(t + d * .72)); t += d
             return 0
         done, failed = [], 0
-        for s in todo:
-            p = text_problems(s, st.lengths)
+        for i, s in enumerate(todo):
+            s = with_product(s, len(used()) + i, st, a.product); p = text_problems(s, st.lengths)
             if not p:
                 mp4, total = render(st, s, zlib.crc32(s["id"].encode())); p = inspect(mp4, total)
             if p: failed += 1; print("FAILED", s["id"], "; ".join(p))
