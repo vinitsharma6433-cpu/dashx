@@ -6620,7 +6620,13 @@
       },
       "notes": {
         "yt_video_id": "Gb-0mwfFS88",
-        "fb_video_id": "1865463167937846"
+        "fb_video_id": "1865463167937846",
+        "yt_comment": [
+          "ok"
+        ],
+        "yt_like": "ok",
+        "yt_engage_tries": 1,
+        "yt_engaged": true
       }
     },
     {
