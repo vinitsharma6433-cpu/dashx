@@ -1,0 +1,60 @@
+name: DASHX Cinema Stories
+# The machine writes its own fact stories from OpenTriviaQA (cinema/trivia) and proves each one on Wikipedia and a second known site: see cinema/auto.py.
+# It only adds to cinema/stories.json, and only while fewer than 100 stories are unused. It never makes or posts a reel.
+# To pause: create a file named STOP_CINEMA in the repo root.
+on:
+  workflow_dispatch:
+    inputs:
+      want:
+        description: "How many stories to add (1 to 4)"
+        default: "2"
+      dry_run:
+        description: "Dry run: only show the stories in the log, change nothing"
+        type: boolean
+        default: true
+  # schedule:   (switched on after the first dry run is read)
+  #   - cron: "15 22 * * *"   # 03:45 IST, after the nightly reels
+permissions:
+  contents: write
+concurrency:
+  group: dashx-cinema-stories
+  cancel-in-progress: false
+jobs:
+  stories:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      PYTHONUTF8: "1"
+      WANT: ${{ github.event.inputs.want || '3' }}
+      DRY: ${{ github.event.inputs.dry_run || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+      - name: Write and prove new stories
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          case "$WANT" in 1|2|3|4) ;; *) echo "::error::want must be 1 to 4"; exit 1;; esac
+          if [ "$DRY" = "true" ]; then python cinema/auto.py --want "$WANT" --dry; else python cinema/auto.py --want "$WANT"; fi
+      - name: Save the stories
+        if: env.DRY != 'true'
+        run: |
+          python cinema/make.py check > check.txt || { grep FAIL check.txt; echo "::error::the bank has a bad story, nothing saved"; exit 1; }
+          git config user.name "dashx-cinema"
+          git config user.email "dashx-cinema@users.noreply.github.com"
+          git add cinema/stories.json cinema/auto_tried.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Cinema: new stories written and checked by the machine"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 6))
+          done
+          echo "::error::could not push the stories"; exit 1
