@@ -58,15 +58,20 @@ def text_problems(s, lengths):
     for b in s["blocks"]:
         if b["scene"] not in lengths: out.append(f"unknown scene {b['scene']}"); continue
         n = lengths[b["scene"]][1]
-        if len(b.get("lines", [])) != n: out.append(f"{b['scene']} needs {n} line(s)")
+        if not b.get("say") and len(b.get("lines", [])) != n: out.append(f"{b['scene']} needs {n} line(s)")
     if not s["blocks"][-1]["scene"].startswith("end_"): out.append("the last scene must be an end_ scene")
     if s["blocks"][-1]["scene"] == "end_product" and not s["blocks"][-1].get("img"): out.append("end_product is added by the machine, use another end_ scene")
     b0 = s["blocks"][0]
-    if not (b0.get("cap") or any(b0.get("lines", []))): out.append("the first scene needs text")
+    if not (b0.get("cap") or b0.get("text") or any(b0.get("lines", []))): out.append("the first scene needs text")
     d = sum(lengths[b["scene"]][0] for b in s["blocks"] if b["scene"] in lengths)
-    if not 10 <= d <= 20: out.append(f"length {d:.1f}s (must be 10-20s)")
+    talk = [b.get("say", "") for b in s["blocks"]]
+    if any(talk):
+        if not all(talk): out.append("every scene needs a voice line")
+        if not 300 <= len("".join(talk)) <= 640: out.append(f"voice text has {len(''.join(talk))} letters (must be 300-640, about 30-55 seconds)")
+        if not all(b.get("text") for b in s["blocks"]): out.append("every scene needs its Hinglish text")
+    elif not 10 <= d <= 20: out.append(f"length {d:.1f}s (must be 10-20s)")
     words = [s.get("yt_title", ""), s.get("hook", ""), s.get("word_before", ""), s.get("word_after", "")]
-    for b in s["blocks"]: words += [" ".join(b.get("lines", [])), b.get("cap", "")]
+    for b in s["blocks"]: words += [" ".join(b.get("lines", [])), b.get("cap", ""), b.get("say", ""), " ".join(b.get("text", []))]
     for w in words: out += [f"'{w}': {p}" for p in fq.banned_problems(w)]
     return out
 
@@ -77,7 +82,12 @@ def ff(*a): return subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *map(st
 def render(stage, s, seed):
     import sound
     OUT.mkdir(exist_ok=True); name = f"cine-{s['id']}"
-    total = stage.load(s); sound.make(s, stage.lengths, OUT / f"{name}.wav", seed)
+    vo = None
+    if s["blocks"][0].get("say"):
+        import voice
+        vo, dur = voice.speak(s, OUT); s = {**s, "blocks": [{**b, "dur": d} for b, d in zip(s["blocks"], dur)]}
+        if not 28 <= sum(dur) <= 58: raise RuntimeError(f"voice reel is {sum(dur):.0f}s, must be 28-58s")
+    total = stage.load(s); sound.make(s, stage.lengths, OUT / f"{name}.wav", seed, vo)
     silent = OUT / f"{name}.silent.mp4"
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS), "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
                           "-c:v", "libx264", "-crf", "23", "-preset", "medium", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", str(silent)], stdin=subprocess.PIPE)

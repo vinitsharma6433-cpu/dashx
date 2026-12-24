@@ -3485,6 +3485,136 @@
      ]
     }
    ]
+  },
+  {
+   "id": "talk-gold-volcano",
+   "yt_title": "Ye Pahad Roz Sona Ugalta Hai! | DASHX",
+   "hook": "Antarctica ka ek jwalamukhi hawa mein asli sone ke kan udaata hai! 🌋✨",
+   "ball": "red",
+   "source": [
+    "https://watchers.news/epicenter/scientists-found-microscopic-gold-in-mount-erebuss-plume-and-antarctic-air-1-000-km-away/",
+    "https://earthobservatory.nasa.gov/images/87444/mount-erebus-antarctica",
+    "https://www.sciencealert.com/?p=206681"
+   ],
+   "blocks": [
+    {
+     "scene": "volcano",
+     "fx": "gold",
+     "cam": [
+      735,
+      930,
+      1.0,
+      1.25
+     ],
+     "say": "सुन भाई, दुनिया में एक ऐसा पहाड़ है, जो हवा में सोना उड़ाता है। हाँ, असली सोना!",
+     "text": [
+      "SUN BHAI!",
+      "EK AISA PAHAD HAI",
+      "JO SONA UDAATA HAI",
+      "ASLI SONA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "volcano",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "मैंने भी पहली बार सुना, तो यकीन नहीं हुआ।",
+     "text": [
+      "MUJHE BHI YAKEEN",
+      "NAHI HUA!"
+     ]
+    },
+    {
+     "scene": "ice",
+     "say": "ये पहाड़ अंटार्कटिका में है, जहाँ चारों तरफ बस बर्फ ही बर्फ है। इसका नाम है, माउंट एरेबस।",
+     "text": [
+      "YE ANTARCTICA MEIN HAI",
+      "CHAARON TARAF BARF",
+      "NAAM HAI MOUNT EREBUS"
+     ]
+    },
+    {
+     "scene": "lake",
+     "cam": [
+      540,
+      1060,
+      1.0,
+      1.2
+     ],
+     "say": "बाहर जमा देने वाली ठंड, और अंदर, पिघले हुए लावा की पूरी एक झील!",
+     "text": [
+      "BAHAR JAMA DENE WALI THAND",
+      "ANDAR LAVA KI JHEEL!"
+     ]
+    },
+    {
+     "scene": "volcano",
+     "fx": "gold",
+     "cam": [
+      735,
+      930,
+      1.35,
+      1.6
+     ],
+     "say": "इसी लावा से गर्म गैस निकलती है, और उसके साथ, सोने के बहुत छोटे-छोटे कण भी बाहर आ जाते हैं।",
+     "text": [
+      "LAVA SE GARAM GAS NIKALTI HAI",
+      "USKE SAATH",
+      "SONE KE CHHOTE KAN!"
+     ]
+    },
+    {
+     "scene": "lab",
+     "fx": "big",
+     "say": "वैज्ञानिकों ने नापा, तो पता चला, रोज़ करीब अस्सी ग्राम सोना!",
+     "text": [
+      "SCIENTISTS NE NAAPA",
+      "ROZ KAREEB",
+      "ASSI GRAM SONA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "ice",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "अब तू बोलेगा, चल भाई, झोला उठा, सोना भरकर लाते हैं!",
+     "text": [
+      "CHAL BHAI, JHOLA UTHA!",
+      "SONA BHARKAR LAATE HAIN"
+     ]
+    },
+    {
+     "scene": "ice",
+     "fx": "wind",
+     "cam": [
+      540,
+      1100,
+      1.25,
+      1.1
+     ],
+     "say": "पर रुक! ये सोना धूल जैसा बारीक है। हवा इसे सैकड़ों किलोमीटर दूर उड़ा ले जाती है।",
+     "text": [
+      "PAR RUK!",
+      "DHOOL JAISA BAAREEK HAI",
+      "HAWA DOOR UDA LE JAATI HAI"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "यानी सोना है, पर हाथ नहीं आता! ऐसी बातें रोज़ सुननी हैं, तो फॉलो कर ले भाई।",
+     "text": [
+      "SONA HAI, HAATH NAHI AATA!",
+      "ROZ NAYI BAAT",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
   }
  ]
 }

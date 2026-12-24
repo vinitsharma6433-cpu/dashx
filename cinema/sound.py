@@ -8,9 +8,10 @@ T = lambda d: np.arange(int(d * SR)) / SR
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 
 
-def make(story, lengths, path, seed=0):
+def make(story, lengths, path, seed=0, voice=None):
     rng = np.random.default_rng(seed)
-    total = sum(lengths[b["scene"]][0] for b in story["blocks"])
+    sec = lambda b: b.get("dur") or lengths[b["scene"]][0]
+    total = sum(map(sec, story["blocks"])); talk = bool(voice)
     N = int(round(total * SR))
     M, F = np.zeros((N, 2)), np.zeros((N, 2))
 
@@ -69,7 +70,10 @@ def make(story, lengths, path, seed=0):
 
     # ---- effects of each scene (times are measured from the start of the scene) ----
     def fx(name, s):
-        if name == "ornament":
+        if name == "lake":
+            put(F, s, boom(), .7); put(F, s, whoosh(3.3, 40, 300, .5), .9)
+            for i in range(9): put(F, s + .2 + i * .4 + rng.random() * .2, kick(.22, 120, 260, 14), .3, rng.uniform(-.5, .5))
+        elif name == "ornament":
             put(F, s + 1.15, whoosh(.65, 400, 3000, .5), .3); put(F, s + 3.0, bell(96, .4), .12); put(F, s + 3.0, filt(nz(.12), 2000, 9000) * np.exp(-T(.12) * 70), .6)
         elif name == "bat":
             put(F, s, whoosh(.52, 500, 3500, .92), .25); put(F, s + .52, bounce(), .8); put(F, s + 1.12, whoosh(.48, 600, 5000, .95), .6, .5)
@@ -154,7 +158,7 @@ def make(story, lengths, path, seed=0):
 
     s, quiet, starts = 0.0, [], []
     for b in story["blocks"]:
-        fx(b["scene"], s); starts.append((b["scene"], s)); d = lengths[b["scene"]][0]
+        fx(b["scene"], s); starts.append((b["scene"], s)); d = sec(b)
         if b["scene"] == "glass": quiet.append((s, s + d))          # the joke needs silence
         s += d
 
@@ -162,7 +166,7 @@ def make(story, lengths, path, seed=0):
     beat = 60 / float(rng.choice([112, 120, 128, 136])); root = int(rng.choice([57, 59, 60, 62, 64]))
     minor = starts[0][0] in ("planet", "meteor"); prog = [[0, 9, 5, 7], [0, 5, 9, 7], [0, 7, 9, 5]][rng.integers(3)] if not minor else [[0, 8, 3, 10], [0, 3, 8, 7]][rng.integers(2)]
     scale = [0, 2, 4, 7, 9, 12, 14, 16] if not minor else [0, 3, 5, 7, 10, 12, 15, 17]
-    voice = {"bells": bell, "pizz": pizz}[story.get("music", "pizz")]
+    tone = {"bells": bell, "pizz": pizz}[story.get("music", "pizz")]
     motif = [int(rng.integers(0, 6))]
     for _ in range(7): motif.append(int(np.clip(motif[-1] + rng.choice([-2, -1, 1, 1, 2]), 0, 7)))
     rest = set(rng.choice(np.arange(1, 8), 2, replace=False).tolist())
@@ -179,14 +183,18 @@ def make(story, lengths, path, seed=0):
                 if i % 4 == 2: put(M, t, snare(), .24)
                 put(M, t, hat(), .18 if i % 2 else .1)
                 if i % 2 == 0 or i % 8 == 7: put(M, t, pluck(ch - 24, .3), .2)
-            if (i % 8) not in rest: put(M, t, voice(root + 12 + scale[motif[i % 8]]), .17 if full else .22, .2 * (-1) ** i)
+            if (i % 8) not in rest: put(M, t, tone(root + 12 + scale[motif[i % 8]]), .17 if full else .22, .2 * (-1) ** i)
         i += 1; t = i * beat / 2
     for j, n in enumerate((0, 4 if not minor else 3, 7, 12)): put(M, total - .75, bell(root + 12 + n, .75), .1, (-1) ** j * .3)
 
     n = int(1.7 * SR); ir = rng.standard_normal((n, 2)) * np.exp(-np.arange(n) / SR * 3.8)[:, None]
     ir = sosfilt(butter(2, [300, 6000], "band", fs=SR, output="sos"), ir, axis=0); ir /= np.sqrt((ir ** 2).sum(0))
-    x = M + F; x = x + .2 * np.stack([fftconvolve(x[:, c], ir[:, c])[:N] for c in (0, 1)], 1)
+    x = M * (.8 if talk else 1) + F; x = x + .2 * np.stack([fftconvolve(x[:, c], ir[:, c])[:N] for c in (0, 1)], 1)
     k = int(.5 * SR); x[-k:] *= np.linspace(1, 0, k)[:, None] ** 1.5
     x = np.tanh(x / np.percentile(np.abs(x), 99.9) * 1.05)
+    if talk:                                                   # the voice on top, the music steps back while someone talks
+        sr, v = wavfile.read(str(voice)); v = v.astype(float) / 32768; v = np.interp(np.arange(int(len(v) * SR / sr)) * sr / SR, np.arange(len(v)), v)[:N]; v = np.pad(v, (0, N - len(v)))
+        w = int(.12 * SR); env = np.convolve(np.abs(v), np.ones(w) / w, "same"); duck = 1 - .62 * np.clip(env / .05, 0, 1); w = int(.2 * SR); duck = np.convolve(np.pad(duck, w, "edge"), np.ones(w) / w, "same")[w:-w]
+        x = x * .30 * duck[:, None] + v[:, None] * .95; x = np.tanh(x)
     wavfile.write(str(path), SR, (x * .85 * 32767).astype(np.int16))
     return total
