@@ -73,6 +73,25 @@ def make(story, lengths, path, seed=0, voice=None):
         if name == "lake":
             put(F, s, boom(), .7); put(F, s, whoosh(3.3, 40, 300, .5), .9)
             for i in range(9): put(F, s + .2 + i * .4 + rng.random() * .2, kick(.22, 120, 260, 14), .3, rng.uniform(-.5, .5))
+        elif name == "two_stumps":
+            for i in range(3): put(F, s + i * 1.9, whoosh(1.1, 400, 3500, .7), .6)
+        elif name == "three_stumps":
+            put(F, s + .9, whoosh(.4, 500, 4000, .9), .6); put(F, s + 1.3, kick(.4, 200, 60, 10), .9); put(F, s + 3.1, boom(), 1.0); put(F, s + 3.2, crowd(), .3)
+        elif name in ("old_bat", "new_bat"):
+            for i in range(3): crack(s + i * 2.2 + 1.21, .7)
+        elif name == "ship":
+            t = T(1.5); put(F, s + .2, sum(np.sin(2 * np.pi * f * t) for f in (110, 138, 165)) * np.minimum(1, t / .15) * np.minimum(1, (1.5 - t) / .3), .22); put(F, s, whoosh(5, 100, 700, .5), .5)
+        elif name == "air":
+            put(F, s, whoosh(5, 300, 2600, .4), .6)
+        elif name == "cold":
+            for i in range(3): put(F, s + i * 3.2 + .62, bounce(), .9); put(F, s + i * 3.2 + 1.3, bounce(), .5); put(F, s + i * 3.2 + 1.63, bounce(), .6)
+        elif name in ("frog_ice", "islands", "islands_ice"):
+            put(F, s, whoosh(4.5, 300, 2400, .4), .35); put(F, s + .3, bell(98, .6), .12); put(F, s + 1.1, bell(93, .6), .1)
+        elif name == "frog_wake":
+            for i in range(4): put(F, s + 1.3 + i * .63, kick(.25, 90, 45, 12), .9)
+            for i in range(3): put(F, s + 3.1 + i * 1.1, pizz(76 + 3 * i), .5)
+        elif name == "crater":
+            put(F, s, whoosh(4, 80, 500, .4), .8)
         elif name == "ornament":
             put(F, s + 1.15, whoosh(.65, 400, 3000, .5), .3); put(F, s + 3.0, bell(96, .4), .12); put(F, s + 3.0, filt(nz(.12), 2000, 9000) * np.exp(-T(.12) * 70), .6)
         elif name == "bat":

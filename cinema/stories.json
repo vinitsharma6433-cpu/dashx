@@ -3487,6 +3487,96 @@
    ]
   },
   {
+   "id": "talk-two-stumps",
+   "kind": "cricket",
+   "hold": true,
+   "yt_title": "Cricket Mein Pehle Do Hi Stump The! | DASHX",
+   "hook": "Do stump, aur gend beech se nikal jaati thi! Phir aaya teesra stump. 🏏😲",
+   "ball": "red",
+   "source": [
+    "https://en.wikipedia.org/wiki/Lumpy_Stevens",
+    "https://www.earlycricket.uk/index.php/evolution-of-bowling-bat-and-stumps/"
+   ],
+   "blocks": [
+    {
+     "scene": "two_stumps",
+     "say": "भाई, पहले क्रिकेट में सिर्फ दो स्टंप होते थे। और गेंद? सीधी बीच में से निकल जाती थी!",
+     "text": [
+      "PEHLE SIRF DO STUMP THE!",
+      "GEND SEEDHI",
+      "BEECH SE NIKAL JAATI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "fort",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "मतलब, गेंदबाज़ ने कमाल की गेंद डाली, और बल्लेबाज़ फिर भी नॉट आउट!",
+     "text": [
+      "KAMAAL KI GEND",
+      "PHIR BHI NOT OUT!"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "बात है इंग्लैंड की, करीब ढाई सौ साल पुरानी। एक मैच में ये एक ही बल्लेबाज़ के साथ तीन बार हुआ।",
+     "text": [
+      "ENGLAND KI BAAT HAI",
+      "DHAI SAU SAAL PURANI",
+      "EK MATCH MEIN TEEN BAAR!"
+     ]
+    },
+    {
+     "scene": "two_stumps",
+     "cam": [
+      540,
+      1180,
+      1.1,
+      1.3
+     ],
+     "say": "गेंद तीन बार बीच से निकली, और एक भी गिल्ली नहीं गिरी। सोच, उस गेंदबाज़ का क्या हाल हुआ होगा!",
+     "text": [
+      "TEEN BAAR BEECH SE NIKLI",
+      "EK BHI GILLI NAHI GIRI",
+      "GENDBAAZ KA KYA HAAL HUA!"
+     ]
+    },
+    {
+     "scene": "three_stumps",
+     "say": "सब बोले, ये तो नाइंसाफी है। और फिर बीच में लगा दिया गया, तीसरा स्टंप!",
+     "text": [
+      "YE TOH NAINSAAFI HAI!",
+      "PHIR AAYA",
+      "TEESRA STUMP!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "dawn",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "तो अगली बार मिडिल स्टंप उड़े, तो उस बेचारे गेंदबाज़ को याद कर लेना।",
+     "text": [
+      "MIDDLE STUMP UDE",
+      "TOH USE YAAD KARNA!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "क्रिकेट की ऐसी अनसुनी बातें रोज़ चाहिए, तो फॉलो कर ले भाई।",
+     "text": [
+      "CRICKET KI ANSUNI BAATEIN",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
    "id": "talk-gold-volcano",
    "hold": true,
    "yt_title": "Ye Pahad Roz Sona Ugalta Hai! | DASHX",
@@ -3612,6 +3702,1138 @@
      "text": [
       "SONA HAI, HAATH NAHI AATA!",
       "ROZ NAYI BAAT",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "talk-lonar",
+   "kind": "fact",
+   "hold": true,
+   "yt_title": "Aasmaan Se Patthar Gira, Jheel Ban Gayi | DASHX",
+   "hook": "Maharashtra ki Lonar jheel antariksh se aaye patthar ne banayi! ☄️",
+   "ball": "red",
+   "source": [
+    "https://science.nasa.gov/earth/earth-observatory/lonar-crater-india-8654/",
+    "https://maharashtratourism.gov.in/nature/lonar-crater/"
+   ],
+   "blocks": [
+    {
+     "scene": "meteor",
+     "say": "आसमान से एक पत्थर गिरा, और महाराष्ट्र में इतना बड़ा गड्ढा बना, कि आज वहाँ पूरी झील है!",
+     "text": [
+      "AASMAAN SE PATTHAR GIRA",
+      "BADA GADDHA BANA",
+      "AAJ WAHAN JHEEL HAI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "space",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "रुक रुक, ये फिल्म की कहानी नहीं है। ये सच में हुआ था!",
+     "text": [
+      "YE FILM NAHI HAI",
+      "SACH MEIN HUA THA!"
+     ]
+    },
+    {
+     "scene": "meteor",
+     "cam": [
+      540,
+      900,
+      1.15,
+      1.35
+     ],
+     "say": "हज़ारों साल पहले अंतरिक्ष से एक चट्टान आई, बंदूक की गोली से भी कई गुना तेज़।",
+     "text": [
+      "HAZAARON SAAL PEHLE",
+      "ANTARIKSH SE CHATTAN AAYI",
+      "GOLI SE BHI TEZ!"
+     ]
+    },
+    {
+     "scene": "crater",
+     "say": "ज़मीन से टकराई, तो करीब दो किलोमीटर चौड़ा गड्ढा बन गया। फिर धीरे धीरे उसमें पानी भर गया।",
+     "text": [
+      "ZAMEEN SE TAKRAYI",
+      "DO KILOMETRE CHAUDA GADDHA",
+      "PHIR PAANI BHAR GAYA"
+     ]
+    },
+    {
+     "scene": "crater",
+     "cam": [
+      540,
+      1080,
+      1.2,
+      1.45
+     ],
+     "say": "इसका नाम है, लोनार झील। और इसका पानी भी अजीब है, समंदर जैसा खारा, और साबुन जैसा चिकना!",
+     "text": [
+      "NAAM HAI LONAR JHEEL",
+      "PAANI KHAARA BHI",
+      "SAABUN JAISA BHI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "sea",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "मतलब नहाने जाओ, तो साबुन घर पर छोड़ जाओ!",
+     "text": [
+      "NAHANE JAO",
+      "SAABUN GHAR PAR CHHODO!"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "महाराष्ट्र का कोई दोस्त है? उसे ये रील भेज, और फॉलो कर ले भाई।",
+     "text": [
+      "MAHARASHTRA WALE DOST KO",
+      "YE REEL BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-long-match",
+   "kind": "cricket",
+   "hold": true,
+   "yt_title": "Match Itna Lamba, Jahaaz Nikalne Laga! | DASHX",
+   "hook": "Das din khele, phir bhi match draw! Kyunki ghar ka jahaaz nikal raha tha. 🚢🏏",
+   "ball": "red",
+   "source": [
+    "https://www.espncricinfo.com/magazine/content/story/393923.html",
+    "https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1938%E2%80%9339"
+   ],
+   "blocks": [
+    {
+     "scene": "ship",
+     "say": "एक क्रिकेट मैच इतना लंबा चला, कि टीम का घर जाने वाला जहाज़ ही निकलने लगा!",
+     "text": [
+      "MATCH ITNA LAMBA CHALA",
+      "KI TEAM KA JAHAAZ",
+      "NIKALNE LAGA!"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "साल उन्नीस सौ उनतालीस। इंग्लैंड की टीम साउथ अफ्रीका में टेस्ट मैच खेल रही थी।",
+     "text": [
+      "SAAL UNNEES SAU UNTAALEES",
+      "ENGLAND KI TEAM",
+      "SOUTH AFRICA MEIN THI"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "dawn",
+     "pose": [
+      "think",
+      "shock"
+     ],
+     "say": "उस मैच में दिनों की कोई गिनती नहीं थी। नियम था, जब तक कोई जीते नहीं, खेलते रहो!",
+     "text": [
+      "DINON KI GINTI NAHI THI",
+      "JAB TAK KOI JEETE NAHI",
+      "KHELTE RAHO!"
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "पाँच दिन गए, सात दिन गए, मैच दस दिन तक खिंच गया। बीच में बारिश भी आ गई!",
+     "text": [
+      "PAANCH DIN GAYE",
+      "SAAT DIN GAYE",
+      "MATCH DAS DIN CHALA!"
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "इंग्लैंड को जीत के लिए बस बयालीस रन चाहिए थे, और पाँच विकेट हाथ में थे।",
+     "text": [
+      "JEET KE LIYE BAS",
+      "BAYAALEES RUN CHAHIYE THE"
+     ]
+    },
+    {
+     "scene": "ship",
+     "cam": [
+      620,
+      1150,
+      1.15,
+      1.35
+     ],
+     "say": "पर जहाज़ किसी का इंतज़ार नहीं करता। टीम को मैच बीच में छोड़कर निकलना पड़ा!",
+     "text": [
+      "PAR JAHAAZ RUKTA NAHI",
+      "MATCH BEECH MEIN CHHODA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "sea",
+     "pose": [
+      "shock",
+      "laugh"
+     ],
+     "say": "दस दिन की मेहनत, और नतीजा? मैच ड्रॉ!",
+     "text": [
+      "DAS DIN KI MEHNAT",
+      "NATEEJA? MATCH DRAW!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "तेरी गली का सबसे लंबा मैच कितना चला? कमेंट में बता, और फॉलो कर ले।",
+     "text": [
+      "TERI GALI KA LAMBA MATCH?",
+      "COMMENT MEIN BATA",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-tape-swing",
+   "kind": "cricket",
+   "hold": true,
+   "yt_title": "Aadhi Ball Par Tape, Phir Dekh Jaadu! | DASHX",
+   "hook": "Tennis ball swing kaise hoti hai? Aadhi ball par tape laga ke dekh! 🎾🌀",
+   "ball": "red",
+   "source": [
+    "https://www.physics.usyd.edu.au/~cross/TRAJECTORIES/Sports%20Balls.pdf",
+    "https://www.princeton.edu/~asmits/Bicycle_web/sportsballs.html"
+   ],
+   "blocks": [
+    {
+     "scene": "air",
+     "say": "टेनिस बॉल हवा में अचानक मुड़ जाए, तो बल्लेबाज़ क्या करेगा? आज ये जादू सीख ले!",
+     "text": [
+      "BALL HAWA MEIN MUD JAYE!",
+      "YE JAADU SEEKH LE!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "बस एक टेप चाहिए। पूरी बॉल पर नहीं, सिर्फ आधी बॉल पर चिपका।",
+     "text": [
+      "BAS EK TAPE CHAHIYE",
+      "SIRF AADHI BALL PAR!"
+     ]
+    },
+    {
+     "scene": "air",
+     "cam": [
+      540,
+      1060,
+      1.05,
+      1.25
+     ],
+     "say": "अब एक तरफ चिकनी है, और दूसरी तरफ रोएँदार। हवा दोनों तरफ से अलग अलग निकलती है।",
+     "text": [
+      "EK TARAF CHIKNI",
+      "EK TARAF ROYENDAAR",
+      "HAWA ALAG ALAG NIKALTI HAI"
+     ]
+    },
+    {
+     "scene": "air",
+     "cam": [
+      620,
+      1060,
+      1.3,
+      1.1
+     ],
+     "say": "दोनों तरफ का दबाव बराबर नहीं रहता, और बॉल एक तरफ धकेल दी जाती है। इसी को स्विंग कहते हैं!",
+     "text": [
+      "DABAAV BARABAR NAHI",
+      "BALL EK TARAF DHAKELTI HAI",
+      "ISI KO SWING KEHTE HAIN!"
+     ]
+    },
+    {
+     "scene": "stumps",
+     "say": "बल्लेबाज़ सीधा खेलेगा, और बॉल मुड़कर स्टंप उड़ा देगी!",
+     "text": [
+      "BALLEBAAZ SEEDHA KHELEGA",
+      "BALL STUMP UDA DEGI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "पहली कुछ बॉल इधर उधर जाएँगी। घबराना मत, हाथ सेट होने दे।",
+     "text": [
+      "PEHLE BALL IDHAR UDHAR",
+      "HAATH SET HONE DE!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "आज ही गली में ट्राई कर, और बता, कितने आउट किए। फॉलो करना मत भूलना!",
+     "text": [
+      "AAJ HI TRY KAR",
+      "KITNE OUT KIYE? BATA",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-wood-frog",
+   "kind": "fact",
+   "hold": true,
+   "yt_title": "Ye Mendhak Baraf Ban Ke Bhi Zinda! | DASHX",
+   "hook": "Sardi mein jam jaata hai, garmi mein phir kood padta hai! 🐸❄️",
+   "ball": "red",
+   "source": [
+    "https://cpw.state.co.us/species/wood-frog",
+    "https://home.nps.gov/kova/learn/nature/wood-frog.htm"
+   ],
+   "blocks": [
+    {
+     "scene": "frog_ice",
+     "cam": [
+      540,
+      1300,
+      1.15,
+      1.0
+     ],
+     "say": "एक मेंढक है, जो सर्दी में जमकर बर्फ बन जाता है। दिल की धड़कन भी बंद! फिर भी ज़िंदा!",
+     "text": [
+      "MENDHAK JO JAM JAATA HAI",
+      "DHADKAN BHI BAND!",
+      "PHIR BHI ZINDA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "ice",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "भाई, मैं तो नहाने के ठंडे पानी से ही जम जाता हूँ!",
+     "text": [
+      "MAIN TOH THANDE PAANI SE",
+      "HI JAM JAATA HOON!"
+     ]
+    },
+    {
+     "scene": "frog_ice",
+     "cam": [
+      540,
+      1350,
+      1.0,
+      1.2
+     ],
+     "say": "इसका नाम है वुड फ्रॉग। अलास्का की ठंड में ये पत्तों के नीचे बैठता है, और वहीं जम जाता है।",
+     "text": [
+      "NAAM HAI WOOD FROG",
+      "ALASKA KI THAND MEIN",
+      "PATTON KE NEECHE JAMTA HAI"
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "इसका राज़ है, शरीर की शक्कर। वो अंदर की कोशिकाओं को टूटने से बचा लेती है।",
+     "text": [
+      "RAAZ KYA HAI?",
+      "SHAREER KI SHAKKAR",
+      "ANDAR SAB BACHA LETI HAI"
+     ]
+    },
+    {
+     "scene": "frog_wake",
+     "say": "फिर जैसे ही गर्मी आती है, बर्फ पिघलती है, दिल दोबारा धड़कता है, और मेंढक कूदकर चल देता है!",
+     "text": [
+      "GARMI AATI HAI",
+      "DIL DOBARA DHADAKTA HAI",
+      "MENDHAK KOOD PADTA HAI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "dawn",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "और एक हम हैं, जो अलार्म बजने पर भी नहीं उठते!",
+     "text": [
+      "AUR EK HUM HAIN",
+      "ALARM PAR BHI NAHI UTHTE!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त सर्दी में रजाई से नहीं निकलता, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "RAZAAI WALE DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-mariana",
+   "kind": "fact",
+   "hold": true,
+   "yt_title": "Everest Bhi Is Khaai Mein Doob Jaye! | DASHX",
+   "hook": "Samundar ki sabse gehri khaai, jahan Everest bhi gaayab ho jaye! 🌊",
+   "ball": "red",
+   "source": [
+    "https://oceanexplorer.noaa.gov/explainers/mapping/",
+    "https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/seafloor-below/ocean-trenches/"
+   ],
+   "blocks": [
+    {
+     "scene": "peak",
+     "say": "माउंट एवरेस्ट को उठाकर समंदर की इस खाई में डाल दो, तो पूरा पहाड़ गायब हो जाएगा!",
+     "text": [
+      "EVEREST KO UTHAO",
+      "IS KHAAI MEIN DAALO",
+      "POORA PAHAD GAAYAB!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "sea",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "इतनी गहरी? मेरा तो सोचकर ही सिर घूम गया!",
+     "text": [
+      "ITNI GEHRI?",
+      "MERA SIR GHOOM GAYA!"
+     ]
+    },
+    {
+     "scene": "deep",
+     "say": "इसका नाम है मारियाना ट्रेंच। प्रशांत महासागर में, करीब ग्यारह किलोमीटर गहरी।",
+     "text": [
+      "NAAM HAI MARIANA TRENCH",
+      "GYARAH KILOMETRE GEHRI"
+     ]
+    },
+    {
+     "scene": "deep",
+     "cam": [
+      540,
+      1100,
+      1.35,
+      1.15
+     ],
+     "say": "एवरेस्ट डालने के बाद भी, उसके ऊपर करीब दो किलोमीटर पानी बचेगा।",
+     "text": [
+      "EVEREST KE UPAR BHI",
+      "DO KILOMETRE PAANI BACHEGA!"
+     ]
+    },
+    {
+     "scene": "deep",
+     "cam": [
+      540,
+      1500,
+      1.5,
+      1.9
+     ],
+     "dark": 1,
+     "say": "वहाँ सूरज की रोशनी कभी नहीं पहुँचती। घुप्प अँधेरा, और पानी का ज़बरदस्त दबाव।",
+     "text": [
+      "SOORAJ KI ROSHNI NAHI",
+      "GHUPP ANDHERA",
+      "PAANI KA ZABARDAST DABAAV"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "sea",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "फिर भी वहाँ छोटे छोटे जीव रहते हैं। बिना लाइट, और बिना इंटरनेट!",
+     "text": [
+      "PHIR BHI WAHAN JEEV HAIN",
+      "BINA LIGHT, BINA INTERNET!"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "समंदर के ऐसे राज़ और सुनने हैं, तो फॉलो कर ले भाई।",
+     "text": [
+      "SAMUNDAR KE AUR RAAZ?",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-old-bat",
+   "kind": "cricket",
+   "hold": true,
+   "yt_title": "Ye Hockey Nahi, Cricket Ka Bat Hai! | DASHX",
+   "hook": "Purane zamane ka cricket bat mudi hui stick jaisa tha! 🏏😮",
+   "ball": "red",
+   "source": [
+    "https://www.earlycricket.uk/index.php/evolution-of-bowling-bat-and-stumps/",
+    "https://en.wikipedia.org/wiki/Cricket_bat"
+   ],
+   "blocks": [
+    {
+     "scene": "old_bat",
+     "say": "ये हॉकी स्टिक नहीं है भाई, ये क्रिकेट का बैट है! पुराने ज़माने का।",
+     "text": [
+      "YE HOCKEY STICK NAHI",
+      "CRICKET KA BAT HAI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "ancient",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "मैंने भी सोचा, इतना टेढ़ा बैट? इससे छक्का कैसे लगेगा?",
+     "text": [
+      "ITNA TEDHA BAT?",
+      "CHHAKKA KAISE LAGEGA?"
+     ]
+    },
+    {
+     "scene": "old_bat",
+     "cam": [
+      560,
+      1350,
+      1.05,
+      1.25
+     ],
+     "say": "असल में तब गेंद हवा में नहीं, ज़मीन पर लुढ़काकर डाली जाती थी। इसलिए बैट नीचे से मुड़ा होता था।",
+     "text": [
+      "TAB GEND HAWA MEIN NAHI",
+      "ZAMEEN PAR LUDHAKTI THI",
+      "ISLIYE BAT MUDA HUA THA"
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "फिर गेंदबाज़ों ने दिमाग लगाया, और गेंद को टप्पा खिलाना शुरू किया। अब टेढ़ा बैट बेकार!",
+     "text": [
+      "GENDBAAZ NE DIMAAG LAGAYA",
+      "GEND TAPPA KHAANE LAGI",
+      "TEDHA BAT BEKAAR!"
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "तब जाकर बैट सीधा हुआ, जैसा आज तेरे पास है।",
+     "text": [
+      "TAB BAT SEEDHA HUA",
+      "JAISA AAJ TERE PAAS HAI"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "fort",
+     "pose": [
+      "think",
+      "point"
+     ],
+     "say": "और एक पुराना मुड़ा हुआ बैट आज भी लंदन के एक मैदान में रखा है, करीब तीन सौ साल पुराना!",
+     "text": [
+      "EK MUDA HUA BAT",
+      "AAJ BHI LONDON MEIN HAI",
+      "TEEN SAU SAAL PURANA!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "अपने बल्लेबाज़ दोस्त को ये भेज, और रोज़ नई बात के लिए फॉलो कर ले भाई।",
+     "text": [
+      "BALLEBAAZ DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-first-match",
+   "kind": "cricket",
+   "hold": true,
+   "yt_title": "Pehla International Match Kisne Khela? | DASHX",
+   "hook": "India nahi, England nahi. Jawab sunke dimaag ghoom jayega! 🏏🤯",
+   "ball": "red",
+   "source": [
+    "https://en.wikipedia.org/wiki/Canadian_cricket_team_in_the_United_States_in_1844",
+    "https://usacricket.org/featured-news/the-oldest-sports-international-in-the-world/"
+   ],
+   "blocks": [
+    {
+     "scene": "stumps",
+     "say": "दुनिया का पहला इंटरनेशनल क्रिकेट मैच किसने खेला? इंडिया? इंग्लैंड? ऑस्ट्रेलिया? तीनों गलत!",
+     "text": [
+      "PEHLA INTERNATIONAL MATCH?",
+      "INDIA? ENGLAND? AUSTRALIA?",
+      "TEENON GALAT!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "सही जवाब सुनकर मेरा भी दिमाग घूम गया। अमेरिका और कनाडा!",
+     "text": [
+      "SAHI JAWAB",
+      "AMERICA AUR CANADA!"
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "हाँ भाई, न्यूयॉर्क में, साल अठारह सौ चवालीस। तब इंडिया की कोई क्रिकेट टीम थी ही नहीं।",
+     "text": [
+      "NEW YORK MEIN KHELA GAYA",
+      "ATHARAH SAU CHAVAALEES MEIN",
+      "INDIA KI TEAM THI HI NAHI"
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "हज़ारों लोग मैच देखने आए। और जीता कौन? कनाडा!",
+     "text": [
+      "HAZAARON LOG DEKHNE AAYE",
+      "JEETA KAUN? CANADA!"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "मज़े की बात सुन। पहला टेस्ट मैच इसके भी तैंतीस साल बाद खेला गया!",
+     "text": [
+      "PEHLA TEST MATCH",
+      "ISKE TAINTEES SAAL BAAD!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "और आज वहाँ बहुत से लोगों को क्रिकेट के नियम भी नहीं पता!",
+     "text": [
+      "AUR AAJ WAHAN",
+      "CRICKET KE NIYAM NAHI PATA!"
+     ]
+    },
+    {
+     "scene": "end_city",
+     "say": "ये सवाल अपने क्रिकेट वाले दोस्त से पूछ, देख क्या बोलता है। और फॉलो कर ले भाई।",
+     "text": [
+      "DOST SE YE SAWAAL POOCH",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-olympus",
+   "kind": "fact",
+   "hold": true,
+   "yt_title": "Everest Se Bhi Dhai Guna Ooncha Pahad! | DASHX",
+   "hook": "Ye pahad dharti par nahi, Mangal grah par hai! 🌋🔴",
+   "ball": "red",
+   "source": [
+    "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/olympus_mons.html",
+    "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Olympus_Mons_-_the_caldera_in_close-up"
+   ],
+   "blocks": [
+    {
+     "scene": "volcano",
+     "cam": [
+      735,
+      930,
+      1.3,
+      1.0
+     ],
+     "say": "एक पहाड़ है, एवरेस्ट से करीब ढाई गुना ऊँचा! पर वो धरती पर है ही नहीं।",
+     "text": [
+      "EVEREST SE BHI",
+      "DHAI GUNA OONCHA!",
+      "PAR DHARTI PAR NAHI"
+     ]
+    },
+    {
+     "scene": "planet",
+     "say": "वो है मंगल ग्रह पर। उसका नाम है, ओलंपस मॉन्स।",
+     "text": [
+      "WO HAI MANGAL PAR",
+      "NAAM HAI OLYMPUS MONS"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "space",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "और सुन, वो सिर्फ पहाड़ नहीं है, वो एक ज्वालामुखी है!",
+     "text": [
+      "SIRF PAHAD NAHI",
+      "JWALAMUKHI HAI!"
+     ]
+    },
+    {
+     "scene": "volcano",
+     "cam": [
+      540,
+      1100,
+      1.0,
+      1.2
+     ],
+     "say": "वो इतना चौड़ा है, कि राजस्थान का ज़्यादातर हिस्सा उसके नीचे छुप जाए।",
+     "text": [
+      "ITNA CHAUDA HAI",
+      "KI RAJASTHAN KA BADA HISSA",
+      "NEECHE CHHUP JAYE!"
+     ]
+    },
+    {
+     "scene": "planet",
+     "cam": [
+      540,
+      1000,
+      1.0,
+      1.2
+     ],
+     "say": "इतना बड़ा कैसे बना? मंगल की ज़मीन धरती की तरह खिसकती नहीं। लावा एक ही जगह निकलता रहा, और पहाड़ बढ़ता गया।",
+     "text": [
+      "ITNA BADA KAISE BANA?",
+      "ZAMEEN KHISAKTI NAHI",
+      "LAVA EK HI JAGAH NIKLA",
+      "PAHAD BADHTA GAYA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "volcano",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "चढ़ने का सोचना भी मत। वहाँ ऊपर चाय की दुकान नहीं मिलेगी!",
+     "text": [
+      "CHADHNE KA MAT SOCH",
+      "WAHAN CHAI NAHI MILEGI!"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "अंतरिक्ष की ऐसी बातें रोज़ सुननी हैं, तो फॉलो कर ले भाई।",
+     "text": [
+      "ANTARIKSH KI BAATEIN",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-two-islands",
+   "kind": "fact",
+   "hold": true,
+   "yt_title": "Yahan Aaj Hai, Saamne Wale Taapu Par Kal! | DASHX",
+   "hook": "Do taapu, beech mein thoda sa paani, aur tareekh alag! 🏝️📅",
+   "ball": "red",
+   "source": [
+    "https://science.nasa.gov/photojournal/diomede-islands-bering-straight/",
+    "https://www.usgs.gov/media/images/diomede-islands"
+   ],
+   "blocks": [
+    {
+     "scene": "islands",
+     "say": "दो टापू आमने सामने हैं। पर एक पर आज है, और दूसरे पर कल!",
+     "text": [
+      "DO TAAPU AAMNE SAAMNE",
+      "EK PAR AAJ HAI",
+      "DOOSRE PAR KAL!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "ice",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "मतलब पड़ोसी के घर जाओ, और तारीख ही बदल जाए!",
+     "text": [
+      "PADOSI KE GHAR JAO",
+      "TAREEKH BADAL JAYE!"
+     ]
+    },
+    {
+     "scene": "islands",
+     "say": "ये हैं डायोमीड टापू। एक रूस का है, और एक अमेरिका का। बीच में बस चार किलोमीटर पानी।",
+     "text": [
+      "NAAM HAI DIOMEDE TAAPU",
+      "EK RUSSIA, EK AMERICA",
+      "BEECH MEIN THODA SA PAANI"
+     ],
+     "cam": [
+      540,
+      1150,
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "islands",
+     "say": "इनके बीच से गुज़रती है डेट लाइन, यानी वो लकीर, जहाँ दुनिया की तारीख बदल जाती है।",
+     "text": [
+      "BEECH MEIN HAI DATE LINE",
+      "YAHAN TAREEKH BADALTI HAI"
+     ],
+     "cam": [
+      560,
+      1250,
+      1.3,
+      1.1
+     ]
+    },
+    {
+     "scene": "islands_ice",
+     "say": "सर्दी में कभी कभी बीच का पानी जम भी जाता है। यानी आज और कल के बीच, बर्फ का पुल!",
+     "text": [
+      "SARDI MEIN PAANI JAMTA HAI",
+      "AAJ AUR KAL KE BEECH",
+      "BARF KA PUL!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "sea",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "तो जिसे होमवर्क कल देना है, वो भूलकर भी उस टापू पर ना जाए!",
+     "text": [
+      "HOMEWORK KAL DENA HAI?",
+      "US TAAPU PAR MAT JAANA!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "अपने उस दोस्त को भेज, जो हर काम कल पर टालता है। और फॉलो कर ले!",
+     "text": [
+      "JO SAB KAL PAR TAALE",
+      "USE YE BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-cold-ball",
+   "kind": "cricket",
+   "hold": true,
+   "yt_title": "Sardi Mein Ball Kam Kyun Uchhalti Hai? | DASHX",
+   "hook": "Ball kharaab nahi hai bhai, thand ka khel hai! ❄️🎾",
+   "ball": "red",
+   "source": [
+    "https://van.physics.illinois.edu/ask/listing/16067",
+    "https://arxiv.org/html/2202.03034v2"
+   ],
+   "blocks": [
+    {
+     "scene": "cold",
+     "say": "सर्दी में तेरी टेनिस बॉल कम क्यों उछलती है? बॉल खराब नहीं है भाई!",
+     "text": [
+      "SARDI MEIN BALL",
+      "KAM KYUN UCHHALTI HAI?",
+      "BALL KHARAAB NAHI HAI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "ice",
+     "pose": [
+      "think",
+      "shock"
+     ],
+     "say": "मुझे तो लगा था, दुकान वाले ने पुरानी बॉल पकड़ा दी!",
+     "text": [
+      "MUJHE LAGA DUKAAN WALE NE",
+      "PURANI BALL DE DI!"
+     ]
+    },
+    {
+     "scene": "cold",
+     "cam": [
+      810,
+      1400,
+      1.0,
+      1.2
+     ],
+     "say": "देख, बॉल के अंदर हवा भरी होती है। ठंड में उस हवा का दबाव कम हो जाता है।",
+     "text": [
+      "BALL KE ANDAR HAWA HAI",
+      "THAND MEIN DABAAV KAM"
+     ]
+    },
+    {
+     "scene": "cold",
+     "say": "ऊपर से ठंड में रबर भी सख्त हो जाती है। इसलिए गरम बॉल ऊँची जाती है, और ठंडी बॉल नीचे रह जाती है।",
+     "text": [
+      "RUBBER BHI SAKHT",
+      "GARAM BALL OONCHI",
+      "THANDI BALL NEECHE!"
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "तो सर्दी में थोड़ा झुककर खेल, और बैट नीचे रख। बॉल नीची आएगी।",
+     "text": [
+      "SARDI MEIN JHUK KE KHEL",
+      "BAT NEECHE RAKH"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "dawn",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "और रात को बॉल बाहर मत छोड़। घर के अंदर रख, अपनी रजाई के पास!",
+     "text": [
+      "BALL BAAHAR MAT CHHOD",
+      "APNI RAZAAI KE PAAS RAKH!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "ऐसी काम की बातें रोज़ चाहिए, तो फॉलो कर ले भाई।",
+     "text": [
+      "KAAM KI BAAT ROZ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-yellow-ball",
+   "kind": "cricket",
+   "hold": true,
+   "yt_title": "Tennis Ball Peeli Kyun Hoti Hai? | DASHX",
+   "hook": "Pehle safed thi! Rang badla TV ne. 📺🎾",
+   "ball": "yellow",
+   "source": [
+    "https://m.itftennis.com/media/2280/balls-history-of-tennis-balls.pdf",
+    "https://en.wikipedia.org/wiki/Tennis_ball"
+   ],
+   "blocks": [
+    {
+     "scene": "tv",
+     "say": "टेनिस बॉल पहले पीली नहीं थी, सफेद थी! इसका रंग टीवी ने बदलवा दिया।",
+     "text": [
+      "PEHLE PEELI NAHI THI",
+      "SAFED THI!",
+      "TV NE RANG BADALWAYA"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "टीवी ने? मुझे भी पहले यकीन नहीं हुआ!",
+     "text": [
+      "TV NE?",
+      "MUJHE BHI YAKEEN NAHI HUA"
+     ]
+    },
+    {
+     "scene": "tv",
+     "cam": [
+      480,
+      1000,
+      1.35,
+      1.55
+     ],
+     "say": "जब मैच टीवी पर आने लगे, तो घर बैठे लोगों को सफेद बॉल ठीक से दिखती ही नहीं थी।",
+     "text": [
+      "MATCH TV PAR AANE LAGE",
+      "SAFED BALL DIKHTI NAHI THI"
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "फिर जाँच हुई, कि स्क्रीन पर कौन सा रंग सबसे साफ दिखता है। जवाब मिला, चमकीला पीला!",
+     "text": [
+      "JAANCH HUI",
+      "SABSE SAAF RANG KAUN SA?",
+      "CHAMKEELA PEELA!"
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "और साल उन्नीस सौ बहत्तर में, पीली बॉल नियम में आ गई।",
+     "text": [
+      "UNNEES SAU BAHATTAR MEIN",
+      "PEELI BALL NIYAM MEIN AAYI"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "dawn",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "पर विंबलडन वाले ज़िद्दी निकले। चौदह साल और, सफेद बॉल से ही खेलते रहे!",
+     "text": [
+      "WIMBLEDON WALE ZIDDI THE",
+      "CHAUDAH SAAL AUR SAFED!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "अगली बार पीली बॉल पकड़े, तो टीवी को थैंक यू बोल देना। और फॉलो कर ले भाई।",
+     "text": [
+      "PEELI BALL PAKDE TOH",
+      "TV KO THANK YOU BOL",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-india-name",
+   "kind": "fact",
+   "hold": true,
+   "yt_title": "India Naam Kahan Se Aaya? | DASHX",
+   "hook": "Ye naam kisi raja ne nahi, ek nadi ne diya! 🇮🇳🌊",
+   "ball": "red",
+   "source": [
+    "https://www.etymonline.com/word/india",
+    "https://www.worldhistory.org/article/203/etymology-of-the-name-india/"
+   ],
+   "blocks": [
+    {
+     "scene": "ancient",
+     "cam": [
+      540,
+      1200,
+      1.3,
+      1.0
+     ],
+     "say": "इंडिया नाम किसी राजा ने नहीं रखा। ये नाम निकला है, एक नदी से!",
+     "text": [
+      "INDIA NAAM",
+      "KISI RAJA NE NAHI RAKHA",
+      "YE EK NADI SE AAYA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "ancient",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "नदी से? मैं तो कुछ और ही सोच रहा था!",
+     "text": [
+      "NADI SE?",
+      "MAIN KUCH AUR SAMJHA THA!"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "cam": [
+      540,
+      1350,
+      1.1,
+      1.35
+     ],
+     "say": "हज़ारों साल पहले उस बड़ी नदी को लोग बोलते थे, सिंधु।",
+     "text": [
+      "HAZAARON SAAL PEHLE",
+      "NADI KA NAAM THA SINDHU"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "फिर फारस के लोग आए। वो स की जगह ह बोलते थे। तो सिंधु बन गया, हिंदुश।",
+     "text": [
+      "FAARAS KE LOG AAYE",
+      "SA KO HA BOLTE THE",
+      "SINDHU BANA HINDUSH"
+     ]
+    },
+    {
+     "scene": "ship",
+     "say": "उसके बाद यूनान वालों ने ह भी हटा दिया। नदी का नाम हो गया, इंडोस।",
+     "text": [
+      "YUNAAN WALON NE",
+      "HA BHI HATA DIYA",
+      "NAAM BANA INDOS"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "और उस नदी के पार की ज़मीन को वो बोलने लगे, इंडिया!",
+     "text": [
+      "NADI KE PAAR KI ZAMEEN",
+      "KEHLAYI INDIA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "fort",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "मतलब हर किसी ने नाम थोड़ा थोड़ा बदला, और बन गई बात!",
+     "text": [
+      "SABNE THODA THODA BADLA",
+      "AUR BAN GAYI BAAT!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "ये बात कितनों को पता है? अपने दोस्तों से पूछ, और फॉलो कर ले भाई।",
+     "text": [
+      "DOSTON SE POOCH KE DEKH",
       "FOLLOW KAR LE BHAI!"
      ]
     }
