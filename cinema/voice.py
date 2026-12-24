@@ -49,7 +49,7 @@ def gemini(lines, voice):
             except urllib.error.HTTPError as e: why = f"{n}: HTTP {e.code} " + re.sub(r"\s+", " ", e.read().decode("utf-8", "replace"))[:300]
             except Exception as e: why = f"{n}: {type(e).__name__}"
             print(why)
-            if "HTTP 400" in why or "HTTP 404" in why: break
+            if "HTTP 400" in why or "HTTP 404" in why or "per day" in why: break      # free: 10 readings a day for each of the two models
     raise RuntimeError("no voice: " + why)
 
 
@@ -101,12 +101,12 @@ def exact(words, lines, x, sr):
     return out if all(q - p > .8 for p, q in zip(out, out[1:])) else None
 
 
-def heard(path):
+def heard(path, model="whisper-large-v3"):
     """What Whisper hears, or None when the check is not possible."""
     key = os.environ.get("GROQ_API_KEY", "")
     if not key: return None
     b = "xxCINEMAxx"; f = lambda n, v: f'--{b}\r\nContent-Disposition: form-data; name="{n}"\r\n\r\n{v}\r\n'.encode()
-    body = f("model", "whisper-large-v3") + f("language", "hi") + f("response_format", "verbose_json") + f("timestamp_granularities[]", "word") + f"--{b}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"a.wav\"\r\nContent-Type: audio/wav\r\n\r\n".encode() + open(path, "rb").read() + f"\r\n--{b}--\r\n".encode()
+    body = f("model", model) + f("language", "hi") + f("response_format", "verbose_json") + f("timestamp_granularities[]", "word") + f"--{b}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"a.wav\"\r\nContent-Type: audio/wav\r\n\r\n".encode() + open(path, "rb").read() + f"\r\n--{b}--\r\n".encode()
     try: return call("https://api.groq.com/openai/v1/audio/transcriptions", body, {"Authorization": "Bearer " + key, "Content-Type": "multipart/form-data; boundary=" + b})
     except Exception as e: print("voice check not possible:", type(e).__name__, getattr(e, "code", "")); return None
 
@@ -119,8 +119,11 @@ def speak(story, folder):
     for voice in (story.get("voice", "Achird"), "Puck"):
         x, sr = gemini(lines, voice); x = tidy(x, sr); k = sr // 50; x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k); x = x / np.abs(x).max() * .89
         with wave.open(str(wav), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x * 32767).astype("<i2").tobytes())
-        t = heard(wav); text = (t or {}).get("text", ""); same = 1 if t is None else difflib.SequenceMatcher(None, norm(text), norm("".join(lines)), autojunk=False).ratio(); print(f"voice {len(x) / sr:.1f}s, match {same:.2f}"); print("heard:", text)
-        if same < .8 or len(re.findall("[A-Za-z]", text)) > 25: why = f"the voice says something else ({same:.2f})"; print(why); continue
+        for m in ("whisper-large-v3", "whisper-large-v3-turbo"):      # Whisper sometimes skips a part, so a bad result is listened to again
+            t = heard(wav, m); text = (t or {}).get("text", ""); same = 1 if t is None else difflib.SequenceMatcher(None, norm(text), norm("".join(lines)), autojunk=False).ratio(); print(f"voice {len(x) / sr:.1f}s, match {same:.2f}"); print("heard:", text)
+            if same >= .8: break
+        if same < .8 or len(re.findall("[A-Za-z]", text)) > 120:      # some English words are fine (stump, match), read-aloud instructions are not
+            why = f"the voice says something else ({same:.2f})"; print(why); continue
         s = exact((t or {}).get("words"), lines, x, sr); print("line times from", "the words" if s else "the pauses"); s = s or starts(x, sr, lines)
         dur = [round(b - a, 3) for a, b in zip(s, s[1:] + [len(x) / sr + 1.5])]; print("seconds per scene:", dur)
         info.write_text(json.dumps({"lines": lines, "dur": dur}, ensure_ascii=False), encoding="utf-8"); return wav, dur
