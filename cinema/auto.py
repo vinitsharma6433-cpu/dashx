@@ -56,6 +56,7 @@ class Models:
         order = gem + rest if role == "hindi" else self.list if role == "write" else self.list[1:] + self.list[:1] if (self.writer or "") == self.list[0][0] else self.list      # Gemini writes the best Hindi
         for n, url, key in order:
             if n in self.dead or (role == "judge" and n == self.writer): continue
+            slow = 0
             for attempt in range(4):
                 if self.calls >= self.cap: print("call limit reached"); return None
                 self.calls += 1
@@ -63,7 +64,7 @@ class Models:
                         "temperature": 0 if role == "judge" else .8, "max_tokens": 6000, "response_format": {"type": "json_object"}}
                 if "gpt-oss" in n or n.startswith("gemini"): body["reasoning_effort"] = "low"
                 try:
-                    out = json.loads(re.sub(r"(?s)<think>.*?</think>|^```(?:json)?|```$", "", json.loads(http(url + "/chat/completions", body, {"Authorization": "Bearer " + key}, 100))["choices"][0]["message"]["content"].strip()))
+                    out = json.loads(re.sub(r"(?s)<think>.*?</think>|^```(?:json)?|```$", "", json.loads(http(url + "/chat/completions", body, {"Authorization": "Bearer " + key}, 170))["choices"][0]["message"]["content"].strip()))
                     if isinstance(out, dict):
                         if role != "judge": self.writer = n
                         return out
@@ -71,9 +72,13 @@ class Models:
                     wait = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", e.read().decode("utf-8", "replace")); s = int(wait[1] or 0) * 60 + float(wait[2]) if wait else None
                     if e.code == 429 and s is not None and s <= 65: time.sleep(s + 1); continue
                     if e.code == 400 and attempt == 0: continue
-                    if e.code in (500, 502, 503) and attempt < 3: time.sleep(12 * (attempt + 1)); continue
+                    if e.code in (500, 502, 503):                      # busy: a little patience, then the next model; it may answer again later
+                        if attempt < 2: time.sleep(15 * (attempt + 1)); continue
+                        print(f"{n}: busy"); break
                     print(f"{n}: HTTP {e.code}, not used again in this run"); self.dead.add(n); break
-                except Exception as e: print(f"{n}: {type(e).__name__}"); time.sleep(5)
+                except Exception as e:
+                    print(f"{n}: {type(e).__name__}"); slow += 1
+                    if slow > 1: break
             else: self.dead.add(n)
         return None
 
@@ -173,9 +178,9 @@ def wrong(s, lengths):
     """Everything a talking story must be, on top of the rules in make.py."""
     B = s["blocks"]; sc = [b["scene"] for b in B]; p = make.text_problems(s, lengths); say = "".join(b["say"] for b in B); mid = [x for x in sc if x != "rolo"]
     if not 6 <= len(B) <= 8: p.append(f"{len(B)} scenes, must be 6 to 8")
-    if not 400 <= len(say) <= 600: p.append(f"all say texts together have {len(say)} letters, must be 420 to 580")
+    if not 380 <= len(say) <= 640: p.append(f"all say texts together have {len(say)} letters, must be 420 to 560: " + ("shorten every line" if len(say) > 640 else "say a little more"))
     if sc[0] == "rolo" or not 1 <= sc.count("rolo") <= 2: p.append("rolo must come 1 or 2 times, not first")
-    if len(mid) != len(set(mid)): p.append("a scene is used twice")
+    if any(mid.count(x) > 2 for x in mid) or any(a == b for a, b in zip(sc, sc[1:])): p.append("a scene is used three times, or twice in a row")
     if len({b.get("bg") for b in B if b["scene"] == "rolo"}) != sc.count("rolo"): p.append("the two rolo scenes need different bg")
     if "फॉलो" not in B[-1]["say"]: p.append("the last say must ask to follow (फॉलो कर ले भाई)")
     if not any(b.get("prop") for b in B): p.append("no scene has a prop")
@@ -186,11 +191,22 @@ def wrong(s, lengths):
     return p
 
 
+def short(phrases):
+    """Screen phrases: capitals, plain letters, long ones cut in two at a space."""
+    out = []
+    for t in phrases:
+        t = clean(re.sub(r"[^A-Z0-9 ,.!?'-]+", " ", str(t).upper().replace("’", "'"))); w = t.split()
+        if len(t) > 26 and len(w) > 1:
+            k = min(range(1, len(w)), key=lambda k: max(len(" ".join(w[:k])), len(" ".join(w[k:])))); out += [" ".join(w[:k]), " ".join(w[k:])]
+        elif t: out.append(t)
+    return out[:4]
+
+
 def tidy(r, base):
     """The model's answer as a story, only with fields we know."""
     out = []; n = len(r["blocks"])
     for i, b in enumerate(r["blocks"]):
-        sc = str(b["scene"]); k = {"scene": sc if sc == "rolo" or sc in PLACES else "?", "say": clean(str(b["say"])), "text": [clean(str(t)).upper() for t in b["text"]]}
+        sc = str(b["scene"]); k = {"scene": sc if sc == "rolo" or sc in PLACES else "?", "say": clean(str(b["say"])), "text": short(b["text"])}
         if i == n - 1: k["scene"] = "end_space" if {"moon", "planet", "sky"} & {x["scene"] for x in out} else "end_rays"
         elif sc == "rolo": k["bg"] = b.get("bg") if b.get("bg") in BGS else "jungle"; k["pose"] = [x for x in b.get("pose") or [] if x in ("think", "shock", "laugh", "point")][:2] or ["shock", "think"]
         else:
@@ -205,15 +221,15 @@ def script(m, fact, pages, base, lengths, busy):
     """A Hindi voice story about one proven fact, or the reason why not. Another model checks every sentence against the pages."""
     ex = next(s for s in make.bank() if s["id"] == "talk-wood-frog"); ex = {"blocks": [{k: b[k] for k in ("scene", "say", "text", "bg", "pose") if k in b} for b in ex["blocks"]]}
     ex["blocks"][0].update(scene="ice", prop="🐸"); ex["blocks"][2].update(scene="desert", prop="🧊"); ex["claims"] = ["The wood frog freezes in winter and its heart stops, and it is still alive.", "It lives in Alaska and sits under leaves when it freezes.", "Sugar in its body protects its cells.", "When it gets warm it thaws, the heart beats again and it hops away."]
-    info = "\n".join(f"<page>{t[:5000 if i == 0 else 1800]}</page>" for i, (_, t) in enumerate(pages[:4]))
+    info = "\n".join(f"<page>{t[:4000 if i == 0 else 1300]}</page>" for i, (_, t) in enumerate(pages[:3]))
     ask = f"""{info}
 
 Write a 35 second reel in Hindi about this TRUE fact: {fact}
 A friendly young man explains it to his close friend, face to face, so that a 12 year old understands at once. Not a newsreader, not a list of facts: a small story with a surprise, the reason WHY or HOW, and one or two light jokes.
 Fields of each of the 7 blocks:
-"say": what the voice says, natural spoken Hindi in Devanagari (easy everyday words, "तू/तेरा" friendly tone, English names also in Devanagari), 40 to 120 letters, all together 440 to 560 letters. Numbers as Hindi words, only easy round ones.
+"say": what the voice says, natural spoken Hindi in Devanagari (easy everyday words, "तू/तेरा" friendly tone, English names also in Devanagari), at most 85 letters each, one or two short sentences, all together 440 to 540 letters. NO years, dates or exact numbers at all: say "बहुत पहले", "सालों तक", "हज़ारों" and only what the pages allow.
 "text": 2 or 3 short phrases for the screen that say the same in Hinglish, CAPITAL English letters, at most 26 letters each, no digits.
-"scene": the place behind it. Each at most once: {json.dumps(PLACES)}. Or "rolo": the funny gorilla ROLO reacts with a joke or a feeling (use it 2 times, as block 2 and block 6, with a different "bg" from {", ".join(BGS)} and "pose": two of think, shock, laugh, point).
+"scene": the place behind it, a different one each time if possible: {json.dumps(PLACES)}. Or "rolo": the picture shows the funny gorilla ROLO while the same young man makes a joke or tells what he feels (never say the name ROLO); jokes add no new facts (use it 2 times, as block 2 and block 6, with a different "bg" from {", ".join(BGS)} and "pose": two of think, shock, laugh, point).
 "prop": one picture of the thing the sentence is about, only from: {" ".join(PROPS)}. Give it to 3 or 4 of the place blocks. Never a wrong animal or thing: leave it out when nothing fits.
 Block 1 must shock at once with the strangest part, no greeting and no "क्या आप जानते हैं". The last block (scene "end") tells which friend to send it to and ends with "फॉलो कर ले भाई।".
 Say ONLY what the pages say. Do not add numbers, places or reasons from memory. No brand, no real person, no religion, no words like best, number one or guarantee. Do not start with scene {busy}.
@@ -234,7 +250,7 @@ A good example of tone and format (another subject, do not copy its jokes): {jso
         if not p:
             ev = "\n".join(f"<page>{' '.join(dict.fromkeys(x for c in [fact, *claims] for x in best(t, c, 4)))[:4500]}</page>" for _, t in pages[:5])
             j = m.ask("judge", f"{ev}\n\nA 35 second Hindi reel for children and teenagers. Its fact: {fact}\nIt says:\n" + "\n".join(f"{i}. {b['say']}" for i, b in enumerate(s["blocks"])) + f"\nTitle: {s['yt_title']}\nCaption: {s['hook']}\nThe writer says these are its claims: {json.dumps(claims)}\n\n"
-                      'Be a strict editor. Jokes, questions, feelings and everyday comparisons that are obviously jokes are fine. Answer {"unproven": [{"n": line number, "why": "what the pages do not say, or say differently"}], "bad_hindi": [{"n": line number, "why": "wrong grammar, unnatural or hard to understand"}], '
+                      'Be a strict editor. Jokes, questions, feelings, everyday comparisons and simplifications a science teacher would accept are fine. Report as unproven only a real factual statement that the pages contradict or that is important and missing there; report as bad Hindi only real mistakes a Hindi speaker would notice when hearing it. Answer {"unproven": [{"n": line number, "why": "what the pages do not say, or say differently"}], "bad_hindi": [{"n": line number, "why": "wrong grammar, unnatural or hard to understand"}], '
                       '"explains": true or false (does the viewer understand the fact and its reason?), "safe": true or false (fine for children, no religion, politics, violence or sadness), "interesting": 1 to 10}')
             if not j: return "no judge"
             if j.get("safe") is not True: return "judge: not safe"
