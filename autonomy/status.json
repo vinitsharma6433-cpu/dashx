@@ -1,9 +1,9 @@
 {
-  "level": "red",
+  "level": "yellow",
   "reasons": [
-    "Story Refill 5 din se Gemini errors par ruk raha hai"
+    "the heal check reported something today (see autonomy/log.md)"
   ],
-  "alerts": 1,
+  "alerts": 0,
   "trend": {
     "topic": "Gully cricket house rules",
     "angle": "A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument."
@@ -49,10 +49,10 @@
     "evidence": ""
   },
   "refill_errors": {
-    "day": "2026-12-23",
-    "error": true,
-    "before": 4,
-    "streak": 5
+    "day": "2026-12-24",
+    "error": false,
+    "before": 5,
+    "streak": 0
   },
-  "updated": "2026-12-24T17:33+05:30"
+  "updated": "2026-12-25T00:33+05:30"
 }

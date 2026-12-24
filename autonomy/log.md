@@ -88,3 +88,5 @@
 - 2026-12-24 10:03 IST | info | trend_radar | top: gully_rules, match_fever, meerut_touch; seen 595, dropped 209, failed sources 0 | written
 - 2026-12-24 10:03 IST | info | learning | 26 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
 - 2026-12-24 17:33 IST | ladder | step_up | 2->3 | 7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings
+- 2026-12-25 00:33 IST | report | duplicate_guard | two posts share one slot 2026-12-28T12:30: cine-exam-bowled DASHX and cine-talk-two-stumps DASHX | not fixed (owner/other)
+- 2026-12-25 00:33 IST | report | duplicate_guard | two posts share one slot 2026-12-28T20:30: cine-up-and-down DASHX and cine-talk-gold-volcano DASHX | not fixed (owner/other)
