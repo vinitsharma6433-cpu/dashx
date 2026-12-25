@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:03+05:30",
+  "updated": "2026-12-25T09:43+05:30",
   "enough_data": true,
   "reels_with_data": 26,
   "need": 5,
@@ -16,44 +16,9 @@
   ],
   "reels": [
     {
-      "title": "exam-week-match DASHX",
-      "views_per_day": 0.07,
-      "reactions_per_day": 0.43,
-      "format": "normal",
-      "cast": [
-        "aunty",
-        "golu",
-        "sachin"
-      ],
-      "slot": "12:30",
-      "hook_type": "question",
-      "tags": {},
-      "posted": "2026-12-10",
-      "hook_score": 70.5,
-      "score": 26.5
-    },
-    {
-      "title": "wedding-gali DASHX",
-      "views_per_day": 0.0,
-      "reactions_per_day": 0.29,
-      "format": "normal",
-      "cast": [
-        "bruno",
-        "dadaji",
-        "pappu",
-        "sachin"
-      ],
-      "slot": "20:30",
-      "hook_type": "question",
-      "tags": {},
-      "posted": "2026-12-10",
-      "hook_score": 70.5,
-      "score": 7.8
-    },
-    {
       "title": "bruno-counts-overs DASHX",
       "views_per_day": 0.0,
-      "reactions_per_day": 0.31,
+      "reactions_per_day": 0.29,
       "format": "normal",
       "cast": [
         "bruno",
@@ -66,12 +31,12 @@
       "tags": {},
       "posted": "2026-12-11",
       "hook_score": 57.0,
-      "score": 8.3
+      "score": 7.2
     },
     {
       "title": "bucket-stumps DASHX",
       "views_per_day": 0.0,
-      "reactions_per_day": 0.48,
+      "reactions_per_day": 0.44,
       "format": "normal",
       "cast": [
         "aunty",
@@ -83,12 +48,12 @@
       "tags": {},
       "posted": "2026-12-11",
       "hook_score": 86.8,
-      "score": 12.9
+      "score": 10.9
     },
     {
       "title": "bruno-s-rooftop-rescue DASHX",
       "views_per_day": 0.0,
-      "reactions_per_day": 0.5,
+      "reactions_per_day": 0.47,
       "format": "normal",
       "cast": [
         "bruno",
@@ -101,12 +66,12 @@
       "tags": {},
       "posted": "2026-12-12",
       "hook_score": 75.0,
-      "score": 13.4
+      "score": 11.7
     },
     {
       "title": "bruno-the-ball-boy DASHX",
-      "views_per_day": 0.09,
-      "reactions_per_day": 0.43,
+      "views_per_day": 0.08,
+      "reactions_per_day": 0.4,
       "format": "normal",
       "cast": [
         "bruno",
@@ -120,12 +85,12 @@
       },
       "posted": "2026-12-12",
       "hook_score": 79.2,
-      "score": 30.8
+      "score": 25.4
     },
     {
       "title": "bruno-on-the-scoreboard DASHX",
-      "views_per_day": 0.37,
-      "reactions_per_day": 0.64,
+      "views_per_day": 0.34,
+      "reactions_per_day": 0.59,
       "format": "normal",
       "cast": [
         "bruno",
@@ -138,12 +103,12 @@
       "tags": {},
       "posted": "2026-12-13",
       "hook_score": 70.5,
-      "score": 77.2
+      "score": 74.7
     },
     {
       "title": "coach-s-net-practice DASHX",
-      "views_per_day": 0.38,
-      "reactions_per_day": 0.38,
+      "views_per_day": 0.35,
+      "reactions_per_day": 0.35,
       "format": "normal",
       "cast": [
         "coach",
@@ -155,12 +120,12 @@
       "tags": {},
       "posted": "2026-12-13",
       "hook_score": 25.0,
-      "score": 70.2
+      "score": 68.7
     },
     {
       "title": "aunty-s-window-rule DASHX",
-      "views_per_day": 0.2,
-      "reactions_per_day": 0.51,
+      "views_per_day": 0.18,
+      "reactions_per_day": 0.46,
       "format": "normal",
       "cast": [
         "aunty",
@@ -173,12 +138,12 @@
       "tags": {},
       "posted": "2026-12-14",
       "hook_score": 53.0,
-      "score": 56.5
+      "score": 46.3
     },
     {
       "title": "dadaji-s-old-bat DASHX",
       "views_per_day": 0.0,
-      "reactions_per_day": 1.12,
+      "reactions_per_day": 1.01,
       "format": "normal",
       "cast": [
         "dadaji",
@@ -191,12 +156,12 @@
       "tags": {},
       "posted": "2026-12-15",
       "hook_score": 70.5,
-      "score": 30.1
+      "score": 25.1
     },
     {
       "title": "pappu-becomes-captain DASHX",
       "views_per_day": 0.0,
-      "reactions_per_day": 0.7,
+      "reactions_per_day": 0.63,
       "format": "normal",
       "cast": [
         "coach",
@@ -208,12 +173,12 @@
       "tags": {},
       "posted": "2026-12-15",
       "hook_score": 19.0,
-      "score": 18.8
+      "score": 15.7
     },
     {
       "title": "bruno-and-the-tiffin DASHX",
       "views_per_day": 0.0,
-      "reactions_per_day": 0.63,
+      "reactions_per_day": 0.56,
       "format": "normal",
       "cast": [
         "aunty",
@@ -228,12 +193,12 @@
       },
       "posted": "2026-12-16",
       "hook_score": 63.0,
-      "score": 16.9
+      "score": 13.9
     },
     {
       "title": "chhotu-s-shop-match DASHX",
-      "views_per_day": 0.13,
-      "reactions_per_day": 0.79,
+      "views_per_day": 0.12,
+      "reactions_per_day": 0.7,
       "format": "normal",
       "cast": [
         "chhotu",
@@ -245,12 +210,12 @@
       "tags": {},
       "posted": "2026-12-16",
       "hook_score": 79.2,
-      "score": 49.1
+      "score": 40.6
     },
     {
       "title": "sachin-vs-surya DASHX",
-      "views_per_day": 0.15,
-      "reactions_per_day": 0.61,
+      "views_per_day": 0.13,
+      "reactions_per_day": 0.53,
       "format": "normal",
       "cast": [
         "bruno",
@@ -264,12 +229,12 @@
       },
       "posted": "2026-12-17",
       "hook_score": 63.0,
-      "score": 48.5
+      "score": 38.3
     },
     {
       "title": "bruno-finds-the-bat DASHX",
-      "views_per_day": 0.34,
-      "reactions_per_day": 0.68,
+      "views_per_day": 0.29,
+      "reactions_per_day": 0.58,
       "format": "normal",
       "cast": [
         "bruno",
@@ -284,12 +249,12 @@
       },
       "posted": "2026-12-18",
       "hook_score": 86.8,
-      "score": 78.3
+      "score": 70.5
     },
     {
       "title": "pintu-vs-replay DASHX",
       "views_per_day": 0.0,
-      "reactions_per_day": 0.9,
+      "reactions_per_day": 0.76,
       "format": "normal",
       "cast": [
         "golu",
@@ -301,12 +266,12 @@
       "tags": {},
       "posted": "2026-12-18",
       "hook_score": 79.2,
-      "score": 24.2
+      "score": 18.9
     },
     {
       "title": "bruno-the-slip-fielder DASHX",
-      "views_per_day": 0.41,
-      "reactions_per_day": 1.02,
+      "views_per_day": 0.34,
+      "reactions_per_day": 0.85,
       "format": "normal",
       "cast": [
         "bruno",
@@ -320,12 +285,12 @@
       },
       "posted": "2026-12-19",
       "hook_score": 63.0,
-      "score": 87.4
+      "score": 81.1
     },
     {
       "title": "raksha-bandhan-match DASHX",
-      "views_per_day": 0.44,
-      "reactions_per_day": 1.31,
+      "views_per_day": 0.36,
+      "reactions_per_day": 1.08,
       "format": "normal",
       "cast": [
         "bruno",
@@ -337,12 +302,12 @@
       "tags": {},
       "posted": "2026-12-19",
       "hook_score": 63.0,
-      "score": 95.2
+      "score": 86.8
     },
     {
       "title": "exam-tomorrow DASHX",
-      "views_per_day": 0.51,
-      "reactions_per_day": 2.05,
+      "views_per_day": 0.41,
+      "reactions_per_day": 1.64,
       "format": "normal",
       "cast": [
         "aunty",
@@ -358,8 +323,8 @@
     },
     {
       "title": "nauchandi-balloon DASHX",
-      "views_per_day": 0.28,
-      "reactions_per_day": 1.96,
+      "views_per_day": 0.22,
+      "reactions_per_day": 1.54,
       "format": "normal",
       "cast": [
         "chhotu",
@@ -371,12 +336,12 @@
       "tags": {},
       "posted": "2026-12-20",
       "hook_score": 47.0,
-      "score": 100.0
+      "score": 80.8
     },
     {
       "title": "bruno-s-slipper-ball DASHX",
-      "views_per_day": 0.35,
-      "reactions_per_day": 1.73,
+      "views_per_day": 0.26,
+      "reactions_per_day": 1.29,
       "format": "normal",
       "cast": [
         "bruno",
@@ -389,12 +354,12 @@
       "tags": {},
       "posted": "2026-12-21",
       "hook_score": 86.8,
-      "score": 100.0
+      "score": 82.4
     },
     {
       "title": "ghanta-ghar-alarm DASHX",
-      "views_per_day": 0.39,
-      "reactions_per_day": 1.95,
+      "views_per_day": 0.28,
+      "reactions_per_day": 1.41,
       "format": "normal",
       "cast": [
         "coach",
@@ -406,12 +371,12 @@
       "tags": {},
       "posted": "2026-12-21",
       "hook_score": 54.0,
-      "score": 100.0
+      "score": 89.2
     },
     {
       "title": "gajak-deal DASHX",
       "views_per_day": 0.0,
-      "reactions_per_day": 2.11,
+      "reactions_per_day": 1.39,
       "format": "normal",
       "cast": [
         "bruno",
@@ -424,12 +389,12 @@
       "tags": {},
       "posted": "2026-12-22",
       "hook_score": 60.5,
-      "score": 40.0
+      "score": 34.5
     },
     {
       "title": "sadar-bazaar-bat DASHX",
-      "views_per_day": 1.28,
-      "reactions_per_day": 4.47,
+      "views_per_day": 0.78,
+      "reactions_per_day": 2.74,
       "format": "normal",
       "cast": [
         "chhotu",
@@ -445,8 +410,8 @@
     },
     {
       "title": "garh-road-decision DASHX",
-      "views_per_day": 1.11,
-      "reactions_per_day": 4.45,
+      "views_per_day": 0.53,
+      "reactions_per_day": 2.12,
       "format": "shop",
       "cast": [
         "aunty",
@@ -472,7 +437,7 @@
     {
       "title": "nap-alarm DASHX",
       "views_per_day": 0.0,
-      "reactions_per_day": 7.08,
+      "reactions_per_day": 2.58,
       "format": "normal",
       "cast": [
         "dadaji",
@@ -485,12 +450,48 @@
       "posted": "2026-12-23",
       "hook_score": 63.0,
       "score": 40.0
+    },
+    {
+      "title": "bruno-guards-the-wicket DASHX",
+      "views_per_day": 0.0,
+      "reactions_per_day": 4.52,
+      "format": "normal",
+      "cast": [
+        "bruno",
+        "golu",
+        "surya"
+      ],
+      "slot": "12:30",
+      "hook_type": "question",
+      "tags": {
+        "shareable_because": "cute_bruno_moment"
+      },
+      "posted": "2026-12-24",
+      "hook_score": 63.0,
+      "score": 40.0
+    },
+    {
+      "title": "rewri-for-the-umpire DASHX",
+      "views_per_day": 1.82,
+      "reactions_per_day": 9.08,
+      "format": "normal",
+      "cast": [
+        "golu",
+        "meena",
+        "pintu"
+      ],
+      "slot": "20:30",
+      "hook_type": "exclaim",
+      "tags": {},
+      "posted": "2026-12-24",
+      "hook_score": 60.0,
+      "score": 100.0
     }
   ],
   "groups": {
     "format": {
       "normal": {
-        "avg": 53.3,
+        "avg": 52.1,
         "n": 25
       },
       "shop": {
@@ -500,75 +501,75 @@
     },
     "hook_type": {
       "question": {
-        "avg": 47.2,
-        "n": 21
+        "avg": 44.6,
+        "n": 20
       },
       "statement": {
-        "avg": 100.0,
+        "avg": 92.9,
         "n": 4
       },
       "exclaim": {
-        "avg": null,
-        "n": 1
+        "avg": 70.0,
+        "n": 2
       }
     },
     "character": {
-      "aunty": {
-        "avg": 52.1,
-        "n": 6
-      },
-      "golu": {
-        "avg": 39.5,
-        "n": 9
-      },
-      "sachin": {
-        "avg": 43.0,
-        "n": 16
-      },
       "bruno": {
-        "avg": 50.8,
+        "avg": 47.1,
         "n": 13
       },
-      "dadaji": {
-        "avg": 48.5,
-        "n": 7
-      },
-      "pappu": {
-        "avg": 56.6,
-        "n": 4
+      "golu": {
+        "avg": 44.1,
+        "n": 10
       },
       "pintu": {
-        "avg": 48.0,
+        "avg": 51.1,
+        "n": 6
+      },
+      "sachin": {
+        "avg": 41.6,
+        "n": 14
+      },
+      "aunty": {
+        "avg": 54.2,
         "n": 5
       },
       "meena": {
-        "avg": 71.1,
-        "n": 6
+        "avg": 70.8,
+        "n": 7
       },
       "surya": {
-        "avg": 56.2,
-        "n": 11
+        "avg": 48.2,
+        "n": 12
       },
-      "coach": {
-        "avg": 67.9,
+      "dadaji": {
+        "avg": 49.7,
         "n": 6
       },
+      "coach": {
+        "avg": 63.4,
+        "n": 6
+      },
+      "pappu": {
+        "avg": 68.3,
+        "n": 3
+      },
       "chhotu": {
-        "avg": 87.3,
+        "avg": 80.3,
         "n": 4
       },
       "mintu": {
-        "avg": 100.0,
+        "avg": 90.4,
         "n": 2
       }
     },
     "slot": {
       "12:30": {
-        "avg": 56.5,
+        "avg": 52.9,
         "n": 13
       },
       "20:30": {
-        "avg": 53.7,
+        "avg": 55.0,
         "n": 13
       }
     }
