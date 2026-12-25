@@ -44,15 +44,15 @@
     "drop_alert_until": "2026-12-24T14:39+05:30",
     "last_drop": "missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network",
     "owner_ready": false,
-    "progress": "0 of 30 days",
+    "progress": "1 of 30 days",
     "blocker": "",
     "evidence": ""
   },
   "refill_errors": {
-    "day": "2026-12-24",
+    "day": "2026-12-25",
     "error": false,
-    "before": 5,
+    "before": 0,
     "streak": 0
   },
-  "updated": "2026-12-25T17:12+05:30"
+  "updated": "2026-12-25T23:42+05:30"
 }
