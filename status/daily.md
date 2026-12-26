@@ -3,7 +3,7 @@ Written by the machine every day around 21:00 IST (autonomy/report.py). Newest f
 
 ## 2026-12-26
 <!-- day: 2026-12-26 -->
-Report time: 22:05 IST. Autonomy status: **YELLOW** (the heal check reported something today (see autonomy/log.md))
+Report time: 23:59 IST. Autonomy status: **YELLOW** (the heal check reported something today (see autonomy/log.md))
 
 ### Reels today (3 networks)
 | Reel | Slot | YouTube | Instagram | Facebook |
