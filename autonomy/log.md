@@ -96,3 +96,5 @@
 - 2026-12-26 02:16 IST | report | duplicate_guard | two posts share one slot 2026-12-28T20:30: cine-up-and-down DASHX and cine-talk-gold-volcano DASHX | not fixed (owner/other)
 - 2026-12-26 02:16 IST scout: injection attempt in san-ratul/panelpop-studio: repo dropped
 - 2026-12-26 02:16 IST scout: injection attempt in RaoYasir8/prompt2video-ai: repo dropped
+- 2026-12-26 08:44 IST | info | trend_radar | top: gully_rules, match_fever, meerut_touch; seen 595, dropped 208, failed sources 0 | written
+- 2026-12-26 08:44 IST | info | learning | 26 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
