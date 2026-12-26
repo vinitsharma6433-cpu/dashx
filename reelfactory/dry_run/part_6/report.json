@@ -4,12 +4,12 @@
  "title": "Bruno Bhai aur Aunty ka Faisla 😎🏏 | Part 6 | Gully Cricket",
  "grade": {
   "hook": 6,
-  "clear": 7,
+  "clear": 5,
   "funny": 5,
-  "cliffhanger": 6,
-  "voice": 6,
+  "cliffhanger": 4,
+  "voice": 5,
   "kid_safe": true,
-  "issue": "Voice lines sound a bit forced, not fully natural Meerut gully slang.",
+  "issue": "Cliffhanger is weak and vague",
   "ok": false
  },
  "queued": false,
@@ -22,7 +22,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 61
+     "wall_s": 58
     }
    ]
   },
@@ -33,20 +33,33 @@
    "tries": [
     {
      "seconds": 5.0,
+     "ok": false,
+     "wall_s": 1,
+     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 76s left). Try again in 0:58:08. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+    },
+    {
+     "seconds": 3.5,
      "ok": true,
-     "wall_s": 55
+     "wall_s": 42
     }
    ]
   },
   {
    "shot": 3,
-   "source": "ai",
-   "ok": true,
+   "source": "cpu-cutout",
+   "ok": false,
    "tries": [
     {
      "seconds": 5.0,
-     "ok": true,
-     "wall_s": 55
+     "ok": false,
+     "wall_s": 1,
+     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 42s left). Try again in 0:57:25. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+    },
+    {
+     "seconds": 3.5,
+     "ok": false,
+     "wall_s": 1,
+     "error": "You have exceeded your free ZeroGPU quota (68s requested vs. 42s left). Try again in 0:57:24. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
     }
    ]
   }
@@ -61,5 +74,5 @@
   "audio_present": true,
   "loudness_-14_LUFS": true
  },
- "duration": 15.3
+ "duration": 20.7
 }
