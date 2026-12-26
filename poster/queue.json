@@ -6857,10 +6857,18 @@
           "scheduled": true,
           "publish_at": "2026-12-27T20:30:00+05:30",
           "at": "2026-12-26T08:31:27.127504+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1460043292526933",
+          "scheduled": true,
+          "publish_at": "2026-12-27T20:30:00+05:30",
+          "at": "2026-12-26T20:32:21.062662+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "sPVjaENhw4s"
+        "yt_video_id": "sPVjaENhw4s",
+        "fb_video_id": "1460043292526933"
       }
     },
     {
