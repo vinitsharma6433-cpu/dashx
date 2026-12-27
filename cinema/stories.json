@@ -930,42 +930,6 @@
    "kind": "fact"
   },
   {
-   "id": "fact-mercury",
-   "yt_title": "Ek Din Mein Do Saal! | DASHX",
-   "hook": "Mercury par ek din, uske do saal jitna lamba hota hai! ☀️",
-   "ball": "yellow",
-   "source": [
-    "https://science.nasa.gov/mercury/facts/",
-    "https://www.esa.int/ga/articles/about-us/directorates/science/bepicolombo/meet-mercury"
-   ],
-   "idea": "ChatGPT batch 1",
-   "blocks": [
-    {
-     "scene": "dawn",
-     "lines": [
-      "ONE SUNRISE HERE.",
-      "NEXT ONE: AFTER TWO YEARS!"
-     ]
-    },
-    {
-     "scene": "planet",
-     "lines": [
-      "ON MERCURY",
-      "ONE DAY LASTS",
-      "TWO OF",
-      "ITS OWN YEARS."
-     ]
-    },
-    {
-     "scene": "end_space",
-     "lines": [
-      "FOLLOW FOR A NEW FACT DAILY."
-     ]
-    }
-   ],
-   "kind": "fact"
-  },
-  {
    "id": "fact-everest",
    "yt_title": "ROLO Hairan: Everest Samundar Mein Tha! | DASHX",
    "hook": "🦍 Everest ki choti ke pattharon mein samundri jeevon ke fossil mile hain. Wo kabhi samundar ka tal tha! 🏔️🌊",
@@ -4921,6 +4885,115 @@
      ]
     }
    ]
+  },
+  {
+   "id": "fact-mercury",
+   "yt_title": "Ek Din Mein Do Saal! | DASHX",
+   "hook": "Mercury par ek din, uske do saal jitna lamba hota hai! ☀️",
+   "ball": "yellow",
+   "source": [
+    "https://science.nasa.gov/mercury/facts/",
+    "https://www.esa.int/ga/articles/about-us/directorates/science/bepicolombo/meet-mercury"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "sky",
+     "say": "बुध ग्रह पर एक दिन, उसके पूरे एक साल से भी ज़्यादा लंबा होता है!",
+     "text": [
+      "DIN LAMBA",
+      "SAAL CHHOTA!"
+     ],
+     "prop": "🪐",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "भाई, मेरा भी दिन इतना लंबा हो जाए तो सोने का मज़ा आ जाए!",
+     "text": [
+      "MERA DIN BHI",
+      "LAMBA HO JAAYE!"
+     ],
+     "bg": "space",
+     "pose": [
+      "laugh",
+      "think"
+     ]
+    },
+    {
+     "scene": "planet",
+     "say": "वहाँ सूरज का एक चक्कर लगाने में थोड़े ही दिन लगते हैं, जैसे कुछ ही महीने।",
+     "text": [
+      "EK CHAKKAR",
+      "JALDI PURA"
+     ],
+     "prop": "☀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "moon",
+     "say": "पर उसका अपना पूरा एक चक्कर घूमने में उससे भी ज़्यादा समय लग जाता है!",
+     "text": [
+      "ROTATION BADA",
+      "ORBIT CHHOTA"
+     ],
+     "prop": "⏰",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "crater",
+     "say": "इस वजह से वहाँ एक तरफ सूरज की रोशनी महीनों तक रहती है, और दूसरी तरफ पूरा अंधेरा!",
+     "text": [
+      "ROSHNI MAHINO TAK",
+      "ANDHERA BHI"
+     ],
+     "prop": "🌙",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "तब तो वहाँ बिना घड़ी के ही पता नहीं चलेगा कब सुबह हुई!",
+     "text": [
+      "GHADI KE BINA",
+      "KAB SUBAH HUI!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जो दोस्त सूरज के चक्कर काटता रहता है, उसे भेज दो। और फॉलो कर ले भाई।",
+     "text": [
+      "APNE DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ],
+   "kind": "fact",
+   "voice_by": "the machine, 2026-12-27"
   }
  ]
 }
