@@ -1,28 +1,28 @@
 # Bruno Bhai aur Aunty ka Faisla 😎🏏 | Part 6 | Gully Cricket
-Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"hook": 6, "clear": 5, "funny": 5, "cliffhanger": 4, "voice": 5, "kid_safe": true, "issue": "Cliffhanger is weak and vague", "ok": false}
+Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"hook": 6, "clear": 7, "funny": 5, "cliffhanger": 8, "voice": 4, "kid_safe": true, "issue": "Voice lines lack authentic Meerut gully slang", "ok": false}
 
-**Logline:** Bruno Bhai ko Aunty ki roof par girti ball ka faisla dena hai, gully cricket ka maza double!
+**Logline:** Bruno Bhai faces Aunty's roof rule, match stops, and a new challenge looms.
 
 **Beats**
-1. Hook: Tiger Bhai ka challenge, Bruno taiyaar!
-2. Ball chhat pe girti, Aunty ka rule!
-3. DASHX ball ka twist, cliffhanger Part 7
+1. Tiger Bhai's surprise challenge appears.
+2. Aunty shouts her rule about the ball on her roof.
+3. Bruno decides the next move, cliffhanger for Part 7.
 
 **Captions**
-- Tiger Bhai ka challenge! / Bruno ready?
-- Ball meri chhat pe aayi! / DASHX ball ka faisla?
-- Kya Bruno jeetega? / Part 7 kal
+- Tiger Bhai ka challenge? / Bruno ready DASHX!
+- Aunty: Ball meri chhat! / Match ruk gaya!
+- Bruno sochta: Kya karun? / Part 7 kal
 
 **Voice lines**
-- अबे, ये बॉल मेरी छत पे!
-- तगड़ा फैंसला, देखो!
+- अबे, देखो ये शॉट!
+- ओ भाई, क्या मज़ा है!
 
 **Video prompts**
-1. From the reference image of Bruno Bhai, a quick 3‑second low angle pan as he lifts the cricket bat, sunlight glinting on his sunglasses.
-2. From the reference image of Bruno Bhai, a 4‑second steady shot as he looks up, the ball soaring toward the roof, shadows shifting.
-3. From the reference image of Bruno Bhai, a 3‑second close‑up as he points to the roof, black paws appear at the frame edge, crowd cheering.
+1. From the reference image of Bruno Bhai, a low angle pans right as he swings the bat, sunlight glinting off his aviator glasses.
+2. From the reference image of Bruno Bhai, a steady close‑up shows him looking up, eyebrows raised, as a yellow DASHX ball arcs toward the roof.
+3. From the reference image of Bruno Bhai, a medium shot captures him pointing toward the crowd, a grin spreading, while black paws appear at the frame edge.
 
 **Description**
-Aunty ki roof pe ball, gully mein hungama!
-DASHX ka twist, next part dekho!
+Bruno ki gully cricket mein Aunty ka rule aaya!
+Dekho agla twist Part 7 kal.
 https://www.amazon.in/dp/B0H4QG8FKG
