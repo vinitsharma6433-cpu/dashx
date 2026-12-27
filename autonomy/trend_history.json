@@ -66,41 +66,161 @@
   {
    "week": "2026-W50",
    "stats": {
-    "reels": 14,
-    "tagged": 2,
+    "reels": 2,
+    "tagged": 0,
     "all": {
-     "n": 14,
-     "sum": 1087.9
+     "n": 2,
+     "sum": 278.5
     },
-    "pat": {
-     "first_3s=bold_text_question": {
-      "n": 1,
-      "sum": 21.7
-     },
-     "shareable_because=cute_bruno_moment": {
-      "n": 1,
-      "sum": 28.3
-     }
-    }
+    "pat": {}
    }
   },
   {
    "week": "2026-W51",
    "stats": {
-    "reels": 10,
+    "reels": 12,
     "tagged": 4,
     "all": {
-     "n": 10,
-     "sum": 2194.0
+     "n": 12,
+     "sum": 1087.4
     },
     "pat": {
      "first_3s=bold_text_question": {
       "n": 3,
-      "sum": 624.8
+      "sum": 191.7
      },
      "shareable_because=cute_bruno_moment": {
       "n": 1,
-      "sum": 300.0
+      "sum": 133.0
+     }
+    }
+   }
+  },
+  {
+   "week": "2026-W52",
+   "stats": {
+    "reels": 12,
+    "tagged": 4,
+    "all": {
+     "n": 12,
+     "sum": 1674.6
+    },
+    "pat": {
+     "hook_type=relatable_pain": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "first_3s=fast_action": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "emotion=laughter": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "structure=twist_ending": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "pacing_bucket=cuts_fast": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "ending_loop=punchline_freeze": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "shareable_because=unexpected_twist": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "hook_type=relatable_pain+first_3s=fast_action": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "hook_type=relatable_pain+emotion=laughter": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "hook_type=relatable_pain+structure=twist_ending": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "hook_type=relatable_pain+pacing_bucket=cuts_fast": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "hook_type=relatable_pain+ending_loop=punchline_freeze": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "hook_type=relatable_pain+shareable_because=unexpected_twist": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "first_3s=fast_action+emotion=laughter": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "first_3s=fast_action+structure=twist_ending": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "first_3s=fast_action+pacing_bucket=cuts_fast": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "first_3s=fast_action+ending_loop=punchline_freeze": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "first_3s=fast_action+shareable_because=unexpected_twist": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "emotion=laughter+structure=twist_ending": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "emotion=laughter+pacing_bucket=cuts_fast": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "emotion=laughter+ending_loop=punchline_freeze": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "emotion=laughter+shareable_because=unexpected_twist": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "structure=twist_ending+pacing_bucket=cuts_fast": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "structure=twist_ending+ending_loop=punchline_freeze": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "structure=twist_ending+shareable_because=unexpected_twist": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "pacing_bucket=cuts_fast+ending_loop=punchline_freeze": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "pacing_bucket=cuts_fast+shareable_because=unexpected_twist": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "ending_loop=punchline_freeze+shareable_because=unexpected_twist": {
+      "n": 1,
+      "sum": 247.7
+     },
+     "shareable_because=cute_bruno_moment": {
+      "n": 3,
+      "sum": 231.3
      }
     }
    }
@@ -109,7 +229,7 @@
  "quarantine": [
   {
    "key": "first_3s=bold_text_question",
-   "until": "2026-12-21"
+   "until": "2027-01-18"
   }
  ]
 }

@@ -1,24 +1,24 @@
-# DASHX NotebookLM pack, week 2026-W52
-<!-- week: 2026-W52 -->
+# DASHX NotebookLM pack, week 2026-W53
+<!-- week: 2026-W53 -->
 
 How to use: open NotebookLM, make a notebook, paste this whole page as a source, add the reel links as sources, then ask the study questions.
 Written by the machine once a week. Our own numbers only; public reels are links and numbers only (no titles, no channel names, no text).
 
 ## (a) Our top 5 reels (score = views and reactions per day)
-- pintu-vs-replay (score 300.0, views/day 0.6, reactions/day 2.96; tags: no tags yet) youtube: https://www.youtube.com/shorts/XABbUFg4wvc; instagram: https://www.instagram.com/reel/DhGCF8pORAf/; facebook: https://www.facebook.com/reel/1484923477124781
-- bruno-the-slip-fielder (score 300.0, views/day 2.0, reactions/day 4.9; tags: shareable_because=cute_bruno_moment) youtube: https://www.youtube.com/shorts/tEn0HDfGMkk; instagram: https://www.instagram.com/reel/DhHvsMPBwTd/; facebook: https://www.facebook.com/reel/2249345332654705
-- raksha-bandhan-match (score 300.0, views/day 2.9, reactions/day 8.73; tags: no tags yet) youtube: https://www.youtube.com/shorts/ZHhv_mQ24Do; instagram: https://www.instagram.com/reel/DhImuKlxbGk/; facebook: https://www.facebook.com/reel/30486447997624699
-- bruno-finds-the-bat (score 296.1, views/day 1.0, reactions/day 1.98; tags: first_3s=bold_text_question) youtube: https://www.youtube.com/shorts/6t-vwb8gZ4U; instagram: https://www.instagram.com/reel/DhFK64Dpi7b/; facebook: https://www.facebook.com/reel/1561152359156051
-- chhotu-s-shop-match (score 280.9, views/day 0.3, reactions/day 1.63; tags: no tags yet) youtube: https://www.youtube.com/shorts/8Qi8_z__Vn8; instagram: https://www.instagram.com/reel/DhA4Y-OpU6A/; facebook: https://www.facebook.com/reel/1487546603442272
+- fog-match (score 300.0, views/day 1.4, reactions/day 5.04; tags: no tags yet) youtube: https://www.youtube.com/shorts/zULVBTxYL00; instagram: https://www.instagram.com/reel/DhYDNDvgXjg/; facebook: https://www.facebook.com/reel/1502310081854690
+- rewri-for-the-umpire (score 268.2, views/day 0.4, reactions/day 2.93; tags: no tags yet) youtube: https://www.youtube.com/shorts/IqOWhNLWAhI; instagram: https://www.instagram.com/reel/DhVevvrBT_c/; facebook: https://www.facebook.com/reel/2276917146579514
+- sadar-bazaar-bat (score 251.0, views/day 0.5, reactions/day 1.6; tags: no tags yet) youtube: https://www.youtube.com/shorts/KbiQpYdvGtI; instagram: https://www.instagram.com/reel/DhQVW-JBipc/; facebook: https://www.facebook.com/reel/1198014109676161
+- garh-road-decision (score 247.7, views/day 0.8, reactions/day 1.08; tags: hook_type=relatable_pain, first_3s=fast_action, emotion=laughter, structure=twist_ending, pacing_bucket=cuts_fast, ending_loop=punchline_freeze, shareable_because=unexpected_twist) youtube: https://www.youtube.com/shorts/vCairvgg7Ig; instagram: https://www.instagram.com/reel/DhSC8SCBt7Z/; facebook: https://www.facebook.com/reel/1807965627104044
+- nauchandi-balloon (score 237.8, views/day 0.5, reactions/day 1.1; tags: no tags yet) youtube: https://www.youtube.com/shorts/pGYBQ9XLdw8; instagram: https://www.instagram.com/reel/DhLLhVLzyRv/; facebook: https://www.facebook.com/reel/1541068077885282
 
 ## (a) Our bottom 5 reels
-- surya-says-sorry (score 12.6, views/day 0.0, reactions/day 0.29; tags: no tags yet) youtube: https://www.youtube.com/shorts/Lrn_MzbD-LA; instagram: https://www.instagram.com/reel/DgnIFI0BwAa/; facebook: https://www.facebook.com/reel/1862129031606358
-- bruno-at-the-power-cut (score 16.5, views/day 0.0, reactions/day 0.38; tags: no tags yet) youtube: https://www.youtube.com/shorts/8AqKeykAfGo; instagram: https://www.instagram.com/reel/Dgo2PE-OAV2/; facebook: https://www.facebook.com/reel/1939907554041512
-- wedding-gali (score 17.8, views/day 0.0, reactions/day 0.41; tags: no tags yet) youtube: https://www.youtube.com/shorts/fyOgrypVSpE; instagram: https://www.instagram.com/reel/DgxbsbxtBL-/; facebook: https://www.facebook.com/reel/4653901114825763
-- bruno-counts-overs (score 19.1, views/day 0.0, reactions/day 0.44; tags: no tags yet) youtube: https://www.youtube.com/shorts/UveKkriHYtw; instagram: https://www.instagram.com/reel/DgzJJZFSRJp/; facebook: https://www.facebook.com/reel/1195512186494849
-- bruno-misses-the-match (score 21.7, views/day 0.0, reactions/day 0.5; tags: first_3s=bold_text_question) youtube: https://www.youtube.com/shorts/hCGJ_5sVlPo; instagram: https://www.instagram.com/reel/DgrbPI7N-HA/; facebook: https://www.facebook.com/reel/1473999677609358
+- bruno-and-the-tiffin (score 16.4, views/day 0.0, reactions/day 0.47; tags: first_3s=bold_text_question) youtube: https://www.youtube.com/shorts/H3VNno2j3wo; instagram: https://www.instagram.com/reel/DhABWALvxZn/; facebook: https://www.facebook.com/reel/1856765708701215
+- pappu-becomes-captain (score 18.5, views/day 0.0, reactions/day 0.53; tags: no tags yet) youtube: https://www.youtube.com/shorts/UjxD-jst9xc; instagram: https://www.instagram.com/reel/Dg-TSW9B-ii/; facebook: https://www.facebook.com/reel/1174005712154446
+- pintu-vs-replay (score 20.9, views/day 0.0, reactions/day 0.6; tags: no tags yet) youtube: https://www.youtube.com/shorts/XABbUFg4wvc; instagram: https://www.instagram.com/reel/DhGCF8pORAf/; facebook: https://www.facebook.com/reel/1484923477124781
+- gajak-deal (score 29.7, views/day 0.0, reactions/day 0.85; tags: no tags yet) youtube: https://www.youtube.com/shorts/neUxGp1ttKE; instagram: https://www.instagram.com/reel/DhPeUc4MbYe/; facebook: https://www.facebook.com/reel/1975719143836717
+- dadaji-s-old-bat (score 29.7, views/day 0.0, reactions/day 0.85; tags: no tags yet) youtube: https://www.youtube.com/shorts/TiI-JlIsejk; instagram: https://www.instagram.com/reel/Dg9c1KCRW7v/; facebook: https://www.facebook.com/reel/2597286264089190
 
-Score mode this week: views and reactions per day. Tagged reels: 6 of 25.
+Score mode this week: views and reactions per day. Tagged reels: 8 of 26.
 
 ## (b) Public Shorts in our niche that look like hits
 - Left empty: skipped: no YouTube Data API key (secret YT_API_KEY) exists
@@ -34,5 +34,5 @@ Score mode this week: views and reactions per day. Tagged reels: 6 of 25.
 8. Compared with our bottom 5: which single change would you try first, and which tag would you test next week?
 
 ## This week's experiments to discuss
-- emotion=laughter: never or rarely tried
-- pacing_bucket=slow_build: never or rarely tried
+- shareable_because=tag_a_friend: never or rarely tried
+- hook_type=challenge: never or rarely tried

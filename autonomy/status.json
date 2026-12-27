@@ -49,10 +49,10 @@
     "evidence": ""
   },
   "refill_errors": {
-    "day": "2026-12-26",
-    "error": true,
-    "before": 0,
-    "streak": 1
+    "day": "2026-12-27",
+    "error": false,
+    "before": 1,
+    "streak": 0
   },
-  "updated": "2026-12-27T19:17+05:30"
+  "updated": "2026-12-28T00:11+05:30"
 }

@@ -1,8 +1,8 @@
 {
-  "week": "2026-W52",
-  "updated": "2026-12-21T00:59+05:30",
-  "reels_with_data": 25,
-  "tagged_reels": 6,
+  "week": "2026-W53",
+  "updated": "2026-12-28T00:11+05:30",
+  "reels_with_data": 26,
+  "tagged_reels": 8,
   "score_mode": "views and reactions per day",
   "phase2": "off",
   "max_combination": 2,
@@ -13,51 +13,241 @@
   "rising": [],
   "niche_proposals": [],
   "patterns": {
-    "first_3s=bold_text_question": {
-      "n": 5,
-      "mean": 156.4,
-      "baseline": 130.6,
-      "lift": 1.2,
-      "verdict": "quarantined"
-    },
     "shareable_because=cute_bruno_moment": {
+      "n": 6,
+      "mean": 100.2,
+      "baseline": 119.7,
+      "lift": 0.84,
+      "verdict": "wait"
+    },
+    "first_3s=bold_text_question": {
       "n": 4,
-      "mean": 166.4,
-      "baseline": 130.9,
-      "lift": 1.27,
-      "verdict": "keep"
+      "mean": 62.9,
+      "baseline": 122.4,
+      "lift": 0.51,
+      "verdict": "drop"
+    },
+    "emotion=laughter": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "emotion=laughter+ending_loop=punchline_freeze": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "emotion=laughter+pacing_bucket=cuts_fast": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "emotion=laughter+shareable_because=unexpected_twist": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "emotion=laughter+structure=twist_ending": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "ending_loop=punchline_freeze": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "ending_loop=punchline_freeze+shareable_because=unexpected_twist": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "first_3s=fast_action": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "first_3s=fast_action+emotion=laughter": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "first_3s=fast_action+ending_loop=punchline_freeze": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "first_3s=fast_action+pacing_bucket=cuts_fast": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "first_3s=fast_action+shareable_because=unexpected_twist": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "first_3s=fast_action+structure=twist_ending": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "hook_type=relatable_pain": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "hook_type=relatable_pain+emotion=laughter": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "hook_type=relatable_pain+ending_loop=punchline_freeze": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "hook_type=relatable_pain+first_3s=fast_action": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "hook_type=relatable_pain+pacing_bucket=cuts_fast": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "hook_type=relatable_pain+shareable_because=unexpected_twist": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "hook_type=relatable_pain+structure=twist_ending": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "pacing_bucket=cuts_fast": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "pacing_bucket=cuts_fast+ending_loop=punchline_freeze": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "pacing_bucket=cuts_fast+shareable_because=unexpected_twist": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "shareable_because=unexpected_twist": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "structure=twist_ending": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "structure=twist_ending+ending_loop=punchline_freeze": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "structure=twist_ending+pacing_bucket=cuts_fast": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
+    },
+    "structure=twist_ending+shareable_because=unexpected_twist": {
+      "n": 1,
+      "mean": 247.7,
+      "baseline": 112.1,
+      "lift": 2.21,
+      "verdict": "wait"
     }
   },
   "experiments": [
     {
-      "key": "hook_type=curiosity_gap",
-      "n": 0,
-      "lift": null,
+      "key": "emotion=laughter",
+      "n": 1,
+      "lift": 2.21,
       "status": "WAIT (needs 3 reels)"
     },
     {
-      "key": "first_3s=character_closeup",
+      "key": "pacing_bucket=slow_build",
       "n": 0,
       "lift": null,
       "status": "WAIT (needs 3 reels)"
     }
   ],
   "blueprint": {
-    "proven": [
-      {
-        "key": "shareable_because=cute_bruno_moment",
-        "lift": 1.27,
-        "n": 4
-      }
-    ],
+    "proven": [],
     "proven_stories": 12,
     "experiments": [
       {
-        "key": "emotion=laughter",
+        "key": "shareable_because=tag_a_friend",
         "why": "never or rarely tried"
       },
       {
-        "key": "pacing_bucket=slow_build",
+        "key": "hook_type=challenge",
         "why": "never or rarely tried"
       }
     ],
