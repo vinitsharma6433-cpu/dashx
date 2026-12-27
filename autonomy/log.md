@@ -104,3 +104,5 @@
 - 2026-12-27 05:48 IST | info | learning | 26 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
 - 2026-12-28 00:11 IST | report | duplicate_guard | two posts share one slot 2026-12-28T12:30: cine-exam-bowled DASHX and cine-talk-two-stumps DASHX | not fixed (owner/other)
 - 2026-12-28 00:11 IST | report | duplicate_guard | two posts share one slot 2026-12-28T20:30: cine-up-and-down DASHX and cine-talk-gold-volcano DASHX | not fixed (owner/other)
+- 2026-12-28 04:14 IST | info | trend_radar | top: new_year_2027, gully_rules, match_fever; seen 601, dropped 202, failed sources 0 | written
+- 2026-12-28 04:14 IST | info | learning | 26 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
