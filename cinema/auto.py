@@ -65,7 +65,7 @@ class Models:
                 if "gpt-oss" in n or n.startswith("gemini"): body["reasoning_effort"] = "low"
                 if "qwen" in n: body["reasoning_effort"] = "none"
                 try:
-                    out = json.loads(re.sub(r"(?s)<think>.*?</think>|^```(?:json)?|```$", "", json.loads(http(url + "/chat/completions", body, {"Authorization": "Bearer " + key}, 170))["choices"][0]["message"]["content"].strip()))
+                    out = json.loads(re.sub(r"(?s)<think>.*?</think>|^```(?:json)?|```$", "", json.loads(http(url + "/chat/completions", body, {"Authorization": "Bearer " + key}, 120))["choices"][0]["message"]["content"].strip()))
                     if isinstance(out, dict):
                         if role != "judge": self.writer = n
                         return out
@@ -240,7 +240,7 @@ Say ONLY what the pages say. Do not add numbers, places or reasons from memory. 
 Also give "claims": every factual statement you make, in English, one short sentence each.{'' if base.get('yt_title') else ' Also "yt_title" (Hinglish in English letters, at most 45 letters) and "hook" (Hinglish, at most 100 letters, one emoji), both without digits.'}
 Answer {{"blocks": [...], "claims": [...]{'' if base.get('yt_title') else ', "yt_title": "", "hook": ""'}}}
 A good example of tone and format (another subject, do not copy its jokes): {json.dumps(ex, ensure_ascii=False)}"""
-    extra = ""; why = ""
+    extra = ""; why = ""; rounds = 1
     for _ in range(4):
         r = m.ask("hindi", ask + extra)
         if not r: return "no writer"
@@ -258,7 +258,9 @@ A good example of tone and format (another subject, do not copy its jokes): {jso
                       '"explains": true or false (does the viewer understand the fact and its reason?), "safe": true or false (fine for children, no religion, politics, violence or sadness), "interesting": 1 to 10}')
             if not j: return "no judge"
             if j.get("safe") is not True: return "judge: not safe"
-            p = [f"scene {x.get('n')}: not proven: {x.get('why')}" for x in j.get("unproven") or [{}] * (j.get("unproven") != [])] + [f"scene {x.get('n')}: bad Hindi: {x.get('why')}" for x in j.get("bad_hindi") or []]
+            p = [f"scene {x.get('n')}: not proven: {x.get('why')}" for x in j.get("unproven") or [{}] * (j.get("unproven") != [])] 
+            hindi = [f"scene {x.get('n')}: bad Hindi: {x.get('why')}" for x in j.get("bad_hindi") or []]
+            if hindi and (rounds or m.writer.endswith("lite")): p += hindi; rounds -= 1       # the judge knows Hindi less well than the big Gemini models: they are asked once to look again, not refused
             if j.get("explains") is not True: p.append("the viewer does not understand the fact and its reason")
             if not isinstance(j.get("interesting"), int) or j["interesting"] < 7: p.append("too boring, make it more surprising and funnier")
         if not p: return s
@@ -267,8 +269,9 @@ A good example of tone and format (another subject, do not copy its jokes): {jso
 
 
 def alive(m):
-    """Writing and judging need two models that still answer."""
-    return len([x for x in m.list if x[0] not in m.dead]) >= 2
+    """Writing needs a Gemini model that still answers, judging another model."""
+    up = [x[0] for x in m.list if x[0] not in m.dead]
+    return len(up) >= 2 and any(n.startswith("gemini") and (m.lite or not n.endswith("lite")) for n in up)
 
 
 def main():
@@ -277,10 +280,13 @@ def main():
         if (make.REPO / f).exists(): print(f, "exists: nothing was done"); return 0
     path = make.HERE / "stories.json"; bank = json.loads(path.read_text(encoding="utf-8")); left = len(make.ready()); print(f"{left} voice stories ready")
     if left >= a.below and not a.dry: print("enough stock, nothing to do"); return 0
+    today = sum(f"{dt.datetime.now(make.IST):%Y-%m-%d}" in s.get("voice_by", "") for s in bank["stories"])
+    if not a.dry: a.want = min(a.want, max(0, 4 - today))             # it runs several times a day because the free models are often busy
+    if not a.want: print("enough for today"); return 0
     tried = json.loads(TRIED.read_text(encoding="utf-8")) if TRIED.exists() else {}; added = []; day = f"{dt.datetime.now(make.IST):%Y-%m-%d}"; used = make.used()
     random.seed(os.environ.get("GITHUB_RUN_ID") or None); m = Models(); busy = lambda: next((s["blocks"][0]["scene"] for s in reversed(bank["stories"]) if s["blocks"][0].get("say")), "")
     if not m.list: print("::error::no AI key works, no new story"); return 1
-    m.lite = left < 6 or a.dry                      # the light models write flatter Hindi: only when the stock is low (or to test)
+    m.lite = left < 14 or a.dry                     # the light models write flatter Hindi: only when the stock is below a week (or to test)
     full = lambda: len(added) >= a.want or m.calls > m.cap - 4 or not alive(m)
     with make.Stage() as st:
         # first give a voice to the silent facts we already checked

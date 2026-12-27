@@ -16,8 +16,11 @@ on:
         description: "Dry run: only show the stories in the log, change nothing"
         type: boolean
         default: true
-  schedule:
-    - cron: "5 8 * * *"   # 13:35 IST: Google's free daily limit starts again at 13:30 IST (12:30 in summer), and the old Story Refill (14:00) uses the same one
+  schedule:             # four tries a day (GitHub often starts them hours late, and the free models are often busy); at most 4 new stories a day
+    - cron: "7 8 * * *"
+    - cron: "37 11 * * *"
+    - cron: "7 20 * * *"
+    - cron: "7 3 * * *"
 permissions:
   contents: write
 concurrency:
