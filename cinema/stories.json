@@ -5906,6 +5906,712 @@
    ],
    "kind": "fact",
    "voice_by": "Claude, 2026-12-27"
+  },
+  {
+   "id": "talk-sea-match",
+   "kind": "cricket",
+   "yt_title": "Samundar Ke Beech Cricket Match! | DASHX",
+   "hook": "Pitch samundar se nikalti hai, aur thodi der mein doob jaati hai! 🌊🏏",
+   "ball": "red",
+   "source": [
+    "https://en.wikipedia.org/wiki/Bramble_Bank",
+    "https://www.yachtingworld.com/news/annual-bramble-bank-cricket-match-in-the-sea-4625"
+   ],
+   "voice_by": "Claude, 2026-12-27 cricket",
+   "blocks": [
+    {
+     "scene": "deep",
+     "say": "एक क्रिकेट मैच ऐसा है, जो समंदर के बीचोंबीच होता है! और थोड़ी देर में पूरी पिच डूब जाती है!",
+     "text": [
+      "SAMUNDAR KE BEECH",
+      "CRICKET MATCH!",
+      "PHIR PITCH DOOB JAATI HAI"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "भाई, हमारी पिच पर तो बस गाय आती है। यहाँ पूरा समंदर आ जाता है!",
+     "text": [
+      "HAMARI PITCH PAR GAAY",
+      "YAHAN POORA SAMUNDAR!"
+     ],
+     "bg": "sea",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "बात इंग्लैंड की है। वहाँ समंदर के अंदर रेत का एक टीला छुपा रहता है।",
+     "text": [
+      "BAAT ENGLAND KI HAI",
+      "PAANI KE NEECHE RET KA TEELA"
+     ],
+     "prop": "🏖",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "moon",
+     "say": "साल में एक बार पानी इतना नीचे जाता है, कि वो टीला बाहर आ जाता है। बस, यही मौका है!",
+     "text": [
+      "SAAL MEIN EK BAAR",
+      "PAANI NEECHE JAATA HAI",
+      "TEELA BAHAR AATA HAI!"
+     ],
+     "prop": "🌊",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "ship",
+     "say": "दो क्लब की टीमें नाव में बैठकर आती हैं, स्टंप गाड़ती हैं, और पानी लौटने से पहले मैच खेल लेती हैं।",
+     "text": [
+      "TEAMEIN NAAV SE AATI HAIN",
+      "STUMP GAADO, JALDI KHELO!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "और सुन, जीतेगा कौन, ये पहले से तय है! एक साल तेरी बारी, एक साल मेरी!",
+     "text": [
+      "JEET KI BAARI TAY HAI",
+      "IS SAAL TU, AGLE SAAL MAIN!"
+     ],
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जो दोस्त कहीं भी क्रिकेट शुरू कर देता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "KAHIN BHI KHELNE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-sun-stop",
+   "kind": "cricket",
+   "yt_title": "Dhoop Ki Wajah Se Match Ruka! | DASHX",
+   "hook": "Baarish nahi, andhera nahi. India ka match suraj ne rok diya! ☀️🏏",
+   "ball": "yellow",
+   "source": [
+    "https://www.espncricinfo.com/story/sun-stops-play-in-new-zealand-v-india-odi-1172349",
+    "https://www.tribuneindia.com/news/sport/after-dinner-sun-stops-play-at-mclean-park-in-napier-odi/718083.html"
+   ],
+   "voice_by": "Claude, 2026-12-27 cricket",
+   "blocks": [
+    {
+     "scene": "dawn",
+     "say": "बारिश से मैच रुकते तो देखा होगा। पर इंडिया का एक मैच धूप ने रोक दिया था!",
+     "text": [
+      "BAARISH NE NAHI",
+      "DHOOP NE MATCH ROKA!"
+     ],
+     "prop": "☀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "धूप में मैच रुकता, तो हमारी गली में तो कभी मैच ही ना होता!",
+     "text": [
+      "DHOOP MEIN MATCH RUKTA",
+      "TOH GALI MEIN KHEL HI NAHI"
+     ],
+     "bg": "desert",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "बात है न्यूज़ीलैंड के नेपियर शहर की, साल दो हज़ार उन्नीस। इंडिया की बल्लेबाज़ी चल रही थी।",
+     "text": [
+      "NEW ZEALAND KA NAPIER",
+      "INDIA KI BATTING THI"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "शाम हुई, सूरज नीचे आया, और सीधा बल्लेबाज़ की आँखों में! गेंद दिखनी ही बंद हो गई।",
+     "text": [
+      "SURAJ AANKHON MEIN!",
+      "GEND DIKHNI BAND"
+     ]
+    },
+    {
+     "scene": "crater",
+     "say": "असल में ज़्यादातर मैदानों में पिच उत्तर से दक्षिण होती है। पर वहाँ पिच पूरब से पश्चिम थी, ठीक सूरज के सामने!",
+     "text": [
+      "PITCH UTTAR SE DAKSHIN",
+      "HONI CHAHIYE",
+      "YAHAN SURAJ KE SAAMNE THI!"
+     ],
+     "prop": "🧭",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "तो आधे घंटे सब बैठकर, सूरज के डूबने का इंतज़ार करते रहे! और फिर जीता कौन? अपना इंडिया!",
+     "text": [
+      "SAB SURAJ DOOBNE KA",
+      "INTEZAAR KARTE RAHE",
+      "PHIR INDIA JEET GAYA!"
+     ],
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "अपनी गली की पिच भी देख, सूरज किधर है। दोस्त को भेज, और फॉलो कर ले भाई।",
+     "text": [
+      "APNI PITCH CHECK KAR",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-six-ban",
+   "kind": "cricket",
+   "yt_title": "Yahan Six Maara Toh Out! | DASHX",
+   "hook": "Gali wala rule England ke club ne bana diya! 🏠🏏",
+   "ball": "red",
+   "source": [
+    "https://uk.sports.yahoo.com/news/sussex-cricket-club-bans-sixes-140044004.html",
+    "https://www.geo.tv/latest/555415-one-of-uks-oldest-cricket-clubs-bans-hitting-sixes-but-why"
+   ],
+   "voice_by": "Claude, 2026-12-27 cricket",
+   "blocks": [
+    {
+     "scene": "window",
+     "say": "इंग्लैंड का एक क्रिकेट क्लब है, जहाँ छक्का मारना ही मना है! दूसरा छक्का मारा, तो सीधा आउट!",
+     "text": [
+      "CHHAKKA MAARNA MANA HAI!",
+      "DOOSRA SIX MATLAB OUT!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "अरे, ये तो हमारी गली का नियम है! ये लोग कब से हमारी नकल करने लगे?",
+     "text": [
+      "YE TOH GALI KA RULE HAI!",
+      "HAMARI NAKAL KAR LI!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "ये क्लब दो सौ साल से भी ज़्यादा पुराना है। पर मैदान छोटा है, और चारों तरफ घर ही घर हैं।",
+     "text": [
+      "DO SAU SAAL PURANA CLUB",
+      "CHHOTA MAIDAN",
+      "CHAARON TARAF GHAR"
+     ],
+     "prop": "🏠",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "glass",
+     "say": "छक्के लगते गए, और खिड़कियाँ, गाड़ियाँ टूटती गईं। पड़ोसी तंग आ गए, और शिकायत कर दी!",
+     "text": [
+      "KHIDKI TOOTI, GAADI TOOTI",
+      "PADOSI NE SHIKAYAT KI!"
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "तो क्लब ने नियम बनाया। पहले छक्के पर एक भी रन नहीं। और दूसरे पर, बैट उठाओ और बाहर जाओ!",
+     "text": [
+      "PEHLA SIX, ZERO RUN",
+      "DOOSRA SIX, TU OUT!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "बस वहाँ एक चीज़ की कमी है। गेंद वापस ना देने वाली आंटी!",
+     "text": [
+      "BAS EK KAMI HAI",
+      "BALL NA DENE WALI AUNTY!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जिस दोस्त ने सबसे ज़्यादा खिड़कियाँ तोड़ी हैं, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "KHIDKI TODNE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-overarm",
+   "kind": "cricket",
+   "yt_title": "Haath Upar Karke Bowling Mana Thi! | DASHX",
+   "hook": "Aaj jaisi bowling pehle no ball hoti thi! 😲🏏",
+   "ball": "yellow",
+   "source": [
+    "https://en.wikipedia.org/wiki/Overarm_bowling",
+    "https://en.wikipedia.org/wiki/No-ball"
+   ],
+   "voice_by": "Claude, 2026-12-27 cricket",
+   "blocks": [
+    {
+     "scene": "stumps",
+     "say": "आज जैसे सब गेंद डालते हैं, हाथ ऊपर करके, पहले वो नो बॉल होती थी! सच में, मना थी!",
+     "text": [
+      "HAATH UPAR KARKE BOWLING",
+      "PEHLE NO BALL THI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "मतलब पुराने ज़माने में जाता, तो मेरी हर गेंद नो बॉल! वैसे आज भी होती है!",
+     "text": [
+      "MERI HAR GEND NO BALL",
+      "AAJ BHI WAHI HAAL HAI!"
+     ],
+     "bg": "fort",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "old_bat",
+     "say": "शुरू में गेंद नीचे से डाली जाती थी, हाथ झुलाकर। फिर कंधे तक हाथ उठाना सही माना गया, उससे ऊपर नहीं।",
+     "text": [
+      "PEHLE NEECHE SE GEND",
+      "PHIR KANDHE TAK HAATH",
+      "USSE UPAR NAHI!"
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "फिर लंदन के एक मैच में, एक गेंदबाज़ ने हाथ पूरा ऊपर कर दिया। अंपायर ने लगातार छह बार नो बॉल दे दी!",
+     "text": [
+      "LONDON KA EK MATCH",
+      "LAGATAAR CHHAH NO BALL!"
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "इतना झगड़ा हुआ, कि उस दिन का खेल ही रुक गया। अगले दिन अंपायर बदला, तब मैच आगे चला।",
+     "text": [
+      "KHEL HI RUK GAYA",
+      "AGLE DIN UMPIRE BADLA"
+     ],
+     "prop": "⏰",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "और दो साल बाद नियम ही बदल गया। हाथ ऊपर करना सही मान लिया गया, और तेज़ गेंदबाज़ी का रास्ता खुल गया!",
+     "text": [
+      "DO SAAL BAAD NIYAM BADLA",
+      "TEZ BOWLING KA RAASTA KHULA"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "अपने तेज़ गेंदबाज़ दोस्त को ये भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "TEZ BOWLER DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-eight-balls",
+   "kind": "cricket",
+   "yt_title": "Ek Over Mein Aath Ball! | DASHX",
+   "hook": "Over hamesha chhah ball ka nahi tha! 🤯🏏",
+   "ball": "red",
+   "source": [
+    "https://en.wikipedia.org/wiki/Over_(cricket)",
+    "https://www.espn.com/cricket/story/_/id/22771053/utils"
+   ],
+   "voice_by": "Claude, 2026-12-27 cricket",
+   "blocks": [
+    {
+     "scene": "stumps",
+     "say": "एक ओवर में कितनी गेंद? छह? गलत! ऑस्ट्रेलिया में सालों तक, एक ओवर में आठ गेंद होती थीं!",
+     "text": [
+      "EK OVER MEIN CHHAH BALL?",
+      "GALAT! AATH BALL!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "आठ गेंद? हमारी गली में तो छोटा भाई गिने, तो ओवर दस गेंद का भी हो जाता है!",
+     "text": [
+      "CHHOTA BHAI GINE",
+      "TOH OVER DAS BALL KA!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "शुरू में तो और भी मज़ेदार था। टेस्ट मैच में एक ओवर, सिर्फ चार गेंद का होता था।",
+     "text": [
+      "SHURU MEIN SIRF",
+      "CHAAR BALL KA OVER!"
+     ],
+     "prop": "⌛",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "फिर इंग्लैंड ने पाँच गेंद कीं, और उसके बाद छह। हर देश का अपना अलग हिसाब था!",
+     "text": [
+      "PHIR PAANCH, PHIR CHHAH",
+      "HAR DESH KA ALAG HISAAB"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "desert",
+     "say": "सोच, ऑस्ट्रेलिया की गर्मी, और तेज़ गेंदबाज़ को एक साथ आठ गेंद डालनी हैं! बेचारा!",
+     "text": [
+      "AUSTRALIA KI GARMI",
+      "AUR AATH BALL KA OVER!"
+     ],
+     "prop": "☀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "three_stumps",
+     "say": "फिर करीब पैंतालीस साल पहले, सबने एक ही नियम मान लिया। दुनिया में हर जगह, छह गेंद!",
+     "text": [
+      "PHIR SABNE MAAN LIYA",
+      "HAR JAGAH CHHAH BALL!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "बस गली वाले अभी भी नहीं माने। वहाँ आखिरी गेंद, आखिरी होती ही नहीं!",
+     "text": [
+      "GALI MEIN LAST BALL",
+      "KABHI LAST NAHI HOTI!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त ओवर में बेईमानी करता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "BEIMAANI WALE DOST KO",
+      "YE REEL BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-olympics",
+   "kind": "cricket",
+   "yt_title": "Olympics Jeete, Par Pata Hi Nahi Tha! | DASHX",
+   "hook": "Cricket Olympics mein sirf ek baar hua, sirf ek match! 🥇🏏",
+   "ball": "yellow",
+   "source": [
+    "https://en.wikipedia.org/wiki/Cricket_at_the_1900_Summer_Olympics",
+    "https://olympics.com/en/news/why-cricket-olympics-1900-paris-games-commonwealth-athletes-cricketers"
+   ],
+   "voice_by": "Claude, 2026-12-27 cricket",
+   "blocks": [
+    {
+     "scene": "fort",
+     "say": "एक क्रिकेट टीम ओलंपिक जीत गई, और खिलाड़ियों को पता ही नहीं था, कि वो ओलंपिक खेल रहे हैं!",
+     "text": [
+      "OLYMPICS JEET GAYE",
+      "AUR PATA HI NAHI THA!"
+     ],
+     "prop": "🏅",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "भाई, मैं तो गली का मैच जीतूँ, तो पूरे मोहल्ले को बता देता हूँ!",
+     "text": [
+      "MAIN GALI MATCH JEETUN",
+      "TOH POORA MOHALLA JAANE!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "साल उन्नीस सौ, शहर पेरिस। क्रिकेट खेलने चार टीमें आनी थीं। दो ने आने से मना कर दिया।",
+     "text": [
+      "PARIS, PURAANI BAAT",
+      "CHAAR TEAMEIN AANI THI",
+      "DO AAYI HI NAHI"
+     ],
+     "prop": "⏰",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "बचे इंग्लैंड वाले और फ्रांस। तो बस एक ही मैच हुआ, और वही फाइनल! फ्रांस की टीम आखिर में छब्बीस रन पर सिमट गई।",
+     "text": [
+      "SIRF EK MATCH",
+      "WAHI FINAL!",
+      "FRANCE CHHABBEES PAR OUT"
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "मैच के पर्चे पर ओलंपिक का नाम तक नहीं था। खिलाड़ी समझे, बस घूमने आए हैं, एक मैच खेल लिया!",
+     "text": [
+      "PARCHE PAR OLYMPICS KA",
+      "NAAM TAK NAHI THA!"
+     ],
+     "prop": "📜",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "उसके बाद क्रिकेट ओलंपिक से गायब हो गया। और अब सौ साल से भी ज़्यादा बाद, वो वापस आ रहा है!",
+     "text": [
+      "SAU SAAL SE ZYADA BAAD",
+      "CRICKET WAPAS AA RAHA HAI!"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "इस बार गोल्ड कौन लाएगा? कमेंट में बता। और फॉलो कर ले भाई।",
+     "text": [
+      "GOLD KAUN LAAYEGA?",
+      "COMMENT MEIN BATA",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-first-six",
+   "kind": "cricket",
+   "yt_title": "Rassi Paar, Phir Bhi Six Nahi! | DASHX",
+   "hook": "Pehle six ke liye ball ground se bahar bhejni padti thi! 🚀🏏",
+   "ball": "red",
+   "source": [
+    "https://en.wikipedia.org/wiki/Boundary_(cricket)",
+    "https://www.espn.com/cricket/story/_/id/22771053/utils"
+   ],
+   "voice_by": "Claude, 2026-12-27 cricket",
+   "blocks": [
+    {
+     "scene": "dawn",
+     "say": "गेंद हवा में उड़कर रस्सी के पार गई, फिर भी छक्का नहीं मिला! पहले क्रिकेट में ऐसा ही होता था।",
+     "text": [
+      "RASSI KE PAAR GAYI",
+      "PHIR BHI SIX NAHI!"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "क्या? मेरे तो सारे छक्के ही कैंसल हो जाते!",
+     "text": [
+      "MERE TOH SAARE SIX",
+      "CANCEL HO JAATE!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "बहुत पहले नियम था, कि छक्का चाहिए, तो गेंद को पूरे मैदान से बाहर भेजो!",
+     "text": [
+      "SIX CHAHIYE?",
+      "GEND KO MAIDAN SE",
+      "BAHAR BHEJO!"
+     ],
+     "prop": "🏟",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "सिर्फ रस्सी के पार गई, तो चार रन। और ऑस्ट्रेलिया में पाँच! हाँ भाई, पाँच रन का शॉट!",
+     "text": [
+      "SIRF RASSI PAAR? CHAAR",
+      "AUSTRALIA MEIN PAANCH!"
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "सोच, स्टेडियम के बाहर गेंद मारना! इसलिए टेस्ट क्रिकेट का पहला छक्का लगने में ही, बीस साल से ज़्यादा लग गए।",
+     "text": [
+      "PEHLA TEST SIX LAGNE MEIN",
+      "BEES SAAL SE ZYADA LAGE!"
+     ],
+     "prop": "🚀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "फिर साल उन्नीस सौ दस में नियम बदला। रस्सी पार, तो सीधे छह रन। और छक्कों की बारिश शुरू!",
+     "text": [
+      "PHIR NIYAM BADLA",
+      "RASSI PAAR, CHHAH RUN!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "वैसे गली में तो आज भी, छत पर गई तो छक्का, और गेंद लाने भी तू ही जाएगा!",
+     "text": [
+      "CHHAT PAR GAYI TOH SIX",
+      "GEND BHI TU HI LAAYEGA!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "अपने छक्के वाले दोस्त को ये भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "SIX WALE DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
   }
  ]
 }
