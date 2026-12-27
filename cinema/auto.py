@@ -217,6 +217,7 @@ def tidy(r, base):
             e = str(b.get("prop") or "").replace("\ufe0f", "").strip()
             if e in PROPS: k["prop"] = e
             k["cam"] = [540, 1130, 1.0, 1.18] if i % 2 else [540, 1130, 1.2, 1.0]
+        if i == n - 1 and ("फॉलो" not in k["say"] or re.search(r"[A-Za-z0-9]", k["say"])): k.update(say="जिस दोस्त को अजीब बातें पसंद हैं, उसे ये रील भेज। और फॉलो कर ले भाई।", text=["DOST KO YE REEL BHEJ", "FOLLOW KAR LE BHAI!"])
         out.append(k)
     return {**base, "blocks": out}
 
@@ -254,16 +255,18 @@ A good example of tone and format (another subject, do not copy its jokes): {jso
         if not p:
             ev = "\n".join(f"<page>{' '.join(dict.fromkeys(x for c in [fact, *claims] for x in best(t, c, 4)))[:4500]}</page>" for _, t in pages[:5])
             j = m.ask("judge", f"{ev}\n\nA 35 second Hindi reel for children and teenagers. Its fact: {fact}\nIt says:\n" + "\n".join(f"{i}. {b['say']}" for i, b in enumerate(s["blocks"])) + f"\nTitle: {s['yt_title']}\nCaption: {s['hook']}\nThe writer says these are its claims: {json.dumps(claims)}\n\n"
-                      'Be a strict editor. Jokes, questions, feelings, everyday comparisons and simplifications a science teacher would accept are fine. Report as unproven only a real factual statement that the pages contradict or that is important and missing there; report as bad Hindi only real mistakes a Hindi speaker would notice when hearing it (casual friendly talk with "तू", "भेज" and "फॉलो कर ले भाई" is wanted). Answer {"unproven": [{"n": line number, "why": "what the pages do not say, or say differently"}], "bad_hindi": [{"n": line number, "why": "wrong grammar, unnatural or hard to understand"}], '
+                      'Be a strict editor. First check every comparison and every reason word by word against the pages (longer or shorter, more or less, before or after, what turns around what): one wrong one is unproven. Jokes, questions, feelings, everyday comparisons and simplifications a science teacher would accept are fine. Report as unproven only a real factual statement that the pages contradict or that is important and missing there; report as bad Hindi only real mistakes a Hindi speaker would notice when hearing it (casual friendly talk with "तू", "भेज" and "फॉलो कर ले भाई" is wanted). Answer {"unproven": [{"n": line number, "why": "what the pages do not say, or say differently"}], "bad_hindi": [{"n": line number, "why": "wrong grammar, unnatural or hard to understand"}], '
                       '"explains": true or false (does the viewer understand the fact and its reason?), "safe": true or false (fine for children, no religion, politics, violence or sadness), "interesting": 1 to 10}')
             if not j: return "no judge"
             if j.get("safe") is not True: return "judge: not safe"
             p = [f"scene {x.get('n')}: not proven: {x.get('why')}" for x in j.get("unproven") or [{}] * (j.get("unproven") != [])] 
-            hindi = [f"scene {x.get('n')}: bad Hindi: {x.get('why')}" for x in j.get("bad_hindi") or []]
+            hindi = [f"scene {x.get('n')}: bad Hindi: {x.get('why')}" for x in j.get("bad_hindi") or [] if str(x.get("n")) != str(len(s["blocks"]) - 1)]      # the goodbye line is fixed talk
             if hindi and (rounds or m.writer.endswith("lite")): p += hindi; rounds -= 1       # the judge knows Hindi less well than the big Gemini models: they are asked once to look again, not refused
             if j.get("explains") is not True: p.append("the viewer does not understand the fact and its reason")
             if not isinstance(j.get("interesting"), int) or j["interesting"] < 7: p.append("too boring, make it more surprising and funnier")
-        if not p: return s
+        if not p:
+            if m.writer.endswith("lite"): s["hold"] = True               # a light model once passed a wrong fact: its stories wait until someone has read them
+            return s
         why = "; ".join(p)[:1200]; print("   again:", m.writer, "|", why[:300]); extra = f"\n\nYour last answer: {json.dumps(r, ensure_ascii=False)[:5000]}\nIt had these problems, fix them all and keep the rest: {why}"
     return "not good enough: " + why[:300]
 
@@ -286,7 +289,7 @@ def main():
     tried = json.loads(TRIED.read_text(encoding="utf-8")) if TRIED.exists() else {}; added = []; day = f"{dt.datetime.now(make.IST):%Y-%m-%d}"; used = make.used()
     random.seed(os.environ.get("GITHUB_RUN_ID") or None); m = Models(); busy = lambda: next((s["blocks"][0]["scene"] for s in reversed(bank["stories"]) if s["blocks"][0].get("say")), "")
     if not m.list: print("::error::no AI key works, no new story"); return 1
-    m.lite = left < 14 or a.dry                     # the light models write flatter Hindi: only when the stock is below a week (or to test)
+    m.lite = left < 6 or a.dry                      # the light models write flatter Hindi and make mistakes: only when the stock is low, and with hold
     full = lambda: len(added) >= a.want or m.calls > m.cap - 4 or not alive(m)
     with make.Stage() as st:
         # first give a voice to the silent facts we already checked
@@ -306,7 +309,7 @@ def main():
                 print("DROP", s["id"], "|", x)
                 if x in ("no writer", "no judge"): tried.pop(s["id"])          # the free limit ended, not the story's fault
                 continue
-            s["blocks"] = x["blocks"]; s["voice_by"] = f"the machine, {day}"; bank["stories"].remove(s); bank["stories"].append(s); added.append(s); print("GOOD", json.dumps(s, ensure_ascii=False, indent=1))
+            s["blocks"] = x["blocks"]; s.update({"hold": True} if x.get("hold") else {}); s["voice_by"] = f"the machine, {day}"; bank["stories"].remove(s); bank["stories"].append(s); added.append(s); print("GOOD", json.dumps(s, ensure_ascii=False, indent=1))
         # then new facts from OpenTriviaQA
         rows = []; qs = {intake.norm(s.get("question", "")) for s in bank["stories"]}
         for c in CATS:
@@ -333,7 +336,7 @@ def main():
                 if not alive(m): break
                 x = script(m, fact, pages, {"id": sid, "ball": random.choice(("red", "yellow"))}, st.lengths, busy())
                 if isinstance(x, str): print("DROP", fact, "|", x); continue
-                x = {"id": sid, "kind": "fact", "yt_title": x["yt_title"], "hook": x["hook"], "ball": x["ball"], "source": [u for u, _ in proof], "question": row[1], "proof": [t[:300] for _, t in proof], "voice_by": f"the machine, {day}", "blocks": x["blocks"]}
+                x = {"id": sid, "kind": "fact", "yt_title": x["yt_title"], "hook": x["hook"], "ball": x["ball"], "source": [u for u, _ in proof], "question": row[1], "proof": [t[:300] for _, t in proof], "voice_by": f"the machine, {day}", **({"hold": True} if x.get("hold") else {}), "blocks": x["blocks"]}
                 bank["stories"].append(x); added.append(x); ids.add(sid); print("GOOD", json.dumps(x, ensure_ascii=False, indent=1))
     print(f"{len(added)} new, {m.calls} AI calls")
     if a.dry: return 0

@@ -551,34 +551,105 @@
    "idea": "ChatGPT batch 1",
    "blocks": [
     {
-     "scene": "deep",
-     "lines": [
-      "A SEA UNDER THE ICE.",
-      "ON A MOON!"
+     "scene": "moon",
+     "say": "एक चाँद है, जो अपने अंदर का समंदर, अंतरिक्ष में फुहारे की तरह उड़ाता है!",
+     "text": [
+      "YE CHAAND APNA SAMUNDAR",
+      "SPACE MEIN UDAATA HAI!"
+     ],
+     "prop": "💧",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "moon",
-     "lines": [
-      "NOT OUR MOON.",
-      "ONE OF SATURN'S."
+     "scene": "rolo",
+     "say": "चाँद पर फव्वारा! भाई, इसकी टंकी का नल किसने खुला छोड़ा?",
+     "text": [
+      "CHAAND PAR FAVVARA!",
+      "NAL KISNE KHULA CHHODA?"
+     ],
+     "bg": "space",
+     "pose": [
+      "shock",
+      "laugh"
      ]
     },
     {
      "scene": "sky",
-     "lines": [
-      "SPRAY!",
-      "IT SHOOTS INTO SPACE."
+     "say": "ये हमारा चाँद नहीं है। ये सैटर्न ग्रह का चाँद है, नाम है एन्सिलाडस।",
+     "text": [
+      "HAMARA CHAAND NAHI",
+      "SATURN KA CHAAND HAI",
+      "NAAM HAI ENCELADUS"
+     ],
+     "prop": "🪐",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "ice",
+     "say": "ऊपर से ये पूरा बर्फ से ढका है। पर उस बर्फ के नीचे, खारे पानी का पूरा समंदर छुपा है!",
+     "text": [
+      "OOPAR MOTI BARF",
+      "NEECHE KHAARA SAMUNDAR!"
+     ],
+     "prop": "🧊",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "planet",
+     "say": "बर्फ में लंबी दरारें हैं। पानी वहीं से फूटकर बाहर निकलता है। एक यान तो उस फुहार के बीच से उड़ा भी है!",
+     "text": [
+      "BARF MEIN DARAAREIN HAIN",
+      "EK YAAN FUHAAR KE BEECH",
+      "SE UDA BHI HAI!"
+     ],
+     "prop": "🛰",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "मतलब यान बिना पैसे के धुल भी गया!",
+     "text": [
+      "MATLAB YAAN",
+      "BINA PAISE DHUL GAYA!"
+     ],
+     "bg": "ice",
+     "pose": [
+      "think",
+      "laugh"
      ]
     },
     {
      "scene": "end_space",
-     "lines": [
-      "FOLLOW FOR A NEW FACT DAILY."
+     "say": "जो दोस्त नल खुला छोड़ देता है, उसे ये रील भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "NAL KHULA CHHODNE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "fact-red-falls",
@@ -777,40 +848,102 @@
    "idea": "ChatGPT batch 1",
    "blocks": [
     {
-     "scene": "deep",
-     "lines": [
-      "TWO RIVERS MEET.",
-      "THEY REFUSE TO MIX."
+     "scene": "dawn",
+     "say": "दो नदियाँ मिलती हैं, पर उनका पानी मिलता ही नहीं! एक तरफ काला, एक तरफ भूरा!",
+     "text": [
+      "DO NADIYAN MILTI HAIN",
+      "PAANI MILTA HI NAHI!"
+     ],
+     "prop": "🌊",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
      "scene": "rolo",
-     "lines": [
-      "SIDE BY SIDE?!",
-      "ROLO IS SHOCKED."
+     "say": "जैसे दो दोस्त, लड़ाई के बाद एक ही बेंच पर बैठे हों!",
+     "text": [
+      "JAISE DO NAARAZ DOST",
+      "EK HI BENCH PAR!"
      ],
-     "bg": "jungle",
+     "bg": "sea",
      "pose": [
       "shock",
       "think"
      ]
     },
     {
-     "scene": "dawn",
-     "lines": [
-      "AFTER MANY KILOMETRES",
-      "THEY FINALLY MIX."
+     "scene": "ship",
+     "say": "ये ब्राज़ील में होता है, अमेज़न के जंगल में। दोनों नदियाँ कई किलोमीटर तक साथ साथ चलती हैं।",
+     "text": [
+      "YE BRAZIL MEIN HOTA HAI",
+      "KAI KILOMETRE SAATH SAATH"
+     ],
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "काली नदी का रंग सड़ते पत्तों से आता है, बिल्कुल चाय की तरह। भूरी नदी पहाड़ों की मिट्टी लाती है।",
+     "text": [
+      "KAALI NADI CHAI JAISI",
+      "BHOORI MEIN PAHAD KI MITTI"
+     ],
+     "prop": "🍂",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "peak",
+     "say": "एक गरम और धीमी है, दूसरी ठंडी और तेज़। इसलिए दोनों तुरंत घुल नहीं पातीं।",
+     "text": [
+      "EK GARAM AUR DHEEMI",
+      "DOOSRI THANDI AUR TEZ",
+      "ISLIYE GHULTI NAHI"
+     ],
+     "prop": "💧",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "पर आखिर में मिल ही जाती हैं। देखा, दोस्ती जीत गई!",
+     "text": [
+      "AAKHIR MEIN MIL JAATI HAIN",
+      "DOSTI JEET GAYI!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "laugh"
      ]
     },
     {
      "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "say": "जिस दोस्त से अनबन चल रही है, उसे ये रील भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "NAARAZ DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "fact-tardigrade",
@@ -824,34 +957,120 @@
    "idea": "ChatGPT batch 1",
    "blocks": [
     {
-     "scene": "moon",
-     "lines": [
-      "ALIVE IN OPEN SPACE?",
-      "NO SUIT. NO HELMET."
+     "scene": "sky",
+     "say": "एक जीव को खुले अंतरिक्ष में छोड़ा गया। ना सूट, ना हवा। फिर भी कुछ ज़िंदा लौट आए!",
+     "text": [
+      "KHULE SPACE MEIN CHHODA",
+      "NA SUIT, NA HAWA",
+      "PHIR BHI ZINDA LAUTE!"
+     ],
+     "prop": "🚀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "और मैं बिना पंखे के, एक रात नहीं सो पाता!",
+     "text": [
+      "AUR MAIN BINA PANKHE KE",
+      "EK RAAT NAHI SO PAATA!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "think"
      ]
     },
     {
      "scene": "lab",
-     "lines": [
-      "MEET THE TARDIGRADE.",
-      "SOME OF THEM SURVIVED!"
+     "say": "इसका नाम है टार्डीग्रेड। इतना छोटा, कि ठीक से देखने के लिए माइक्रोस्कोप चाहिए।",
+     "text": [
+      "NAAM HAI TARDIGRADE",
+      "MICROSCOPE SE DIKHTA HAI"
+     ],
+     "prop": "tardigrade",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "meteor",
-     "lines": [
-      "THEN THEY",
-      "CAME BACK HOME."
+     "scene": "dawn",
+     "say": "ये काई और गीली मिट्टी में रहता है। शायद तेरे घर के पास वाली काई में भी हो!",
+     "text": [
+      "KAAI MEIN REHTA HAI",
+      "SHAYAD TERE GHAR KE PAAS!"
+     ],
+     "prop": "🌿",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "desert",
+     "say": "इसका राज़ ये है, कि मुश्किल आते ही ये सूखकर छोटी सी गोली बन जाता है, और शरीर लगभग रुक जाता है।",
+     "text": [
+      "RAAZ KYA HAI?",
+      "SOOKHKAR GOLI BAN JAATA HAI",
+      "SHAREER LAGBHAG BAND"
+     ],
+     "prop": "⌛",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "deep",
+     "say": "फिर जैसे ही पानी मिलता है, ये वापस चलने लगता है, जैसे कुछ हुआ ही नहीं!",
+     "text": [
+      "PAANI MILTE HI",
+      "WAPAS CHALNE LAGTA HAI!"
+     ],
+     "prop": "tardigrade",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "मुझे भी परीक्षा के दिन, गोली बनकर सोना है!",
+     "text": [
+      "EXAM KE DIN",
+      "MUJHE BHI GOLI BANNA HAI!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "laugh"
      ]
     },
     {
      "scene": "end_space",
-     "lines": [
-      "FOLLOW FOR A NEW FACT DAILY."
+     "say": "जो दोस्त कभी हार नहीं मानता, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "HAAR NA MAANNE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "slow-fast",
@@ -1183,33 +1402,104 @@
    "idea": "ChatGPT batch 1",
    "blocks": [
     {
-     "scene": "tv",
-     "lines": [
-      "IT RECORDED SOUND.",
-      "NOBODY COULD PLAY IT."
+     "scene": "lab",
+     "say": "एक मशीन ने इंसान की आवाज़ रिकॉर्ड कर ली, पर उसे कोई सुन ही नहीं सकता था!",
+     "text": [
+      "AAWAAZ RECORD HUI",
+      "PAR KOI SUN NAHI SAKA!"
+     ],
+     "prop": "👂",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "THEN WHAT DID IT DO?"
+     "scene": "rolo",
+     "say": "ये तो वही हुआ, वॉइस मैसेज आया, और स्पीकर खराब!",
+     "text": [
+      "VOICE MESSAGE AAYA",
+      "SPEAKER KHARAAB!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "ये बहुत पुरानी बात है, फ्रांस की। मशीन का नाम था फोनोटोग्राफ।",
+     "text": [
+      "PURAANI BAAT, FRANCE KI",
+      "NAAM THA PHONAUTOGRAPH"
+     ],
+     "prop": "⏰",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "आवाज़ से एक बारीक बाल हिलता था, और धुएँ से काले किए कागज़ पर लकीरें बनाता था।",
+     "text": [
+      "AAWAAZ SE BAAL HILTA THA",
+      "KAAGAZ PAR LAKEEREIN"
+     ],
+     "prop": "📜",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
     },
     {
      "scene": "sky",
-     "lines": [
-      "IT DREW!",
-      "SOUND AS LINES ON PAPER."
+     "say": "उस ज़माने में लकीरें बस देखने के लिए थीं। बहुत सालों बाद, कंप्यूटर ने उन्हीं लकीरों को पढ़ा, और एक गाना सुनाई दिया!",
+     "text": [
+      "SAALON BAAD COMPUTER NE",
+      "LAKEEREIN PADHI",
+      "EK GAANA SUNAAYI DIYA!"
+     ],
+     "prop": "🎵",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "scene": "rolo",
+     "say": "शुक्र है, मेरा बाथरूम वाला गाना किसी ने कागज़ पर नहीं लिखा!",
+     "text": [
+      "MERA BATHROOM WALA GAANA",
+      "KISI NE NAHI LIKHA!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जो दोस्त लंबे वॉइस मैसेज भेजता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "LAMBE VOICE MESSAGE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "fact-lonar",
@@ -1552,32 +1842,101 @@
    "blocks": [
     {
      "scene": "desert",
-     "lines": [
-      "IT RAINS UP THERE.",
-      "THE SAND STAYS DRY."
+     "say": "ऊपर ज़ोर की बारिश हो रही है, और नीचे ज़मीन बिल्कुल सूखी! एक बूँद भी नहीं पहुँची!",
+     "text": [
+      "OOPAR BAARISH",
+      "NEECHE ZAMEEN SOOKHI!"
+     ],
+     "prop": "💧",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "WHERE DID IT GO?"
+     "scene": "rolo",
+     "say": "मैं छाता खोलकर खड़ा हूँ, और बारिश आई ही नहीं!",
+     "text": [
+      "MAIN CHHAATA LEKE KHADA",
+      "BAARISH AAYI HI NAHI!"
+     ],
+     "bg": "desert",
+     "pose": [
+      "think",
+      "shock"
+     ]
     },
     {
-     "scene": "sky",
-     "lines": [
-      "GONE!",
-      "IT DRIES UP IN THE AIR."
+     "scene": "peak",
+     "say": "इसे कहते हैं विरगा। बादल से बूँदें सच में गिरती हैं, पर रास्ते में ही गायब हो जाती हैं।",
+     "text": [
+      "ISE KEHTE HAIN VIRGA",
+      "BOONDEIN RAASTE MEIN GAAYAB"
+     ],
+     "prop": "🌧",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "क्यों? क्योंकि नीचे की हवा बहुत सूखी होती है। वो हर बूँद को भाप बना देती है।",
+     "text": [
+      "NEECHE KI HAWA SOOKHI",
+      "BOOND BHAAP BAN JAATI HAI"
+     ],
+     "prop": "🔬",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "दूर से देखो, तो लगता है बादल से पर्दे लटक रहे हैं, जो ज़मीन को छूते ही नहीं।",
+     "text": [
+      "BAADAL SE LATAKTE PARDE",
+      "ZAMEEN KO CHHOOTE NAHI"
+     ],
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "बिल्कुल मेरी पॉकेट मनी जैसा! निकलती है, पर मुझ तक पहुँचती नहीं!",
+     "text": [
+      "MERI POCKET MONEY JAISA",
+      "MUJH TAK PAHUNCHTI NAHI!"
+     ],
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
      ]
     },
     {
      "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "say": "जो दोस्त बोलता है आ रहा हूँ, और आता नहीं, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "AA RAHA HOON BOLNE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "fact-titan",
@@ -1794,32 +2153,105 @@
    "blocks": [
     {
      "scene": "ancient",
-     "lines": [
-      "SEPTEMBER MEANS SEVEN.",
-      "BUT IT IS MONTH NINE."
+     "say": "सितंबर का मतलब है सात! पर ये तो साल का नौवाँ महीना है! गड़बड़ कहाँ हुई?",
+     "text": [
+      "SEPTEMBER MATLAB SAAT",
+      "PAR MAHINA NAUVAAN!",
+      "GADBAD KAHAN HUI?"
+     ],
+     "prop": "🏛",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "WHO GOT IT WRONG?"
+     "scene": "rolo",
+     "say": "मतलब महीनों को भी गिनती नहीं आती! मैं अकेला नहीं हूँ!",
+     "text": [
+      "MAHINON KO BHI",
+      "GINTI NAHI AATI!"
+     ],
+     "bg": "ancient",
+     "pose": [
+      "think",
+      "shock"
+     ]
     },
     {
      "scene": "fort",
-     "lines": [
-      "OLD ROMAN YEAR",
-      "BEGAN IN MARCH."
+     "say": "बात पुराने रोम की है। तब साल जनवरी से नहीं, मार्च से शुरू होता था।",
+     "text": [
+      "BAAT PURAANE ROME KI",
+      "SAAL MARCH SE SHURU"
+     ],
+     "prop": "☀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "scene": "dawn",
+     "say": "मार्च से गिन, तो सितंबर सातवाँ है, अक्टूबर आठवाँ, नवंबर नौवाँ, और दिसंबर दसवाँ। नाम वहीं से आए!",
+     "text": [
+      "MARCH SE GIN",
+      "SEPTEMBER SAATVAAN",
+      "DECEMBER DASVAAN"
+     ],
+     "prop": "📅",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "बाद में साल जनवरी से शुरू होने लगा। महीने दो कदम पीछे खिसक गए, पर नाम किसी ने नहीं बदले!",
+     "text": [
+      "SAAL JANUARY SE HUA",
+      "MAHINE KHISAK GAYE",
+      "NAAM WAHI RAHE!"
+     ],
+     "prop": "🌙",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "जैसे मैं दसवीं में पहुँच गया, पर घर में नाम आज भी छोटू है!",
+     "text": [
+      "MAIN DASVI MEIN HOON",
+      "GHAR MEIN AAJ BHI CHHOTU!"
+     ],
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जिस दोस्त का जन्मदिन सितंबर में है, उसे ये रील भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "SEPTEMBER WALE DOST KO",
+      "YE REEL BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "fact-moon-golf",
@@ -2039,39 +2471,102 @@
    "blocks": [
     {
      "scene": "dawn",
-     "lines": [
-      "WHY IS A FLAMINGO PINK?",
-      "CHECK ITS LUNCH."
+     "say": "ये गुलाबी चिड़िया गुलाबी पैदा ही नहीं होती! इसका रंग इसके खाने से आता है!",
+     "text": [
+      "GULAABI PAIDA NAHI HOTI",
+      "RANG KHAANE SE AATA HAI!"
+     ],
+     "prop": "🦩",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
      "scene": "rolo",
-     "lines": [
-      "PINK FOOD, PINK BIRD?!",
-      "ROLO WANTS TO TRY."
+     "say": "तो मैं इतने केले खाता हूँ, मैं पीला क्यों नहीं हुआ?",
+     "text": [
+      "MAIN ITNE KELE KHAATA HOON",
+      "PEELA KYON NAHI HUA?"
      ],
-     "bg": "lab",
+     "bg": "jungle",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "इसका नाम है फ्लेमिंगो। इसका बच्चा तो सलेटी रंग का होता है, बिल्कुल फीका।",
+     "text": [
+      "NAAM HAI FLAMINGO",
+      "BACHCHA SALETI HOTA HAI"
+     ],
+     "prop": "🥚",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "deep",
+     "say": "फिर ये पानी से छोटे छोटे झींगे और काई खाता है। इनमें एक खास रंग छुपा होता है।",
+     "text": [
+      "JHEENGE AUR KAAI KHAATA HAI",
+      "INMEIN RANG CHHUPA HAI"
+     ],
+     "prop": "🦐",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "पेट उस रंग को तोड़ता है, और वो धीरे धीरे पंखों तक पहुँच जाता है। लो, चिड़िया गुलाबी!",
+     "text": [
+      "RANG PANKHON TAK PAHUNCHA",
+      "LO, CHIDIYA GULAABI!"
+     ],
+     "prop": "🪶",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "गाजर में भी वैसा ही रंग होता है। पर भाई, गाजर का हलवा गिनती में नहीं आता!",
+     "text": [
+      "GAAJAR MEIN BHI WAISA RANG",
+      "PAR HALWA NAHI GINTE!"
+     ],
+     "bg": "city",
      "pose": [
       "think",
       "laugh"
      ]
     },
     {
-     "scene": "lab",
-     "lines": [
-      "PIGMENTS IN ITS FOOD",
-      "COLOUR THE FEATHERS."
-     ]
-    },
-    {
      "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "say": "जिस दोस्त का पसंदीदा रंग गुलाबी है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "GULAABI RANG WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "fact-old-coins",
@@ -2521,32 +3016,103 @@
    "blocks": [
     {
      "scene": "deep",
-     "lines": [
-      "A TOAD WITH BABIES",
-      "IN A STRANGE PLACE."
+     "say": "इस मेंढक के बच्चे, माँ की पीठ के अंदर से निकलते हैं! सच में, पीठ से!",
+     "text": [
+      "BACHCHE NIKALTE HAIN",
+      "MAA KI PEETH SE!"
+     ],
+     "prop": "🐸",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "WHERE?"
+     "scene": "rolo",
+     "say": "मेरी मम्मी तो मुझे पाँच मिनट पीठ पर नहीं बिठातीं!",
+     "text": [
+      "MERI MUMMY TOH MUJHE",
+      "PEETH PAR NAHI BITHAATI!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "shock",
+      "think"
+     ]
     },
     {
-     "scene": "lab",
-     "lines": [
-      "IN THE SKIN",
-      "OF THE MOTHER'S BACK."
+     "scene": "crater",
+     "say": "इसका नाम है सूरीनाम टोड। ये दक्षिण अमेरिका के पानी में रहता है, और पत्ते जैसा चपटा होता है।",
+     "text": [
+      "NAAM HAI SURINAM TOAD",
+      "PATTE JAISA CHAPTA"
+     ],
+     "prop": "🍃",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "अंडे माँ की पीठ पर चिपक जाते हैं। फिर चमड़ी उनके चारों ओर बढ़ती है, और हर अंडे को अपना छोटा कमरा मिल जाता है।",
+     "text": [
+      "ANDE PEETH PAR CHIPAKTE",
+      "HAR ANDE KA CHHOTA KAMRA!"
+     ],
+     "prop": "🥚",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "कुछ महीने बाद, पूरे बने हुए छोटे छोटे टोड, पीठ से बाहर निकल आते हैं, और तैर जाते हैं!",
+     "text": [
+      "KUCH MAHINE BAAD",
+      "CHHOTE TOAD BAHAR AATE",
+      "AUR TAIR JAATE HAIN!"
+     ],
+     "prop": "🐸",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "माँ तो माँ होती है भाई, चाहे मेंढक की ही क्यों ना हो!",
+     "text": [
+      "MAA TOH MAA HOTI HAI",
+      "MENDHAK KI BHI!"
+     ],
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
      ]
     },
     {
      "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "say": "अपनी माँ को ये रील दिखा, और दोस्त को भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "MAA KO YE REEL DIKHA",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "sorry-letter",
@@ -2648,32 +3214,104 @@
    "blocks": [
     {
      "scene": "ice",
-     "lines": [
-      "POLAR BEARS LOOK WHITE.",
-      "BUT WHAT IS UNDERNEATH?"
+     "say": "सफेद भालू असल में सफेद है ही नहीं! बालों के नीचे इसकी चमड़ी काली होती है!",
+     "text": [
+      "SAFED BHALU",
+      "SAFED HAI HI NAHI!",
+      "CHAMDI KAALI HAI!"
+     ],
+     "prop": "🐻‍❄️",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "GUESS THE COLOUR."
+     "scene": "rolo",
+     "say": "क्या? मतलब इतने दिनों से ये हमें उल्लू बना रहा था!",
+     "text": [
+      "ITNE DINON SE",
+      "HUMEIN ULLU BANA RAHA THA!"
+     ],
+     "bg": "ice",
+     "pose": [
+      "shock",
+      "think"
+     ]
     },
     {
-     "scene": "stumps",
-     "lines": [
-      "BLACK!",
-      "BLACK SKIN SOAKS UP HEAT."
+     "scene": "lab",
+     "say": "और इसके बाल भी सफेद नहीं हैं। एक एक बाल में रंग होता ही नहीं, और वो अंदर से खोखला होता है।",
+     "text": [
+      "BAAL MEIN RANG HI NAHI",
+      "ANDAR SE KHOKHLA"
+     ],
+     "prop": "🔬",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "जब धूप इन बालों से टकराती है, तो रोशनी चारों तरफ बिखर जाती है, और हमें सफेद दिखता है।",
+     "text": [
+      "DHOOP BAALON SE TAKRAYI",
+      "ROSHNI BIKHAR GAYI",
+      "HUMEIN SAFED DIKHA!"
+     ],
+     "prop": "☀",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "peak",
+     "say": "बर्फ के साथ भी यही होता है। बर्फ का टुकड़ा साफ दिखता है, पर ढेर सफेद लगता है!",
+     "text": [
+      "BARF KE SAATH BHI YAHI",
+      "TUKDA SAAF, DHER SAFED!"
+     ],
+     "prop": "🧊",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "तो मेरी सफेद शर्ट भी सफेद नहीं है? मम्मी तो यही कहती हैं!",
+     "text": [
+      "MERI SAFED SHIRT BHI",
+      "SAFED NAHI HAI?"
+     ],
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
      ]
     },
     {
      "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "say": "जिस दोस्त को ठंड नहीं लगती, उसे ये रील भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "JISE THAND NAHI LAGTI",
+      "USE YE REEL BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "fact-ocean-cable",
@@ -2977,40 +3615,105 @@
    "idea": "OpenTriviaQA, ChatGPT batch 2",
    "blocks": [
     {
-     "scene": "desert",
-     "lines": [
-      "THIS ANIMAL DIGS ALL DAY.",
-      "ITS POCKET STAYS CLEAN."
+     "scene": "dawn",
+     "say": "एक जानवर की जेब उल्टी लगी है! बाकी सब की आगे खुलती है, इसकी पीछे!",
+     "text": [
+      "IS JAANWAR KI JEB",
+      "ULTI LAGI HAI!"
+     ],
+     "prop": "wombat",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
      "scene": "rolo",
-     "lines": [
-      "HOW IS THAT POSSIBLE?",
-      "ROLO LOVES THIS ONE."
+     "say": "उल्टी जेब? भाई, मेरे तो सारे सिक्के गिर जाते!",
+     "text": [
+      "ULTI JEB?",
+      "MERE SIKKE GIR JAATE!"
      ],
      "bg": "jungle",
+     "pose": [
+      "shock",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "peak",
+     "say": "इसका नाम है वॉम्बैट। ये ऑस्ट्रेलिया में रहता है, और कंगारू की तरह बच्चे को पेट की थैली में रखता है।",
+     "text": [
+      "NAAM HAI WOMBAT",
+      "AUSTRALIA MEIN REHTA HAI",
+      "BACHCHA THAILI MEIN"
+     ],
+     "prop": "wombat",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "desert",
+     "say": "पर इसका असली काम है खुदाई। ये पंजों से ज़मीन में लंबी सुरंग बना देता है।",
+     "text": [
+      "ASLI KAAM HAI KHUDAI",
+      "LAMBI SURANG BANATA HAI"
+     ],
+     "prop": "🪨",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "अब सोच, थैली आगे खुलती, तो सारी मिट्टी बच्चे के ऊपर! इसलिए थैली पीछे की तरफ खुलती है।",
+     "text": [
+      "THAILI AAGE KHULTI",
+      "TOH MITTI BACHCHE PAR!",
+      "ISLIYE PEECHE KHULTI HAI"
+     ],
+     "prop": "wombat",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "वाह! और मेरी मम्मी मेरी जेब से रोज़ मिट्टी निकालती हैं!",
+     "text": [
+      "AUR MERI JEB SE",
+      "ROZ MITTI NIKALTI HAI!"
+     ],
+     "bg": "city",
      "pose": [
       "think",
       "laugh"
      ]
     },
     {
-     "scene": "stumps",
-     "lines": [
-      "REVERSE!",
-      "WOMBAT POUCH FACES BACK."
-     ]
-    },
-    {
      "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "say": "जिस दोस्त की जेब हमेशा खाली रहती है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "KHAALI JEB WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "fact-platypus",
@@ -3025,33 +3728,102 @@
    "idea": "OpenTriviaQA, ChatGPT batch 2",
    "blocks": [
     {
-     "scene": "deep",
-     "lines": [
-      "IT FEEDS ITS BABIES MILK.",
-      "IT ALSO LAYS EGGS."
+     "scene": "lab",
+     "say": "जब वैज्ञानिकों ने इस जानवर को पहली बार देखा, तो उन्हें लगा, किसी ने मज़ाक किया है!",
+     "text": [
+      "SCIENTISTS NE DEKHA",
+      "TOH LAGA MAZAAK HAI!"
+     ],
+     "prop": "platypus",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "HOW IS THAT FAIR?"
+     "scene": "rolo",
+     "say": "चोंच बत्तख जैसी, पूँछ बीवर जैसी! ये बना किसने है भाई?",
+     "text": [
+      "CHONCH BATTAKH JAISI",
+      "POONCH BEAVER JAISI!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "shock"
+     ]
     },
     {
-     "scene": "lab",
-     "lines": [
-      "EVEN SCIENTISTS",
-      "THOUGHT IT WAS A JOKE."
+     "scene": "dawn",
+     "say": "इसका नाम है प्लैटिपस। ये ऑस्ट्रेलिया की नदियों में रहता है।",
+     "text": [
+      "NAAM HAI PLATYPUS",
+      "AUSTRALIA KI NADIYON MEIN"
+     ],
+     "prop": "platypus",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "ये अंडे देता है, चिड़िया की तरह। पर अंडे से निकले बच्चों को दूध पिलाता है, गाय की तरह!",
+     "text": [
+      "ANDE BHI DETA HAI",
+      "AUR DOODH BHI PILATA HAI!"
+     ],
+     "prop": "🥚",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "deep",
+     "say": "पानी के अंदर ये आँखें बंद रखता है, और अपनी चोंच से शिकार की हल्की सी बिजली पकड़ लेता है!",
+     "text": [
+      "PAANI MEIN AANKHEIN BAND",
+      "CHONCH SE BIJLI PAKADTA HAI!"
+     ],
+     "prop": "⚡",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "अंडा भी अपना, दूध भी अपना! इसका तो नाश्ता घर में ही तैयार है!",
+     "text": [
+      "ANDA BHI, DOODH BHI",
+      "NASHTA GHAR MEIN TAIYAAR!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "laugh"
      ]
     },
     {
      "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "say": "जो दोस्त सबसे अलग है, उसे ये रील भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "SABSE ALAG DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "six-to-window",
@@ -3198,33 +3970,104 @@
    "idea": "OpenTriviaQA, ChatGPT batch 2",
    "blocks": [
     {
-     "scene": "dawn",
-     "lines": [
-      "BIRDS FLY FORWARD.",
-      "ONE HAS REVERSE GEAR."
-     ]
-    },
-    {
-     "scene": "bat",
-     "lines": [],
-     "cap": "WHICH ONE?"
-    },
-    {
      "scene": "sky",
-     "lines": [
-      "REVERSE!",
-      "THE HUMMINGBIRD CAN."
+     "say": "एक चिड़िया के पास रिवर्स गियर है! ये उड़ते उड़ते पीछे भी जा सकती है!",
+     "text": [
+      "IS CHIDIYA KE PAAS",
+      "REVERSE GEAR HAI!"
+     ],
+     "prop": "hummingbird",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
      ]
     },
     {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "scene": "rolo",
+     "say": "और मेरे चाचा से, स्कूटर तक पीछे नहीं होता!",
+     "text": [
+      "MERE CHACHA SE",
+      "SCOOTER PEECHE NAHI HOTA!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "इसका नाम है हमिंगबर्ड। इतनी छोटी, कि कुछ तो तेरे अंगूठे के बराबर होती हैं।",
+     "text": [
+      "NAAM HAI HUMMINGBIRD",
+      "KUCH ANGOOTHE JITNI!"
+     ],
+     "prop": "hummingbird",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "बाकी चिड़ियों के पंख ऊपर नीचे चलते हैं। इसके पंख कंधे से घूमते हैं, और हवा में आठ जैसा निशान बनाते हैं।",
+     "text": [
+      "PANKH KANDHE SE GHOOMTE HAIN",
+      "HAWA MEIN AATH BANATE HAIN"
+     ],
+     "prop": "🪶",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "peak",
+     "say": "इसलिए ये हवा में एक ही जगह रुक सकती है, फूल का रस पी सकती है, और फिर पीछे हट जाती है!",
+     "text": [
+      "HAWA MEIN RUK JAATI HAI",
+      "RAS PEETI HAI",
+      "PHIR PEECHE HAT JAATI HAI!"
+     ],
+     "prop": "🌸",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "काश, गलत मैसेज भेजने के बाद, मैं भी ऐसे पीछे हट पाता!",
+     "text": [
+      "GALAT MESSAGE BHEJ KE",
+      "KAASH PEECHE HAT PAATA!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जिस दोस्त को गाड़ी पीछे करनी नहीं आती, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "JISE REVERSE NAHI AATA",
+      "US DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "fact-namib",
@@ -3514,38 +4357,104 @@
    "idea": "OpenTriviaQA, ChatGPT batch 2",
    "blocks": [
     {
+     "scene": "desert",
+     "say": "एक जानवर ऐसा है, जिसके मुँह में एक भी दाँत नहीं! फिर भी पेट भरकर खाता है!",
+     "text": [
+      "EK BHI DAANT NAHI!",
+      "PHIR BHI PET BHAR KHAATA HAI"
+     ],
+     "prop": "pangolin",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
      "scene": "rolo",
-     "lines": [
-      "PANGOLIN, SHOW TEETH!",
-      "ROLO FOUND NONE."
+     "say": "मतलब सुबह ब्रश करने का झंझट ही खत्म!",
+     "text": [
+      "SUBAH BRUSH KA",
+      "JHANJHAT HI KHATAM!"
      ],
      "bg": "jungle",
      "pose": [
       "think",
-      "shock"
+      "laugh"
      ]
     },
     {
-     "scene": "bat",
-     "lines": [],
-     "cap": "HOW DOES IT EAT?"
+     "scene": "dawn",
+     "say": "इसका नाम है पैंगोलिन। इसका पूरा शरीर कड़े छिलकों से ढका है, उसी चीज़ से, जिससे हमारे बाल बनते हैं।",
+     "text": [
+      "NAAM HAI PANGOLIN",
+      "KADE CHHILKON SE DHAKA"
+     ],
+     "prop": "pangolin",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
     },
     {
-     "scene": "sky",
-     "lines": [
-      "TONGUE!",
-      "LONG, STICKY AND FAST."
+     "scene": "ancient",
+     "say": "ये चींटियाँ खाता है। इसकी जीभ बहुत लंबी और चिपचिपी है, अंदर डाली, और चींटियाँ चिपक गईं!",
+     "text": [
+      "CHEENTIYAN KHAATA HAI",
+      "LAMBI CHIPCHIPI JEEBH!"
+     ],
+     "prop": "🐜",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "और चबाने का काम? वो पेट करता है। पेट में छोटे छोटे पत्थर होते हैं, जो खाना पीस देते हैं!",
+     "text": [
+      "CHABAATA KAUN HAI? PET!",
+      "PET KE CHHOTE PATTHAR",
+      "KHAANA PEES DETE HAIN"
+     ],
+     "prop": "🪨",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "पेट में मिक्सी! मम्मी को पता चला, तो मुझसे चटनी बनवाएँगी!",
+     "text": [
+      "PET MEIN MIXIE!",
+      "MUJHSE CHUTNEY BANWAYENGI!"
+     ],
+     "bg": "city",
+     "pose": [
+      "shock",
+      "laugh"
      ]
     },
     {
      "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
+     "say": "जो दोस्त बिना चबाए खाता है, उसे ये रील भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "BINA CHABAYE KHAANE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
-   "kind": "fact"
+   "kind": "fact",
+   "voice_by": "Claude, 2026-12-27"
   },
   {
    "id": "talk-two-stumps",
@@ -4898,13 +5807,13 @@
    "idea": "ChatGPT batch 1",
    "blocks": [
     {
-     "scene": "sky",
-     "say": "बुध ग्रह पर एक दिन, उसके पूरे एक साल से भी ज़्यादा लंबा होता है!",
+     "scene": "planet",
+     "say": "एक ऐसा ग्रह है, जहाँ एक दिन खत्म होने से पहले, दो साल निकल जाते हैं!",
      "text": [
-      "DIN LAMBA",
-      "SAAL CHHOTA!"
+      "EK DIN KHATAM HONE SE PEHLE",
+      "DO SAAL NIKAL JAATE HAIN!"
      ],
-     "prop": "🪐",
+     "prop": "mercury",
      "cam": [
       540,
       1130,
@@ -4914,23 +5823,24 @@
     },
     {
      "scene": "rolo",
-     "say": "भाई, मेरा भी दिन इतना लंबा हो जाए तो सोने का मज़ा आ जाए!",
+     "say": "मतलब एक ही दिन में, दो बार जन्मदिन का केक!",
      "text": [
-      "MERA DIN BHI",
-      "LAMBA HO JAAYE!"
+      "EK HI DIN MEIN",
+      "DO BAAR BIRTHDAY CAKE!"
      ],
      "bg": "space",
      "pose": [
-      "laugh",
+      "shock",
       "think"
      ]
     },
     {
-     "scene": "planet",
-     "say": "वहाँ सूरज का एक चक्कर लगाने में थोड़े ही दिन लगते हैं, जैसे कुछ ही महीने।",
+     "scene": "sky",
+     "say": "इसका नाम है बुध, यानी मरकरी। ये सूरज के सबसे पास है, इसलिए उसका चक्कर बहुत जल्दी लगा लेता है।",
      "text": [
-      "EK CHAKKAR",
-      "JALDI PURA"
+      "NAAM HAI MERCURY",
+      "SURAJ KE SABSE PAAS",
+      "CHAKKAR BAHUT TEZ"
      ],
      "prop": "☀",
      "cam": [
@@ -4942,12 +5852,13 @@
     },
     {
      "scene": "moon",
-     "say": "पर उसका अपना पूरा एक चक्कर घूमने में उससे भी ज़्यादा समय लग जाता है!",
+     "say": "पर अपनी जगह पर ये बहुत ही धीरे घूमता है, जैसे कोई थका हुआ लट्टू।",
      "text": [
-      "ROTATION BADA",
-      "ORBIT CHHOTA"
+      "PAR KHUD GHOOMTA HAI",
+      "BAHUT DHEERE",
+      "THAKE LATTU JAISA"
      ],
-     "prop": "⏰",
+     "prop": "mercury",
      "cam": [
       540,
       1130,
@@ -4956,13 +5867,13 @@
      ]
     },
     {
-     "scene": "crater",
-     "say": "इस वजह से वहाँ एक तरफ सूरज की रोशनी महीनों तक रहती है, और दूसरी तरफ पूरा अंधेरा!",
+     "scene": "sky",
+     "say": "इसलिए एक सुबह से अगली सुबह आने तक, ये सूरज के पूरे दो चक्कर लगा चुका होता है!",
      "text": [
-      "ROSHNI MAHINO TAK",
-      "ANDHERA BHI"
+      "EK SUBAH SE AGLI SUBAH",
+      "SURAJ KE DO CHAKKAR!"
      ],
-     "prop": "🌙",
+     "prop": "⏰",
      "cam": [
       540,
       1130,
@@ -4972,28 +5883,29 @@
     },
     {
      "scene": "rolo",
-     "say": "तब तो वहाँ बिना घड़ी के ही पता नहीं चलेगा कब सुबह हुई!",
+     "say": "और अगर वहाँ सोमवार आ गया, तो भाई, जाएगा ही नहीं!",
      "text": [
-      "GHADI KE BINA",
-      "KAB SUBAH HUI!"
+      "WAHAN SOMVAAR AAYA",
+      "TOH JAAYEGA HI NAHI!"
      ],
      "bg": "city",
      "pose": [
-      "shock",
-      "think"
+      "think",
+      "laugh"
      ]
     },
     {
      "scene": "end_space",
-     "say": "जो दोस्त सूरज के चक्कर काटता रहता है, उसे भेज दो। और फॉलो कर ले भाई।",
+     "say": "जिस दोस्त का दिन कटता ही नहीं, उसे ये रील भेज। और फॉलो कर ले भाई।",
      "text": [
-      "APNE DOST KO BHEJ",
+      "JISKA DIN NAHI KATTA",
+      "USE YE REEL BHEJ",
       "FOLLOW KAR LE BHAI!"
      ]
     }
    ],
    "kind": "fact",
-   "voice_by": "the machine, 2026-12-27"
+   "voice_by": "Claude, 2026-12-27"
   }
  ]
 }
