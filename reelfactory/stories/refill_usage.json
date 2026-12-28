@@ -1,14 +1,14 @@
 {
- "day": "2026-12-27",
- "calls": 9,
+ "day": "2026-12-28",
+ "calls": 3,
  "cap": 12,
  "providers": {
   "groq": {
-   "calls": 3,
+   "calls": 4,
    "cap": 40
   },
   "gemini": {
-   "calls": 9,
+   "calls": 3,
    "cap": 12
   }
  },
