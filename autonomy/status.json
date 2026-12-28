@@ -1,16 +1,16 @@
 {
-  "level": "yellow",
+  "level": "red",
   "reasons": [
-    "the heal check reported something today (see autonomy/log.md)"
+    "Machine ek Trust Ladder step neeche aa gayi"
   ],
-  "alerts": 0,
+  "alerts": 1,
   "trend": {
     "topic": "New Year",
     "angle": "A New Year resolution (one over a day, no arguments) that breaks in the first ball."
   },
   "ladder": {
-    "step": 3,
-    "step_since": "2026-12-24T17:33+05:30",
+    "step": 2,
+    "step_since": "2026-12-28T16:14+05:30",
     "first_run": "2026-11-14T03:02+05:30",
     "history": [
       {
@@ -36,15 +36,22 @@
         "from": 2,
         "to": 3,
         "why": "7 days on step 2 with zero harmful reverts, zero missed slots, zero Meta warnings"
+      },
+      {
+        "at": "2026-12-28T16:14+05:30",
+        "from": 3,
+        "to": 2,
+        "why": "missed slot: cine-exam-bowled (2026-12-28T12:30) was not posted on any network"
       }
     ],
     "handled": [
-      "missed:2026-12-17T12:30:00+05:30"
+      "missed:2026-12-17T12:30:00+05:30",
+      "missed:2026-12-28T12:30:00+05:30"
     ],
-    "drop_alert_until": "2026-12-24T14:39+05:30",
-    "last_drop": "missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network",
+    "drop_alert_until": "2027-01-04T16:14+05:30",
+    "last_drop": "missed slot: cine-exam-bowled (2026-12-28T12:30) was not posted on any network",
     "owner_ready": false,
-    "progress": "3 of 30 days",
+    "progress": "0 of 7 days",
     "blocker": "",
     "evidence": ""
   },
@@ -54,5 +61,5 @@
     "before": 1,
     "streak": 0
   },
-  "updated": "2026-12-28T08:06+05:30"
+  "updated": "2026-12-28T16:14+05:30"
 }
