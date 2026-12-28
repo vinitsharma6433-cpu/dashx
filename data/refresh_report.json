@@ -1,7 +1,7 @@
 {
- "date": "2026-12-21",
- "pages_read": 49,
- "blog_pages": 36,
+ "date": "2026-12-28",
+ "pages_read": 51,
+ "blog_pages": 38,
  "search_console": "no data (data/gsc_queries.json missing)",
  "findings": [
   {
@@ -24,6 +24,11 @@
   {
    "a": "cricket-tennis-ball-weights-packs-variants",
    "b": "heavy-tennis-ball-cricket-ball-pack-of-12",
+   "overlap": 0.44
+  },
+  {
+   "a": "heavy-tennis-ball-cricket-ball-pack-of-12",
+   "b": "how-much-are-tennis-balls-at-walmart",
    "overlap": 0.44
   },
   {
@@ -57,13 +62,8 @@
    "overlap": 0.42
   },
   {
-   "a": "cricket-tennis-ball-heavy",
-   "b": "red-tennis-ball-cricket-110g",
-   "overlap": 0.41
-  },
-  {
    "a": "cosco-cricket-tennis-ball-pack-of-6",
-   "b": "tennis-ball-for-diwali-cricket-match",
+   "b": "how-much-are-tennis-balls-at-walmart",
    "overlap": 0.4
   }
  ]
