@@ -732,38 +732,6 @@
    "kind": "cricket"
   },
   {
-   "id": "fact-venus",
-   "yt_title": "Ek Din, Ek Saal Se Lamba! | DASHX Facts",
-   "hook": "Venus apni dhuri par itna dheere ghoomta hai ki uska ek chakkar uske saal se bhi lamba hai! 🪐",
-   "ball": "red",
-   "source": "https://solarsystem.nasa.gov/planets/venus/in-depth.amp",
-   "blocks": [
-    {
-     "scene": "planet",
-     "lines": [
-      "A DAY LONGER",
-      "THAN A YEAR?",
-      "VENUS SPINS",
-      "THAT SLOWLY."
-     ]
-    },
-    {
-     "scene": "stumps",
-     "lines": [
-      "SLOWEST",
-      "SPINNER OF ALL PLANETS."
-     ]
-    },
-    {
-     "scene": "end_space",
-     "lines": [
-      "FOLLOW FOR A NEW FACT DAILY."
-     ]
-    }
-   ],
-   "kind": "fact"
-  },
-  {
    "id": "fact-white-ball",
    "yt_title": "Tennis Ball Pehle Safed Thi! | DASHX Facts",
    "hook": "Tennis ball pehle safed hoti thi. TV par saaf dikhe, isliye peeli bani! 📺🎾",
@@ -4117,46 +4085,6 @@
    "kind": "fact"
   },
   {
-   "id": "fact-mantis",
-   "yt_title": "Is Jhinge Ka Punch Dekho! | DASHX",
-   "hook": "Mantis shrimp itni tez maarta hai ki paani mein bulbule ban jaate hain! 🦐",
-   "ball": "yellow",
-   "source": [
-    "https://www.si.edu/collections/snapshot/behold-mantis-shrimp",
-    "https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/mechanics-of-movement-mantis-shrimp/"
-   ],
-   "idea": "ChatGPT batch 1",
-   "blocks": [
-    {
-     "scene": "deep",
-     "lines": [
-      "A SMALL SHRIMP.",
-      "A VERY FAST PUNCH."
-     ]
-    },
-    {
-     "scene": "bat",
-     "lines": [],
-     "cap": "HOW FAST?"
-    },
-    {
-     "scene": "stumps",
-     "lines": [
-      "BOOM!",
-      "IT MAKES THE WATER BUBBLE."
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ],
-   "kind": "fact"
-  },
-  {
    "id": "fact-pompeii",
    "yt_title": "ROLO Bhookha: Purana Fast Food! | DASHX",
    "hook": "🦍 Pompeii mein log dukaan se taiyaar garam khaana kharidte the, bilkul fast food jaise! 🍲",
@@ -6612,6 +6540,226 @@
      ]
     }
    ]
+  },
+  {
+   "id": "fact-mantis",
+   "yt_title": "Is Jhinge Ka Punch Dekho! | DASHX",
+   "hook": "Mantis shrimp itni tez maarta hai ki paani mein bulbule ban jaate hain! 🦐",
+   "ball": "yellow",
+   "source": [
+    "https://www.si.edu/collections/snapshot/behold-mantis-shrimp",
+    "https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/mechanics-of-movement-mantis-shrimp/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "deep",
+     "say": "समुंदर में एक झींगा पानी के अंदर ऐसा घूंसा मारता है कि पानी भाप बन जाता है!",
+     "text": [
+      "SAMUNDAR KA AISA JHEENGA",
+      "MAARE ITNA TEZ GHOONSA",
+      "PAANI BHI BHAAP BANE!"
+     ],
+     "prop": "🦐",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "सोच भाई, अगर मुझे ऐसा मुक्का पड़ जाए तो मैं तो गायब ही हो जाऊं!",
+     "text": [
+      "MUJHE YEH PADA TOH",
+      "MAIN TOH GAYAB BHAI!"
+     ],
+     "bg": "sea",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "इसका नाम मैंटिस श्रिम्प है, इसके पास स्प्रिंग और लैच का सिस्टम होता है!",
+     "text": [
+      "NAAM MANTIS SHRIMP",
+      "SPRING AUR LATCH KA SYSTEM",
+      "HAATH NIKLE TEZI SE"
+     ],
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "volcano",
+     "say": "इसकी तेज़ मार से पानी में बुलबुले बनते हैं और फूटते ही रोशनी और गर्मी निकलती है!",
+     "text": [
+      "BANTE HAIN BULBULE",
+      "PHOOT TE HI ROSHNI",
+      "AUR NIKLE GARMI!"
+     ],
+     "prop": "🔥",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "शिकार पर पहले हाथ का वार पड़ता है, फिर बुलबुले के फूटने से दूसरा झटका लगता है!",
+     "text": [
+      "PEHLE HAATH KA VAAR",
+      "PHIR BULBULE KA DHAMAKA",
+      "SHIKAR BEHAAL!"
+     ],
+     "prop": "🐌",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "भाई, ये पानी का छोटा सा जीव तो सचमुच कमाल निकला!",
+     "text": [
+      "CHHOTA SA JEEV",
+      "SACH MEIN KAMAAL!"
+     ],
+     "bg": "lab",
+     "pose": [
+      "point",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त खुद को बॉक्सर समझता है उसे भेज। फॉलो कर ले भाई।",
+     "text": [
+      "BOXER DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ],
+   "kind": "fact",
+   "voice_by": "the machine, 2026-12-28"
+  },
+  {
+   "id": "fact-venus",
+   "yt_title": "Ek Din, Ek Saal Se Lamba! | DASHX Facts",
+   "hook": "Venus apni dhuri par itna dheere ghoomta hai ki uska ek chakkar uske saal se bhi lamba hai! 🪐",
+   "ball": "red",
+   "source": "https://solarsystem.nasa.gov/planets/venus/in-depth.amp",
+   "blocks": [
+    {
+     "scene": "planet",
+     "say": "वीनस ग्रह पर सूरज का एक दिन उसके पूरे एक साल से भी बड़ा हो सकता है!",
+     "text": [
+      "VENUS PAR EK DIN",
+      "USKE EK SAAL SE BADA!",
+      "HAI NA HAIRANI?"
+     ],
+     "prop": "🪐",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "भाई, यहाँ तो संडे का दिन भी शाम होते ही उड़ जाता है!",
+     "text": [
+      "MERA SUNDAY TOH",
+      "PAL MEIN BEET JAATA HAI!"
+     ],
+     "bg": "space",
+     "pose": [
+      "shock",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "सूरज के खिंचाव और भारी हवा के टकराव से वीनस अपनी धुरी पर बहुत धीरे घूमता है।",
+     "text": [
+      "SURAJ KA KHINCHAV",
+      "BHARI HAWA KA TAKRAV",
+      "GHUMTA BAHUT DHEERE"
+     ],
+     "prop": "☀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "volcano",
+     "say": "ये उल्टी दिशा में इतने सुस्त चक्कर लगाता है कि इसका दिन पूरा होने में लंबा वक्त लगता है।",
+     "text": [
+      "ULTI DISHA MEIN CHAKKAR",
+      "POORA DHIRE DHIRE",
+      "DIN BHI LAMBA"
+     ],
+     "prop": "🌋",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "वहाँ सूरज का चक्कर लगाने और दिन बीतने का हिसाब बिल्कुल ही अनोखा बन जाता है।",
+     "text": [
+      "SURAJ KE CHAKKAR KA",
+      "ANOOKHA HISAAB KITAAB"
+     ],
+     "prop": "⌛",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "वहाँ स्कूल होता तो होमवर्क ख़त्म करने के लिए महीनों मिल जाते!",
+     "text": [
+      "HOMEWORK KE LIYE",
+      "POORE MAHINE MILTE!"
+     ],
+     "bg": "city",
+     "pose": [
+      "think",
+      "point"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जो दोस्त हमेशा बहुत देर लगाता है, उसे तुरंत भेज। फॉलो कर ले भाई।",
+     "text": [
+      "LATE DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ],
+   "kind": "fact",
+   "voice_by": "the machine, 2026-12-28"
   }
  ]
 }
