@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T04:14+05:30",
-  "day": "2026-12-28",
+  "generated": "2026-12-29T02:49+05:30",
+  "day": "2026-12-29",
   "topics": [
     {
       "id": "new_year_2027",
@@ -8,7 +8,7 @@
       "why_fits": "People talk about resolutions.",
       "story_angle": "A New Year resolution (one over a day, no arguments) that breaks in the first ball.",
       "story_situation": "a New Year resolution of one over a day breaks on the first ball",
-      "strength": 6,
+      "strength": 7,
       "sources": [
         "festival calendar"
       ],
@@ -24,7 +24,7 @@
       "sources": [
         "news_gully_cricket"
       ],
-      "expires": "2026-12-31"
+      "expires": "2027-01-01"
     },
     {
       "id": "match_fever",
@@ -39,7 +39,7 @@
         "news_meerut",
         "news_school"
       ],
-      "expires": "2026-12-31"
+      "expires": "2027-01-01"
     },
     {
       "id": "meerut_touch",
@@ -51,7 +51,7 @@
       "sources": [
         "news_meerut"
       ],
-      "expires": "2026-12-31"
+      "expires": "2027-01-01"
     },
     {
       "id": "school_exams",
@@ -61,11 +61,12 @@
       "story_situation": "a kid sneaks one over while he should be studying and a parent spots the ball",
       "strength": 5,
       "sources": [
+        "news_cricket",
         "news_gully_cricket",
         "news_meerut",
         "news_school"
       ],
-      "expires": "2026-12-31"
+      "expires": "2027-01-01"
     },
     {
       "id": "school_holidays",
@@ -75,15 +76,14 @@
       "story_situation": "holiday day: the whole gali plays and one small plan runs the story",
       "strength": 5,
       "sources": [
-        "news_school",
-        "news_weather"
+        "news_school"
       ],
-      "expires": "2026-12-31"
+      "expires": "2027-01-01"
     }
   ],
   "stats": {
-    "headlines_seen": 601,
-    "dropped_unsafe": 202,
+    "headlines_seen": 598,
+    "dropped_unsafe": 222,
     "sources_ok": [
       "google_trends_in",
       "news_cricket",

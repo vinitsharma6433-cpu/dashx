@@ -9,8 +9,8 @@
     "angle": "A New Year resolution (one over a day, no arguments) that breaks in the first ball."
   },
   "ladder": {
-    "step": 2,
-    "step_since": "2026-12-28T16:14+05:30",
+    "step": 1,
+    "step_since": "2026-12-29T02:49+05:30",
     "first_run": "2026-11-14T03:02+05:30",
     "history": [
       {
@@ -42,24 +42,31 @@
         "from": 3,
         "to": 2,
         "why": "missed slot: cine-exam-bowled (2026-12-28T12:30) was not posted on any network"
+      },
+      {
+        "at": "2026-12-29T02:49+05:30",
+        "from": 2,
+        "to": 1,
+        "why": "missed slot: cine-up-and-down (2026-12-28T20:30) was not posted on any network"
       }
     ],
     "handled": [
       "missed:2026-12-17T12:30:00+05:30",
-      "missed:2026-12-28T12:30:00+05:30"
+      "missed:2026-12-28T12:30:00+05:30",
+      "missed:2026-12-28T20:30:00+05:30"
     ],
-    "drop_alert_until": "2027-01-04T16:14+05:30",
-    "last_drop": "missed slot: cine-exam-bowled (2026-12-28T12:30) was not posted on any network",
+    "drop_alert_until": "2027-01-05T02:49+05:30",
+    "last_drop": "missed slot: cine-up-and-down (2026-12-28T20:30) was not posted on any network",
     "owner_ready": false,
-    "progress": "0 of 7 days",
-    "blocker": "",
+    "progress": "0 of 2 clean reels after the first run",
+    "blocker": "a failure or duplicate after the first run (cine-up-and-down): the clean count restarted",
     "evidence": ""
   },
   "refill_errors": {
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "error": false,
-    "before": 1,
+    "before": 0,
     "streak": 0
   },
-  "updated": "2026-12-28T16:14+05:30"
+  "updated": "2026-12-29T02:49+05:30"
 }
