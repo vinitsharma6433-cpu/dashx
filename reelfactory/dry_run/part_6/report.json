@@ -5,11 +5,11 @@
  "grade": {
   "hook": 6,
   "clear": 5,
-  "funny": 4,
+  "funny": 5,
   "cliffhanger": 5,
-  "voice": 3,
+  "voice": 4,
   "kid_safe": true,
-  "issue": "Voice lines sound forced and not like a real Meerut gully kid",
+  "issue": "The climax is vague and the cliffhanger doesn’t give a strong reason to come back.",
   "ok": false
  },
  "queued": false,
@@ -22,7 +22,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 68
+     "wall_s": 56
     }
    ]
   },
@@ -33,20 +33,33 @@
    "tries": [
     {
      "seconds": 5.0,
+     "ok": false,
+     "wall_s": 1,
+     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 75s left). Try again in 2:11:43. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+    },
+    {
+     "seconds": 3.5,
      "ok": true,
-     "wall_s": 57
+     "wall_s": 36
     }
    ]
   },
   {
    "shot": 3,
-   "source": "ai",
-   "ok": true,
+   "source": "cpu-cutout",
+   "ok": false,
    "tries": [
     {
      "seconds": 5.0,
-     "ok": true,
-     "wall_s": 76
+     "ok": false,
+     "wall_s": 1,
+     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 42s left). Try again in 2:11:06. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+    },
+    {
+     "seconds": 3.5,
+     "ok": false,
+     "wall_s": 0,
+     "error": "You have exceeded your free ZeroGPU quota (68s requested vs. 42s left). Try again in 2:11:05. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
     }
    ]
   }
@@ -61,5 +74,5 @@
   "audio_present": true,
   "loudness_-14_LUFS": true
  },
- "duration": 15.23
+ "duration": 20.7
 }

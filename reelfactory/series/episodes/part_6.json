@@ -5,27 +5,27 @@
   {
    "attempt": 1,
    "http": 200,
-   "problems": [],
-   "grade": {
-    "hook": 6,
-    "clear": 5,
-    "funny": 4,
-    "cliffhanger": 5,
-    "voice": 3,
-    "kid_safe": true,
-    "issue": "Voice lines sound forced and not like a real Meerut gully kid",
-    "ok": false
-   }
-  },
-  {
-   "attempt": 2,
-   "http": 200,
    "problems": [
     "a caption line is longer than 28 characters"
    ],
    "grade": {
     "ok": false,
     "issue": "a caption line is longer than 28 characters"
+   }
+  },
+  {
+   "attempt": 2,
+   "http": 200,
+   "problems": [],
+   "grade": {
+    "hook": 6,
+    "clear": 5,
+    "funny": 5,
+    "cliffhanger": 5,
+    "voice": 4,
+    "kid_safe": true,
+    "issue": "The climax is vague and the cliffhanger doesn’t give a strong reason to come back.",
+    "ok": false
    }
   },
   {
@@ -41,49 +41,49 @@
   }
  ],
  "episode": {
-  "logline": "Bruno Bhai ki swag se ball Aunty ki chhat pe jaati hai, aur uski rule se match ruk jaata hai – kya Bruno usko hila paayega?",
+  "logline": "Bruno Bhai ki swag ka dhamaal, jab Aunty ka roof rule aata hai!",
   "beats": [
-   "Bruno ball toss karta hai, Aunty balcony se surprise question.",
-   "Ball Aunty ki chhat pe girti hai, uske black paws rule lagate hain.",
-   "Bruno swing se ball bounce hoti hai, crowd cheer, cliffhanger."
+   "Bruno tosses the DASHX ball, Tiger Bhai's paws peek.",
+   "Aunty shouts from her balcony, crowd gasps.",
+   "Ball lands on roof, Bruno’s swag backfires, cliffhanger."
   ],
   "captions": [
    [
-    "Tiger Bhai ka challenge?",
-    "DASHX ball aaya!"
+    "Tiger Bhai ka challenge!",
+    "Bruno DASHX ball fenkta"
    ],
    [
-    "Ball meri chhat pe aayi",
-    "DASHX rule!"
+    "Aunty: Ball chhat pe aayi",
+    "to meri!"
    ],
    [
-    "Bruno ka swag, ball bounce!",
+    "Bruno: Oye, swag fail!",
     "Part 7 kal"
    ]
   ],
   "voice_lines": [
-   "अबे, देख Aunty ka rule!",
-   "ओ भाई, ये बॉल फिर से!"
+   "अबे, ये बॉल चढ़ गया!",
+   "तगड़ा डैशएक्स, फिर देखो!"
   ],
   "video_prompts": [
-   "From the reference image of Bruno Bhai, a quick low‑angle tilt up as he tosses the yellow DASHX ball, sunlight glinting off his aviator shades.",
-   "From the reference image of Bruno Bhai, a steady medium shot as the ball hits the edge of Aunty’s roof; black paws appear at the frame edge, her voice echoing.",
-   "From the reference image of Bruno Bhai, a smooth side‑track as he swings his cricket bat, the ball ricochets off the roof back into the gully, crowd of kids cheering."
+   "From the reference image of Bruno Bhai, a low angle tracks forward as he swings the DASHX cricket bat, sunlit gully lane, 3‑second smooth push.",
+   "From the reference image of Bruno Bhai, he looks up sharply toward the balcony, camera holds steady, light glints on his sunglasses, 4 seconds.",
+   "From the reference image of Bruno Bhai, he points at the ball on the roof, then the camera tilts up to reveal black paws landing nearby, 4 seconds."
   ],
   "description": [
-   "Bruno ki swag se Aunty ki chhat pe ball girti hai, rule lagti hai!",
-   "Dekho kaise bounce hota hai, Part 7 kal"
+   "Bruno ki swag ka ulti paltu!",
+   "Aunty ka roof rule sabko hila diya."
   ],
   "title": "Bruno Bhai aur Aunty ka Faisla 😎🏏 | Part 6 | Gully Cricket",
   "link": "https://www.amazon.in/dp/B0H4QG8FKG",
   "grade": {
    "hook": 6,
    "clear": 5,
-   "funny": 4,
+   "funny": 5,
    "cliffhanger": 5,
-   "voice": 3,
+   "voice": 4,
    "kid_safe": true,
-   "issue": "Voice lines sound forced and not like a real Meerut gully kid",
+   "issue": "The climax is vague and the cliffhanger doesn’t give a strong reason to come back.",
    "ok": false
   },
   "problems": []
