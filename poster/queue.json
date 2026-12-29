@@ -7301,10 +7301,18 @@
           "scheduled": true,
           "publish_at": "2026-12-30T20:30:00+05:30",
           "at": "2026-12-29T08:33:42.376347+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1826526518426219",
+          "scheduled": true,
+          "publish_at": "2026-12-30T20:30:00+05:30",
+          "at": "2026-12-30T00:18:31.850958+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "LHXBiHl_6Fg"
+        "yt_video_id": "LHXBiHl_6Fg",
+        "fb_video_id": "1826526518426219"
       }
     },
     {
