@@ -112,3 +112,8 @@
 - 2026-12-29 02:49 IST | info | trend_radar | top: new_year_2027, gully_rules, match_fever; seen 598, dropped 222, failed sources 0 | written
 - 2026-12-29 02:49 IST | info | learning | 25 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
 - 2026-12-29 02:49 IST | ladder | drop | 2->1 | missed slot: cine-up-and-down (2026-12-28T20:30) was not posted on any network | DASHX ALERT raised
+- 2026-12-30 01:02 IST | report | duplicate_guard | two posts share one slot 2026-12-28T12:30: cine-exam-bowled DASHX and cine-talk-two-stumps DASHX | not fixed (owner/other)
+- 2026-12-30 01:02 IST | report | duplicate_guard | two posts share one slot 2026-12-28T20:30: cine-up-and-down DASHX and cine-talk-gold-volcano DASHX | not fixed (owner/other)
+- 2026-12-30 01:02 IST | info | trend_radar | top: new_year_2027, gully_rules, match_fever; seen 606, dropped 211, failed sources 0 | written
+- 2026-12-30 01:03 IST | info | learning | 23 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
+- 2026-12-30 01:03 IST | ladder | step_up | 1->2 | first autonomy run succeeded and 2 reels posted cleanly after it (no new failure, no duplicate): cine-talk-lonar, cine-talk-long-match

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T02:49+05:30",
-  "day": "2026-12-29",
+  "generated": "2026-12-30T01:03+05:30",
+  "day": "2026-12-30",
   "topics": [
     {
       "id": "new_year_2027",
@@ -8,7 +8,7 @@
       "why_fits": "People talk about resolutions.",
       "story_angle": "A New Year resolution (one over a day, no arguments) that breaks in the first ball.",
       "story_situation": "a New Year resolution of one over a day breaks on the first ball",
-      "strength": 7,
+      "strength": 8,
       "sources": [
         "festival calendar"
       ],
@@ -24,7 +24,7 @@
       "sources": [
         "news_gully_cricket"
       ],
-      "expires": "2027-01-01"
+      "expires": "2027-01-02"
     },
     {
       "id": "match_fever",
@@ -39,7 +39,7 @@
         "news_meerut",
         "news_school"
       ],
-      "expires": "2027-01-01"
+      "expires": "2027-01-02"
     },
     {
       "id": "meerut_touch",
@@ -51,7 +51,7 @@
       "sources": [
         "news_meerut"
       ],
-      "expires": "2027-01-01"
+      "expires": "2027-01-02"
     },
     {
       "id": "school_exams",
@@ -61,12 +61,11 @@
       "story_situation": "a kid sneaks one over while he should be studying and a parent spots the ball",
       "strength": 5,
       "sources": [
-        "news_cricket",
         "news_gully_cricket",
         "news_meerut",
         "news_school"
       ],
-      "expires": "2027-01-01"
+      "expires": "2027-01-02"
     },
     {
       "id": "school_holidays",
@@ -78,12 +77,12 @@
       "sources": [
         "news_school"
       ],
-      "expires": "2027-01-01"
+      "expires": "2027-01-02"
     }
   ],
   "stats": {
-    "headlines_seen": 598,
-    "dropped_unsafe": 222,
+    "headlines_seen": 606,
+    "dropped_unsafe": 211,
     "sources_ok": [
       "google_trends_in",
       "news_cricket",
