@@ -1235,48 +1235,6 @@
    "kind": "fact"
   },
   {
-   "id": "fact-old-shark",
-   "yt_title": "Mughal Zamane Ki Shark? | DASHX",
-   "hook": "Scientists ka andaza hai ki Greenland shark sadiyon tak zinda reh sakti hai! 🦈",
-   "ball": "red",
-   "source": [
-    "https://science.ku.dk/english/press/news/2024/the-longest-living-vertebrate-genome/",
-    "https://pubmed.ncbi.nlm.nih.gov/27516602/"
-   ],
-   "idea": "ChatGPT batch 1",
-   "blocks": [
-    {
-     "scene": "deep",
-     "lines": [
-      "HOW OLD CAN A SHARK GET?",
-      "THINK BIG."
-     ]
-    },
-    {
-     "scene": "fort",
-     "lines": [
-      "ALIVE SINCE MUGHAL TIMES?",
-      "SCIENTISTS SAY: MAYBE."
-     ]
-    },
-    {
-     "scene": "stumps",
-     "lines": [
-      "NOT OUT!",
-      "THE GREENLAND SHARK."
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ],
-   "kind": "fact"
-  },
-  {
    "id": "fact-jupiter-day",
    "yt_title": "ROLO Thak Gaya: Itna Chhota Din! | DASHX",
    "hook": "🦍 Jupiter par ek din das ghante se bhi kam ka hota hai! 🪐",
@@ -4176,51 +4134,6 @@
    "kind": "fact"
   },
   {
-   "id": "fact-cuttlefish",
-   "yt_title": "ROLO Jala: Aankh Mein W! | DASHX",
-   "hook": "🦍 Cuttlefish ki aankh ki putli W jaisi hoti hai! 👁️",
-   "ball": "red",
-   "source": [
-    "https://ocean.si.edu/ocean-life/invertebrates/dazzling-eyes",
-    "https://www.whoi.edu/ocean-learning-hub/multimedia/sensitive-creature/"
-   ],
-   "idea": "ChatGPT batch 1",
-   "blocks": [
-    {
-     "scene": "deep",
-     "lines": [
-      "AN EYE SHAPED LIKE A W?",
-      "MEET THE CUTTLEFISH."
-     ]
-    },
-    {
-     "scene": "rolo",
-     "lines": [
-      "MINE ARE JUST ROUND!",
-      "ROLO IS JEALOUS."
-     ],
-     "bg": "sea",
-     "pose": [
-      "think",
-      "shock"
-     ]
-    },
-    {
-     "scene": "bat",
-     "lines": [],
-     "cap": "NICE EYES!"
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ],
-   "kind": "fact"
-  },
-  {
    "id": "dadaji-window",
    "yt_title": "Dadaji Ka Six, ROLO Hairan! | DASHX",
    "hook": "🦍 Is baar khidki dadaji ne todi! 👴🏏 💡 Tip: Zor se nahi, sahi time par maaro. Dadaji ka raaz yahi hai!",
@@ -6760,6 +6673,229 @@
    ],
    "kind": "fact",
    "voice_by": "the machine, 2026-12-28"
+  },
+  {
+   "id": "fact-cuttlefish",
+   "yt_title": "ROLO Jala: Aankh Mein W! | DASHX",
+   "hook": "🦍 Cuttlefish ki aankh ki putli W jaisi hoti hai! 👁️",
+   "ball": "red",
+   "source": [
+    "https://ocean.si.edu/ocean-life/invertebrates/dazzling-eyes",
+    "https://www.whoi.edu/ocean-learning-hub/multimedia/sensitive-creature/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "deep",
+     "say": "समुद्र में एक ऐसा जीव है, जिसकी आँखों की पुतली गोल नहीं, डब्लू जैसी होती है!",
+     "text": [
+      "AANKHEN GOAL NAHI",
+      "W SHAPE KI HOTI HAIN!",
+      "SAMUNDAR KA AJOOBA"
+     ],
+     "prop": "👁",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "अरे भाई, मुझे लगा मेरी ही चश्मे की नज़र थोड़ी टेढ़ी-मेढ़ी है!",
+     "text": [
+      "MERI NAZAR HI TEDHI HAI",
+      "ASLI CHASHMA KAHAN HAI"
+     ],
+     "bg": "sea",
+     "pose": [
+      "shock",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "peak",
+     "say": "इस जीव को कटलफिश कहते हैं। इनकी यह बड़ी पुतली सच में अंग्रेज़ी के डब्लू जैसी दिखती है।",
+     "text": [
+      "NAAM HAI CUTTLEFISH",
+      "BADI W SHAPED PUPILS",
+      "ANOKHI AANKHEN"
+     ],
+     "prop": "🌊",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "इनका दिमाग भी शरीर के हिसाब से बिना रीढ़ वाले जीवों में सबसे बड़ा माना जाता है!",
+     "text": [
+      "INVERTEBRATES MEIN",
+      "BADA DIMAAG HOTA HAI",
+      "INTELLIGENT CUTTLEFISH"
+     ],
+     "prop": "🧠",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "ये अपने आठ हाथ और दो खास टेंटेकल्स से केकड़े और मछलियों का शिकार कर लेते हैं।",
+     "text": [
+      "AATH ARMS AUR TENTACLES",
+      "CRABS AUR FISH KA SHIKAAR",
+      "PREY PAKADTI HAIN"
+     ],
+     "prop": "🦀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "डब्लू वाली आँखों से देखकर तो ये शिकार को भी कन्फ्यूज़ कर देते होंगे!",
+     "text": [
+      "W AANKHON SE DEKH KAR",
+      "SHIKAAR BHI CONFUSE!"
+     ],
+     "bg": "ancient",
+     "pose": [
+      "think",
+      "point"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त क्लास में अजीब चेहरे बनाकर देखता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "W SHAPE AANKHON",
+      "WALE KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ],
+   "kind": "fact",
+   "voice_by": "the machine, 2026-12-29"
+  },
+  {
+   "id": "fact-old-shark",
+   "yt_title": "Mughal Zamane Ki Shark? | DASHX",
+   "hook": "Scientists ka andaza hai ki Greenland shark sadiyon tak zinda reh sakti hai! 🦈",
+   "ball": "red",
+   "source": [
+    "https://science.ku.dk/english/press/news/2024/the-longest-living-vertebrate-genome/",
+    "https://pubmed.ncbi.nlm.nih.gov/27516602/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "ice",
+     "say": "समुंदर में एक ऐसी शार्क तैर रही है, जो सदियों से ज़िंदा है!",
+     "text": [
+      "SADIYON PURANI SHARK",
+      "AB BHI ZINDA HAI!"
+     ],
+     "prop": "🦈",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "भाई, इतनी लंबी उम्र! मैं तो थोड़ी देर में ही थक जाता हूँ!",
+     "text": [
+      "ITNI LAMBI UMR!",
+      "MAIN TOH THAK JAATA HOON!"
+     ],
+     "bg": "ice",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "peak",
+     "say": "इसे कहते हैं ग्रीनलैंड शार्क। ये बहुत ठंडे गहरे समुंदर में रहती है।",
+     "text": [
+      "GREENLAND SHARK",
+      "THANDE GEHRE SAMUNDAR MEIN"
+     ],
+     "prop": "🌊",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "deep",
+     "say": "रीढ़ की हड्डी वाले जीवों में सबसे लंबी उम्र इसी की मानी जाती है!",
+     "text": [
+      "SABSE LAMBI ZINDAGI",
+      "SABHI REEDH WALON MEIN"
+     ],
+     "prop": "🦴",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "ship",
+     "say": "सैकड़ों साल बीत जाते हैं, पर ये चुपचाप ठंडे पानी में तैरती रहती है।",
+     "text": [
+      "SAIKDON SAAL BEET GAYE",
+      "THANDE PAANI MEIN TAIYARI"
+     ],
+     "prop": "🧊",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "इतने साल जीना पड़े, तो मैं तो बोर होकर ही सो जाऊँ!",
+     "text": [
+      "ITNE SAAL ZINDA RAHOON",
+      "TOH MAIN SO JAOON!"
+     ],
+     "bg": "sea",
+     "pose": [
+      "think",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त बहुत सुस्त रहता है, उसे ये वीडियो भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "SUST DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ],
+   "kind": "fact",
+   "voice_by": "the machine, 2026-12-29"
   }
  ]
 }
