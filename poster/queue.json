@@ -7240,10 +7240,18 @@
           "scheduled": true,
           "publish_at": "2026-12-30T12:30:00+05:30",
           "at": "2026-12-29T00:34:32.498705+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1540830467892621",
+          "scheduled": true,
+          "publish_at": "2026-12-30T12:30:00+05:30",
+          "at": "2026-12-29T12:33:59.840342+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "xPq-r08ZA8s"
+        "yt_video_id": "xPq-r08ZA8s",
+        "fb_video_id": "1540830467892621"
       }
     },
     {
