@@ -58,9 +58,9 @@
     "drop_alert_until": "2027-01-05T02:49+05:30",
     "last_drop": "missed slot: cine-up-and-down (2026-12-28T20:30) was not posted on any network",
     "owner_ready": false,
-    "progress": "0 of 2 clean reels after the first run",
+    "progress": "1 of 2 clean reels after the first run",
     "blocker": "a failure or duplicate after the first run (cine-up-and-down): the clean count restarted",
-    "evidence": ""
+    "evidence": "cine-talk-lonar"
   },
   "refill_errors": {
     "day": "2026-12-28",
@@ -68,5 +68,5 @@
     "before": 0,
     "streak": 0
   },
-  "updated": "2026-12-29T09:21+05:30"
+  "updated": "2026-12-29T17:26+05:30"
 }
