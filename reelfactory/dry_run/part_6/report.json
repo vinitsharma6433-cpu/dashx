@@ -4,12 +4,12 @@
  "title": "Bruno Bhai aur Aunty ka Faisla 😎🏏 | Part 6 | Gully Cricket",
  "grade": {
   "hook": 6,
-  "clear": 7,
-  "funny": 5,
-  "cliffhanger": 8,
-  "voice": 4,
+  "clear": 5,
+  "funny": 4,
+  "cliffhanger": 5,
+  "voice": 3,
   "kid_safe": true,
-  "issue": "Voice lines lack authentic Meerut gully slang",
+  "issue": "Voice lines sound forced and not like a real Meerut gully kid",
   "ok": false
  },
  "queued": false,
@@ -22,7 +22,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 83
+     "wall_s": 68
     }
    ]
   },
@@ -34,7 +34,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 60
+     "wall_s": 57
     }
    ]
   },
@@ -46,7 +46,7 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 57
+     "wall_s": 76
     }
    ]
   }
