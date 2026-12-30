@@ -132,6 +132,29 @@
    "id": "favicon",
    "source": "scout:yuhonas/free-exercise-db",
    "added": "2026-12-16"
+  },
+  {
+   "type": "img_attr_ratio",
+   "params": {
+    "attr": "width",
+    "min": 1
+   },
+   "scope": "all",
+   "level": "WARN",
+   "id": "img-dimensions",
+   "source": "scout:MigoXLab/webqa-agent,danielsogl/lighthouse-mcp-server,seo-skills/seo-audit-skill",
+   "added": "2026-12-30"
+  },
+  {
+   "type": "header_present",
+   "params": {
+    "name": "Strict-Transport-Security"
+   },
+   "scope": "home",
+   "level": "WARN",
+   "id": "security-hsts",
+   "source": "scout:danielsogl/lighthouse-mcp-server,seo-skills/seo-audit-skill",
+   "added": "2026-12-30"
   }
  ]
 }

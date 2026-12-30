@@ -1,56 +1,107 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-30",
  "queries": [
-  "on-page seo checklist",
-  "indexnow tool",
-  "structured data validator"
+  "web performance audit",
+  "seo audit tool",
+  "on-page seo checklist"
  ],
- "repos_seen": 11,
- "repos_vetted": 11,
+ "repos_seen": 16,
+ "repos_vetted": 12,
  "verdicts": {
-  "injection": 3,
-  "candidate": 3,
-  "skip": 5
+  "candidate": 5,
+  "injection": 4,
+  "skip": 3
  },
  "injection_repos": [
-  "Akxan/google-seo-mcp",
-  "FlorianBruniaux/google-search-console-mcp",
-  "uditgoenka/indexer"
+  "GoogleChromeLabs/AutoWebPerf",
+  "Webperf-se/webperf_core",
+  "StJudeWasHere/seonaut",
+  "squirrelscan/squirrelscan"
  ],
  "good_repos": [
   {
-   "repo": "yuhonas/free-exercise-db",
-   "stars": 2283,
-   "license": "Unlicense",
-   "score": 4.5,
-   "ideas": [
-    "favicon"
-   ]
-  },
-  {
-   "repo": "mitre-attack/attack-data-model",
-   "stars": 100,
+   "repo": "GoogleChrome/lighthouse",
+   "stars": 31462,
    "license": "Apache-2.0",
    "score": 5.0,
    "ideas": [
-    "anchor-text"
+    "img-alt",
+    "jsonld-faq-blog"
    ]
   },
   {
-   "repo": "bids-standard/bids-validator",
-   "stars": 54,
+   "repo": "MigoXLab/webqa-agent",
+   "stars": 243,
+   "license": "Apache-2.0",
+   "score": 5.0,
+   "ideas": [
+    "viewport",
+    "img-dimensions",
+    "jsonld-breadcrumb"
+   ]
+  },
+  {
+   "repo": "danielsogl/lighthouse-mcp-server",
+   "stars": 79,
    "license": "MIT",
    "score": 5.0,
    "ideas": [
-    "jsonld-faq-blog"
+    "img-dimensions",
+    "security-hsts"
+   ]
+  },
+  {
+   "repo": "Tools2U/AI-Website-Audit-CLI",
+   "stars": 66,
+   "license": "MIT",
+   "score": 4.0,
+   "ideas": [
+    "viewport",
+    "og-image",
+    "img-alt",
+    "single-h1",
+    "jsonld-breadcrumb",
+    "jsonld-faq-blog",
+    "canonical-present",
+    "links-related-blog",
+    "links-product-blog"
+   ]
+  },
+  {
+   "repo": "seo-skills/seo-audit-skill",
+   "stars": 1311,
+   "license": "MIT",
+   "score": 5.0,
+   "ideas": [
+    "viewport",
+    "img-dimensions",
+    "jsonld-breadcrumb",
+    "jsonld-faq-blog",
+    "canonical-present",
+    "security-hsts",
+    "security-nosniff",
+    "referrer-policy"
    ]
   }
  ],
  "idea_counts": {
-  "favicon": 1,
-  "anchor-text": 1,
-  "jsonld-faq-blog": 1
+  "jsonld-faq-blog": 3,
+  "viewport": 3,
+  "img-dimensions": 3,
+  "jsonld-breadcrumb": 3,
+  "img-alt": 2,
+  "security-hsts": 2,
+  "canonical-present": 2,
+  "og-image": 1,
+  "single-h1": 1,
+  "links-related-blog": 1,
+  "links-product-blog": 1,
+  "security-nosniff": 1,
+  "referrer-policy": 1
  },
- "new_checks": [],
+ "new_checks": [
+  "img-dimensions",
+  "security-hsts"
+ ],
  "rejected_now": []
 }
