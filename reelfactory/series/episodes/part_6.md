@@ -1,28 +1,28 @@
 # Bruno Bhai aur Aunty ka Faisla 😎🏏 | Part 6 | Gully Cricket
-Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"hook": 6, "clear": 5, "funny": 5, "cliffhanger": 5, "voice": 4, "kid_safe": true, "issue": "The climax is vague and the cliffhanger doesn’t give a strong reason to come back.", "ok": false}
+Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"hook": 7, "clear": 6, "funny": 6, "cliffhanger": 7, "voice": 8, "kid_safe": true, "issue": "mild gully slang ('अबे') but still kid‑safe", "ok": false}
 
-**Logline:** Bruno Bhai ki swag ka dhamaal, jab Aunty ka roof rule aata hai!
+**Logline:** Bruno Bhai faces Aunty’s rooftop rule in a crazy gully cricket showdown.
 
 **Beats**
-1. Bruno tosses the DASHX ball, Tiger Bhai's paws peek.
-2. Aunty shouts from her balcony, crowd gasps.
-3. Ball lands on roof, Bruno’s swag backfires, cliffhanger.
+1. Bruno spots a daring challenge from Tiger Bhai’s paws.
+2. Aunty shouts that the ball landing on her roof belongs to her.
+3. Bruno swings the DASHX ball, causing a funny twist and a cliffhanger.
 
 **Captions**
-- Tiger Bhai ka challenge! / Bruno DASHX ball fenkta
-- Aunty: Ball chhat pe aayi / to meri!
-- Bruno: Oye, swag fail! / Part 7 kal
+- Tiger Bhai ka challenge! / Bruno ka swag dikha!
+- Aunty: Ball meri chhat pe / DASHX ball se bacha!
+- Bruno swing, ball upar / Part 7 kal
 
 **Voice lines**
-- अबे, ये बॉल चढ़ गया!
-- तगड़ा डैशएक्स, फिर देखो!
+- अबे, ये बॉल Aunty की है!
+- ओ भाई, देखो तगड़ा शॉट!
 
 **Video prompts**
-1. From the reference image of Bruno Bhai, a low angle tracks forward as he swings the DASHX cricket bat, sunlit gully lane, 3‑second smooth push.
-2. From the reference image of Bruno Bhai, he looks up sharply toward the balcony, camera holds steady, light glints on his sunglasses, 4 seconds.
-3. From the reference image of Bruno Bhai, he points at the ball on the roof, then the camera tilts up to reveal black paws landing nearby, 4 seconds.
+1. From the reference image of Bruno Bhai, a close‑up medium shot as Bruno lifts his cricket bat, camera slowly tilts up to his aviator sunglasses, bright gully sunlight.
+2. From the reference image of Bruno Bhai, Bruno points toward the rooftop, a quick pan right reveals black paws of Tiger Bhai at the edge, sunlight glints on the yellow DASHX ball.
+3. From the reference image of Bruno Bhai, Bruno swings the bat, the ball flies upward; a slight handheld shake follows the ball’s arc, ending with the ball landing near the rooftop.
 
 **Description**
-Bruno ki swag ka ulti paltu!
-Aunty ka roof rule sabko hila diya.
+Bruno ki swag aur Aunty ka rule, kaun jeetega?
+Gully cricket ka maza, ab Part 7 kal!
 https://www.amazon.in/dp/B0H4QG8FKG

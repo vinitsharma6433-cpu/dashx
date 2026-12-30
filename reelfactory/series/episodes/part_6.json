@@ -6,11 +6,12 @@
    "attempt": 1,
    "http": 200,
    "problems": [
+    "captions must be 3 or 4 pairs of 2 lines",
     "a caption line is longer than 28 characters"
    ],
    "grade": {
     "ok": false,
-    "issue": "a caption line is longer than 28 characters"
+    "issue": "captions must be 3 or 4 pairs of 2 lines; a caption line is longer than 28 characters"
    }
   },
   {
@@ -18,13 +19,13 @@
    "http": 200,
    "problems": [],
    "grade": {
-    "hook": 6,
-    "clear": 5,
-    "funny": 5,
-    "cliffhanger": 5,
-    "voice": 4,
+    "hook": 7,
+    "clear": 6,
+    "funny": 6,
+    "cliffhanger": 7,
+    "voice": 8,
     "kid_safe": true,
-    "issue": "The climax is vague and the cliffhanger doesn’t give a strong reason to come back.",
+    "issue": "mild gully slang ('अबे') but still kid‑safe",
     "ok": false
    }
   },
@@ -32,58 +33,59 @@
    "attempt": 3,
    "http": 200,
    "problems": [
-    "a caption line is longer than 28 characters"
+    "a caption line is longer than 28 characters",
+    "a video prompt leaves the reference lane (cut to / next gully): keep every shot in the same lane"
    ],
    "grade": {
     "ok": false,
-    "issue": "a caption line is longer than 28 characters"
+    "issue": "a caption line is longer than 28 characters; a video prompt leaves the reference lane (cut to / next gully): keep every shot in the same lane"
    }
   }
  ],
  "episode": {
-  "logline": "Bruno Bhai ki swag ka dhamaal, jab Aunty ka roof rule aata hai!",
+  "logline": "Bruno Bhai faces Aunty’s rooftop rule in a crazy gully cricket showdown.",
   "beats": [
-   "Bruno tosses the DASHX ball, Tiger Bhai's paws peek.",
-   "Aunty shouts from her balcony, crowd gasps.",
-   "Ball lands on roof, Bruno’s swag backfires, cliffhanger."
+   "Bruno spots a daring challenge from Tiger Bhai’s paws.",
+   "Aunty shouts that the ball landing on her roof belongs to her.",
+   "Bruno swings the DASHX ball, causing a funny twist and a cliffhanger."
   ],
   "captions": [
    [
     "Tiger Bhai ka challenge!",
-    "Bruno DASHX ball fenkta"
+    "Bruno ka swag dikha!"
    ],
    [
-    "Aunty: Ball chhat pe aayi",
-    "to meri!"
+    "Aunty: Ball meri chhat pe",
+    "DASHX ball se bacha!"
    ],
    [
-    "Bruno: Oye, swag fail!",
+    "Bruno swing, ball upar",
     "Part 7 kal"
    ]
   ],
   "voice_lines": [
-   "अबे, ये बॉल चढ़ गया!",
-   "तगड़ा डैशएक्स, फिर देखो!"
+   "अबे, ये बॉल Aunty की है!",
+   "ओ भाई, देखो तगड़ा शॉट!"
   ],
   "video_prompts": [
-   "From the reference image of Bruno Bhai, a low angle tracks forward as he swings the DASHX cricket bat, sunlit gully lane, 3‑second smooth push.",
-   "From the reference image of Bruno Bhai, he looks up sharply toward the balcony, camera holds steady, light glints on his sunglasses, 4 seconds.",
-   "From the reference image of Bruno Bhai, he points at the ball on the roof, then the camera tilts up to reveal black paws landing nearby, 4 seconds."
+   "From the reference image of Bruno Bhai, a close‑up medium shot as Bruno lifts his cricket bat, camera slowly tilts up to his aviator sunglasses, bright gully sunlight.",
+   "From the reference image of Bruno Bhai, Bruno points toward the rooftop, a quick pan right reveals black paws of Tiger Bhai at the edge, sunlight glints on the yellow DASHX ball.",
+   "From the reference image of Bruno Bhai, Bruno swings the bat, the ball flies upward; a slight handheld shake follows the ball’s arc, ending with the ball landing near the rooftop."
   ],
   "description": [
-   "Bruno ki swag ka ulti paltu!",
-   "Aunty ka roof rule sabko hila diya."
+   "Bruno ki swag aur Aunty ka rule, kaun jeetega?",
+   "Gully cricket ka maza, ab Part 7 kal!"
   ],
   "title": "Bruno Bhai aur Aunty ka Faisla 😎🏏 | Part 6 | Gully Cricket",
   "link": "https://www.amazon.in/dp/B0H4QG8FKG",
   "grade": {
-   "hook": 6,
-   "clear": 5,
-   "funny": 5,
-   "cliffhanger": 5,
-   "voice": 4,
+   "hook": 7,
+   "clear": 6,
+   "funny": 6,
+   "cliffhanger": 7,
+   "voice": 8,
    "kid_safe": true,
-   "issue": "The climax is vague and the cliffhanger doesn’t give a strong reason to come back.",
+   "issue": "mild gully slang ('अबे') but still kid‑safe",
    "ok": false
   },
   "problems": []
