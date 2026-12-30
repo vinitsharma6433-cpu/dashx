@@ -6896,6 +6896,1789 @@
    ],
    "kind": "fact",
    "voice_by": "the machine, 2026-12-29"
+  },
+  {
+   "id": "talk-wide-bat",
+   "kind": "cricket",
+   "yt_title": "Itna Chauda Bat Ki Stump Hi Chhup Gaya! | DASHX",
+   "hook": "Ek ballebaaz stump jitna chauda bat le aaya! Phir kya hua? 😲🏏",
+   "ball": "red",
+   "source": [
+    "https://www.espncricinfo.com/story/remembering-the-wide-bat-controversy-922607",
+    "https://www.broadhalfpennydown.com/post/a-bat-as-wide-as-the-wicket",
+    "https://en.wikipedia.org/wiki/Laws_of_Cricket"
+   ],
+   "blocks": [
+    {
+     "scene": "wide_bat",
+     "say": "एक बल्लेबाज़ इतना चौड़ा बैट लेकर आया, कि पूरा स्टंप ही छुप गया! अब आउट करके दिखाओ!",
+     "text": [
+      "ITNA CHAUDA BAT",
+      "KI STUMP HI CHHUP GAYA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "laugh",
+      "think"
+     ],
+     "say": "ये दिमाग मुझे क्यों नहीं आया? मैं तो घर का दरवाज़ा उठा लाता!",
+     "text": [
+      "MAIN TOH GHAR KA",
+      "DARWAZA LE AATA!"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "बात है इंग्लैंड की, करीब ढाई सौ साल पुरानी। तब बैट कितना चौड़ा हो, इसका कोई नियम ही नहीं था।",
+     "text": [
+      "DHAI SAU SAAL PURANI BAAT",
+      "BAT KA KOI RULE NAHI THA"
+     ]
+    },
+    {
+     "scene": "old_bat",
+     "say": "अब गेंदबाज़ बेचारा गेंद डाले तो डाले कहाँ? सामने वाली टीम एकदम भड़क गई!",
+     "text": [
+      "GEND DAALE TOH KAHAN?",
+      "SAAMNE WALI TEAM BHADKI!"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "दो ही दिन बाद उन्होंने लिख डाला, कि बैट चार इंच से बस ज़रा सा ज़्यादा चौड़ा होगा।",
+     "text": [
+      "DO DIN MEIN RULE LIKHA",
+      "CHAAR INCH SE ZARA ZYADA"
+     ],
+     "prop": "📜",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "और कमाल देख, चौड़ाई की वही हद आज भी चलती है! तेरे हीरो के बैट पर भी!",
+     "text": [
+      "WAHI HAD AAJ BHI HAI!",
+      "TERE HERO KE BAT PAR BHI"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "dawn",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "यानी एक चालाक बंदे की वजह से, आज सबके बैट पतले हैं!",
+     "text": [
+      "EK CHALAAK BANDA",
+      "SABKE BAT PATLE!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त हर मैच में चालाकी करता है, उसे ये भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "CHALAAK DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-hat-trick",
+   "kind": "cricket",
+   "yt_title": "Hat-Trick Mein Sach Mein Hat Mili Thi! | DASHX",
+   "hook": "Teen gend, teen wicket, aur inaam mein asli hat! 🎩🏏",
+   "ball": "red",
+   "source": [
+    "https://en.wikipedia.org/wiki/H._H._Stephenson",
+    "https://www.wordorigins.org/big-list-entries/hat-trick"
+   ],
+   "blocks": [
+    {
+     "scene": "three_stumps",
+     "say": "तीन गेंद में तीन विकेट, तो हैट्रिक! पर नाम हैट्रिक क्यों? क्योंकि इनाम में सच में हैट मिली थी!",
+     "text": [
+      "TEEN GEND, TEEN WICKET",
+      "INAAM MEIN ASLI HAT!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "laugh",
+      "point"
+     ],
+     "say": "हमारी गली में तीन विकेट लो, तो इनाम में गेंद ढूँढने का काम मिलता है!",
+     "text": [
+      "GALI MEIN INAAM?",
+      "JA, GEND DHOONDH KE LA!"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "बात इंग्लैंड की है, डेढ़ सौ साल से भी ज़्यादा पुरानी। एक गेंदबाज़ ने लगातार तीन गेंद पर तीन विकेट उड़ा दिए।",
+     "text": [
+      "ENGLAND KI BAAT HAI",
+      "LAGATAAR TEEN GEND",
+      "TEEN WICKET UDE!"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "उस ज़माने में कोई कमाल कर दे, तो सब मिलकर उसके लिए पैसे जमा करते थे।",
+     "text": [
+      "KOI KAMAAL KARE TOH",
+      "SAB PAISE JAMA KARTE THE"
+     ],
+     "prop": "🪙",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "उन पैसों से एक हैट खरीदी गई, और उस गेंदबाज़ को इनाम में दे दी गई।",
+     "text": [
+      "UN PAISON SE HAT AAYI",
+      "GENDBAAZ KO INAAM!"
+     ],
+     "prop": "🎩",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "stumps",
+     "say": "बस, बाद में यही नाम चल पड़ा, हैट्रिक! अब तो फुटबॉल में तीन गोल पर भी यही बोलते हैं।",
+     "text": [
+      "NAAM PAD GAYA HAT-TRICK!",
+      "FOOTBALL MEIN BHI YAHI"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "fort",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "सोच, इनाम में जूते मिलते, तो आज हम जूता ट्रिक बोल रहे होते!",
+     "text": [
+      "JOOTE MILTE TOH?",
+      "JOOTA TRICK BOLTE!"
+     ]
+    },
+    {
+     "scene": "end_city",
+     "say": "अपनी गली के सबसे खतरनाक गेंदबाज़ को ये भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "GALI KE BOWLER KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-kadhai-six",
+   "kind": "cricket",
+   "yt_title": "Six Laga Aur Ball Garam Tel Mein Giri! | DASHX",
+   "hook": "Match rok diya, kyunki ball fry ho gayi thi! 🍳🏏",
+   "ball": "red",
+   "source": [
+    "https://cricmash.com/anecdotes/cricket-halted-by-fried-calamari",
+    "https://www.espncricinfo.com/story/_/id/25829255/some-stranger-reasons-halting-play"
+   ],
+   "blocks": [
+    {
+     "scene": "volcano",
+     "say": "छक्का लगा, और गेंद सीधी गरम तेल में जा गिरी! मैच वहीं रुक गया!",
+     "text": [
+      "CHHAKKA LAGA",
+      "BALL GARAM TEL MEIN GIRI!"
+     ],
+     "prop": "🍳",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "shock",
+      "laugh"
+     ],
+     "say": "गेंद फ्राई हो गई भाई! अब नमक मिर्च डालो, और परोस दो!",
+     "text": [
+      "BALL FRY HO GAYI!",
+      "NAMAK MIRCH DAALO!"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "बात साउथ अफ्रीका की है। मैदान के बाहर कुछ लोग मज़े से स्क्विड तल रहे थे, मैच देखते देखते।",
+     "text": [
+      "SOUTH AFRICA KA MATCH",
+      "BAHAR LOG SQUID",
+      "TAL RAHE THE"
+     ],
+     "prop": "🦑",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "उधर बल्लेबाज़ ने घुमाकर मारा, और गेंद उड़कर सीधे उनके बर्तन में! क्या निशाना था!",
+     "text": [
+      "GHUMAKAR MAARA",
+      "SEEDHA BARTAN MEIN!"
+     ]
+    },
+    {
+     "scene": "desert",
+     "say": "गेंद इतनी गरम थी, कि करीब दस मिनट तक सब उसके ठंडा होने का इंतज़ार करते रहे।",
+     "text": [
+      "GEND ITNI GARAM THI",
+      "DAS MINUTE INTEZAAR!"
+     ],
+     "prop": "⏰",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "stumps",
+     "say": "फिर भी तेल की वजह से गेंद हाथ से फिसल रही थी। आखिर में गेंद ही बदलनी पड़ी!",
+     "text": [
+      "TEL SE GEND PHISAL RAHI",
+      "GEND HI BADALNI PADI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "हमारी गेंद नाली में गिरती है। इनकी तो सीधे दावत में गिरी!",
+     "text": [
+      "HAMARI NAALI MEIN",
+      "INKI DAAWAT MEIN!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त मैच में खेलने कम, खाने ज़्यादा आता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "KHAANE WALE DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-77-over",
+   "kind": "cricket",
+   "yt_title": "Ek Over Mein Sathattar Run! | DASHX",
+   "hook": "Ek hi over mein baaees gend, aath chhakke, paanch chauke! 🤯🏏",
+   "ball": "red",
+   "source": [
+    "https://www.guinnessworldrecords.com/world-records/548651-most-runs-scored-in-one-over-in-a-first-class-match-contrived",
+    "https://www.wisden.com/cricket-news/bert-vances-77-run-over-the-most-expensive-over-in-first-class-cricket-history"
+   ],
+   "blocks": [
+    {
+     "scene": "stumps",
+     "say": "एक ओवर में छत्तीस रन? छोटी बात है! एक बार एक ही ओवर में सतहत्तर रन बने थे!",
+     "text": [
+      "EK OVER MEIN",
+      "SATHATTAR RUN!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "सतहत्तर! इतने तो मेरी पूरी टीम मिलकर भी नहीं बनाती!",
+     "text": [
+      "ITNE TOH MERI POORI TEAM",
+      "BHI NAHI BANATI!"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "मैच न्यूज़ीलैंड का था। एक टीम को हर हाल में जीत चाहिए थी, पर सामने वाले आउट ही नहीं हो रहे थे।",
+     "text": [
+      "NEW ZEALAND KA MATCH",
+      "SAAMNE WALE OUT HI",
+      "NAHI HO RAHE THE"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "तो कप्तान ने चाल चली। आसान गेंदें डालो, ये लालच में आएँगे, और आउट हो जाएँगे!",
+     "text": [
+      "CAPTAIN KI CHAAL",
+      "AASAAN GEND DAALO",
+      "LAALACH MEIN OUT HONGE!"
+     ],
+     "prop": "🧠",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "गेंदबाज़ नो बॉल पर नो बॉल डालता गया। एक ओवर में बाईस गेंद! आठ छक्के, और चौके अलग!",
+     "text": [
+      "NO BALL PAR NO BALL",
+      "EK OVER, BAAEES GEND!",
+      "AATH CHHAKKE!"
+     ]
+    },
+    {
+     "scene": "three_stumps",
+     "say": "अंपायर भी गिनती भूल गए, और एक गेंद पहले ही ओवर खत्म कर दिया!",
+     "text": [
+      "UMPIRE GINTI BHOOL GAYE!",
+      "EK GEND PEHLE HI KHATAM"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "fort",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "और इतना सब करके नतीजा क्या निकला? मैच ड्रॉ!",
+     "text": [
+      "AUR NATEEJA?",
+      "MATCH DRAW!"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जिस दोस्त का ओवर सबसे महंगा जाता है, उसे अभी भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "MEHENGE BOWLER KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-ice-match",
+   "kind": "cricket",
+   "yt_title": "Jami Hui Jheel Par Cricket Match! | DASHX",
+   "hook": "Neeche jheel, upar baraf, aur beech mein cricket! 🧊🏏",
+   "ball": "red",
+   "source": [
+    "https://www.cricket-on-ice.com/cricket-on-ice/history",
+    "https://en.wikipedia.org/wiki/Ice_cricket"
+   ],
+   "blocks": [
+    {
+     "scene": "ice",
+     "say": "एक झील है, जो सर्दी में जम जाती है। और लोग उसी के ऊपर क्रिकेट खेलते हैं!",
+     "text": [
+      "JAMI HUI JHEEL",
+      "USKE UPAR CRICKET!"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "ice",
+     "pose": [
+      "shock",
+      "laugh"
+     ],
+     "say": "रन लेने दौड़ो, और फिसलकर सीधे अगले गाँव पहुँच जाओ!",
+     "text": [
+      "RUN LENE DAUDO",
+      "PHISAL KE AGLE GAANV!"
+     ]
+    },
+    {
+     "scene": "peak",
+     "say": "जगह है स्विट्ज़रलैंड। चारों तरफ बर्फ के पहाड़, और बीच में ये जमी हुई झील।",
+     "text": [
+      "JAGAH HAI SWITZERLAND",
+      "CHAARON TARAF PAHAD"
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "अब बर्फ पर गेंद को टप्पा कैसे खिलाएँ? तो पहली बार जब कोशिश हुई, तो बर्फ पर चटाई बिछाई गई!",
+     "text": [
+      "BARAF PAR TAPPA KAISE?",
+      "CHATAI BICHHA DI!"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "फिर इंग्लैंड के दो पुराने स्कूलों का मैच यहीं हुआ, करीब सैंतीस साल पहले।",
+     "text": [
+      "DO SCHOOL KA MATCH HUA",
+      "SAINTEES SAAL PEHLE"
+     ],
+     "prop": "🏫",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "लोगों को इतना मज़ा आया, कि यहाँ पूरा टूर्नामेंट ही होने लगा, और टीमें विदेश से आने लगीं!",
+     "text": [
+      "ITNA MAZA AAYA",
+      "POORA TOURNAMENT BANA!"
+     ],
+     "prop": "🏆",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "और हम सर्दी में रज़ाई से हाथ भी बाहर नहीं निकालते!",
+     "text": [
+      "AUR HUM?",
+      "RAZAI SE HAATH BHI NAHI!"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "सर्दी में खेलने से मना करने वाले दोस्त को ये भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "THAND SE DARNE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-dance-cricket",
+   "kind": "cricket",
+   "yt_title": "Wicket Gira Toh Poori Team Naachegi! | DASHX",
+   "hook": "Pachaas khiladi, har wicket par naach, aur jeet pehle se tay! 💃🏏",
+   "ball": "yellow",
+   "source": [
+    "https://en.wikipedia.org/wiki/Trobriand_cricket",
+    "https://nafafilm.org/?q=node/299"
+   ],
+   "blocks": [
+    {
+     "scene": "stumps",
+     "say": "इस क्रिकेट में विकेट गिरते ही पूरी टीम नाचती है! और टीम में पचास खिलाड़ी भी हो सकते हैं!",
+     "text": [
+      "WICKET GIRA? NAACHO!",
+      "TEAM MEIN PACHAAS KHILADI"
+     ],
+     "prop": "💃",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "jungle",
+     "pose": [
+      "shock",
+      "laugh"
+     ],
+     "say": "पचास फील्डर! भाई, एक रन लेने की जगह भी नहीं बचेगी!",
+     "text": [
+      "PACHAAS FIELDER!",
+      "RUN KAHAN SE LOGE?"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "ये होता है पापुआ न्यू गिनी के छोटे छोटे द्वीपों पर, जिनका नाम है ट्रोब्रिएंड।",
+     "text": [
+      "PAPUA NEW GUINEA",
+      "CHHOTE CHHOTE DWEEP"
+     ],
+     "prop": "🏝",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "ship",
+     "say": "सौ साल से भी पहले, बाहर से आए लोगों ने वहाँ क्रिकेट सिखाया, ताकि कबीले आपस में झगड़ा कम करें।",
+     "text": [
+      "BAHAR SE CRICKET AAYA",
+      "TAAKI JHAGDA KAM HO"
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "पर वहाँ वालों ने अपने ही नियम बना लिए। टीम आई, तो नाच! आउट हुआ, तो नाच! टीम गई, तो नाच!",
+     "text": [
+      "APNE RULE BANA LIYE",
+      "AAYE TOH NAACH",
+      "GAYE TOH NAACH!"
+     ]
+    },
+    {
+     "scene": "three_stumps",
+     "say": "और सबसे मस्त बात सुन। कहते हैं, जीत हमेशा घर वाली टीम की! फिर वही सबको दावत खिलाती है!",
+     "text": [
+      "JEET GHAR WALI TEAM KI",
+      "PHIR SABKO DAAWAT!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "भाई, ये नियम हमारी गली में आज से ही लागू!",
+     "text": [
+      "YE RULE AAJ SE",
+      "HAMARI GALI MEIN BHI!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त विकेट लेकर सबसे अजीब नाचता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "AJEEB NAACH WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-lost-ball",
+   "kind": "cricket",
+   "yt_title": "Ball Kho Gayi? Lo Chhah Run! | DASHX",
+   "hook": "Gend kho jaye toh chhah run! Ye cricket ka asli rule tha. 🌿🏏",
+   "ball": "red",
+   "source": [
+    "https://en.wikipedia.org/wiki/Lost_ball",
+    "https://mumbaicricket.com/download/BCCI/Lawsofcricket/Law_20_Lost_ball.pdf"
+   ],
+   "blocks": [
+    {
+     "scene": "bat",
+     "say": "गेंद खो गई, तो बल्लेबाज़ को छह रन! मज़ाक नहीं भाई, ये क्रिकेट का असली नियम था!",
+     "text": [
+      "GEND KHO GAYI?",
+      "CHHAH RUN MILENGE!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "jungle",
+     "pose": [
+      "shock",
+      "laugh"
+     ],
+     "say": "हमारी गली में गेंद खोए, तो छह रन नहीं, आधे घंटे की तलाशी होती है!",
+     "text": [
+      "GALI MEIN CHHAH RUN NAHI",
+      "AADHE GHANTE KI TALAASHI!"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "सोच, गेंद झाड़ी में घुस गई। फील्डर ढूँढ रहे हैं, और बल्लेबाज़ भागे जा रहे हैं!",
+     "text": [
+      "GEND JHAADI MEIN",
+      "BALLEBAAZ BHAAGE JA RAHE!"
+     ],
+     "prop": "🌳",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "तब फील्डर ज़ोर से बोलता था, लॉस्ट बॉल! खेल वहीं रुकता, और बल्लेबाज़ को छह रन मिल जाते।",
+     "text": [
+      "FIELDER BOLTA",
+      "LOST BALL!",
+      "KHEL RUKA, CHHAH RUN"
+     ],
+     "prop": "📢",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "और अगर वो भागकर छह से भी ज़्यादा रन ले चुका होता, तो वो सारे रन उसके!",
+     "text": [
+      "CHHAH SE ZYADA BHAAGA?",
+      "SAARE RUN USKE!"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "साल दो हज़ार सत्रह में ये नियम बदल गया। अब अंपायर डेड बॉल बोलता है, और दूसरी गेंद मँगवाता है।",
+     "text": [
+      "AB RULE BADAL GAYA",
+      "UMPIRE KHEL ROKEGA",
+      "DOOSRI GEND AAYEGI"
+     ],
+     "prop": "📜",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "पर गली का नियम नहीं बदलेगा। जिसने मारी, वही लाएगा!",
+     "text": [
+      "GALI KA RULE PAKKA",
+      "JISNE MAARI, WAHI LAAYE!"
+     ]
+    },
+    {
+     "scene": "end_city",
+     "say": "जिस दोस्त ने सबसे ज़्यादा गेंद खोई हैं, उसे ये भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "BALL KHONE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-metal-bat",
+   "kind": "cricket",
+   "yt_title": "Lakdi Nahi, Metal Ka Bat! | DASHX",
+   "hook": "Test match mein aluminium ka bat le aaya! Phir captain bhadak gaya. 😤🏏",
+   "ball": "red",
+   "source": [
+    "https://en.wikipedia.org/wiki/ComBat",
+    "https://www.thecricketer.com/Topics/news/the_story_of_dennis_lillee_combat.html"
+   ],
+   "blocks": [
+    {
+     "scene": "metal_bat",
+     "say": "टेस्ट मैच में एक खिलाड़ी लकड़ी का नहीं, एल्युमिनियम का बैट लेकर आ गया!",
+     "text": [
+      "LAKDI KA NAHI",
+      "METAL KA BAT LE AAYA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "laugh",
+      "think"
+     ],
+     "say": "मम्मी देख लेतीं, तो बोलतीं, मेरी रसोई का बर्तन लेकर कहाँ चला?",
+     "text": [
+      "MUMMY BOLTI",
+      "MERA BARTAN KAHAN LE GAYA?"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "बात ऑस्ट्रेलिया की है, पैंतालीस साल से भी ज़्यादा पुरानी। सामने थी इंग्लैंड की टीम।",
+     "text": [
+      "AUSTRALIA KI BAAT HAI",
+      "SAAMNE THI ENGLAND"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "stumps",
+     "say": "इंग्लैंड का कप्तान अंपायर के पास पहुँचा। बोला, ये बैट तो हमारी गेंद खराब कर रहा है!",
+     "text": [
+      "CAPTAIN KI SHIKAYAT",
+      "YE BAT GEND KHARAB KAREGA!"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "करीब दस मिनट बहस चली, और खेल रुका रहा। फिर उसके अपने कप्तान ने लकड़ी का बैट भिजवाया।",
+     "text": [
+      "DAS MINUTE KHEL RUKA",
+      "LAKDI KA BAT MANGWAYA"
+     ],
+     "prop": "⏰",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "खिलाड़ी को इतना गुस्सा आया, कि उसने अपना चमकता बैट घुमाकर दूर फेंक दिया!",
+     "text": [
+      "ITNA GUSSA AAYA",
+      "BAT HI DOOR PHENK DIYA!"
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "कुछ महीने बाद नियम बन गया, कि बैट सिर्फ लकड़ी का होगा!",
+     "text": [
+      "PHIR RULE BANA",
+      "BAT SIRF LAKDI KA!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त हर बार नया जुगाड़ लेकर आता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "JUGAADU DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-underarm",
+   "kind": "cricket",
+   "yt_title": "Last Ball, Aur Gend Zameen Par Ludhka Di! | DASHX",
+   "hook": "Aakhri gend par chhakka chahiye tha. Bowler ne gend ludhka di! 😡🏏",
+   "ball": "yellow",
+   "source": [
+    "https://en.wikipedia.org/wiki/Underarm_bowling_incident_of_1981",
+    "https://nzhistory.govt.nz/trevor-chappell-bowls-underarm"
+   ],
+   "blocks": [
+    {
+     "scene": "stumps",
+     "say": "आखिरी गेंद, और छक्का चाहिए। तभी गेंदबाज़ ने गेंद ज़मीन पर लुढ़का दी!",
+     "text": [
+      "AAKHRI GEND, SIX CHAHIYE",
+      "GEND LUDHKA DI!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "shock",
+      "think"
+     ],
+     "say": "अरे, ऐसी बेईमानी तो हम छोटे भाई के साथ भी नहीं करते! अच्छा, करते हैं!",
+     "text": [
+      "AISI BEIMAANI?",
+      "CHHOTE BHAI KE SAATH BHI!"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "साल उन्नीस सौ इक्यासी, ऑस्ट्रेलिया और न्यूज़ीलैंड का मैच। एक छक्का लगता, तो मैच बराबर हो जाता।",
+     "text": [
+      "AUSTRALIA, NEW ZEALAND",
+      "EK SIX LAGTA",
+      "TOH MATCH BARABAR!"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "old_bat",
+     "say": "अब लुढ़कती हुई गेंद पर छक्का कोई कैसे मारे? उसके लिए तो पुराने ज़माने वाला बैट चाहिए!",
+     "text": [
+      "LUDHAKTI GEND PAR SIX?",
+      "KOI KAISE MAARE!"
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "बल्लेबाज़ ने गेंद रोकी, और गुस्से में अपना बैट ही फेंक दिया!",
+     "text": [
+      "GEND ROKI",
+      "GUSSE MEIN BAT PHENKA!"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "और हैरानी की बात, उस दिन ये नियम के हिसाब से सही था! बाद में नियम बदला, और ये मना हो गया।",
+     "text": [
+      "US DIN RULE MEIN SAHI THA",
+      "PHIR RULE BADLA",
+      "AB MANA HAI!"
+     ],
+     "prop": "📜",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "jungle",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "मैच तो जीत गए, पर किस्सा आज तक चल रहा है!",
+     "text": [
+      "MATCH JEET GAYE",
+      "KISSA AAJ TAK CHAL RAHA!"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जो दोस्त आखिरी गेंद पर बेईमानी करता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "LAST BALL KE BEIMAAN",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-bees",
+   "kind": "cricket",
+   "yt_title": "Match Ke Beech Sab Zameen Par Let Gaye! | DASHX",
+   "hook": "World Cup ka match, aur sab khiladi zameen par! Wajah? 🐝",
+   "ball": "yellow",
+   "source": [
+    "https://www.thecricketer.com/Topics/news/bees_temporarily_suspend_play_between_south_africa_and_sri_lanka_for_second_time_in_three_years.html",
+    "https://www.foxnews.com/sports/cricket-world-cup-match-halted-bees-swarm",
+    "https://www.espncricinfo.com/story/_/id/25829255/some-stranger-reasons-halting-play"
+   ],
+   "blocks": [
+    {
+     "scene": "dawn",
+     "say": "वर्ल्ड कप का मैच चल रहा था, और अचानक खिलाड़ी और अंपायर, सब ज़मीन पर लेट गए!",
+     "text": [
+      "WORLD CUP KA MATCH",
+      "SAB ZAMEEN PAR LET GAYE!"
+     ],
+     "prop": "🐝",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "think",
+      "shock"
+     ],
+     "say": "मुझे लगा सब थक गए। पर वजह तो ऊपर उड़ रही थी, भन भन भन!",
+     "text": [
+      "MUJHE LAGA THAK GAYE",
+      "WAJAH UPAR UD RAHI THI!"
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "मधुमक्खियों का पूरा झुंड मैदान पर आ गया था! मैच था श्रीलंका और साउथ अफ्रीका का।",
+     "text": [
+      "MADHUMAKKHI KA JHUND!",
+      "SRI LANKA, SOUTH AFRICA"
+     ]
+    },
+    {
+     "scene": "stumps",
+     "say": "कुछ मिनट सब चुपचाप लेटे रहे। झुंड आगे निकल गया, और खेल फिर शुरू!",
+     "text": [
+      "SAB CHUPCHAAP LETE RAHE",
+      "JHUND GAYA, KHEL SHURU!"
+     ]
+    },
+    {
+     "scene": "desert",
+     "say": "अब मज़े की बात सुन। दो साल पहले, इन्हीं दो टीमों के मैच में भी मधुमक्खियाँ आई थीं!",
+     "text": [
+      "DO SAAL PEHLE BHI",
+      "YAHI DO TEAM THI!"
+     ],
+     "prop": "🐝",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "तब तो करीब एक घंटा खेल रुका रहा, और मधुमक्खी पकड़ने वाले को बुलाना पड़ा!",
+     "text": [
+      "EK GHANTA KHEL RUKA",
+      "PAKADNE WALA BULAYA!"
+     ],
+     "prop": "🍯",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "jungle",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "लगता है मधुमक्खियों ने इन दोनों टीमों की टिकट पहले से ले रखी है!",
+     "text": [
+      "MADHUMAKKHI NE BHI",
+      "TICKET LE RAKHI HAI!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त मधुमक्खी देखकर सबसे तेज़ भागता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "SABSE TEZ BHAAGNE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-high-match",
+   "kind": "cricket",
+   "yt_title": "Jwalamukhi Ke Andar Cricket Match! | DASHX",
+   "hook": "Afreeka ke sabse oonche pahad par poora match khel daala! 🌋🏏",
+   "ball": "red",
+   "source": [
+    "https://www.guinnessworldrecords.com/world-records/highest-altitude-cricket-match",
+    "https://www.sbs.com.au/news/article/cricket-match-played-atop-kilimanjaro-sets-world-record/hcak0fjnb"
+   ],
+   "blocks": [
+    {
+     "scene": "volcano",
+     "say": "एक ज्वालामुखी के मुँह के अंदर, लोगों ने पूरा क्रिकेट मैच खेल डाला!",
+     "text": [
+      "JWALAMUKHI KE ANDAR",
+      "CRICKET MATCH!"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "volcano",
+     "pose": [
+      "shock",
+      "laugh"
+     ],
+     "say": "डर मत, वो ज्वालामुखी सोया हुआ था। पर मैं तो फिर भी नहीं जाता!",
+     "text": [
+      "WO SOYA HUA THA",
+      "PHIR BHI MAIN NAHI JAATA!"
+     ]
+    },
+    {
+     "scene": "peak",
+     "say": "ये है अफ्रीका का सबसे ऊँचा पहाड़, किलिमंजारो। मैच हुआ पाँच हज़ार मीटर से भी ऊपर!",
+     "text": [
+      "PAHAD KILIMANJARO",
+      "PAANCH HAZAAR METRE",
+      "SE BHI UPAR!"
+     ]
+    },
+    {
+     "scene": "ice",
+     "say": "सात दिन की चढ़ाई, हड्डी जमा देने वाली ठंड, और पिच भी साथ लेकर गए, प्लास्टिक की!",
+     "text": [
+      "SAAT DIN KI CHADHAI",
+      "PITCH BHI SAATH LE GAYE!"
+     ],
+     "prop": "⛰",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "वहाँ हवा पतली होती है, तो गेंद और दूर उड़ती है। छोटे से मैच में दस छक्के लग गए!",
+     "text": [
+      "PATLI HAWA",
+      "GEND DOOR UDTI HAI",
+      "DAS CHHAKKE LAGE!"
+     ]
+    },
+    {
+     "scene": "stumps",
+     "say": "दस दस ओवर हुए, फिर बादलों ने घेर लिया। पर तब तक वर्ल्ड रिकॉर्ड बन चुका था!",
+     "text": [
+      "BAADAL AA GAYE",
+      "PAR WORLD RECORD BAN GAYA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "और मैं दूसरी मंज़िल पर गेंद लेने जाऊँ, तो साँस फूल जाती है!",
+     "text": [
+      "MAIN DOOSRI MANZIL TAK",
+      "JAAUN TOH SAANS PHOOLE!"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जो दोस्त मैदान दूर है बोलकर नहीं आता, उसे ये भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "MAIDAN DOOR HAI WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-timed-out",
+   "kind": "cricket",
+   "yt_title": "Bina Ek Ball Khele Out! | DASHX",
+   "hook": "Helmet ki patti tooti, aur ballebaaz out! World Cup mein hua. ⏰🏏",
+   "ball": "red",
+   "source": [
+    "https://www.icc-cricket.com/tournaments/cricketworldcup/news/explained-why-angelo-mathews-was-dismissed-before-facing-a-ball",
+    "https://en.wikipedia.org/wiki/Laws_of_Cricket"
+   ],
+   "blocks": [
+    {
+     "scene": "bat",
+     "say": "एक बल्लेबाज़ बिना एक भी गेंद खेले आउट हो गया! किसी ने बोल्ड नहीं किया, घड़ी ने आउट कर दिया!",
+     "text": [
+      "EK GEND BHI NAHI KHELI",
+      "GHADI NE OUT KAR DIYA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "laugh",
+      "think"
+     ],
+     "say": "हमारी गली में तो लोग खाना खाकर, नहाकर, फिर बैटिंग करने आते हैं!",
+     "text": [
+      "GALI MEIN TOH LOG",
+      "NAHAKAR BATTING PE AATE!"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "वर्ल्ड कप का मैच था, साल दो हज़ार तेईस। श्रीलंका का नया बल्लेबाज़ मैदान में आया।",
+     "text": [
+      "WORLD CUP KA MATCH",
+      "SRI LANKA KA BALLEBAAZ"
+     ],
+     "prop": "🏏",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "sky",
+     "say": "नियम था, कि दो मिनट के अंदर खेलने को तैयार रहो। और तभी उसके हेलमेट की पट्टी टूट गई!",
+     "text": [
+      "SIRF DO MINUTE MILTE HAIN",
+      "HELMET KI PATTI TOOTI!"
+     ],
+     "prop": "⏰",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "three_stumps",
+     "say": "उसने नया हेलमेट मँगवाया। इतने में सामने वाली टीम ने अपील कर दी, और अंपायर बोला, आउट!",
+     "text": [
+      "NAYA HELMET MANGWAYA",
+      "APPEAL HUI, AUR OUT!"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "इंटरनेशनल क्रिकेट में ऐसा पहली बार हुआ था। इस आउट का नाम है, टाइम्ड आउट!",
+     "text": [
+      "PEHLI BAAR AISA HUA",
+      "NAAM HAI TIMED OUT!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "jungle",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "अब जो बैटिंग पर देर से आए, उसे सीधा टाइम्ड आउट बोल देना!",
+     "text": [
+      "JO DER SE AAYE",
+      "USE TIMED OUT BOL DO!"
+     ]
+    },
+    {
+     "scene": "end_city",
+     "say": "जो दोस्त हर मैच में देर से आता है, उसे अभी भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "LATE AANE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-blind-cricket",
+   "kind": "cricket",
+   "yt_title": "Ye Ball Dikhti Nahi, Sunai Deti Hai! | DASHX",
+   "hook": "Is cricket mein gend ke andar se aawaaz aati hai! 🔔🏏",
+   "ball": "yellow",
+   "source": [
+    "https://en.wikipedia.org/wiki/Blind_cricket",
+    "https://www.visionaustralia.org/community/news/2023-07-03/scoring-century-audible-cricket-ball"
+   ],
+   "blocks": [
+    {
+     "scene": "sky",
+     "say": "एक क्रिकेट ऐसा है, जहाँ गेंद को देखकर नहीं, उसकी आवाज़ सुनकर मारते हैं!",
+     "text": [
+      "GEND KO DEKH KE NAHI",
+      "SUNKE MAARTE HAIN!"
+     ]
+    },
+    {
+     "scene": "three_stumps",
+     "say": "ये है ब्लाइंड क्रिकेट। इसे वो खिलाड़ी खेलते हैं, जिन्हें दिखता नहीं, या बहुत कम दिखता है।",
+     "text": [
+      "YE HAI BLIND CRICKET",
+      "AANKHON SE NAHI",
+      "KAANON SE KHELTE HAIN"
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "गेंद के अंदर धातु के छोटे छोटे दाने भरे होते हैं। गेंद चली, तो छन छन बजती है!",
+     "text": [
+      "GEND KE ANDAR DAANE",
+      "CHHAN CHHAN BAJTI HAI!"
+     ],
+     "prop": "🔔",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "गेंदबाज़ गेंद छोड़ते ही ज़ोर से बोलता है, प्ले! और बल्लेबाज़ आवाज़ पकड़कर शॉट मारता है!",
+     "text": [
+      "BOWLER BOLTA HAI, PLAY!",
+      "AAWAAZ PAKAD KE SHOT!"
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "शुरुआत ऑस्ट्रेलिया में हुई, सौ साल पहले। दो लोगों ने टिन के डिब्बे में पत्थर भरे, और खेलने लगे!",
+     "text": [
+      "SAU SAAL PEHLE",
+      "TIN KE DIBBE MEIN PATTHAR",
+      "BAN GAYI GEND!"
+     ],
+     "prop": "🪨",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "और अपनी इंडिया की टीम? वो इसमें कई बार वर्ल्ड कप जीत चुकी है!",
+     "text": [
+      "AUR APNI INDIA?",
+      "KAI BAAR WORLD CUP JEETI!"
+     ],
+     "prop": "🏆",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "shock",
+      "point"
+     ],
+     "say": "मैं आँखें खोलकर भी गेंद नहीं मार पाता। इन खिलाड़ियों को सलाम है भाई!",
+     "text": [
+      "MAIN AANKH KHOL KE BHI",
+      "MISS KARTA HOON. SALAAM!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "ये बात ज़्यादा लोगों को पता नहीं है। एक दोस्त को ज़रूर भेज, और फॉलो कर ले भाई।",
+     "text": [
+      "EK DOST KO ZAROOR BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-duck",
+   "kind": "cricket",
+   "yt_title": "Zero Par Out Ko Duck Kyun Bolte Hain? | DASHX",
+   "hook": "Zero aur battakh ke ande ka kya rishta hai? 🥚🏏",
+   "ball": "yellow",
+   "source": [
+    "https://en.wikipedia.org/wiki/Duck_(cricket)",
+    "https://countrylife.co.uk/out-and-about/sporting-country-pursuits/curious-questions-cricketers-call-duck-get-bowled-0-197091"
+   ],
+   "blocks": [
+    {
+     "scene": "stumps",
+     "say": "ज़ीरो पर आउट हुआ, तो सब डक क्यों बोलते हैं? क्योंकि ज़ीरो बत्तख के अंडे जैसा दिखता है!",
+     "text": [
+      "ZERO PAR OUT, TOH DUCK!",
+      "ZERO YAANI ANDA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "laugh",
+      "think"
+     ],
+     "say": "तब तो मेरे स्कोर से पूरे मोहल्ले का ऑमलेट बन जाएगा!",
+     "text": [
+      "MERE SCORE SE",
+      "POORE MOHALLE KA OMELETTE!"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "पुराने ज़माने में लोग ज़ीरो को बत्तख का अंडा ही बोलते थे। फिर अंडा हट गया, और बस डक रह गया।",
+     "text": [
+      "PEHLE BOLTE THE",
+      "BATTAKH KA ANDA",
+      "PHIR BACHA SIRF DUCK"
+     ],
+     "prop": "🥚",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "एक बार इंग्लैंड के राजकुमार ज़ीरो पर आउट हुए। अखबार ने छाप दिया, राजकुमार अंडा लेकर लौटे!",
+     "text": [
+      "RAJKUMAR ZERO PAR OUT!",
+      "AKHBAAR NE CHHAAP DIYA"
+     ],
+     "prop": "👑",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "three_stumps",
+     "say": "और सुन, पहली ही गेंद पर आउट हो गए, तो उसका नाम है गोल्डन डक!",
+     "text": [
+      "PEHLI GEND PAR OUT?",
+      "GOLDEN DUCK!"
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "और बिना गेंद खेले ही रन आउट, तो डायमंड डक! जितना बुरा आउट, उतना महंगा नाम!",
+     "text": [
+      "BINA KHELE RUN OUT?",
+      "DIAMOND DUCK!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "jungle",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "यानी घर जाकर बोल सकते हो, मम्मी, आज गोल्डन लेकर आया हूँ!",
+     "text": [
+      "GHAR PAR BOLNA",
+      "AAJ GOLDEN LAAYA HOON!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जिस दोस्त के पास सबसे ज़्यादा डक हैं, उसे अभी भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "DUCK WALE DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-first-helmet",
+   "kind": "cricket",
+   "yt_title": "Bike Wala Helmet Pehenkar Batting! | DASHX",
+   "hook": "Cricket ka helmet motorcycle wale helmet se aaya! 🏍️🏏",
+   "ball": "red",
+   "source": [
+    "https://www.deccanherald.com/sports/cricket/amiss-the-man-who-invented-cricket-s-first-helmet-3621078",
+    "https://en.wikipedia.org/wiki/Cricket_helmet"
+   ],
+   "blocks": [
+    {
+     "scene": "stumps",
+     "say": "क्रिकेट में पहले हेलमेट होता ही नहीं था! फिर एक बल्लेबाज़ मोटरसाइकिल जैसा हेलमेट पहनकर आ गया!",
+     "text": [
+      "PEHLE HELMET THA HI NAHI",
+      "PHIR BIKE WALA AAYA!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "laugh",
+      "point"
+     ],
+     "say": "मतलब बैटिंग भी कर लो, और उसी में स्कूटर से दूध भी ले आओ!",
+     "text": [
+      "BATTING BHI KARO",
+      "DOODH BHI LE AAO!"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "उससे पहले बल्लेबाज़ तेज़ गेंद के सामने टोपी पहनकर खड़े होते थे। बस एक टोपी!",
+     "text": [
+      "TEZ GEND KE SAAMNE",
+      "BAS EK TOPI!"
+     ],
+     "prop": "🧢",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "फिर एक बल्लेबाज़ की मुलाकात हेलमेट बनाने वाले से हुई। उसने सामने मज़बूत प्लास्टिक का शीशा भी लगाया।",
+     "text": [
+      "HELMET WALE SE MILA",
+      "SAAMNE MAZBOOT SHEESHA"
+     ],
+     "prop": "🏍",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "desert",
+     "say": "पर वो हेलमेट भारी था, और बहुत गरम भी। फिर भी वो उसे पहनकर खेला, करीब पचास साल पहले।",
+     "text": [
+      "BHAARI BHI, GARAM BHI",
+      "PHIR BHI PEHENKAR KHELA!"
+     ],
+     "prop": "☀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "bat",
+     "say": "कुछ ही महीनों में टेस्ट मैच में भी हेलमेट दिख गया। और आज तो हर बल्लेबाज़ इसे पहनता है!",
+     "text": [
+      "PHIR TEST MATCH MEIN AAYA",
+      "AAJ SAB PEHENTE HAIN!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "dawn",
+     "pose": [
+      "think",
+      "point"
+     ],
+     "say": "वैसे गली में लेदर बॉल से खेले, तो हेलमेट पहन लेना भाई!",
+     "text": [
+      "LEATHER BALL SE KHELE?",
+      "HELMET PEHEN LENA!"
+     ]
+    },
+    {
+     "scene": "end_city",
+     "say": "जो दोस्त बिना हेलमेट बाइक भी चलाता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "BINA HELMET WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-22-yards",
+   "kind": "cricket",
+   "yt_title": "Pitch Baaees Gaj Ki Hi Kyun? | DASHX",
+   "hook": "Jawab ek purani lohe ki zanjeer mein chhupa hai! ⛓️🏏",
+   "ball": "red",
+   "source": [
+    "https://en.wikipedia.org/wiki/Chain_(unit)",
+    "https://en.wikipedia.org/wiki/Gunter%27s_chain"
+   ],
+   "blocks": [
+    {
+     "scene": "three_stumps",
+     "say": "क्रिकेट की पिच बाईस गज की ही क्यों होती है? इसका जवाब है, एक पुरानी ज़ंजीर!",
+     "text": [
+      "PITCH BAAEES GAJ KI KYUN?",
+      "JAWAB HAI EK ZANJEER!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "हमारी पिच तो कदम गिनकर बनती है। और बल्लेबाज़ हमेशा लंबे कदम वाला ढूँढता है!",
+     "text": [
+      "HAMARI PITCH KA NAAP?",
+      "LAMBE KADAM WALA DOST!"
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "पुराने इंग्लैंड में ज़मीन नापने के लिए एक ज़ंजीर होती थी। उसमें पूरी सौ कड़ियाँ थीं।",
+     "text": [
+      "ZAMEEN NAAPNE KI ZANJEER",
+      "POORI SAU KADIYAN!"
+     ],
+     "prop": "⛓",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "new_bat",
+     "say": "और उस ज़ंजीर की लंबाई कितनी? ठीक बाईस गज! पिच भी एक ज़ंजीर जितनी ही लंबी है!",
+     "text": [
+      "LAMBAI BAAEES GAJ!",
+      "PITCH YAANI EK ZANJEER"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "उसी नाप से खेत नापे जाते थे। और इंग्लैंड की रेल में दूरी आज भी इसी नाप में लिखी मिलती है!",
+     "text": [
+      "KHET BHI ISI SE NAAPE",
+      "RAIL MEIN BHI YAHI NAAP!"
+     ],
+     "prop": "🚂",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "stumps",
+     "say": "यानी गेंदबाज़ जब भी गेंद डालता है, वो एक पूरी ज़ंजीर पार करके बल्लेबाज़ तक आती है!",
+     "text": [
+      "HAR GEND PAAR KARTI HAI",
+      "EK POORI ZANJEER!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "laugh"
+     ],
+     "say": "अब कोई पिच छोटी करे, तो बोलना, भाई, ज़ंजीर लेकर आऊँ क्या?",
+     "text": [
+      "PITCH CHHOTI KI?",
+      "ZANJEER LAAUN KYA?"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जो दोस्त पिच छोटी करके बॉलिंग करता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "PITCH CHHOTI KARNE WALE",
+      "DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-pink-ball",
+   "kind": "cricket",
+   "yt_title": "Raat Wale Test Mein Ball Gulaabi Kyun? | DASHX",
+   "hook": "Laal nahi, safed nahi, gulaabi! Wajah mazedaar hai. 🌸🏏",
+   "ball": "red",
+   "source": [
+    "https://thebridge.in/cricket/pink-ball-day-night-tests-20098",
+    "https://www.dawn.com/news/1509246"
+   ],
+   "blocks": [
+    {
+     "scene": "sky",
+     "say": "रात वाले टेस्ट मैच में गेंद गुलाबी होती है! और ये फैशन के लिए नहीं है भाई!",
+     "text": [
+      "RAAT WALE TEST MEIN",
+      "GULAABI GEND!"
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "city",
+     "pose": [
+      "laugh",
+      "think"
+     ],
+     "say": "मुझे लगा, किसी ने लाल गेंद को सफेद कपड़ों के साथ धो दिया!",
+     "text": [
+      "MUJHE LAGA KISI NE",
+      "KAPDON KE SAATH DHO DI!"
+     ]
+    },
+    {
+     "scene": "three_stumps",
+     "say": "काले आसमान में सफेद गेंद साफ दिखती है। पर टेस्ट मैच लंबा होता है, और उसका रंग जल्दी उतर जाता है।",
+     "text": [
+      "SAFED GEND DIKHTI HAI",
+      "PAR RANG UTAR JAATA HAI"
+     ]
+    },
+    {
+     "scene": "desert",
+     "say": "फिर पीली और नारंगी गेंद आज़माई गई। पर वो पिच के भूरे रंग में मिल जाती थी!",
+     "text": [
+      "PEELI AUR NAARANGI?",
+      "PITCH MEIN MIL JAATI THI!"
+     ],
+     "prop": "👀",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "lab",
+     "say": "तब गुलाबी की बारी आई। उस पर गुलाबी रंग की मोटी परत चढ़ाते हैं, ताकि वो देर तक साफ दिखे।",
+     "text": [
+      "GULAABI KI BAARI AAYI",
+      "RANG KI MOTI PARAT"
+     ],
+     "prop": "🌸",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "फिर भी एक दिक्कत बची है। शाम को, जब सूरज डूबता है, तब गुलाबी गेंद भी मुश्किल से दिखती है।",
+     "text": [
+      "SHAAM KO DIKKAT",
+      "GULAABI BHI MUSHKIL SE",
+      "DIKHTI HAI"
+     ],
+     "prop": "🌇",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "bg": "jungle",
+     "pose": [
+      "point",
+      "laugh"
+     ],
+     "say": "यानी शाम को आउट हुए, तो बहाना तैयार है!",
+     "text": [
+      "SHAAM KO OUT HUE?",
+      "BAHAANA TAIYAAR HAI!"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त आउट होकर हर बार बहाना बनाता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "BAHAANE WALE DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ]
   }
  ]
 }
