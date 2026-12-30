@@ -40,8 +40,10 @@ def posts(rows, now):
     return out
 
 
-def stock(left, runs):
+def stock(left, runs, cricket=None):
+    """left = all voice stories. cricket = only the cricket ones, given while the machine posts cricket only (the machine cannot write those by itself)."""
     out = []
+    if cricket is not None and cricket < 8: out.append(("cricket", "Cricket ki kahaniyan kam bachi hain", f"Sirf {cricket} bachi hain, yaani {cricket // 2} din. Khatam hone par fact wali reel jayegi.", "Claude ko bolo: nayi cricket kahaniyan likho."))
     if left < 8: out.append(("stock", "Nayi kahaniyan kam bachi hain", f"Awaaz wali sirf {left} kahaniyan bachi hain, yaani {left // 2} din.", "Machine roz khud likhti hai. Number 2 din tak na badhe to Claude ko batao."))
     last = [r["conclusion"] for r in runs if r["status"] == "completed" and r["conclusion"] != "cancelled"][:3]
     if len(last) == 3 and "success" not in last: out.append(("writer", "Kahani likhne wala hissa 3 baar fail hua", f"Dekho: {runs[0]['html_url']}", "Claude ko ye link bhejo."))
@@ -70,7 +72,8 @@ def main():
     now = dt.datetime.now(dt.timezone.utc); has = bool(os.environ.get("GITHUB_TOKEN")); found = []
     if any((make.REPO / f).exists() for f in ("STOP_CINEMA", "STOP_QUEUE")): print("the machine is paused on purpose"); return 0
     runs = lambda w, q="": api("GET", f"/actions/workflows/{w}/runs?branch=main&per_page=20{q}")["workflow_runs"] if has else []
-    found += night(runs(NIGHT, "&event=schedule"), now) + posts(make.queued()[1], now) + stock(len(make.ready()), runs(WRITER, "&event=schedule"))
+    ready = make.ready()
+    found += night(runs(NIGHT, "&event=schedule"), now) + posts(make.queued()[1], now) + stock(len(ready), runs(WRITER, "&event=schedule"), sum(s.get("kind") == "cricket" for s in ready) if make.queued()[2].get("kind") == "cricket" else None)
     print(text(found, now) if found else "all good")
     if "--issue" in sys.argv: print(sync(found, now))
     return 0

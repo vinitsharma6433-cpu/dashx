@@ -136,7 +136,10 @@ def ready():
 
 
 def wanted(when):
-    """One cricket and one fact reel a day; which of them comes at 12:30 swaps every day (test plan from 2026-12-28)."""
+    """config "kind": "cricket" or "fact" = every reel of that kind (owner, 2026-12-30: cricket does better on Instagram).
+    "both" = one cricket and one fact reel a day; which of them comes at 12:30 swaps every day (test plan from 2026-12-28)."""
+    k = json.loads((HERE / "config.json").read_text()).get("kind", "both")
+    if k != "both": return k
     d = dt.datetime.fromisoformat(when); noon = d.hour < 16
     return "cricket" if noon == ((d.date() - dt.date(2026, 12, 28)).days % 2 == 0) else "fact"
 

@@ -77,8 +77,11 @@ def make(story, lengths, path, seed=0, voice=None):
             for i in range(3): put(F, s + i * 1.9, whoosh(1.1, 400, 3500, .7), .6)
         elif name == "three_stumps":
             put(F, s + .9, whoosh(.4, 500, 4000, .9), .6); put(F, s + 1.3, kick(.4, 200, 60, 10), .9); put(F, s + 3.1, boom(), 1.0); put(F, s + 3.2, crowd(), .3)
-        elif name in ("old_bat", "new_bat"):
+        elif name in ("old_bat", "new_bat", "metal_bat"):
             for i in range(3): crack(s + i * 2.2 + 1.21, .7)
+        elif name == "wide_bat":
+            put(F, s + .35, whoosh(.4, 400, 3000, .8), .6); put(F, s + .75, boom(), .6)
+            for i in range(3): crack(s + .9 + i * 1.9 + .95, .7)
         elif name == "ship":
             t = T(1.5); put(F, s + .2, sum(np.sin(2 * np.pi * f * t) for f in (110, 138, 165)) * np.minimum(1, t / .15) * np.minimum(1, (1.5 - t) / .3), .22); put(F, s, whoosh(5, 100, 700, .5), .5)
         elif name == "air":
