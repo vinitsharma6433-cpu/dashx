@@ -3,7 +3,7 @@ Written by the machine every day around 21:00 IST (autonomy/report.py). Newest f
 
 ## 2026-12-30
 <!-- day: 2026-12-30 -->
-Report time: 21:52 IST. Autonomy status: **RED** (Machine ek Trust Ladder step neeche aa gayi)
+Report time: 23:59 IST. Autonomy status: **RED** (Machine ek Trust Ladder step neeche aa gayi)
 
 ### Reels today (3 networks)
 | Reel | Slot | YouTube | Instagram | Facebook |
@@ -43,7 +43,7 @@ None today.
 
 ### Trust Ladder
 - Current: **Step 2 - Careful self-improvement (max 1 change a day, 3 files, allowed files only, auto-revert watch)**
-- Gate to Step 3: 0 of 7 days
+- Gate to Step 3: 1 of 7 days
 - Gate rule: 7 days with zero harmful reverts and zero missed slots.
 - Blocker: none
 - Last move: 1 -> 2 on 2026-12-30T01:03 (first autonomy run succeeded and 2 reels posted cleanly after it (no new failure, no duplicate): cine-talk-lonar, cine-talk-long-match)
