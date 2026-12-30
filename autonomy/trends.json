@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T01:03+05:30",
+  "generated": "2026-12-30T21:52+05:30",
   "day": "2026-12-30",
   "topics": [
     {
@@ -34,6 +34,7 @@
       "story_situation": "the kids copy a big-match mood in the gali with commentary and a replay argument",
       "strength": 5,
       "sources": [
+        "google_trends_in",
         "news_cricket",
         "news_gully_cricket",
         "news_meerut",
@@ -81,8 +82,8 @@
     }
   ],
   "stats": {
-    "headlines_seen": 606,
-    "dropped_unsafe": 211,
+    "headlines_seen": 601,
+    "dropped_unsafe": 207,
     "sources_ok": [
       "google_trends_in",
       "news_cricket",
