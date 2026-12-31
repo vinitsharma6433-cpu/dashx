@@ -7545,10 +7545,18 @@
           "scheduled": true,
           "publish_at": "2027-01-01T20:30:00+05:30",
           "at": "2026-12-31T08:31:45.149844+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1064561159228281",
+          "scheduled": true,
+          "publish_at": "2027-01-01T20:30:00+05:30",
+          "at": "2026-12-31T20:33:17.383805+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "9FfvPIYOOHo"
+        "yt_video_id": "9FfvPIYOOHo",
+        "fb_video_id": "1064561159228281"
       }
     },
     {
