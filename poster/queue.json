@@ -7484,10 +7484,18 @@
           "scheduled": true,
           "publish_at": "2027-01-01T12:30:00+05:30",
           "at": "2026-12-31T00:30:49.955372+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1177984591258441",
+          "scheduled": true,
+          "publish_at": "2027-01-01T12:30:00+05:30",
+          "at": "2026-12-31T12:32:35.880675+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "mccKY6A-HAM"
+        "yt_video_id": "mccKY6A-HAM",
+        "fb_video_id": "1177984591258441"
       }
     },
     {
