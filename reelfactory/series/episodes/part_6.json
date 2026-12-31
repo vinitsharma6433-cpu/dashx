@@ -6,12 +6,11 @@
    "attempt": 1,
    "http": 200,
    "problems": [
-    "captions must be 3 or 4 pairs of 2 lines",
     "a caption line is longer than 28 characters"
    ],
    "grade": {
     "ok": false,
-    "issue": "captions must be 3 or 4 pairs of 2 lines; a caption line is longer than 28 characters"
+    "issue": "a caption line is longer than 28 characters"
    }
   },
   {
@@ -19,62 +18,65 @@
    "http": 200,
    "problems": [],
    "grade": {
-    "hook": 7,
-    "clear": 6,
+    "hook": 6,
+    "clear": 7,
     "funny": 6,
     "cliffhanger": 7,
-    "voice": 8,
+    "voice": 4,
     "kid_safe": true,
-    "issue": "mild gully slang ('अबे') but still kid‑safe",
+    "issue": "Voice lines lack authentic Meerut gully slang",
     "ok": false
    }
   },
   {
    "attempt": 3,
    "http": 200,
-   "problems": [
-    "a caption line is longer than 28 characters",
-    "a video prompt leaves the reference lane (cut to / next gully): keep every shot in the same lane"
-   ],
+   "problems": [],
    "grade": {
-    "ok": false,
-    "issue": "a caption line is longer than 28 characters; a video prompt leaves the reference lane (cut to / next gully): keep every shot in the same lane"
+    "hook": 7,
+    "clear": 6,
+    "funny": 6,
+    "cliffhanger": 8,
+    "voice": 4,
+    "kid_safe": true,
+    "issue": "Voice lines sound unnatural for a Meerut gully kid",
+    "ok": false
    }
   }
  ],
  "episode": {
-  "logline": "Bruno Bhai faces Aunty’s rooftop rule in a crazy gully cricket showdown.",
+  "logline": "Bruno Bhai ki swag se Aunty ki chhat pe aayi ball, aur gully cricket ka drama badhta hai!",
   "beats": [
-   "Bruno spots a daring challenge from Tiger Bhai’s paws.",
-   "Aunty shouts that the ball landing on her roof belongs to her.",
-   "Bruno swings the DASHX ball, causing a funny twist and a cliffhanger."
+   "Bruno Bhai ball toss karta hai, Aunty balcony se cheekhti hai – “Ball meri chhat pe aayi to meri!”",
+   "Ball gully mein girti, sab crowd hairaan, Tiger Bhai ke black paws ball ko catch karne ki koshish karte hain.",
+   "Bruno ek last swing se ball ko DASHX sign ke saath Aunty ki chhat par hi phenkta, aur cliffhanger – “Part 7 kal”."
   ],
   "captions": [
    [
-    "Tiger Bhai ka challenge!",
-    "Bruno ka swag dikha!"
+    "Ball toss ki, Aunty shout!",
+    "DASHX ball aayi chhat pe!"
    ],
    [
-    "Aunty: Ball meri chhat pe",
-    "DASHX ball se bacha!"
+    "Tiger Bhai ke black paws!",
+    "Kya catch karega?"
    ],
    [
-    "Bruno swing, ball upar",
+    "Bruno ka swag shot!",
     "Part 7 kal"
    ]
   ],
   "voice_lines": [
-   "अबे, ये बॉल Aunty की है!",
-   "ओ भाई, देखो तगड़ा शॉट!"
+   "अबे, ये बॉल तो Aunty की चट पर ही लैंड करनी थी!",
+   "ओ भाई, DASHX की बॉल में बवाल है!"
   ],
   "video_prompts": [
-   "From the reference image of Bruno Bhai, a close‑up medium shot as Bruno lifts his cricket bat, camera slowly tilts up to his aviator sunglasses, bright gully sunlight.",
-   "From the reference image of Bruno Bhai, Bruno points toward the rooftop, a quick pan right reveals black paws of Tiger Bhai at the edge, sunlight glints on the yellow DASHX ball.",
-   "From the reference image of Bruno Bhai, Bruno swings the bat, the ball flies upward; a slight handheld shake follows the ball’s arc, ending with the ball landing near the rooftop."
+   "From the reference image of Bruno Bhai, a steady medium shot as he tosses the yellow DASHX ball high while looking cool, sunlight glinting off his aviator sunglasses.",
+   "From the reference image of Bruno Bhai, a slow pan left to reveal only black paws at the edge of the frame trying to swipe the ball, with the gully kids gasping.",
+   "From the reference image of Bruno Bhai, a quick low-angle close-up as he swings his cricket bat, sending the DASHX ball straight toward Aunty’s balcony, with a bright highlight on the ball."
   ],
   "description": [
-   "Bruno ki swag aur Aunty ka rule, kaun jeetega?",
-   "Gully cricket ka maza, ab Part 7 kal!"
+   "Bruno ka swag, Aunty ka rule – kaun jeetega?",
+   "Gully cricket ka ultimate showdown, Part 6."
   ],
   "title": "Bruno Bhai aur Aunty ka Faisla 😎🏏 | Part 6 | Gully Cricket",
   "link": "https://www.amazon.in/dp/B0H4QG8FKG",
@@ -82,10 +84,10 @@
    "hook": 7,
    "clear": 6,
    "funny": 6,
-   "cliffhanger": 7,
-   "voice": 8,
+   "cliffhanger": 8,
+   "voice": 4,
    "kid_safe": true,
-   "issue": "mild gully slang ('अबे') but still kid‑safe",
+   "issue": "Voice lines sound unnatural for a Meerut gully kid",
    "ok": false
   },
   "problems": []
