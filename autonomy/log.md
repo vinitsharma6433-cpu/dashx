@@ -119,3 +119,5 @@
 - 2026-12-30 01:03 IST | ladder | step_up | 1->2 | first autonomy run succeeded and 2 reels posted cleanly after it (no new failure, no duplicate): cine-talk-lonar, cine-talk-long-match
 - 2026-12-30 21:51 IST | info | trend_radar | top: new_year_2027, gully_rules, match_fever; seen 601, dropped 207, failed sources 0 | written
 - 2026-12-30 21:52 IST | info | learning | 21 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
+- 2026-12-31 23:29 IST | info | trend_radar | top: new_year_2027, gully_rules, match_fever; seen 598, dropped 198, failed sources 0 | written
+- 2026-12-31 23:29 IST | info | learning | 20 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
