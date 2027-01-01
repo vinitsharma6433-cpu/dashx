@@ -121,3 +121,7 @@
 - 2026-12-30 21:52 IST | info | learning | 21 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
 - 2026-12-31 23:29 IST | info | trend_radar | top: new_year_2027, gully_rules, match_fever; seen 598, dropped 198, failed sources 0 | written
 - 2026-12-31 23:29 IST | info | learning | 20 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
+- 2027-01-02 01:43 IST | info | trend_radar | top: new_year_2027, gully_rules, match_fever; seen 601, dropped 214, failed sources 0 | written
+- 2027-01-02 01:43 IST | info | learning | 18 reels with data (need 5), steering ON; availability: youtube_statistics=ok, instagram_counts=ok, facebook_counts=ok | written
+- 2027-01-02 01:43 IST scout: injection attempt in kklasmeier/Story-Generator: repo dropped
+- 2027-01-02 01:43 IST scout: injection attempt in FURUYAN1234/story-maker: repo dropped

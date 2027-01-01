@@ -1,6 +1,65 @@
 # DASHX daily report
 Written by the machine every day around 21:00 IST (autonomy/report.py). Newest first.
 
+## 2027-01-01
+<!-- day: 2027-01-01 -->
+Report time: 23:59 IST. Autonomy status: **RED** (Machine ek Trust Ladder step neeche aa gayi)
+
+### Reels today (3 networks)
+| Reel | Slot | YouTube | Instagram | Facebook |
+|---|---|---|---|---|
+| cine-talk-first-match | 12:30 | posted | posted | posted |
+| cine-fact-enceladus | 20:30 | posted | posted | posted |
+
+### Failures
+None today.
+
+### Post-mortem
+- Needs the owner: Machine ek Trust Ladder step neeche aa gayi (see the DASHX ALERT issue).
+
+### Fixes the machine made
+None needed.
+
+### Self-changes (made / reverted)
+None today.
+
+### Trends used in the story prompt
+- New Year: A New Year resolution (one over a day, no arguments) that breaks in the first ball.
+- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
+
+### What the learning loop found
+- Reels with data: 18 (need 5). Steering: ON.
+- Best format: normal (average score 49.5, 15 reels).
+- Best hook_type: statement (average score 61.5, 4 reels).
+- Data source youtube_statistics: ok
+- Data source instagram_counts: ok
+- Data source facebook_counts: ok
+
+### Story bank and Gemini quota
+- Stories left: 21 = about 10 days at 2 reels a day
+- Gemini calls used in this quota day: 9/12
+
+### Trust Ladder
+- Current: **Step 2 - Careful self-improvement (max 1 change a day, 3 files, allowed files only, auto-revert watch)**
+- Gate to Step 3: 3 of 7 days
+- Gate rule: 7 days with zero harmful reverts and zero missed slots.
+- Blocker: none
+- Last move: 1 -> 2 on 2026-12-30T01:03 (first autonomy run succeeded and 2 reels posted cleanly after it (no new failure, no duplicate): cine-talk-lonar, cine-talk-long-match)
+- DROPPED a step recently and an alert is open until 2027-01-05: missed slot: cine-up-and-down (2026-12-28T20:30) was not posted on any network
+
+## Niche and genome brief (proposals only, nothing is applied)
+- Top combo: none proven yet (8 tagged reels; a pattern needs 3+ reels and 1.2x the average).
+- Weak reel bruno-the-slip-fielder (score 0.1): likely weak part shareable_because=cute_bruno_moment.
+- Weak reel gajak-deal (score 0.0): likely weak part no tag data yet.
+- Experiment emotion=laughter: n=1, lift 121%, WAIT (needs 3 reels).
+- Experiment pacing_bucket=slow_build: n=0, lift n/a, WAIT (needs 3 reels).
+- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: shareable_because=tag_a_friend, hook_type=challenge.
+- Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
+- Editor grade of the hand-imported stories: 90 graded so far, 77 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
+
+### Open alerts (also in the GitHub issue DASHX ALERT)
+- Machine ek Trust Ladder step neeche aa gayi
+
 ## 2026-12-31
 <!-- day: 2026-12-31 -->
 Report time: 23:59 IST. Autonomy status: **RED** (Machine ek Trust Ladder step neeche aa gayi)
@@ -775,66 +834,6 @@ None today.
 - Top combo: none proven yet (4 tagged reels; a pattern needs 3+ reels and 1.2x the average).
 - Weak reel surya-says-sorry (score 0.0): likely weak part no tag data yet.
 - Weak reel bruno-at-the-power-cut (score 0.0): likely weak part no tag data yet.
-- Experiment hook_type=curiosity_gap: n=0, lift n/a, WAIT (needs 3 reels).
-- Experiment first_3s=character_closeup: n=0, lift n/a, WAIT (needs 3 reels).
-- Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=character_closeup.
-- Retention metrics are not available yet: scores use views and reactions per day (phase 2 is off).
-- Editor grade of the hand-imported stories: 90 graded so far, 77 below the bar (Bruno the Umpire, Bruno vs Pigeon, Bruno Bats, Bruno Hides the Ball, Bruno Chooses a Team, Bruno the Ball Boy...). They stay in the bank until the owner decides.
-
-### Open alerts (also in the GitHub issue DASHX ALERT)
-- Machine ek Trust Ladder step neeche aa gayi
-
-## 2026-12-18
-<!-- day: 2026-12-18 -->
-Report time: 23:59 IST. Autonomy status: **RED** (Machine ek Trust Ladder step neeche aa gayi)
-
-### Reels today (3 networks)
-| Reel | Slot | YouTube | Instagram | Facebook |
-|---|---|---|---|---|
-| bruno-finds-the-bat | 12:30 | posted | posted | posted |
-| bruno-bhai-part-3 | 17:30 | posted | posted | posted |
-| pintu-vs-replay | 20:30 | posted | posted | posted |
-
-### Failures
-None today.
-
-### Post-mortem
-- Needs the owner: Machine ek Trust Ladder step neeche aa gayi (see the DASHX ALERT issue).
-
-### Fixes the machine made
-None needed.
-
-### Self-changes (made / reverted)
-None today.
-
-### Trends used in the story prompt
-- Gully cricket house rules: A house-rule fight: one-tip-one-hand, the wall is a six, the ball is lost on Aunty's balcony. The whole joke is the rule argument.
-- Big-match fever in the gali: The kids copy a big-match mood in the gali (TV-style commentary, a replay argument, a third-umpire fight) with a tennis ball. Name no real t
-
-### What the learning loop found
-- Reels with data: 25 (need 5). Steering: ON.
-- Best format: normal (average score 50.1, 25 reels).
-- Best hook_type: question (average score 50.1, 25 reels).
-- Data source youtube_statistics: ok
-- Data source instagram_counts: ok
-- Data source facebook_counts: ok
-
-### Story bank and Gemini quota
-- Stories left: 35 = about 17 days at 2 reels a day
-- Gemini calls used in this quota day: 0/12
-
-### Trust Ladder
-- Current: **Step 2 - Careful self-improvement (max 1 change a day, 3 files, allowed files only, auto-revert watch)**
-- Gate to Step 3: 1 of 7 days
-- Gate rule: 7 days with zero harmful reverts and zero missed slots.
-- Blocker: none
-- Last move: 3 -> 2 on 2026-12-17T14:39 (missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network)
-- DROPPED a step recently and an alert is open until 2026-12-24: missed slot: diwali-lamps (2026-12-17T12:30) was not posted on any network
-
-## Niche and genome brief (proposals only, nothing is applied)
-- Top combo: none proven yet (4 tagged reels; a pattern needs 3+ reels and 1.2x the average).
-- Weak reel sachin-s-sleepy-catch (score 0.1): likely weak part no tag data yet.
-- Weak reel surya-says-sorry (score 0.0): likely weak part no tag data yet.
 - Experiment hook_type=curiosity_gap: n=0, lift n/a, WAIT (needs 3 reels).
 - Experiment first_3s=character_closeup: n=0, lift n/a, WAIT (needs 3 reels).
 - Next week 80/20: 12 stories on proven combos or the normal mix, 2 micro-experiments: hook_type=curiosity_gap, first_3s=character_closeup.
