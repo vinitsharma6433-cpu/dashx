@@ -7606,10 +7606,18 @@
           "scheduled": true,
           "publish_at": "2027-01-02T12:30:00+05:30",
           "at": "2027-01-01T00:33:46.581476+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/2471360960283618",
+          "scheduled": true,
+          "publish_at": "2027-01-02T12:30:00+05:30",
+          "at": "2027-01-01T12:30:46.896273+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "yDyGlEKAajY"
+        "yt_video_id": "yDyGlEKAajY",
+        "fb_video_id": "2471360960283618"
       }
     },
     {
