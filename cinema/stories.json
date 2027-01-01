@@ -3081,52 +3081,6 @@
    "kind": "cricket"
   },
   {
-   "id": "fact-toy-train",
-   "yt_title": "ROLO Dara: Train Ke Daant! | DASHX",
-   "hook": "🦍 Nilgiri ki pahadi train daant wale pahiye se khadi chadhai chadhti hai! 🚂",
-   "ball": "yellow",
-   "source": [
-    "https://whc.unesco.org/en/list/944",
-    "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway"
-   ],
-   "idea": "ChatGPT batch 1",
-   "blocks": [
-    {
-     "scene": "dawn",
-     "lines": [
-      "A TRAIN WITH TEETH?",
-      "YES. IN THE NILGIRIS."
-     ]
-    },
-    {
-     "scene": "rolo",
-     "lines": [
-      "WILL IT BITE ME?!",
-      "ROLO IS SCARED."
-     ],
-     "bg": "dawn",
-     "pose": [
-      "shock"
-     ]
-    },
-    {
-     "scene": "sky",
-     "lines": [
-      "GRIP!",
-      "IT CLIMBS STEEP HILLS."
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ],
-   "kind": "fact"
-  },
-  {
    "id": "fact-polar-bear",
    "yt_title": "Safed Bhalu, Kaali Chamdi! | DASHX",
    "hook": "Polar bear ki chamdi asal mein kaali hoti hai! 🐻‍❄️",
@@ -3994,53 +3948,6 @@
    ],
    "kind": "fact",
    "voice_by": "Claude, 2026-12-27"
-  },
-  {
-   "id": "fact-namib",
-   "yt_title": "Is Registan Ki Pyaas Kohra Bujhata Hai! | DASHX",
-   "hook": "Namib registan mein paani ka sabse bada sahara baarish nahi, samundar ka kohra hai! 🌫️",
-   "ball": "yellow",
-   "source": [
-    "https://whc.unesco.org/en/list/1430",
-    "https://science.nasa.gov/earth/earth-observatory/namib-sand-sea-149130/"
-   ],
-   "idea": "ChatGPT batch 1",
-   "blocks": [
-    {
-     "scene": "desert",
-     "lines": [
-      "ALMOST NO RAIN HERE.",
-      "YET LIFE SURVIVES."
-     ]
-    },
-    {
-     "scene": "sky",
-     "lines": [
-      "HOW?",
-      "SEA FOG BRINGS WATER."
-     ]
-    },
-    {
-     "scene": "rolo",
-     "lines": [
-      "SO THEY DRINK FOG?!",
-      "ROLO IS IMPRESSED."
-     ],
-     "bg": "desert",
-     "pose": [
-      "think",
-      "point"
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ],
-   "kind": "fact"
   },
   {
    "id": "fact-pompeii",
@@ -8679,6 +8586,230 @@
      ]
     }
    ]
+  },
+  {
+   "id": "fact-toy-train",
+   "yt_title": "ROLO Dara: Train Ke Daant! | DASHX",
+   "hook": "🦍 Nilgiri ki pahadi train daant wale pahiye se khadi chadhai chadhti hai! 🚂",
+   "ball": "yellow",
+   "source": [
+    "https://whc.unesco.org/en/list/944",
+    "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "peak",
+     "say": "सोचो, एक पूरी की पूरी रेलगाड़ी सीधे ऊंचे पहाड़ पर चढ़ती चली जाती है!",
+     "text": [
+      "SOCHO EK RAILGAADI",
+      "OONCHE PAHAAD PAR",
+      "CHADHTI CHALI JAATI HAI!"
+     ],
+     "prop": "🚂",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "भाई, सीढ़ियाँ चढ़ते ही मेरी साँस फूल जाती है, ये तो पहाड़ चढ़ गई!",
+     "text": [
+      "MERI TOH SAANS PHOOL GAYI",
+      "YE PAHAAD CHADH GAYI!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "shock",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "ये है दक्षिण भारत का नीलगिरि माउंटेन रेलवे, जिसे लोग टॉय ट्रेन कहते हैं।",
+     "text": [
+      "NILGIRI MOUNTAIN RAILWAY",
+      "DAKSHIN BHARAT MEIN",
+      "TOY TRAIN KEHTE HAIN"
+     ],
+     "prop": "⛰",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "चढ़ाई के लिए इसमें खास रैक सिस्टम है, जो पूरे भारत में सिर्फ इसी रेल में है!",
+     "text": [
+      "ISMEIN KHAS RACK SYSTEM",
+      "POORE BHARAT MEIN",
+      "SIRF ISI RAIL MEIN HAI!"
+     ],
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "fort",
+     "say": "इसी अनोखी तकनीक की वजह से यूनेस्को ने इसे विश्व धरोहर की सूची में शामिल किया।",
+     "text": [
+      "ANOKHI TAKNEEK",
+      "UNESCO VISHWA DHAROHAR",
+      "SOOCHI MEIN SHAAMIL!"
+     ],
+     "prop": "🏛",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "मतलब पुरानी छुक-छुक गाड़ी भी अब इंटरनेशनल वीआईपी बन चुकी है!",
+     "text": [
+      "PURANI GAADI BHI",
+      "AB VIP BAN GAYI BHAI!"
+     ],
+     "bg": "ancient",
+     "pose": [
+      "think",
+      "point"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त पहाड़ों में घूमने का शौकीन है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "GHUMAKKAD DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ],
+   "kind": "fact",
+   "voice_by": "the machine, 2027-01-01"
+  },
+  {
+   "id": "fact-namib",
+   "yt_title": "Is Registan Ki Pyaas Kohra Bujhata Hai! | DASHX",
+   "hook": "Namib registan mein paani ka sabse bada sahara baarish nahi, samundar ka kohra hai! 🌫️",
+   "ball": "yellow",
+   "source": [
+    "https://whc.unesco.org/en/list/1430",
+    "https://science.nasa.gov/earth/earth-observatory/namib-sand-sea-149130/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "desert",
+     "say": "सोच, एक ऐसा रेगिस्तान जहाँ नदियाँ नहीं, सिर्फ कोहरा ही पानी देता है!",
+     "text": [
+      "NO RIVERS HERE",
+      "ONLY FOG GIVES WATER",
+      "SUKHA REGISTAN!"
+     ],
+     "prop": "🌵",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "भाई, कोहरा पीकर कौन जीता है, चाय तो नहीं मिलती वहाँ!",
+     "text": [
+      "KOHRA PEE KAR JEENA?",
+      "CHAI NAHI MILTI KYA!"
+     ],
+     "bg": "desert",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "ये है नामिब का तटीय रेगिस्तान। यहाँ दूर-दूर तक सिर्फ बड़े रेत के टीले हैं।",
+     "text": [
+      "NAMIB SAND SEA",
+      "BARE RET KE TEELE",
+      "COASTAL FOG DESERT"
+     ],
+     "prop": "🪨",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "ship",
+     "say": "समुद्र किनारे होने की वजह से यहाँ घना कोहरा छा जाता है।",
+     "text": [
+      "SAMUNDAR KE KINARE",
+      "GHANA KOHRA AATA HAI",
+      "FOG HAR TARAF"
+     ],
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "desert",
+     "say": "यहाँ के खास जीव इसी समुद्री कोहरे से पानी सोखकर ज़िंदा रहते हैं!",
+     "text": [
+      "ANIMALS ADAPTED HERE",
+      "FOG SE PAANI MILTA HAI",
+      "SURVIVE IN DESERT!"
+     ],
+     "prop": "💧",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "मुझे तो प्यास लगे तो फ्रिज का पानी चाहिए, हवा नहीं!",
+     "text": [
+      "MUJHE TOH FRIDGE CHAHIYE",
+      "HAWA KA PAANI NAHI!"
+     ],
+     "bg": "dawn",
+     "pose": [
+      "laugh",
+      "point"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त पानी पीने में भी आलस दिखाए, उसे भेज। फॉलो कर ले भाई।",
+     "text": [
+      "AALSI DOST KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ],
+   "kind": "fact",
+   "voice_by": "the machine, 2027-01-01"
   }
  ]
 }
