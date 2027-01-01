@@ -7667,10 +7667,18 @@
           "scheduled": true,
           "publish_at": "2027-01-02T20:30:00+05:30",
           "at": "2027-01-01T08:30:24.911581+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1178941807837217",
+          "scheduled": true,
+          "publish_at": "2027-01-02T20:30:00+05:30",
+          "at": "2027-01-01T20:31:32.481748+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "2qFsMWyjkCU"
+        "yt_video_id": "2qFsMWyjkCU",
+        "fb_video_id": "1178941807837217"
       }
     },
     {
