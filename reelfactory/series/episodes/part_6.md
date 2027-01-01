@@ -1,28 +1,28 @@
 # Bruno Bhai aur Aunty ka Faisla 😎🏏 | Part 6 | Gully Cricket
-Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"hook": 7, "clear": 6, "funny": 6, "cliffhanger": 8, "voice": 4, "kid_safe": true, "issue": "Voice lines sound unnatural for a Meerut gully kid", "ok": false}
+Status: weak | provider: groq/openai/gpt-oss-120b | grade: {"hook": 6, "clear": 7, "funny": 6, "cliffhanger": 5, "voice": 4, "kid_safe": true, "issue": "Voice lines lack authentic Meerut gully slang", "ok": false}
 
-**Logline:** Bruno Bhai ki swag se Aunty ki chhat pe aayi ball, aur gully cricket ka drama badhta hai!
+**Logline:** Bruno Bhai faces Aunty's roof rule when the DASHX ball lands on her balcony.
 
 **Beats**
-1. Bruno Bhai ball toss karta hai, Aunty balcony se cheekhti hai – “Ball meri chhat pe aayi to meri!”
-2. Ball gully mein girti, sab crowd hairaan, Tiger Bhai ke black paws ball ko catch karne ki koshish karte hain.
-3. Bruno ek last swing se ball ko DASHX sign ke saath Aunty ki chhat par hi phenkta, aur cliffhanger – “Part 7 kal”.
+1. Tiger Bhai challenges Bruno from the shadows.
+2. The ball hits Aunty's roof, she declares a rule.
+3. Bruno must decide: obey or risk the DASHX ball.
 
 **Captions**
-- Ball toss ki, Aunty shout! / DASHX ball aayi chhat pe!
-- Tiger Bhai ke black paws! / Kya catch karega?
-- Bruno ka swag shot! / Part 7 kal
+- Tiger Bhai ka challenge? / DASHX showdown!
+- Aunty: Ball chhat pe aayi! / Match ruk gayi!
+- DASHX ball? Part 7 kal / Dekho kya hota hai!
 
 **Voice lines**
-- अबे, ये बॉल तो Aunty की चट पर ही लैंड करनी थी!
-- ओ भाई, DASHX की बॉल में बवाल है!
+- अबे, ये बॉल कहाँ जा रही?
+- ओ भाई, Aunty का नियम मान!
 
 **Video prompts**
-1. From the reference image of Bruno Bhai, a steady medium shot as he tosses the yellow DASHX ball high while looking cool, sunlight glinting off his aviator sunglasses.
-2. From the reference image of Bruno Bhai, a slow pan left to reveal only black paws at the edge of the frame trying to swipe the ball, with the gully kids gasping.
-3. From the reference image of Bruno Bhai, a quick low-angle close-up as he swings his cricket bat, sending the DASHX ball straight toward Aunty’s balcony, with a bright highlight on the ball.
+1. From the reference image of Bruno Bhai, zoom in as he spots black paws and raises his cricket bat, street lights flickering.
+2. From the reference image of Bruno Bhai, a slow pan upward as the ball arcs and lands on the balcony roof, Aunty’s silhouette appears.
+3. From the reference image of Bruno Bhai, he points dramatically at the ball, then winks at the camera as the crowd cheers.
 
 **Description**
-Bruno ka swag, Aunty ka rule – kaun jeetega?
-Gully cricket ka ultimate showdown, Part 6.
+Bruno ki gully cricket mein nayi twist!
+Aunty ka rule, aur DASHX ka challenge!
 https://www.amazon.in/dp/B0H4QG8FKG

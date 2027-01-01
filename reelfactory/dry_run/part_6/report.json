@@ -3,13 +3,13 @@
  "episode_status": "weak",
  "title": "Bruno Bhai aur Aunty ka Faisla 😎🏏 | Part 6 | Gully Cricket",
  "grade": {
-  "hook": 7,
-  "clear": 6,
+  "hook": 6,
+  "clear": 7,
   "funny": 6,
-  "cliffhanger": 8,
+  "cliffhanger": 5,
   "voice": 4,
   "kid_safe": true,
-  "issue": "Voice lines sound unnatural for a Meerut gully kid",
+  "issue": "Voice lines lack authentic Meerut gully slang",
   "ok": false
  },
  "queued": false,
@@ -22,45 +22,31 @@
     {
      "seconds": 5.0,
      "ok": true,
-     "wall_s": 57
+     "wall_s": 71
     }
    ]
   },
   {
    "shot": 2,
-   "source": "cpu-cutout",
-   "ok": false,
+   "source": "ai",
+   "ok": true,
    "tries": [
     {
      "seconds": 5.0,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 66s left). Try again in 0:01:51. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
-    },
-    {
-     "seconds": 3.5,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (68s requested vs. 66s left). Try again in 0:01:50. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+     "ok": true,
+     "wall_s": 55
     }
    ]
   },
   {
    "shot": 3,
-   "source": "cpu-cutout",
-   "ok": false,
+   "source": "ai",
+   "ok": true,
    "tries": [
     {
      "seconds": 5.0,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (105s requested vs. 66s left). Try again in 0:01:00. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
-    },
-    {
-     "seconds": 3.5,
-     "ok": false,
-     "wall_s": 1,
-     "error": "You have exceeded your free ZeroGPU quota (68s requested vs. 66s left). Try again in 0:00:59. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU"
+     "ok": true,
+     "wall_s": 55
     }
    ]
   }
@@ -75,5 +61,5 @@
   "audio_present": true,
   "loudness_-14_LUFS": true
  },
- "duration": 17.2
+ "duration": 15.3
 }
