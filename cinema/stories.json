@@ -390,48 +390,6 @@
    "kind": "cricket"
   },
   {
-   "id": "fact-shooting-star",
-   "yt_title": "ROLO: Tootta Tara, Tara Nahi Hota! | DASHX",
-   "hook": "🦍 Tootta hua tara asal mein tara nahi, chhota sa patthar hota hai jo hawa mein jal jaata hai! 🌠",
-   "ball": "red",
-   "source": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
-   "blocks": [
-    {
-     "scene": "rolo",
-     "lines": [
-      "SAW A SHOOTING STAR?",
-      "ROLO HAS NEWS."
-     ],
-     "bg": "jungle",
-     "pose": [
-      "point",
-      "shock"
-     ]
-    },
-    {
-     "scene": "meteor",
-     "lines": [
-      "A SHOOTING STAR",
-      "IS NOT A STAR."
-     ]
-    },
-    {
-     "scene": "moon",
-     "lines": [
-      "IT IS A TINY ROCK.",
-      "OFTEN LIKE A SAND GRAIN."
-     ]
-    },
-    {
-     "scene": "end_space",
-     "lines": [
-      "FOLLOW FOR A NEW FACT DAILY."
-     ]
-    }
-   ],
-   "kind": "fact"
-  },
-  {
    "id": "fact-first-match",
    "yt_title": "Pehla International Cricket Match? | DASHX Facts",
    "hook": "Pehla international cricket match India ya England ka nahi tha. New York mein USA aur Canada khele the! 🏏",
@@ -2263,46 +2221,6 @@
     }
    ],
    "kind": "cricket"
-  },
-  {
-   "id": "fact-three-ways",
-   "yt_title": "Ek Pahad, Teen Raaste! | DASHX",
-   "hook": "Triple Divide Peak par gira paani teen alag nadi systems mein ja sakta hai! 🏔️",
-   "ball": "yellow",
-   "source": [
-    "https://www.nps.gov/places/triple-divide-exhibit-geology-tour.htm",
-    "https://openrivers.lib.umn.edu/article/where-the-water-flows-understanding-glaciers-triple-divide-peak/"
-   ],
-   "idea": "ChatGPT batch 1",
-   "blocks": [
-    {
-     "scene": "peak",
-     "lines": [
-      "ONE MOUNTAIN PEAK.",
-      "WATER LEAVES THREE WAYS."
-     ]
-    },
-    {
-     "scene": "bat",
-     "lines": [],
-     "cap": "WHICH WAY TODAY?"
-    },
-    {
-     "scene": "stumps",
-     "lines": [
-      "THREE!",
-      "THREE RIVER SYSTEMS."
-     ]
-    },
-    {
-     "scene": "end_rays",
-     "lines": [
-      "NOW YOU KNOW.",
-      "FOLLOW FOR MORE."
-     ]
-    }
-   ],
-   "kind": "fact"
   },
   {
    "id": "fact-baikal",
@@ -8810,6 +8728,224 @@
    ],
    "kind": "fact",
    "voice_by": "the machine, 2027-01-01"
+  },
+  {
+   "id": "fact-shooting-star",
+   "yt_title": "ROLO: Tootta Tara, Tara Nahi Hota! | DASHX",
+   "hook": "🦍 Tootta hua tara asal mein tara nahi, chhota sa patthar hota hai jo hawa mein jal jaata hai! 🌠",
+   "ball": "red",
+   "source": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+   "blocks": [
+    {
+     "scene": "sky",
+     "say": "रात को आसमान में जो टूटता तारा दिखता है, वो असल में तारा है ही नहीं!",
+     "text": [
+      "TOOTA TARA TARA NAHI",
+      "AASMAAN KA BADA CHHALAWA"
+     ],
+     "prop": "⭐",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "और मैं बचपन से उससे पास होने की मन्नतें माँग रहा था!",
+     "text": [
+      "MAIN MANNAT MAANG RAHA THA",
+      "FAALTOO MEIN BHAI!"
+     ],
+     "bg": "space",
+     "pose": [
+      "shock",
+      "think"
+     ]
+    },
+    {
+     "scene": "moon",
+     "say": "अंतरिक्ष में तैरते छोटे पत्थर यानी मिटियोरॉइड जब पृथ्वी की तरफ आते हैं!",
+     "text": [
+      "SPACE KE CHHOTE PATTHAR",
+      "METEOROID AATE HAIN"
+     ],
+     "prop": "🪨",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "ancient",
+     "say": "तो हवा से टकराकर वो जलने लगते हैं और एक चमकती लकीर बनती है।",
+     "text": [
+      "HAWA SE TAKRAKAR JALE",
+      "CHAMAKTI LAKEER BANI"
+     ],
+     "prop": "🔥",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "उसी जलते हुए छोटे से पत्थर को देखकर सब कहते हैं टूटता तारा!",
+     "text": [
+      "JALTA CHHOTA PATTHAR",
+      "SAB BOLE TOOTA TARA"
+     ],
+     "prop": "☄",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "मतलब आसमान का कचरा जल रहा है और हम सपने सजा रहे हैं!",
+     "text": [
+      "KACHRA JAL RAHA HAI",
+      "HUM SAPNE DEKH RAHE"
+     ],
+     "bg": "city",
+     "pose": [
+      "laugh",
+      "point"
+     ]
+    },
+    {
+     "scene": "end_space",
+     "say": "जो दोस्त मन्नतें माँगता फिरता है, उसे भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "MANNAT WALE KO BHEJO",
+      "FOLLOW KAR LE BHAI"
+     ]
+    }
+   ],
+   "kind": "fact",
+   "voice_by": "the machine, 2027-01-02"
+  },
+  {
+   "id": "fact-three-ways",
+   "yt_title": "Ek Pahad, Teen Raaste! | DASHX",
+   "hook": "Triple Divide Peak par gira paani teen alag nadi systems mein ja sakta hai! 🏔️",
+   "ball": "yellow",
+   "source": [
+    "https://www.nps.gov/places/triple-divide-exhibit-geology-tour.htm",
+    "https://openrivers.lib.umn.edu/article/where-the-water-flows-understanding-glaciers-triple-divide-peak/"
+   ],
+   "idea": "ChatGPT batch 1",
+   "blocks": [
+    {
+     "scene": "peak",
+     "say": "सोच, एक पहाड़ की चोटी पर तू पानी गिराए और वो तीन अलग समुद्रों में बह जाए!",
+     "text": [
+      "EK PAHAD KI CHOTI",
+      "PAANI TEEN SAMUNDAR MEIN",
+      "BAH JAATA HAI!"
+     ],
+     "prop": "⛰",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "अरे भाई, मैं तो एक बूंद गिराऊँ तो पैर पर ही गिरती है!",
+     "text": [
+      "MAIN EK BOOND GIRAOON",
+      "TOH PAIR PAR GIRTI HAI!"
+     ],
+     "bg": "ice",
+     "pose": [
+      "shock",
+      "laugh"
+     ]
+    },
+    {
+     "scene": "ice",
+     "say": "ये अनोखा पहाड़ है ट्रिपल डिवाइड पीक, जो बर्फ और पत्थरों के बीच खड़ा है।",
+     "text": [
+      "TRIPLE DIVIDE PEAK",
+      "BARF AUR PATHAR",
+      "ANOKHA PAHAD"
+     ],
+     "prop": "🧊",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "deep",
+     "say": "यहाँ से पानी तीन अलग नदी प्रणालियों में बंटकर बहने लगता है!",
+     "text": [
+      "TEEN NADI PRANALI",
+      "ALAG ALAG RASTA",
+      "PAANI BAT JAATA HAI"
+     ],
+     "prop": "🌊",
+     "cam": [
+      540,
+      1130,
+      1.0,
+      1.18
+     ]
+    },
+    {
+     "scene": "dawn",
+     "say": "एक रास्ता पैसिफिक तो दूसरा अटलांटिक महासागर की तरफ खिंच जाता है।",
+     "text": [
+      "PACIFIC OCEAN KI TARAF",
+      "AUR ATLANTIC OCEAN",
+      "ALAG MAHASAGAR"
+     ],
+     "prop": "💧",
+     "cam": [
+      540,
+      1130,
+      1.2,
+      1.0
+     ]
+    },
+    {
+     "scene": "rolo",
+     "say": "पानी का भी अपना अलग ही प्लान चल रहा है भाई!",
+     "text": [
+      "PAANI KA BHI",
+      "APNA HI PLAN HAI!"
+     ],
+     "bg": "jungle",
+     "pose": [
+      "think",
+      "point"
+     ]
+    },
+    {
+     "scene": "end_rays",
+     "say": "जो दोस्त हमेशा रास्ते भटक जाता है, उसे ये भेज। और फॉलो कर ले भाई।",
+     "text": [
+      "BHATAKNE WALE KO BHEJ",
+      "FOLLOW KAR LE BHAI!"
+     ]
+    }
+   ],
+   "kind": "fact",
+   "voice_by": "the machine, 2027-01-02"
   }
  ]
 }
