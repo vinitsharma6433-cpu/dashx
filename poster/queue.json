@@ -7728,10 +7728,18 @@
           "scheduled": true,
           "publish_at": "2027-01-03T12:30:00+05:30",
           "at": "2027-01-02T00:32:02.105860+05:30"
+        },
+        "facebook": {
+          "ok": true,
+          "link": "https://www.facebook.com/reel/1202484909020942",
+          "scheduled": true,
+          "publish_at": "2027-01-03T12:30:00+05:30",
+          "at": "2027-01-02T12:33:39.101819+05:30"
         }
       },
       "notes": {
-        "yt_video_id": "fRrt9GETX2Y"
+        "yt_video_id": "fRrt9GETX2Y",
+        "fb_video_id": "1202484909020942"
       }
     },
     {
