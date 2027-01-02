@@ -83,6 +83,45 @@ def voice(lines: list[str], out: Path, total: float) -> Path:
     return path
 
 
+def slow(src: Path, factor: float) -> Path:
+    """The same clip played `factor` times slower (AI clips have no sound)."""
+    dst = src.with_name(src.stem + "_slow.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-filter:v", f"setpts={factor:.3f}*PTS", "-an",
+                    "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", str(dst)], check=True)
+    return dst
+
+
+def fit_length(shots: list[Path], caps: list[str], out: Path, bruno_edit) -> tuple[list[Path], list[str]]:
+    """Make the reel 15 s or more without showing the same shot twice (16 Dec run: the CPU shot came twice).
+    1. 4 captions and the CPU shot is not used yet: it closes the reel. Too many captions otherwise: keep the last (the ending).
+    2. Still short (quota cut a clip): play the AI clips up to 1.4x slower.
+    3. Still short and the CPU shot is not used yet: it closes the reel with its own end card."""
+    cut = out / "cutout.mp4"
+
+    def make_cut():
+        if not cut.exists():
+            subprocess.run([sys.executable, str(ROOT / "scripts" / "bruno_cutout_entry.py"), str(cut)], check=True)
+        return cut
+
+    shots, caps = list(shots), list(caps)
+    if len(caps) > len(shots) and cut not in shots:
+        shots.append(make_cut())
+    if len(caps) > len(shots):
+        caps = caps[: len(shots) - 1] + [caps[-1]]
+    dur = lambda: sum(min(6.0, bruno_edit.probe(x)["dur"]) for x in shots)   # noqa: E731
+    need = bruno_edit.MIN_S + 0.1
+    if dur() < need:
+        ai = [x for x in shots if x != cut]
+        ai_len = sum(bruno_edit.probe(x)["dur"] for x in ai)
+        factor = min(1.4, 1 + (need - dur()) / ai_len) if ai_len else 1
+        if factor > 1.01:
+            shots = [slow(x, factor) if x != cut else x for x in shots]
+    if dur() < need and cut not in shots:
+        caps.append("Bruno Bhai x DASHX|" + caps[-1].split("|")[-1])
+        shots.append(make_cut())
+    return shots, caps
+
+
 def main(n: int) -> int:
     import bruno_edit  # noqa: PLC0415
     out = ROOT / "dry_run" / f"part_{n}"
@@ -97,14 +136,7 @@ def main(n: int) -> int:
         return 1
     shots, report["shots"] = clips(e["video_prompts"], out)
     caps = ["|".join(c) for c in e["captions"]]
-    short = sum(min(6.0, bruno_edit.probe(s)["dur"]) for s in shots) < bruno_edit.MIN_S + 0.05
-    if len(caps) > len(shots) or short:              # 4 captions, or a shot came back short (quota): the CPU hero shot closes the reel
-        if len(caps) <= len(shots):                  # its own end card, so the last caption is not shown twice
-            caps.append("Bruno Bhai x DASHX|" + caps[-1].split("|")[-1])
-        cut = out / "cutout.mp4"
-        if not cut.exists():
-            subprocess.run([sys.executable, str(ROOT / "scripts" / "bruno_cutout_entry.py"), str(cut)], check=True)
-        shots.append(cut)
+    shots, caps = fit_length(shots, caps, out, bruno_edit)
     total = sum(min(6.0, bruno_edit.probe(s)["dur"]) for s in shots)
     report["voice"] = str(voice(e.get("voice_lines", []), out, total).name)
     qc = bruno_edit.build(out / "reel.mp4", shots, caps, 6.0, out / "voice.wav")
@@ -115,7 +147,7 @@ def main(n: int) -> int:
           f"Episode status: {rec.get('status')} | grade: {json.dumps(e.get('grade'), ensure_ascii=False)}", "",
           "Shots: " + ", ".join(f"{s['shot']}={s['source']}" for s in report["shots"] if "shot" in s), "",
           "Captions:", *[f"- {c}" for c in caps], "", "Voice:", *[f"- {v}" for v in e.get("voice_lines", [])], "",
-          "Not queued (dry run)."]
+          "Queue: see queue_entry.json (scripts/bruno_queue.py)."]
     (out / "report.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=1))
     return 0
